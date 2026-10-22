@@ -72,6 +72,7 @@ Mekanism 1,821키, Twilight Forest 1,764키, JourneyMap 1,371키, Mahou Tsukai 1
 | 7 | Applied Energistics 2와 애드온 | 2,099 | 266 | 4·5 | GPT, GuideME 대량, 공유 용어 기준 |
 | 8 | Mekanism 계열 | 5,216 | 468 | 4·5 | GPT, 퀘스트 신호 41, KubeJS 툴팁 |
 | 9 | Mystical Agriculture | 849 | 278 | 4·5 | GPT, 챕터명 `신비농업` 중복 표기 |
+| 제보 | 사용자 제보 수정 | 퀘스트 4개 467키, Hellish Trials 열쇠 전리품 2파일 | 퀘스트 14(+숨김 라이선스 1), 전리품 2 | 퀘스트 452 | 8.1-stable.19 | [보고](../versions/8.1/reports/quality_rereview_user_feedback.md) |
 | 10 | Apotheosis 계열·Gateways | 1,547 | 267 | 4·4 | GPT, 장비 어픽스 툴팁, 가이드 |
 | 11 | Artifacts·Relics | 1,568 | 234 | 3·4 | Relics GPT, 능력 설명 문장 |
 | 12 | Refined Storage 계열 | 1,490 | 126 | 3·4 | 내장 한국어 778키 재사용 |
@@ -373,6 +374,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 |---|---|---|
 | A | 1~6 | 1 완료(stable.8), 2 완료(1부 stable.9, 2부 stable.11), 3 완료(stable.12), 4 완료(stable.13), 5 완료(stable.14), 6 완료(stable.15) |
 | 후속 | 1·2순위 용어 교체 | 완료(stable.10). `솔라리움`만 Ender IO 계열 때 교체 |
+| 제보 | 사용자 제보 수정 | 완료(stable.19). 계열 순서와 별개 |
 | B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~17 미착수 |
 | C | 18~30 | 미착수 |
 | D | 31~39 | 미착수 |

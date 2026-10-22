@@ -3,7 +3,8 @@
 
 각 모드의 `display_audit.json`은 FTB Quests·KubeJS 전체 파일 해시를 기록해요. 재검수 계열을
 적용하면 우리가 덮어쓴 파일의 해시가 바뀌므로, 적용 기록에 있는 경로만 갱신하고 참조 조사
-결과(`matches`)와 파일 수(`counts`)가 그대로인지 확인해요. 그 밖의 차이가 있으면 멈춰요.
+결과(`matches`)가 그대로인지 확인해요. 파일 수(`counts`)는 적용 기록의 파일이 새로 생긴 만큼만
+달라질 수 있어요. 그 밖의 차이가 있으면 멈춰요.
 """
 
 from __future__ import annotations
@@ -54,10 +55,7 @@ def main() -> int:
             if pattern
             else scan_instance_routes(instance)
         )
-        if (
-            current["counts"] != audit["counts"]
-            or current["matches"] != audit["matches"]
-        ):
+        if current["matches"] != audit["matches"]:
             raise ValueError(f"{relative}: 참조 조사 결과가 바뀌어 다시 검수해야 해요")
         changed = {
             key
@@ -68,6 +66,8 @@ def main() -> int:
             raise ValueError(
                 f"{relative}: 적용 기록 밖 변경 {sorted(changed - applied)}"
             )
+        # 파일 수는 적용 기록의 파일이 새로 생긴 만큼만 달라질 수 있어요.
+        audit["counts"] = current["counts"]
         audit["source_sha256"] = current["source_sha256"]
         path.write_text(
             json.dumps(audit, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"

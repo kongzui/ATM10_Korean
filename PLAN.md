@@ -9,6 +9,17 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
+## 사용자 제보 수정 · 8.1-stable.19
+
+- [x] 네더 시련 금고 열쇠 불일치 원인 확인(금고만 한국어, 전리품은 영어)과 전리품 열쇠 이름 연동.
+- [x] 산출물이 바꾼 금고 10개의 열쇠를 실제 전리품과 대조(Dungeons Arise 정상).
+- [x] 퀘스트 `&` 표기 오류 13키와 Forbidden & Arcanus 음역 2곳 수정, `& 이스케이프 오류` 검증 추가.
+- [x] Modern UI + AE2 가이드 글자 겹침 주의를 배포 안내·README에 기록.
+- [x] 재검수·누적 전체 검증, stable.19 ZIP 두 개 생성, 게임 적용.
+- [ ] 게임 화면에서 금고 열기와 퀘스트 `&` 표시 확인.
+
+[수정 보고](versions/8.1/reports/quality_rereview_user_feedback.md). 다음 계열은 10순위 Apotheosis 계열·Gateways예요.
+
 ## 재검수 9순위 · Mystical Agriculture · 8.1-stable.18
 
 - [x] Sonnet 워커 2개 병렬(mysticalagriculture, Agradditions+퀘스트)로 언어 849키, 퀘스트 277키, 작물 설정 13파일 검토.

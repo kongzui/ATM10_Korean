@@ -1,7 +1,7 @@
 [
   {
     "source": "data/hellish_trials/structure/nether_trial/nether_trial_corridor_3.nbt",
-    "output": "output/overrides/kubejs/data/hellish_trials/structure/nether_trial/nether_trial_corridor_3.nbt",
+    "output": "output/8.1/overrides/kubejs/data/hellish_trials/structure/nether_trial/nether_trial_corridor_3.nbt",
     "translations": [
       {
         "path": "/entities/0/nbt/HandItems/0/components/minecraft:custom_name",
@@ -97,7 +97,7 @@
   },
   {
     "source": "data/hellish_trials/structure/nether_trial/nether_trial_main_0.nbt",
-    "output": "output/overrides/kubejs/data/hellish_trials/structure/nether_trial/nether_trial_main_0.nbt",
+    "output": "output/8.1/overrides/kubejs/data/hellish_trials/structure/nether_trial/nether_trial_main_0.nbt",
     "translations": [
       {
         "path": "/entities/0/nbt/CustomName",
@@ -108,7 +108,7 @@
   },
   {
     "source": "data/hellish_trials/structure/nether_trial/nether_trial_vault_0_normal.nbt",
-    "output": "output/overrides/kubejs/data/hellish_trials/structure/nether_trial/nether_trial_vault_0_normal.nbt",
+    "output": "output/8.1/overrides/kubejs/data/hellish_trials/structure/nether_trial/nether_trial_vault_0_normal.nbt",
     "translations": [
       {
         "path": "/blocks/0/nbt/config/key_item/components/minecraft:custom_name",
@@ -119,7 +119,7 @@
   },
   {
     "source": "data/hellish_trials/structure/nether_trial/nether_trial_vault_1_ominous.nbt",
-    "output": "output/overrides/kubejs/data/hellish_trials/structure/nether_trial/nether_trial_vault_1_ominous.nbt",
+    "output": "output/8.1/overrides/kubejs/data/hellish_trials/structure/nether_trial/nether_trial_vault_1_ominous.nbt",
     "translations": [
       {
         "path": "/blocks/0/nbt/config/key_item/components/minecraft:custom_name",

@@ -251,6 +251,24 @@ NORMAL_VAULT = (
 OMINOUS_VAULT = (
     "data/hellish_trials/structure/nether_trial/nether_trial_vault_1_ominous.nbt"
 )
+# 금고는 열쇠의 이름까지 같아야 열리므로, 금고 설정과 열쇠 전리품을 같은 이름으로 바꾼다.
+KEY_LOOT_TABLES = {
+    "data/hellish_trials/loot_table/spawners/nether_trial/nether_trial_normal.json": (
+        NORMAL_VAULT
+    ),
+    "data/hellish_trials/loot_table/spawners/nether_trial/nether_trial_ominous.json": (
+        OMINOUS_VAULT
+    ),
+}
+VAULT_KEY_NAME_PATH = (
+    "blocks",
+    0,
+    "nbt",
+    "config",
+    "key_item",
+    "components",
+    "minecraft:custom_name",
+)
 
 
 @dataclass(eq=True)
@@ -468,36 +486,8 @@ def nbt_replacements() -> dict[str, list[tuple[tuple[str | int, ...], str, bool]
                 True,
             )
         ],
-        NORMAL_VAULT: [
-            (
-                (
-                    "blocks",
-                    0,
-                    "nbt",
-                    "config",
-                    "key_item",
-                    "components",
-                    "minecraft:custom_name",
-                ),
-                "네더 시련 열쇠",
-                True,
-            )
-        ],
-        OMINOUS_VAULT: [
-            (
-                (
-                    "blocks",
-                    0,
-                    "nbt",
-                    "config",
-                    "key_item",
-                    "components",
-                    "minecraft:custom_name",
-                ),
-                "불길한 네더 시련 열쇠",
-                True,
-            )
-        ],
+        NORMAL_VAULT: [(VAULT_KEY_NAME_PATH, "네더 시련 열쇠", True)],
+        OMINOUS_VAULT: [(VAULT_KEY_NAME_PATH, "불길한 네더 시련 열쇠", True)],
     }
 
 
@@ -600,6 +590,59 @@ def replace_direct_text(value: object) -> int:
     return count
 
 
+def vault_key_name(internal: str) -> str:
+    """금고 구조물 번역표에서 열쇠 이름 번역을 찾는다."""
+    rows = [
+        target
+        for path, target, _ in nbt_replacements()[internal]
+        if path == VAULT_KEY_NAME_PATH
+    ]
+    if len(rows) != 1:
+        raise RuntimeError(f"금고 열쇠 이름 번역이 1개가 아닙니다: {internal}")
+    return rows[0]
+
+
+def replace_key_loot_name(value: object, target: str) -> int:
+    """전리품 JSON에서 시련 열쇠 set_name의 표시 문자만 바꾼다."""
+    count = 0
+    for function in walk_loot_functions(value):
+        if function.get("function") == "set_name":
+            names = function["name"]
+            if len(names) != 1 or not isinstance(names[0].get("text"), str):
+                raise TypeError(f"예상하지 않은 열쇠 이름 형식: {names}")
+            names[0]["text"] = target
+            count += 1
+    return count
+
+
+def walk_loot_functions(value: object) -> list[dict[str, object]]:
+    """전리품 JSON에서 시련 열쇠 항목의 함수 목록을 모은다."""
+    rows = []
+    if isinstance(value, dict):
+        if value.get("type") == "item" and str(value.get("name")).endswith("trial_key"):
+            rows.extend(value.get("functions", []))
+        for child in value.values():
+            rows.extend(walk_loot_functions(child))
+    elif isinstance(value, list):
+        for child in value:
+            rows.extend(walk_loot_functions(child))
+    return rows
+
+
+def key_loot_outputs(hellish: Path) -> dict[str, tuple[object, object]]:
+    """열쇠 전리품 원본과 금고 이름을 맞춘 번역본을 만든다."""
+    outputs = {}
+    with ZipFile(hellish) as archive:
+        for internal, vault in KEY_LOOT_TABLES.items():
+            source = json.loads(archive.read(internal))
+            translated = deepcopy(source)
+            count = replace_key_loot_name(translated, vault_key_name(vault))
+            if count != 1:
+                raise RuntimeError(f"열쇠 이름 교체 수가 1개가 아닙니다: {internal}")
+            outputs[internal] = (source, translated)
+    return outputs
+
+
 def build() -> dict[str, object]:
     """언어 파일, 게이트웨이 데이터와 Hellish Trials 구조물 번역을 만든다."""
     instance = resolve_source_root()
@@ -659,10 +702,14 @@ def build() -> dict[str, object]:
                 }
             )
     write_json(WORK_ROOT / "hellish_nbt_translations.json", nbt_rows)
+    loot_outputs = key_loot_outputs(hellish)
+    for internal, (_, translated) in loot_outputs.items():
+        write_json(active_output_root() / "overrides/kubejs" / internal, translated)
     report = {
         "language_keys": len(korean),
         "gateway_data_strings": replaced_gateway_names,
         "hellish_nbt_strings": sum(len(rows) for rows in replacements.values()),
+        "hellish_loot_key_names": len(loot_outputs),
         "status": "complete",
     }
     write_json(WORK_ROOT / "translation_report.json", report)
@@ -956,16 +1003,38 @@ def verify_data_outputs() -> tuple[dict[str, object], list[str]]:
                     "output_sha256": sha256(output),
                 }
             )
+
+    loot_verified = []
+    for internal, (_, expected_loot) in key_loot_outputs(hellish).items():
+        output = active_output_root() / "overrides/kubejs" / internal
+        if load_json(output) != expected_loot:
+            errors.append(
+                f"열쇠 전리품 산출물에 지정하지 않은 차이가 있습니다: {internal}"
+            )
+        vault = active_output_root() / "overrides/kubejs" / KEY_LOOT_TABLES[internal]
+        _, vault_root = read_nbt(gzip.decompress(vault.read_bytes()))
+        vault_name = json.loads(get_tag(vault_root, VAULT_KEY_NAME_PATH).value)
+        loot_names = [
+            function["name"][0]
+            for function in walk_loot_functions(expected_loot)
+            if function.get("function") == "set_name"
+        ]
+        if loot_names != [vault_name]:
+            errors.append(
+                f"금고가 요구하는 열쇠 이름과 전리품 열쇠 이름이 다릅니다: {internal}"
+            )
+        loot_verified.append({"path": internal, "output_sha256": sha256(output)})
     return {
         "gateway_json_verified": output_gateway == expected_gateway,
         "hellish_nbt_files": nbt_verified,
         "hellish_nbt_strings": sum(row["strings"] for row in nbt_verified),
+        "hellish_key_loot_files": loot_verified,
         "errors": errors,
     }, errors
 
 
 def output_paths() -> list[str]:
-    """이번 모드 단위의 적용 대상 8개를 반환한다."""
+    """이번 모드 단위의 적용 대상 10개를 반환한다."""
     paths = [
         "resourcepacks/ATM10_Korean/assets/gateways/lang/ko_kr.json",
         "config/ftbquests/quests/lang/ko_kr.snbt",
@@ -973,6 +1042,7 @@ def output_paths() -> list[str]:
         f"kubejs/{GATEWAY_DATA_PATH}",
     ]
     paths.extend(f"kubejs/{path}" for path in nbt_replacements())
+    paths.extend(f"kubejs/{path}" for path in KEY_LOOT_TABLES)
     return paths
 
 
@@ -1010,6 +1080,7 @@ def verify() -> tuple[dict[str, object], list[str]]:
         "language_keys": 96,
         "gateway_data_strings": 1,
         "hellish_nbt_strings": 21,
+        "hellish_loot_key_names": 2,
         "ftbquests": {
             "new_keys": 3,
             "corrected_keys": 1,

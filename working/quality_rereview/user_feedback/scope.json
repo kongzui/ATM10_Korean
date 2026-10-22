@@ -1,0 +1,12 @@
+{
+  "family": "사용자 제보 수정",
+  "rank": null,
+  "status": "completed",
+  "baseline_commit": "27135c5",
+  "quest_files": [
+    "chapters/forbidden__arcanus.snbt",
+    "chapters/twilight_forest.snbt",
+    "chapters/industrial_foregoing.snbt",
+    "chapters/allthemodium.snbt"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "applied_at": "2026-10-22T16:18:30",
+  "status": "applied_and_verified",
+  "configured_targets": [
+    "game_root"
+  ],
+  "game_root_configured": true,
+  "java_processes": [],
+  "version_guard": {
+    "status": "scoped_rebase_apply",
+    "active_pack_version": "8.1",
+    "baseline_pack_version": "7.1",
+    "active_output_root": "C:\\Users\\moon9\\Desktop\\github\\ATM10_Korean\\output\\8.1",
+    "output_validated_pack_version": "8.1",
+    "output_rebase_target_version": null,
+    "full_apply_allowed": true,
+    "target_versions": {
+      "game_root": "8.1"
+    }
+  },
+  "targets": [
+    {
+      "target_type": "game_root",
+      "target_root": "C:\\Users\\moon9\\curseforge\\minecraft\\Instances\\All the Mods 10 - ATM10 (1)",
+      "status": "applied_and_verified",
+      "backup_root": "C:\\Users\\moon9\\Desktop\\github\\ATM10_Korean\\temp\\backups\\20261022_161823_769885\\game_root",
+      "changed_paths": [
+        "config/ftbquests/quests/lang/ko_kr/chapters/allthemodium.snbt",
+        "config/ftbquests/quests/lang/ko_kr/chapters/forbidden__arcanus.snbt",
+        "config/ftbquests/quests/lang/ko_kr/chapters/industrial_foregoing.snbt",
+        "config/ftbquests/quests/lang/ko_kr/chapters/twilight_forest.snbt",
+        "kubejs/data/hellish_trials/loot_table/spawners/nether_trial/nether_trial_normal.json",
+        "kubejs/data/hellish_trials/loot_table/spawners/nether_trial/nether_trial_ominous.json",
+        "resourcepacks/ATM10_Korean/pack.mcmeta"
+      ],
+      "files": [
+        {
+          "relative_path": "resourcepacks/ATM10_Korean/pack.mcmeta",
+          "source": "C:\\Users\\moon9\\Desktop\\github\\ATM10_Korean\\output\\8.1\\resourcepack\\ATM10_Korean\\pack.mcmeta",
+          "target": "C:\\Users\\moon9\\curseforge\\minecraft\\Instances\\All the Mods 10 - ATM10 (1)\\resourcepacks\\ATM10_Korean\\pack.mcmeta",
+          "existed_before": true,
+          "changed": true,
+          "source_sha256": "3e23a9a2cbe1eb2c2a514c2fe35563fdf7afee82248be1e8b931b92dd3bedd0e",
+          "before_sha256": "c27021e0e18f04d1e3eaa06c4eacb8ca290650a7c672435cd24814808ffc6b13",
+          "backup": "C:\\Users\\moon9\\Desktop\\github\\ATM10_Korean\\temp\\backups\\20261022_161823_769885\\game_root\\resourcepacks\\ATM10_Korean\\pack.mcmeta",
+          "after_sha256": "3e23a9a2cbe1eb2c2a514c2fe35563fdf7afee82248be1e8b931b92dd3bedd0e"
+        },
+        {
+          "relative_path": "config/ftbquests/quests/lang/ko_kr/chapters/allthemodium.snbt",
+          "source": "C:\\Users\\moon9\\Desktop\\github\\ATM10_Korean\\output\\8.1\\overrides\\config\\ftbquests\\quests\\lang\\ko_kr\\chapters\\allthemodium.snbt",
+          "target": "C:\\Users\\moon9\\curseforge\\minecraft\\Instances\\All the Mods 10 - ATM10 (1)\\config\\ftbquests\\quests\\lang\\ko_kr\\chapters\\allthemodium.snbt",
+          "existed_before": true,
+          "changed": true,
+          "source_sha256": "821153d8e9ee0130da2ecb9650cde9128f0eefeed37c41b2fe75c709b81aa5e1",
+          "before_sha256": "5fdc37f131a4bbf73a5bb692169f72a02b6538691072a01e27437e01b83fd31c",
+          "backup": "C:\\Users\\moon9\\Desktop\\github\\ATM10_Korean\\temp\\backups\\20261022_161823_769885\\game_root\\config\\ftbquests\\quests\\lang\\ko_kr\\chapters\\allthemodium.snbt",
+          "after_sha256": "821153d8e9ee0130da2ecb9650cde9128f0eefeed37c41b2fe75c709b81aa5e1"
+        },
+        {
+          "relative_path": "config/ftbquests/quests/lang/ko_kr/chapters/forbidden__arcanus.snbt",
+          "source": "C:\\Users\\moon9\\Desktop\\github\\ATM10_Korean\\output\\8.1\\overrides\\config\\ftbquests\\quests\\lang\\ko_kr\\chapters\\forbidden__arcanus.snbt",
+          "target": "C:\\Users\\moon9\\curseforge\\minecraft\\Instances\\All the Mods 10 - ATM10 (1)\\config\\ftbquests\\quests\\lang\\ko_kr\\chapters\\forbidden__arcanus.snbt",
+          "existed_before": true,
+          "changed": true,
+          "source_sha256": "0fa2f7e660f76446be3056407716b10f0c27e4a78906b780b28077e2b39010c5",
+          "before_sha256": "91063b59a96ecd21d291f45b71ea3c632d6165744667d91e676bcf9937b4eda7",
+          "backup": "C:\\Users\\moon9\\Desktop\\github\\ATM10_Korean\\temp\\backups\\20261022_161823_769885\\game_root\\config\\ftbquests\\quests\\lang\\ko_kr\\chapters\\forbidden__arcanus.snbt",
+          "after_sha256": "0fa2f7e660f76446be3056407716b10f0c27e4a78906b780b28077e2b39010c5"
+        },
+        {
+          "relative_path": "config/ftbquests/quests/lang/ko_kr/chapters/industrial_foregoing.snbt",
+          "source": "C:\\Users\\moon9\\Desktop\\github\\ATM10_Korean\\output\\8.1\\overrides\\config\\ftbquests\\quests\\lang\\ko_kr\\chapters\\industrial_foregoing.snbt",
+          "target": "C:\\Users\\moon9\\curseforge\\minecraft\\Instances\\All the Mods 10 - ATM10 (1)\\config\\ftbquests\\quests\\lang\\ko_kr\\chapters\\industrial_foregoing.snbt",
+          "existed_before": true,
+          "changed": true,
+          "source_sha256": "8037f36e6d0a5e0ce3f164a17660c34e5f22239c6e96b7768044e5e48dfa572e",
+          "before_sha256": "e4bdf38396f34db49411aada37a836559fb0b8b055fd2b3c473c7ec69954e59e",
+          "backup": "C:\\Users\\moon9\\Desktop\\github\\ATM10_Korean\\temp\\backups\\20261022_161823_769885\\game_root\\config\\ftbquests\\quests\\lang\\ko_kr\\chapters\\industrial_foregoing.snbt",
+          "after_sha256": "8037f36e6d0a5e0ce3f164a17660c34e5f22239c6e96b7768044e5e48dfa572e"
+        },
+        {
+          "relative_path": "config/ftbquests/quests/lang/ko_kr/chapters/twilight_forest.snbt",
+          "source": "C:\\Users\\moon9\\Desktop\\github\\ATM10_Korean\\output\\8.1\\overrides\\config\\ftbquests\\quests\\lang\\ko_kr\\chapters\\twilight_forest.snbt",
+          "target": "C:\\Users\\moon9\\curseforge\\minecraft\\Instances\\All the Mods 10 - ATM10 (1)\\config\\ftbquests\\quests\\lang\\ko_kr\\chapters\\twilight_forest.snbt",
+          "existed_before": true,
+          "changed": true,
+          "source_sha256": "f8877cd00e8fde6aca6313b0683d1fdccd376b98d5fa93366bde07b1168b792c",
+          "before_sha256": "b954df40ce16ad56920dca590063725777293700381c3eb2a1211a1cdce59ff8",
+          "backup": "C:\\Users\\moon9\\Desktop\\github\\ATM10_Korean\\temp\\backups\\20261022_161823_769885\\game_root\\config\\ftbquests\\quests\\lang\\ko_kr\\chapters\\twilight_forest.snbt",
+          "after_sha256": "f8877cd00e8fde6aca6313b0683d1fdccd376b98d5fa93366bde07b1168b792c"
+        },
+        {
+          "relative_path": "kubejs/data/hellish_trials/loot_table/spawners/nether_trial/nether_trial_normal.json",
+          "source": "C:\\Users\\moon9\\Desktop\\github\\ATM10_Korean\\output\\8.1\\overrides\\kubejs\\data\\hellish_trials\\loot_table\\spawners\\nether_trial\\nether_trial_normal.json",
+          "target": "C:\\Users\\moon9\\curseforge\\minecraft\\Instances\\All the Mods 10 - ATM10 (1)\\kubejs\\data\\hellish_trials\\loot_table\\spawners\\nether_trial\\nether_trial_normal.json",
+          "existed_before": false,
+          "changed": true,
+          "source_sha256": "20c63103e7312db2fb4df53783916d8ab7820fbc7eafa4126e7e43d905bf93d1",
+          "before_sha256": null,
+          "backup": null,
+          "after_sha256": "20c63103e7312db2fb4df53783916d8ab7820fbc7eafa4126e7e43d905bf93d1"
+        },
+        {
+          "relative_path": "kubejs/data/hellish_trials/loot_table/spawners/nether_trial/nether_trial_ominous.json",
+          "source": "C:\\Users\\moon9\\Desktop\\github\\ATM10_Korean\\output\\8.1\\overrides\\kubejs\\data\\hellish_trials\\loot_table\\spawners\\nether_trial\\nether_trial_ominous.json",
+          "target": "C:\\Users\\moon9\\curseforge\\minecraft\\Instances\\All the Mods 10 - ATM10 (1)\\kubejs\\data\\hellish_trials\\loot_table\\spawners\\nether_trial\\nether_trial_ominous.json",
+          "existed_before": false,
+          "changed": true,
+          "source_sha256": "0fb66728f09e44d9f0f9ac3dfc38b826e4569fc17bbb6d7d88aea77a1ae67d17",
+          "before_sha256": null,
+          "backup": null,
+          "after_sha256": "0fb66728f09e44d9f0f9ac3dfc38b826e4569fc17bbb6d7d88aea77a1ae67d17"
+        }
+      ],
+      "unexpected_changes": []
+    }
+  ],
+  "backup_manifest": "C:\\Users\\moon9\\Desktop\\github\\ATM10_Korean\\temp\\backups\\20261022_161823_769885\\backup_manifest.json"
+}

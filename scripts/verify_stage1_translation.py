@@ -51,6 +51,7 @@ RELEASE_MODS = {
     "8.1-stable.16": ("auroral", "neovitae"),
     "8.1-stable.17": ("auroral", "neovitae"),
     "8.1-stable.18": ("auroral", "neovitae"),
+    "8.1-stable.19": ("auroral", "neovitae"),
 }
 # 품질 재검수 계열을 누적한 배포예요. 새 재검수 배포를 추가할 때 함께 늘려요.
 QUALITY_REREVIEW_RELEASES = {
@@ -65,7 +66,10 @@ QUALITY_REREVIEW_RELEASES = {
     "8.1-stable.16",
     "8.1-stable.17",
     "8.1-stable.18",
+    "8.1-stable.19",
 }
+# Hellish Trials 금고 열쇠 전리품 수정을 포함한 배포예요. 이후 배포를 추가할 때 함께 늘려요.
+HELLISH_KEY_LOOT_RELEASES = {"8.1-stable.19"}
 CHAPTERS = {"auroral": "auroral", "neovitae": "neo_vitae"}
 PACK = "resourcepack/ATM10_Korean"
 QUEST_ROOT = "config/ftbquests/quests"
@@ -228,6 +232,10 @@ def allowed_paths(release_id: str) -> set[str]:
         import verify_quality_rereview as rereview
 
         paths.update(rereview.allowed_paths())
+    if release_id in HELLISH_KEY_LOOT_RELEASES:
+        import gateways_hellish_family as hellish
+
+        paths.update(f"overrides/kubejs/{path}" for path in hellish.KEY_LOOT_TABLES)
     return paths
 
 

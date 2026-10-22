@@ -1,0 +1,98 @@
+{
+  "family": "user_feedback",
+  "files": {
+    "chapters/forbidden__arcanus.snbt": {
+      "english_keys": 122,
+      "translated_keys": 122,
+      "revised": 10,
+      "kept": 112,
+      "revised_keys": [
+        "quest.07BEE6FEC14765DC.quest_desc",
+        "quest.092BB595F75D5536.quest_desc",
+        "quest.092BB595F75D5536.title",
+        "quest.185DBBDD252CBA0C.quest_desc",
+        "quest.230EEE4671B46D0C.quest_desc",
+        "quest.29434DB0CC2E30E6.quest_desc",
+        "quest.356102D5B5F3CA1E.quest_desc",
+        "quest.3B5DEB942752B3BF.quest_desc",
+        "quest.66FE4552E09B5EFF.quest_desc",
+        "quest.6BA2BC09E23B34A9.quest_desc"
+      ]
+    },
+    "chapters/twilight_forest.snbt": {
+      "english_keys": 123,
+      "translated_keys": 123,
+      "revised": 2,
+      "kept": 121,
+      "revised_keys": [
+        "quest.01748C2CD9C97523.title",
+        "quest.7B4A687EB505C2FF.title"
+      ]
+    },
+    "chapters/industrial_foregoing.snbt": {
+      "english_keys": 106,
+      "translated_keys": 106,
+      "revised": 2,
+      "kept": 104,
+      "revised_keys": [
+        "quest.0E8647B8EB4AAC41.title",
+        "quest.2F69010E1FA2787D.quest_desc"
+      ]
+    },
+    "chapters/allthemodium.snbt": {
+      "english_keys": 116,
+      "translated_keys": 116,
+      "revised": 1,
+      "kept": 115,
+      "revised_keys": [
+        "quest.7CC96CE9901F25BB.quest_desc"
+      ]
+    }
+  },
+  "english_keys": 467,
+  "translated_keys": 467,
+  "revised": 15,
+  "kept": 452,
+  "remaining_style_signals": {
+    "chapters/forbidden__arcanus.snbt:quest.02F2DF9D9DA7833A.quest_desc": [
+      "당신",
+      "하십시오"
+    ],
+    "chapters/forbidden__arcanus.snbt:quest.0FD638380EECFFBD.quest_desc": [
+      "당신"
+    ],
+    "chapters/forbidden__arcanus.snbt:quest.3227846235A60B58.quest_desc": [
+      "여러분",
+      "것입니다"
+    ],
+    "chapters/forbidden__arcanus.snbt:quest.3227846235A60B58.title": [
+      "를 위한"
+    ],
+    "chapters/forbidden__arcanus.snbt:quest.4CFE097D0A8683C8.quest_desc": [
+      "당신",
+      "그것은",
+      "그것을"
+    ],
+    "chapters/forbidden__arcanus.snbt:quest.52472667678E10D1.quest_desc": [
+      "을 가지고 있"
+    ],
+    "chapters/forbidden__arcanus.snbt:quest.692183ACBB2AABF7.quest_desc": [
+      "당신",
+      "여러분",
+      "것입니다"
+    ],
+    "chapters/forbidden__arcanus.snbt:quest.7671AFAA1EFD287F.quest_desc": [
+      "당신"
+    ],
+    "chapters/twilight_forest.snbt:quest.15006CF73F8CAB7C.quest_desc": [
+      "당신"
+    ],
+    "chapters/twilight_forest.snbt:quest.3D29EF7F150F5334.quest_desc": [
+      "당신"
+    ],
+    "chapters/twilight_forest.snbt:quest.57940981E8DE55D4.quest_desc": [
+      "것입니다"
+    ]
+  },
+  "errors": []
+}

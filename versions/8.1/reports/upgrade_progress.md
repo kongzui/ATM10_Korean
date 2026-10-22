@@ -250,6 +250,19 @@
   ATM의 별 퀘스트의 `경험치 정수`도 `경험치 에센스`로 맞췄어요. 신규 번역은 없어요.
 - 재검수 누적 검증, 안정판 검증, ZIP 두 개의 CRC·전체 내용 검사를 통과했어요.
 - 게임 종료 상태에서 stable.17 이후 바뀐 8파일만 선택 적용했고 표시 경로 감사 4개를 갱신했어요.
-- [재검수 보고](quality_rereview_mystical.md), [배포 안내](../../../docs/releases/8.1-stable.18.md),
+- [재검수 보고](quality_rereview_mystical.md), [배포 안내](../../../docs/archive/releases/8.1-stable.18.md),
   [패키지 목록](../manifests/8.1-stable.18_packages.json)에 근거를 남겨요.
+- 실제 게임 화면은 미검증이에요. 다음은 10순위 Apotheosis 계열·Gateways예요.
+
+## 2026-10-22 · 사용자 제보 수정 누적 stable.19
+
+- 네더 시련 금고가 열리지 않던 문제를 고쳤어요. 금고 설정만 한국어 열쇠 이름이고 시련 생성기
+  전리품은 영어 이름이던 불일치라, 열쇠 전리품 2개를 같은 한국어 이름으로 추가했어요.
+  산출물이 바꾼 금고 10개를 실제 전리품과 대조해 모두 일치함을 확인했어요(Dungeons Arise 정상).
+- 퀘스트 `&` 표기 오류 13키와 Forbidden & Arcanus 음역 2곳을 고치고 `& 이스케이프 오류` 검증을 더했어요.
+- Modern UI + AE2 가이드 글자 겹침 주의를 배포 안내와 README에 적었어요.
+- 재검수 누적 검증, 안정판 검증, ZIP 두 개의 CRC·전체 내용 검사를 통과했어요.
+- 게임 종료 상태에서 stable.18 이후 바뀐 7파일만 선택 적용했고 표시 경로 감사 4개를 갱신했어요.
+- [수정 보고](quality_rereview_user_feedback.md), [배포 안내](../../../docs/releases/8.1-stable.19.md),
+  [패키지 목록](../manifests/8.1-stable.19_packages.json)에 근거를 남겨요.
 - 실제 게임 화면은 미검증이에요. 다음은 10순위 Apotheosis 계열·Gateways예요.

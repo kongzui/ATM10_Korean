@@ -22,6 +22,8 @@ ENTRY_RE = re.compile(r"^[ \t]*([A-Za-z0-9_.-]+):", re.MULTILINE)
 STRING_RE = re.compile(r'"(?:\\.|[^"\\])*"')
 FORMAT_RE = re.compile(r"&[0-9a-fklmnor]", re.IGNORECASE)
 PLACEHOLDER_RE = re.compile(r"%(?:\d+\$)?[a-zA-Z%]|\{\d+\}")
+# FTB Quests는 `\&`만 글자 &로 보여 주고, 서식 코드가 아닌 맨 &나 겹친 역슬래시는 깨져 보인다.
+BAD_AMPERSAND_RE = re.compile(r"\\{2,}&|(?<!\\)&(?![0-9a-fk-orz#])", re.IGNORECASE)
 NUMBER_RE = re.compile(r"\d+(?:\.\d+)?")
 NUMBER_VALIDATION_EXCEPTIONS = {
     # 원문의 `4`는 수량이 아니라 `for`를 대신한 말장난이다.
@@ -114,6 +116,10 @@ def validate_value(
         PLACEHOLDER_RE.findall(translated_text)
     ):
         errors.append(f"{key}: 자리표시자 불일치")
+    if Counter(BAD_AMPERSAND_RE.findall(translated_text)) - Counter(
+        BAD_AMPERSAND_RE.findall(source_text)
+    ):
+        errors.append(f"{key}: & 이스케이프 오류")
     if key not in NUMBER_VALIDATION_EXCEPTIONS and Counter(
         NUMBER_RE.findall(source_text)
     ) != Counter(NUMBER_RE.findall(translated_text)):

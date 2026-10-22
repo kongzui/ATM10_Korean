@@ -3801,5 +3801,54 @@
   ],
   "quest.23C36E4B5DCEBFDD.quest_desc": [
     "이 퀘스트는 AllTheMods 모드팩에 쓰기 위해 &6AllTheMods 스태프&r 또는 &2커뮤니티 기여자&r가 작성했습니다.\\n\\n모든 &6AllTheMods&r 모드팩은 &eAll Rights Reserved&r 라이선스를 따르므로, &6AllTheMods 팀&r이 배포하지 않은 공개 모드팩에서는 명시적인 허가 없이 이 퀘스트를 사용할 수 없습니다.\\n\\n이 퀘스트는 일부러 숨겨 두었습니다. 이 메시지가 보인다면 편집 모드인 상태입니다."
+  ],
+  "quest.07BEE6FEC14765DC.quest_desc": [
+    "점토, 철, 슬라임볼 등이 필요한 꽤 간단한 제작법입니다.\\n\\n자석석은 직접 만들기보다 찾는 편이 낫습니다. 여러 모드가 &c&l네더&r 곳곳의 전리품에 자석석을 넣어 두었으니 만들지 말고 찾아보세요!\\n\\n왁스는 &6&lForbidden \\& Arcanus&r에서 추가된 새 아이템으로, 꿀 병과 슬라임볼을 섞어 만듭니다!\\n\\n&6다크스톤 받침대&r에 사용하면 &7자화된 받침대&r를 얻을 수 있으며, 호퍼(및 파이프처럼 호퍼와 비슷한 아이템)와 함께 작동합니다.\\n\\n부츠에 사용하면 아이템이 인벤토리로 끌려오는 거리를 늘릴 수도 있습니다!"
+  ],
+  "quest.092BB595F75D5536.quest_desc": [
+    "&6&lForbidden \\& Arcanus&r에 오신 것을 환영합니다! \\n\\n이 모드를 시작하려면 지하 깊은 곳에서 광물을 캐야 합니다. \\n\\nY 레벨 1 이하처럼요."
+  ],
+  "quest.092BB595F75D5536.title": "&6&lForbidden \\& Arcanus",
+  "quest.185DBBDD252CBA0C.quest_desc": [
+    "&6&l대장간&r은 &6&lForbidden \\& Arcanus&r에서 가장 중요한 블록입니다! 멀티블록을 만들었으니 &6&l대장간&r 블록을 부숴서 옮길 수 있습니다. 다만 멀티블록 위에서만 작동합니다. \\n\\n&b아우레알&r, 영혼, &4피&r, &a경험치&r의 4가지 정수를 모두 채워야 합니다!\\n\\n필요하다면 유물을 넣으세요.\\n\\n그다음 제작법의 가운데 아이템을 &6&l대장간&r의 가운데 슬롯에 넣고, 바깥쪽 아이템을 &6받침대&r 위에 놓으세요.",
+    "{image:atm:textures/questpics/forbidden/forbidden_gui.png width:135 height:100 align:center}",
+    "{image:atm:textures/questpics/forbidden/forbidden_tier3.png width:100 height:100 align:center}"
+  ],
+  "quest.29434DB0CC2E30E6.quest_desc": [
+    "&c문다비투르 가루&r, &b비전 수정 가루&r, &8숯&r, &e금 주괴&r를 조합하면 첫 합금인 &6데오룸 주괴&r를 얻을 수 있습니다! \\n\\n&6&lForbidden \\& Arcanus&r의 기본 주괴로, 수십 개가 필요합니다!\\n\\n특히 멀티블록 기계의 건축 블록에 많이 쓰입니다."
+  ],
+  "quest.356102D5B5F3CA1E.quest_desc": [
+    "&6&lForbidden \\& Arcanus&r에서 추가된 합금으로 &5흑요석강&r이 있습니다.\\n\\n&l&b클리바노&r에서 철 원석과 &5흑요석&r을 결합해 만듭니다.\\n\\n합금을 실제로 만들려면 장인의 유물이 필요합니다!\\n\\n부산물로 &6구리&r도 나오는데, 아마 의도한 동작은 아닐 겁니다..."
+  ],
+  "quest.3B5DEB942752B3BF.quest_desc": [
+    "모든 제작법에는 &#DE552C최소&r 에너지 요구량이 있습니다. 제작법 화면에서 업그레이드에 마우스를 올리면 확인할 수 있습니다. ",
+    "",
+    "기계에 알맞은 업그레이드를 넣어 에너지 요구량을 충족하세요.",
+    "",
+    "{@pagebreak}",
+    "1. &#39EDA5Forbidden \\& Arcanus&r의 &n&#A839ED룬 조율 수정&r. 용량을 &#EDE02F512 EU/t&r만큼 늘리며 &#EDA439Modern Industrialization&r 진행을 건너뜁니다.",
+    "",
+    "2. &#EDA439Modern Industrialization&r의 &n&#2278F2모든 업그레이드&r. 업그레이드 종류마다 에너지 용량 증가량이 다릅니다. ",
+    "",
+    "기본 업그레이드는 &#EDE02F2 EU/t&r, 고급은 &#EDE02F16 EU/t&r, 터보는 &#EDE02F64 EU/t&r, 초고급은 &#EDE02F512 EU/t&r, 양자는 &#EDE02F1,000,000,000 EU/t&r를 추가합니다.  "
+  ],
+  "quest.66FE4552E09B5EFF.quest_desc": [
+    "프리즘은 &6&lForbidden \\& Arcanus&r의 여러 제작법과 이후 다른 모드에서도 중요합니다! \\n\\n프리즘을 만들려면 &3엘레멘타리움&r이 필요합니다. 엘레멘타리움은 정글 사원, 사막 피라미드, 바닷속 폐허에서 찾을 수 있습니다. \\n\\n없는 곳을 말하는 편이 더 빠를 것 같네요!"
+  ],
+  "quest.6BA2BC09E23B34A9.quest_desc": [
+    "이번에도 &9조각된 광택 다크스톤&r이 하나 더 필요하고, &7룬&r 4개와 &2스텔라라이트&r 조각 4개가 필요합니다.\\n\\n이 &6&l대장간&r이 기본 &6&lForbidden \\& Arcanus&r의 마지막 단계입니다.\\n\\n당연히 나머지 제작법도 모두 쓸 수 있고, 이제 유물 칸도 전부 열립니다!",
+    "{image:atm:textures/questpics/forbidden/forbidden_tier4.png width:100 height:100 align:center}"
+  ],
+  "quest.230EEE4671B46D0C.quest_desc": [
+    "&9다크스톤&r은 Y 레벨 -54처럼 지하 깊은 곳의 용암 호수 근처에서 발견됩니다.\\n\\n&6&lForbidden \\& Arcanus&r에서 가장 많이 쓰는 블록으로, 모든 멀티블록의 바닥에 들어갑니다.\\n잔뜩 챙겨 두세요!"
+  ],
+  "quest.01748C2CD9C97523.title": "&c재등장 \\& 소멸 블록",
+  "quest.7B4A687EB505C2FF.title": "&c카미나이트 구축기 \\& 반응기",
+  "quest.0E8647B8EB4AAC41.title": "분홍색 슬라임 \\& 액상 고기",
+  "quest.2F69010E1FA2787D.quest_desc": [
+    "이 퀘스트는 AllTheMods 모드팩에 쓰기 위해 &6AllTheMods 스태프&r 또는 &2커뮤니티 기여자&r가 작성했습니다.\\n\\n모든 &6AllTheMods&r 모드팩은 &eAll Rights Reserved&r 라이선스를 따르므로, &6AllTheMods 팀&r이 배포하지 않은 공개 모드팩에서는 명시적인 허가 없이 이 퀘스트를 사용할 수 없습니다.\\n\\n이 퀘스트는 일부러 숨겨 두었습니다. 이 메시지가 보인다면 편집 모드인 상태입니다."
+  ],
+  "quest.7CC96CE9901F25BB.quest_desc": [
+    "&l&5Forbidden \\& Arcanus&r는 헤파이스토스 대장간이라는 멀티블록을 중심으로 하는 마법 모드입니다.\\n\\n대장간 툴팁의 설명에 따라 건설하세요! 완성하면 의식에 필요한 아우레알, 영혼, 피, 경험치의 4가지 자원을 공급할 수 있습니다.\\n\\n의식을 통해 대장간도 업그레이드해야 합니다. 필요한 정보는 JEI에서 확인할 수 있습니다."
   ]
 }
