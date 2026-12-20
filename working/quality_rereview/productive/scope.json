@@ -10,7 +10,8 @@
   "language_namespaces": [
     "productivebees",
     "modularbees",
-    "productivetrees"
+    "productivetrees",
+    "sgearmetalworks"
   ],
   "language_sources": {
     "productivebees": [
@@ -21,6 +22,9 @@
     ],
     "productivetrees": [
       "working/productivetrees/ko_kr.json"
+    ],
+    "sgearmetalworks": [
+      "working/silentgear/sgearmetalworks/ko_kr.json"
     ]
   },
   "kubejs_files": [],

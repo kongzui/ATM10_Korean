@@ -1,0 +1,232 @@
+{
+  "productivebees/entries/bees/hive/blazing.json": [
+    {
+      "old": "\"name\": \"BlazBee\"",
+      "new": "\"name\": \"BlazBee 벌\""
+    },
+    {
+      "old": "\"title\": \"BlazBee\"",
+      "new": "\"title\": \"BlazBee 벌\""
+    }
+  ],
+  "productivebees/entries/bees/hive/coal.json": [
+    {
+      "old": "\"name\": \"석탄 벌\"",
+      "new": "\"name\": \"석탄(Coal) 벌\""
+    },
+    {
+      "old": "\"title\": \"석탄 벌\"",
+      "new": "\"title\": \"석탄(Coal) 벌\""
+    }
+  ],
+  "productivebees/entries/bees/hive/creeper.json": [
+    {
+      "old": "\"name\": \"CreeBee\"",
+      "new": "\"name\": \"CreeBee 벌\""
+    },
+    {
+      "old": "\"title\": \"CreeBee\"",
+      "new": "\"title\": \"CreeBee 벌\""
+    }
+  ],
+  "productivebees/entries/bees/hive/diamond.json": [
+    {
+      "old": "\"name\": \"다이아몬드 벌\"",
+      "new": "\"name\": \"다이아몬드(Diamond) 벌\""
+    },
+    {
+      "old": "\"title\": \"다이아몬드 벌\"",
+      "new": "\"title\": \"다이아몬드(Diamond) 벌\""
+    }
+  ],
+  "productivebees/entries/bees/hive/emerald.json": [
+    {
+      "old": "\"name\": \"에메랄드 벌\"",
+      "new": "\"name\": \"에메랄드(Emerald) 벌\""
+    },
+    {
+      "old": "\"title\": \"에메랄드 벌\"",
+      "new": "\"title\": \"에메랄드(Emerald) 벌\""
+    }
+  ],
+  "productivebees/entries/bees/hive/experience.json": [
+    {
+      "old": "\"name\": \"경험치 벌\"",
+      "new": "\"name\": \"경험치(Experience) 벌\""
+    },
+    {
+      "old": "\"title\": \"경험치 벌\"",
+      "new": "\"title\": \"경험치(Experience) 벌\""
+    }
+  ],
+  "productivebees/entries/bees/hive/gold.json": [
+    {
+      "old": "\"name\": \"금 벌\"",
+      "new": "\"name\": \"금(Gold) 벌\""
+    },
+    {
+      "old": "\"title\": \"금 벌\"",
+      "new": "\"title\": \"금(Gold) 벌\""
+    }
+  ],
+  "productivebees/entries/bees/hive/iron.json": [
+    {
+      "old": "\"name\": \"철 벌\"",
+      "new": "\"name\": \"철(Iron) 벌\""
+    },
+    {
+      "old": "\"title\": \"철 벌\"",
+      "new": "\"title\": \"철(Iron) 벌\""
+    }
+  ],
+  "productivebees/entries/bees/hive/lapis.json": [
+    {
+      "old": "\"name\": \"청금석 벌\"",
+      "new": "\"name\": \"청금석(Lapis) 벌\""
+    },
+    {
+      "old": "\"title\": \"청금석 벌\"",
+      "new": "\"title\": \"청금석(Lapis) 벌\""
+    }
+  ],
+  "productivebees/entries/bees/hive/netherite.json": [
+    {
+      "old": "\"name\": \"고대 벌\"",
+      "new": "\"name\": \"고대(Ancient) 벌\""
+    },
+    {
+      "old": "\"title\": \"고대 벌\"",
+      "new": "\"title\": \"고대(Ancient) 벌\""
+    }
+  ],
+  "productivebees/entries/bees/hive/obsidian.json": [
+    {
+      "old": "\"name\": \"흑요석 벌\"",
+      "new": "\"name\": \"흑요석(Obsidian) 벌\""
+    },
+    {
+      "old": "\"title\": \"흑요석 벌\"",
+      "new": "\"title\": \"흑요석(Obsidian) 벌\""
+    }
+  ],
+  "productivebees/entries/bees/hive/prismarine.json": [
+    {
+      "old": "\"name\": \"프리즈머린 벌\"",
+      "new": "\"name\": \"프리즈머린(Prismarine) 벌\""
+    },
+    {
+      "old": "\"title\": \"프리즈머린 벌\"",
+      "new": "\"title\": \"프리즈머린(Prismarine) 벌\""
+    }
+  ],
+  "productivebees/entries/bees/hive/redstone.json": [
+    {
+      "old": "\"name\": \"레드스톤 벌\"",
+      "new": "\"name\": \"레드스톤(Redstone) 벌\""
+    },
+    {
+      "old": "\"title\": \"레드스톤 벌\"",
+      "new": "\"title\": \"레드스톤(Redstone) 벌\""
+    }
+  ],
+  "productivebees/entries/bees/hive/skeletal.json": [
+    {
+      "old": "\"name\": \"해골 벌\"",
+      "new": "\"name\": \"해골(Skeletal) 벌\""
+    },
+    {
+      "old": "\"title\": \"해골 벌\"",
+      "new": "\"title\": \"해골(Skeletal) 벌\""
+    }
+  ],
+  "productivebees/entries/bees/hive/withered.json": [
+    {
+      "old": "\"name\": \"위더 벌\"",
+      "new": "\"name\": \"위더(Withered) 벌\""
+    },
+    {
+      "old": "\"title\": \"위더 벌\"",
+      "new": "\"title\": \"위더(Withered) 벌\""
+    }
+  ],
+  "productivebees/entries/bees/hive/zombie.json": [
+    {
+      "old": "\"name\": \"ZomBee\"",
+      "new": "\"name\": \"ZomBee 벌\""
+    },
+    {
+      "old": "\"title\": \"ZomBee\"",
+      "new": "\"title\": \"ZomBee 벌\""
+    }
+  ],
+  "productivebees/entries/bees/wild/crystalline.json": [
+    {
+      "old": "\"name\": \"결정질 벌\"",
+      "new": "\"name\": \"결정질(Crystalline) 벌\""
+    },
+    {
+      "old": "\"title\": \"결정질 벌\"",
+      "new": "\"title\": \"결정질(Crystalline) 벌\""
+    }
+  ],
+  "productivebees/entries/bees/wild/draconic.json": [
+    {
+      "old": "\"name\": \"드라코닉 벌\"",
+      "new": "\"name\": \"드라코닉(Draconic) 벌\""
+    },
+    {
+      "old": "\"title\": \"드라코닉 벌\"",
+      "new": "\"title\": \"드라코닉(Draconic) 벌\""
+    }
+  ],
+  "productivebees/entries/bees/wild/ender.json": [
+    {
+      "old": "\"name\": \"엔더 벌\"",
+      "new": "\"name\": \"엔더(Ender) 벌\""
+    },
+    {
+      "old": "\"title\": \"엔더 벌\"",
+      "new": "\"title\": \"엔더(Ender) 벌\""
+    }
+  ],
+  "productivebees/entries/bees/wild/glowing.json": [
+    {
+      "old": "\"name\": \"빛나는 벌\"",
+      "new": "\"name\": \"빛나는(Glowing) 벌\""
+    },
+    {
+      "old": "\"title\": \"빛나는 벌\"",
+      "new": "\"title\": \"빛나는(Glowing) 벌\""
+    }
+  ],
+  "productivebees/entries/bees/wild/magmatic.json": [
+    {
+      "old": "\"name\": \"마그마틱 벌\"",
+      "new": "\"name\": \"마그마틱(Magmatic) 벌\""
+    },
+    {
+      "old": "\"title\": \"마그마틱 벌\"",
+      "new": "\"title\": \"마그마틱(Magmatic) 벌\""
+    }
+  ],
+  "productivebees/entries/bees/wild/slimy.json": [
+    {
+      "old": "\"name\": \"슬라임 벌\"",
+      "new": "\"name\": \"슬라임(Slimy) 벌\""
+    },
+    {
+      "old": "\"title\": \"슬라임 벌\"",
+      "new": "\"title\": \"슬라임(Slimy) 벌\""
+    }
+  ],
+  "productivebees/entries/bees/worker/cubee.json": [
+    {
+      "old": "\"name\": \"CuBee\"",
+      "new": "\"name\": \"CuBee 벌\""
+    },
+    {
+      "old": "\"title\": \"CuBee\"",
+      "new": "\"title\": \"CuBee 벌\""
+    }
+  ]
+}

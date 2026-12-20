@@ -1,5 +1,5 @@
 {
-  "name": "CuBee",
+  "name": "CuBee 벌",
   "icon": "minecraft:arrow",
   "read_by_default": true,
   "sortnum": 7,
@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "CuBee",
+      "title": "CuBee 벌",
       "text": "이 벌이 분비하는 페로몬은 동물의 번식 본능을 자극합니다."
     },
     {

@@ -1,12 +1,12 @@
 {
-  "name": "ZomBee",
+  "name": "ZomBee 벌",
   "icon": "minecraft:rotten_flesh",
   "read_by_default": true,
   "category": "productivebees:bees_hive",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "ZomBee",
+      "title": "ZomBee 벌",
       "text": "어두운 곳에 빈 고급 벌통이 있으면 들어와 삽니다.",
       "anchor": "zombie"
     },

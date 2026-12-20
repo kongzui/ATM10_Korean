@@ -1,7 +1,7 @@
 {
   "quest.003AA945CACCD641.quest_subtitle": "공물대에서 제작",
   "quest.003FF3813A864BA1.quest_subtitle": "용암 벌에게 기묘한 물질 양동이를 먹이세요",
-  "quest.003FF3813A864BA1.title": "기묘한 물질 벌",
+  "quest.003FF3813A864BA1.title": "기묘한 물질(Strange Matter) 벌",
   "quest.00A17728A387B426.quest_desc": [
     "나무 둥지는 목수 벌과 파란색 줄무늬 벌을 유인합니다.\\n\\n짙은 참나무 둥지는 3종류의 벌을 유인합니다.\\n\\n나무 둥지는 오버월드의 어느 생물 군계에나 설치할 수 있습니다."
   ],
@@ -9,25 +9,25 @@
     "이 벌을 유인하려면 엔드에 흑요석 둥지를 설치하세요."
   ],
   "quest.019CC48531E7759B.quest_subtitle": "드래곤 스틸 대장간에서 제작",
-  "quest.019CC48531E7759B.title": "얼음 드래곤 스틸 벌",
+  "quest.019CC48531E7759B.title": "얼음 드래곤 스틸(Ice Dragonsteel) 벌",
   "quest.01F7F3589EBD8872.quest_subtitle": "Shroombee에게 갈색 버섯을 먹이세요",
   "quest.02F3133A9006BC1E.quest_subtitle": "철/석탄 벌 생성 알 위에 용융 강철을 부으세요",
-  "quest.041CDB45450A67E0.title": "듀라티움 벌",
-  "quest.05422E444126FDA6.title": "진홍빛 철 벌",
+  "quest.041CDB45450A67E0.title": "듀라티움(Duratium) 벌",
+  "quest.05422E444126FDA6.title": "진홍빛 철(Crimson Iron) 벌",
   "quest.05F8458AB4A6950B.quest_subtitle": "다이아몬드 벌에게 보이드시머 구를 먹이세요",
   "quest.06044B4452A6B720.quest_desc": [
     "모래 둥지를 사막 생물 군계에 설치하면 초콜릿 채굴 벌이나 잿빛 채굴 벌을 유인합니다."
   ],
   "quest.065196033249A0AA.quest_subtitle": "철 벌 생성 알을 가공 전 바이오폴리머와 합금하세요",
   "quest.06B352AE90DD0D3E.quest_desc": [
-    "&8BlazBee&r가 &4흑요석 벌 생성 알&r을 수분시키면 &2무한의 벌 생성 알&r로 바뀝니다."
+    "&8BlazBee&r가 &4흑요석 벌 생성 알&r을 수분시키면 &2무한 벌 생성 알&r로 바뀝니다."
   ],
   "quest.06B6786122F3DAF9.quest_desc": [
     "벌이 일할 수 있는 시간대에 영향을 줍니다. 이 특성은 &a주행성&r, &d야행성&r, &c주야 활동&r의 3단계입니다. &a주행성&r 벌은 낮에만, &d야행성&r 벌은 밤에만 일하며, &c주야 활동&r 벌은 밤낮 언제든지 일할 수 있습니다. 우리가 원하는 것은 &c주야 활동&r입니다. BeeBee는 기본적으로 &c주야 활동&r 특성을 지닙니다. &a&l생산성&r 퀘스트에서 설명했듯이 이 벌은 디 아더에서 발견되는 매우 치명적인 벌입니다.\\n\\n그 벌을 상대하고 싶지 않다면 다른 방법도 있습니다. 밤에 벌을 울타리에 묶어 두면 &d야행성&r이 되고, 그 벌을 낮에도 울타리에 묶어 두면 &c주야 활동&r으로 변할 수 있습니다. 기본적으로 &d야행성&r인 유령 벌이나 Shroombee를 사용하면 한 단계를 건너뛸 수 있습니다."
   ],
   "quest.06B6786122F3DAF9.quest_subtitle": "잠은 약한 자들이나 자는 거죠",
   "quest.06B6786122F3DAF9.title": "&e&l행동",
-  "quest.08A3292277D2FDE2.title": "물 정수 벌",
+  "quest.08A3292277D2FDE2.title": "물 정수(Water Essence) 벌",
   "quest.097DE7038A746847.quest_subtitle": "갈대 둥지에서 스폰됩니다",
   "quest.09FD3D0B9BCAEB5A.quest_desc": [
     "자갈 둥지는 강이나 해변 생물 군계에서 벌을 유인합니다.",
@@ -36,21 +36,21 @@
   ],
   "quest.09FD3D0B9BCAEB5A.quest_subtitle": "강과 해변 생물 군계의 벌을 유인합니다",
   "quest.0B2210804594E7B8.quest_subtitle": "그냥 제작하면 됩니다",
-  "quest.0B2210804594E7B8.title": "비전 정수 벌",
+  "quest.0B2210804594E7B8.title": "비전 정수(Arcane Essence) 벌",
   "quest.0BCB7E97BC566683.quest_subtitle": "철 벌 생성 알 6개를 원심분리해 망간 벌 생성 알 1개를 만드세요",
   "quest.0D5D76B3551CD5A7.quest_desc": [
     "네, 이름이 Aluminium Bee예요."
   ],
   "quest.0D97CDE92F3B1A83.quest_subtitle": "납/다이아몬드/백금 벌 생성 알 위에 용융 엔더리움을 부으세요",
-  "quest.0D97CDE92F3B1A83.title": "엔더리움 벌",
-  "quest.0E345B5B625E6235.title": "대지 정수 벌",
-  "quest.0FB1FC640471363A.title": "경험치 벌",
+  "quest.0D97CDE92F3B1A83.title": "엔더리움(Enderium) 벌",
+  "quest.0E345B5B625E6235.title": "대지 정수(Earth Essence) 벌",
+  "quest.0FB1FC640471363A.title": "경험치(Experience) 벌",
   "quest.104BF57D4A006688.quest_subtitle": "땅파기 벌에게 스컬크 블록을 먹이세요",
   "quest.109AD73F016D576B.quest_desc": [
     "바닐라 방식으로 &9벌통&r을 만들어 작은 양봉장을 꾸려 보세요!\\n\\n벌통 하나에는 벌을 3마리까지 넣을 수 있지만, 오래 쓰지는 않을 거예요.\\n\\n벌은 알맞은 꽃이 있어야 꿀과 벌집 조각을 만듭니다. 바닐라 벌은 어떤 꽃이든 사용할 수 있지만, 이 모드의 벌 대부분은 특정 블록이 필요합니다! 자세한 내용은 JEI에서 확인하세요."
   ],
   "quest.10DF9DE4B6C03D6B.quest_subtitle": "자연의 제단에서 제작",
-  "quest.10DF9DE4B6C03D6B.title": "타락한 금 벌",
+  "quest.10DF9DE4B6C03D6B.title": "타락한 금(Tainted Gold) 벌",
   "quest.114D668C691A2BDF.quest_subtitle": "잿빛 채굴 + 결정질",
   "quest.117241986C99E475.quest_desc": [
     "빛나는 벌을 초콜릿 채굴 벌과 교배하여 레드스톤 벌을 얻으세요!"
@@ -61,7 +61,7 @@
   ],
   "quest.128A14A3842325FE.quest_subtitle": "벌은 아직 진짜일까요?",
   "quest.13CAD46F4B229AB4.quest_subtitle": "자연의 제단에서 제작",
-  "quest.13CAD46F4B229AB4.title": "주입된 철 벌",
+  "quest.13CAD46F4B229AB4.title": "주입된 철(Infused Iron) 벌",
   "quest.1404BB8956D5F8C7.quest_subtitle": "중요한 것 중에서는 가장 덜 중요한 특성",
   "quest.14623D25561BA61B.quest_desc": [
     "주로 포획기에 사용합니다."
@@ -69,8 +69,8 @@
   "quest.14623D25561BA61B.quest_subtitle": "기계의 작동 범위를 넓힙니다",
   "quest.150FB369BEFFCBBF.quest_subtitle": "은/주석 벌 생성 알 위에 용융 루미움을 부으세요",
   "quest.15288215A4BA2596.quest_subtitle": "다이아몬드 벌에게 장밋빛 석영 블록을 먹이세요",
-  "quest.15288215A4BA2596.title": "장밋빛 석영 벌",
-  "quest.15C9CCCC8E06D430.title": "검은 석영 벌",
+  "quest.15288215A4BA2596.title": "장밋빛 석영(Rose Quartz) 벌",
+  "quest.15C9CCCC8E06D430.title": "검은 석영(Black Quartz) 벌",
   "quest.170C31F3BAF050BC.quest_subtitle": "재처리기에서 제작",
   "quest.17419401147B5C02.quest_desc": [
     "둥지로 벌을 유인하는 방법 외에도, 대부분의 벌은 &e교배&r나 &9변환&r으로 만들어야 합니다.",
@@ -87,7 +87,7 @@
   "quest.17989643018D00C1.quest_subtitle": "이제 뚝!",
   "quest.17989643018D00C1.title": "뚝뚝 떨어지는 꿀 막기",
   "quest.17B18040EFA37F86.quest_subtitle": "방사성 벌에게 폴로늄 알갱이를 먹이세요",
-  "quest.17B18040EFA37F86.title": "폐방사성 벌",
+  "quest.17B18040EFA37F86.title": "폐방사성(Wasted Radioactive) 벌",
   "quest.196E55B64667AE35.quest_desc": [
     "아래 이미지처럼 벌통 앞에 먹이 반 블록을 놓고 벌이 필요로 하는 꽃을 올려둘 수 있습니다.\\n",
     "{image:atm:textures/questpics/bees/feeder.png width:175 height:100 align:center fit:true}"
@@ -97,14 +97,14 @@
     "엔더 벌을 키울 때 필요합니다."
   ],
   "quest.1A0672C7509271B3.quest_subtitle": "다이아몬드 벌에게 형석을 먹이세요",
-  "quest.1A4FAE5705B53753.title": "공기 정수 벌",
+  "quest.1A4FAE5705B53753.title": "공기 정수(Air Essence) 벌",
   "quest.1ACB3EDBCB732514.quest_subtitle": "황 벌에게 모나자이트 블록을 먹이세요",
   "quest.1B79F794EDAA810A.quest_desc": [
     "교배실에서는 벌 두 마리를 자동으로 교배할 수 있습니다. 같은 종류끼리 교배하거나 서로 다른 2종류를 교배해 세 번째 종류를 만들 수 있습니다(예: 잿빛 채굴 + 결정질 → 철). 같은 조합에서 나올 수 있는 벌이 여러 종류라면(예: 잿빛 채굴 + 결정질 → 알루미늄) 벌 한 마리를 꺼냈다가 다시 넣어 결과를 바꾸세요.\\n\\n각 슬롯에 교배 재료(보통 꽃)와 벌 케이지를 넣으세요. 벌이 든 벌 케이지에 마우스를 올리고 Shift를 누르면 교배 재료를 확인할 수 있습니다(예: 드라코닉 벌은 드라코닉 가루 2개).\\n\\n그리고... 무슨 일이 있어도 F.Bee.I가 쫓아올 짓은 하지 마세요. 정말 쫓아온다면 수치의 전당에 이름을 올려 드릴게요."
   ],
   "quest.1B79F794EDAA810A.quest_subtitle": "아기 만들기 2: 전기 벌갈루",
   "quest.1C0F4D1610530FEC.quest_subtitle": "드래곤 스틸 대장간에서 제작",
-  "quest.1C0F4D1610530FEC.title": "화염 드래곤 스틸 벌",
+  "quest.1C0F4D1610530FEC.title": "화염 드래곤 스틸(Fire Dragonsteel) 벌",
   "quest.1C474B46AECCCFE9.quest_subtitle": "자갈 또는 돌 둥지에서 스폰",
   "quest.1D995548A159F291.quest_subtitle": "유령 벌에게 소울륨 단검을 먹이세요",
   "quest.1DC407272D9D9CCE.quest_subtitle": "각성 제작",
@@ -125,9 +125,9 @@
   "quest.26B3AE1E77A84BCB.quest_desc": [
     "&9오스뮴 벌 생성 알&r, &b충전된 서투스 석영&r, &8천령석&r을 용암에 던지면 &e천령 오스뮴 벌 생성 알이 만들어집니다."
   ],
-  "quest.26B3AE1E77A84BCB.title": "천령 오스뮴 벌",
+  "quest.26B3AE1E77A84BCB.title": "천령 오스뮴(Sky Osmium) 벌",
   "quest.26FB7A789981BD3C.quest_subtitle": "석탄 벌에게 흑연 블록을 먹이세요",
-  "quest.26FB7A789981BD3C.title": "흑연 벌",
+  "quest.26FB7A789981BD3C.title": "흑연(Graphite) 벌",
   "quest.2982D38BD5EE6349.quest_desc": [
     "뒤틀린 숲에서 이 벌을 찾을 수 있습니다. 뒤틀린 균을 키울 때도 2% 확률로 둥지를 얻습니다."
   ],
@@ -135,13 +135,13 @@
   "quest.2A559D527BC88DEC.quest_desc": [
     "&9공간 벌 생성 알&r과 &8천령 강철 블록&r을 용암에 던지면 천령 강철 벌 생성 알이 만들어집니다."
   ],
-  "quest.2A559D527BC88DEC.title": "천령 강철 벌",
+  "quest.2A559D527BC88DEC.title": "천령 강철(Sky Steel) 벌",
   "quest.2AEC294578952BFD.quest_subtitle": "청금석 + 해골",
   "quest.2BE538246C672689.quest_desc": [
     "주조소에서 &#F2EB2EVibranium 벌 생성 알&r 위에 &#9332D9용융 Unobtainium&r을 부으세요."
   ],
   "quest.2C29683DA28A8D47.quest_subtitle": "재처리기에서 제작",
-  "quest.2C29683DA28A8D47.title": "인사나이트 벌",
+  "quest.2C29683DA28A8D47.title": "인사나이트(Insanite) 벌",
   "quest.2CA4D7253DA1825F.quest_subtitle": "나무 둥지에서 스폰",
   "quest.2E0275C21D3F0DA3.quest_desc": [
     "드라코닉 벌과 혼동하지 마세요."
@@ -159,12 +159,12 @@
     "이 둥지에는 꿀 간식 대신 드래곤의 숨결이 필요합니다."
   ],
   "quest.3157BD833FCE8CD3.quest_subtitle": "용암 벌에게 스올의 불 양동이를 먹이세요",
-  "quest.3157BD833FCE8CD3.title": "스올의 불 벌",
+  "quest.3157BD833FCE8CD3.title": "스올의 불(Sheol Fire) 벌",
   "quest.31ED0C236C41A837.quest_subtitle": "마그마틱 벌에게 용암 양동이를 먹이세요",
   "quest.33A0E06FE5CFD8F3.quest_desc": [
     "&9원심분리기&r는 벌집 조각을 유용한 아이템과 꿀로 가공합니다! 처음에는 일반 &9원심분리기&r를 써도 되지만, 곧 &6전동 원심분리기&r를 마련하는 것이 좋습니다. 전력으로 작동하며 더 빠릅니다!\\n\\n벌집 조각을 가장 잘 처리하는 방법은 &c가열 원심분리기&r입니다. 속도가 훨씬 빠르고, 벌집 조각 대신 &a벌집 조각 블록&r을 처리합니다!\\n\\n모든 원심분리기는 속도 업그레이드로 더 빠르게 만들 수 있습니다."
   ],
-  "quest.3466C70EB256026B.title": "화염 정수 벌",
+  "quest.3466C70EB256026B.title": "화염 정수(Fire Essence) 벌",
   "quest.35FE9C3395491433.quest_subtitle": "철 벌 생성 알에 압력을 가하세요",
   "quest.36541A2179A7E76B.quest_subtitle": "BlazBee에게 베니토아이트 광석을 먹이세요",
   "quest.37045B986619A03D.quest_subtitle": "노란 목수 벌 + 녹색 목수 벌",
@@ -179,14 +179,14 @@
   "quest.379B33D0BCBC47AA.quest_subtitle": "재처리기에서 제작",
   "quest.37CD9BF281903F56.quest_subtitle": "Shroombee에게 빨간색 버섯을 먹이세요",
   "quest.399882F3C51DD282.quest_subtitle": "해골 벌에게 위더 장미를 먹이세요",
-  "quest.399882F3C51DD282.title": "위더 벌",
+  "quest.399882F3C51DD282.title": "위더(Withered) 벌",
   "quest.39A19138C501B16F.quest_desc": [
     "늪 생물 군계에서 슬라임 둥지를 사용해 슬라임 벌을 유인할 수 있습니다."
   ],
   "quest.39A19138C501B16F.quest_subtitle": "&9슬라임 둥지 필요",
   "quest.3B5095CEDD9FB323.quest_subtitle": "에너자이저로 제작",
   "quest.3CB7AB928D3E1CC6.quest_subtitle": "에너자이저로 제작",
-  "quest.3D63868AC4393EBC.title": "경험치 벌",
+  "quest.3D63868AC4393EBC.title": "경험치(Experience) 벌",
   "quest.3DA5F622E3266AE5.quest_subtitle": "재처리기에서 제작",
   "quest.3DB5874FA93FDA50.quest_subtitle": "에메랄드 벌 생성 알 3개를 전기분해해 베릴륨 벌 생성 알을 만드세요",
   "quest.3E301F3EEC8C763A.quest_desc": [
@@ -196,7 +196,7 @@
   ],
   "quest.3E301F3EEC8C763A.quest_subtitle": "새끼 벌 어린이집",
   "quest.3EB6CBA0B1374BDD.quest_subtitle": "드래곤 스틸 대장간에서 제작",
-  "quest.3EB6CBA0B1374BDD.title": "번개 드래곤 스틸 벌",
+  "quest.3EB6CBA0B1374BDD.title": "번개 드래곤 스틸(Lightning Dragonsteel) 벌",
   "quest.40E4F1172A164DD1.quest_subtitle": "정글에서 코코아 꼬투리를 부수면 확률적으로 스폰됩니다",
   "quest.41CF7CAEE4F60CCD.quest_subtitle": "네더에서 빛나는 벌을 유인합니다",
   "quest.41D0CC616B762F4C.quest_desc": [
@@ -207,13 +207,13 @@
     "벌이 대상을 공격할 때 독침을 잃을 확률에 영향을 줍니다. 앞에서 설명한 3가지 특성보다는 덜 중요하지만 그래도 알아둘 만합니다. 이 특성은 &a약함&r, &9보통&r, &d중간&r, &c강함&r의 4단계이며, 우리가 원하는 것은 &c강함&r입니다. 드라코닉 벌과 흑요석 벌 등 일부 벌은 기본 지구력이 강해 공격해도 독침을 유지할 수 있습니다."
   ],
   "quest.421851D4D39910DB.quest_subtitle": "덜 중요한 특성 중 하나",
-  "quest.439B5FDAC84271A2.title": "티타늄 벌",
+  "quest.439B5FDAC84271A2.title": "티타늄(Titanium) 벌",
   "quest.447CAC472A99835B.quest_subtitle": "눈 둥지에서 스폰됩니다",
   "quest.47A57DF7964D71B9.quest_subtitle": "그냥 제작하면 됩니다",
   "quest.486060882E507CF1.quest_subtitle": "흙 둥지에서 스폰됩니다",
   "quest.49776AC58E535E6A.quest_subtitle": "재처리기에서 제작",
   "quest.4C47EB9D2CE26BC6.quest_subtitle": "네더의 석영 둥지에서 스폰됩니다",
-  "quest.4ED01E04D55999D9.quest_subtitle": "BeeBee 생성 알 위에 녹은 우루 금속을 부으세요",
+  "quest.4ED01E04D55999D9.quest_subtitle": "BeeBee 벌 생성 알 위에 녹은 우루 금속을 부으세요",
   "quest.50ED69AEEE808B24.quest_subtitle": "물 벌에게 액체 리튬 양동이를 먹이세요",
   "quest.516289A040EE9FDC.quest_subtitle": "결정질 + 네온 뻐꾸기",
   "quest.52B22C07818981D0.quest_subtitle": "니켈/구리 벌 생성 알 위에 용융 콘스탄탄을 부으세요",
@@ -222,7 +222,7 @@
     "다이아몬드 벌과 슬라임 벌을 교배해 에메랄드 벌을 만드세요!"
   ],
   "quest.5563BD4934297522.quest_subtitle": "다이아몬드 + 슬라임",
-  "quest.5867713D016143A6.title": "비전 벌",
+  "quest.5867713D016143A6.title": "비전(Arcane) 벌",
   "quest.589EB4602E3F9EEE.quest_desc": [
     "주석 벌은 결정질 벌과 잿빛 채굴 벌을 교배해 얻습니다."
   ],
@@ -233,14 +233,14 @@
     "벌이 생산 주기마다 만드는 벌집 조각의 양에 영향을 줍니다. 이 특성은 &a보통&r, &9중간&r, &d높음&r, &c매우 높음&r의 4단계이며, 우리가 원하는 것은 &c매우 높음&r입니다.\\n\\n이 특성은 KamikazBee와 BeeBee에서 얻을 수 있습니다. BeeBee는 디 아더에서 자연적으로 스폰되지만 매우 치명적입니다. 그런 벌을 상대하고 싶지 않다면 KamikazBee를 이용하세요.\\n\\nKamikazBee를 얻으려면 벌 둥지 투구가 필요합니다. 투구를 쓴 상태에서 몹에게 공격받으면(또는 스스로 화살을 쏴 맞으면) 30% 확률로 KamikazBee가 나타납니다. 매우 빠르고 공격자를 찌르므로(공격자가 플레이어 자신이면 예외) 재빨리 잡거나 포획기를 사용하는 편이 좋습니다."
   ],
   "quest.5A9B2246E33065A5.quest_subtitle": "가장 중요한 특성",
-  "quest.5AE851B8074BC7E6.title": "레드스톤 결정 벌",
-  "quest.5B969BF6F00A84D8.quest_subtitle": "RuBee 생성 알 6개를 원심분리해 크롬 벌 생성 알 1개를 만드세요",
+  "quest.5AE851B8074BC7E6.title": "레드스톤 결정(Redstone Crystal) 벌",
+  "quest.5B969BF6F00A84D8.quest_subtitle": "RuBee 벌 생성 알 6개를 원심분리해 크롬 벌 생성 알 1개를 만드세요",
   "quest.5CC9CB0911954215.quest_desc": [
     "갈대 둥지는 모든 오버월드 생물 군계에서 작동하며, 석공 벌이나 갈대 벌을 유인합니다."
   ],
   "quest.5D71589555637DB0.quest_subtitle": "드라코닉 벌에게 앵글사이트 광석을 먹이세요",
   "quest.5DF26D712B643655.quest_subtitle": "아연/구리 벌 생성 알 위에 용융 황동을 부으세요",
-  "quest.5DF26D712B643655.title": "황동 벌",
+  "quest.5DF26D712B643655.title": "황동(Brass) 벌",
   "quest.5F080CFA1DC7F435.quest_subtitle": "네더의 영혼 모래 둥지에서 스폰",
   "quest.5F1784E562C29B66.quest_desc": [
     "&5엔드 스톤 둥지&r를 만들고 엔드로 가서 엔더 벌을 잡아 보세요!"
@@ -275,7 +275,7 @@
   "quest.6DBF9CAB37B9BBF3.quest_subtitle": "벌의 생산성이 120% 증가합니다",
   "quest.6DC826659699E638.quest_subtitle": "레드스톤 벌 생성 알과 일렉트럼 벌 생성 알을 충돌시키세요",
   "quest.6DF215923418F56F.quest_subtitle": "경험치 벌에게 슈퍼 마법 부여 형판을 먹이세요",
-  "quest.6DF215923418F56F.title": "슈퍼 경험치 벌",
+  "quest.6DF215923418F56F.title": "슈퍼 경험치(Super Experience) 벌",
   "quest.6E4C3B87FABE9EFA.quest_subtitle": "구리/주석 벌 생성 알 위에 용융 청동을 부으세요",
   "quest.6E819CCD57B15D54.quest_desc": [
     "주조소에서 &#F2EB2EAllthemodium 벌 생성 알&r 위에 &#4CE688용융 Vibranium&r을 부으세요."
@@ -284,14 +284,14 @@
     "주조소에서 &#944A12고대 벌 생성 알&r 위에 &#F2EB2E용융 Allthemodium&r을 부으세요."
   ],
   "quest.6F7AC41B703028CC.quest_subtitle": "구리/은 벌 생성 알 위에 용융 시그널륨을 부으세요",
-  "quest.6F7AC41B703028CC.title": "시그널륨 벌",
+  "quest.6F7AC41B703028CC.title": "시그널륨(Signalum) 벌",
   "quest.6F978C4D561F35EC.quest_desc": [
     "보틀러는 두 가지 일을 합니다. 꿀을 병에 담고, 벌을 짓눌러 유전자를 얻습니다.\\n\\n벌에게서 유전자를 얻으려면 보틀러 위에 한 블록을 비우고 피스톤을 설치하세요.\\n\\n벌을 보틀러 위에 두고 피스톤을 작동시키면 벌이 짓눌려 유전자가 나옵니다. 이렇게 나온 병을 원심분리기에 넣으세요.\\n\\n참고: 보틀러에 빈 병을 꼭 넣어 두세요.",
     "{image:atm:textures/questpics/bees/bottler.png width:100 height:150 align:1}"
   ],
   "quest.6F978C4D561F35EC.quest_subtitle": "여보, 벌들이 납작해졌어요",
   "quest.70FB4088084018D3.quest_subtitle": "재처리기에서 제작",
-  "quest.715588642623A8A1.title": "석영 농축 철 벌",
+  "quest.715588642623A8A1.title": "석영 농축 철(Quartz Enriched Iron) 벌",
   "quest.7277D695C4CB7840.quest_subtitle": "에너자이저로 제작",
   "quest.734A72A4C898BDFB.quest_subtitle": "주석/철 벌 생성 알 위에 용융 인바를 부으세요",
   "quest.73C70B15582958A5.quest_desc": [
@@ -302,15 +302,15 @@
   "quest.73C70B15582958A5.quest_subtitle": "모든 오버월드 생물 군계",
   "quest.74B3E4B62FA9565E.quest_subtitle": "공물대에서 제작",
   "quest.75CD4EE6A542D687.quest_subtitle": "결정질 + 잿빛 채굴",
-  "quest.761D21C6FBD13EE1.title": "페리도트 벌",
+  "quest.761D21C6FBD13EE1.title": "페리도트(Peridot) 벌",
   "quest.76E94639E90FEB4E.quest_subtitle": "어두운 곳의 빈 고급 벌통에서 스폰",
-  "quest.76E94639E90FEB4E.title": "해골 벌",
+  "quest.76E94639E90FEB4E.title": "해골(Skeletal) 벌",
   "quest.7941938014E97A30.quest_desc": [
     "벌을 타고 날고 싶었던 적이 있나요?\\n\\n범블 벌은 월드에 자연적으로 스폰되며 탈것으로 사용할 수 있습니다!\\n\\n&6막대 간식&r을 만들고 범블 벌에 안장을 얹은 뒤 하늘로 날아 보세요!"
   ],
   "quest.7941938014E97A30.quest_subtitle": "오버월드의 범블 벌 둥지에서 스폰됩니다",
   "quest.79CA2F401982C04F.quest_subtitle": "아르카누스 벌에게 룬 블록을 먹이세요",
-  "quest.79CA2F401982C04F.title": "룬 벌",
+  "quest.79CA2F401982C04F.title": "룬(Rune) 벌",
   "quest.79D6A251FE3761B3.quest_desc": [
     "슬라임 둥지를 늪 생물 군계에 설치하면 슬라임 벌을 유인합니다."
   ],
@@ -323,12 +323,145 @@
   "quest.7B72CF322A3C985D.quest_desc": [
     "&8흑요석 벌&r이 &4레드스톤 벌 생성 알&r을 수분시키면 &2플럭스 가루 벌 생성 알&r로 바뀝니다."
   ],
-  "quest.7B72CF322A3C985D.title": "플럭스 가루 벌",
-  "quest.7B99AA20DC55263C.title": "안티모니 벌",
+  "quest.7B72CF322A3C985D.title": "플럭스 가루(Flux Dust) 벌",
+  "quest.7B99AA20DC55263C.title": "안티모니(Antimony) 벌",
   "quest.7C651B90A738323E.quest_subtitle": "드라코닉 융합 제작",
   "quest.7E57964F6AD5B060.quest_subtitle": "가위벌이 목마른가 봐요",
   "quest.7FD3C1784F32F2AF.quest_subtitle": "카오틱 융합 제작",
-  "quest.7FD3C1784F32F2AF.title": "카오스 벌",
+  "quest.7FD3C1784F32F2AF.title": "카오스(Chaos) 벌",
   "task.2153473228DA4678.title": "벌 교배와 변환",
-  "task.359396879CBA62D5.title": "둥지로 벌 스폰하기"
+  "task.359396879CBA62D5.title": "둥지로 벌 스폰하기",
+  "quest.003AA945CACCD641.title": "심연(Depths) 벌",
+  "quest.0072C4F028C327CB.title": "BlazBee 벌",
+  "quest.00FD36C207845895.title": "드라코닉(Draconic) 벌",
+  "quest.010A970FC91BD617.title": "솔라리움(Soularium) 벌",
+  "quest.01F7F3589EBD8872.title": "Brown Shroombee 벌",
+  "quest.029AA03790F055E8.title": "금(Gold) 벌",
+  "quest.02F3133A9006BC1E.title": "강철(Steel) 벌",
+  "quest.035495984F84FB44.title": "맥동 합금(Pulsating Alloy) 벌",
+  "quest.037FBF06E59E1027.title": "데오룸(Deorum) 벌",
+  "quest.0465094C2D31B898.title": "우라니나이트(Uraninite) 벌",
+  "quest.05428EA120583BD0.title": "니트로 수정(Nitro Crystal) 벌",
+  "quest.05F8458AB4A6950B.title": "셀레스티젬(Celestigem) 벌",
+  "quest.065196033249A0AA.title": "바이오스틸(Biosteel) 벌",
+  "quest.0691BDE968724213.title": "활기찬 합금(Vibrant Alloy) 벌",
+  "quest.06B352AE90DD0D3E.title": "무한(Infinity) 벌",
+  "quest.09223F02621781BF.title": "은(Silver) 벌",
+  "quest.0AF2460579C6BD8C.title": "정제된 흑요석(Refined Obsidian) 벌",
+  "quest.0BCB7E97BC566683.title": "망간(Manganese) 벌",
+  "quest.0CD6F30BBEE20E15.title": "정제된 발광석(Refined Glowstone) 벌",
+  "quest.0D5D76B3551CD5A7.title": "알루미늄(Aluminium) 벌",
+  "quest.100ACB5C8A359BF0.title": "청금석(Lapis) 벌",
+  "quest.101E3A21FEE00E3F.title": "에너자이트(Energite) 벌",
+  "quest.104BF57D4A006688.title": "스컬크(Sculk) 벌",
+  "quest.114D668C691A2BDF.title": "철(Iron) 벌",
+  "quest.117241986C99E475.title": "레드스톤(Redstone) 벌",
+  "quest.13C5C06278DD9C95.title": "아다만트(Adamant) 벌",
+  "quest.150FB369BEFFCBBF.title": "루미움(Lumium) 벌",
+  "quest.1540A9CDE2ED77E8.title": "스피리티드 수정(Spirited Crystal) 벌",
+  "quest.170C31F3BAF050BC.title": "블루토늄(Blutonium) 벌",
+  "quest.176ACC61DC206E55.title": "Crimson Shroombee 벌",
+  "quest.177199FED92C3B5B.title": "차원(Dimensional) 벌",
+  "quest.17A322C3B309A4D4.title": "레갈륨(Regalium) 벌",
+  "quest.18F948FF9FE015FB.title": "CreeBee 벌",
+  "quest.1A0672C7509271B3.title": "형석(Fluorite) 벌",
+  "quest.1ACB3EDBCB732514.title": "모나자이트(Monazite) 벌",
+  "quest.1C40B30823B2A254.title": "프리즈머린(Prismarine) 벌",
+  "quest.1D720AC88431BD70.title": "다이아몬드(Diamond) 벌",
+  "quest.1D995548A159F291.title": "소울륨(Soulium) 벌",
+  "quest.1DC407272D9D9CCE.title": "각성 수프레뮴(Awakened Supremium) 벌",
+  "quest.1EBD5E4410A6DF34.title": "소울륨(Soulium) 벌",
+  "quest.205DE46ABA1CCC8F.title": "전도성 합금(Conductive Alloy) 벌",
+  "quest.2086C73688C8BA51.title": "황산(Sulfuric Acid) 벌",
+  "quest.21FDF07571B5DCA7.title": "페리코어(Ferricore) 벌",
+  "quest.22647504C37E547C.title": "시아나이트(Cyanite) 벌",
+  "quest.22CF5AD56C1BB8D5.title": "다크 젬(Dark Gem) 벌",
+  "quest.23820B0DCEC022D1.title": "플라스틱(Plastic) 벌",
+  "quest.244ACD7024566001.title": "서리(Frosty) 벌",
+  "quest.24846776077B52C3.title": "수프레뮴(Supremium) 벌",
+  "quest.24B147D251D0CFFF.title": "블레이즈골드(Blazegold) 벌",
+  "quest.26B9909717528D5E.title": "우테릭(Utheric) 벌",
+  "quest.28AE3B536D23E138.title": "인퍼륨(Inferium) 벌",
+  "quest.2982D38BD5EE6349.title": "Warped Shroombee 벌",
+  "quest.29A71E780923874E.title": "실리콘(Silicon) 벌",
+  "quest.2AEEDCC6826CF4AB.title": "기름(Oily) 벌",
+  "quest.2CA3707BEE2E3C0D.title": "고대(Ancient) 벌",
+  "quest.2DFFEB29B6CBFD99.title": "납(Lead) 벌",
+  "quest.2E0275C21D3F0DA3.title": "드라코늄(Draconium) 벌",
+  "quest.2F2597122C6202EF.title": "프로메테움(Prometheum) 벌",
+  "quest.2FE088899C1AF39B.title": "다크 스틸(Dark Steel) 벌",
+  "quest.3054D016D2EF25FF.title": "일렉트럼(Electrum) 벌",
+  "quest.31ED0C236C41A837.title": "용암(Lava) 벌",
+  "quest.33422FBDAE11AE82.title": "플루익스(Fluix) 벌",
+  "quest.3567306F2B66BD20.title": "임퍼륨(Imperium) 벌",
+  "quest.35E8F1CC0080E45E.title": "RuBee 벌",
+  "quest.35EAB77C195E594E.title": "자수정(Amethyst) 벌",
+  "quest.35FE9C3395491433.title": "압축 철(Compressed Iron) 벌",
+  "quest.36541A2179A7E76B.title": "베니토아이트(Benitoite) 벌",
+  "quest.371E09ED2A3F6BDC.title": "ZomBee 벌",
+  "quest.379B33D0BCBC47AA.title": "마젠타이트(Magentite) 벌",
+  "quest.37CD9BF281903F56.title": "Red Shroombee 벌",
+  "quest.38622692756F1F27.title": "공간(Spatial) 벌",
+  "quest.39A19138C501B16F.title": "슬라임(Slimy) 벌",
+  "quest.3AF30E1EC163E2E3.title": "사파이어(Sapphire) 벌",
+  "quest.3B5095CEDD9FB323.title": "에너지화 강철(Energized Steel) 벌",
+  "quest.3CB7AB928D3E1CC6.title": "타오르는 수정(Blazing Crystal) 벌",
+  "quest.3DA5F622E3266AE5.title": "리디큘라이트(Ridiculite) 벌",
+  "quest.3DB5874FA93FDA50.title": "베릴륨(Beryllium) 벌",
+  "quest.40F8A44DF4D8DBD6.title": "BlazBee 벌",
+  "quest.41D0CC616B762F4C.title": "엔트로(Entro) 벌",
+  "quest.41FD145B911BD625.title": "이에스늄(Iesnium) 벌",
+  "quest.437DB2CE10D33A08.title": "빛나는(Glowing) 벌",
+  "quest.47A57DF7964D71B9.title": "피의(Bloody) 벌",
+  "quest.49776AC58E535E6A.title": "이나나이트(Inanite) 벌",
+  "quest.4C47EB9D2CE26BC6.title": "결정질(Crystalline) 벌",
+  "quest.4ED01E04D55999D9.title": "우루 금속(Uru Metal) 벌",
+  "quest.4F4C1A349F953013.title": "잊힌(Forgotten) 벌",
+  "quest.4FE7F45C72EF5DC1.title": "니켈(Nickel) 벌",
+  "quest.50ED69AEEE808B24.title": "리튬(Lithium) 벌",
+  "quest.516289A040EE9FDC.title": "멘릴(Menril) 벌",
+  "quest.52B22C07818981D0.title": "콘스탄탄(Constantan) 벌",
+  "quest.5372264ED2D55143.title": "HOP 흑연(HOP Graphite) 벌",
+  "quest.54CBCD9D2F1AD907.title": "아르카누스(Arcanus) 벌",
+  "quest.5563BD4934297522.title": "에메랄드(Emerald) 벌",
+  "quest.55882C10292B6A3D.title": "ProsperiBee 벌",
+  "quest.573BC5360C5CA675.title": "무덤(Grave's) 벌",
+  "quest.57ACD83205988834.title": "백금(Platinum) 벌",
+  "quest.5894A9DB9C379E91.title": "프루덴튬(Prudentium) 벌",
+  "quest.589EB4602E3F9EEE.title": "주석(Tin) 벌",
+  "quest.59135B04FC7C3E61.title": "클로그룸(Cloggrum) 벌",
+  "quest.5B969BF6F00A84D8.title": "크롬(Chromium) 벌",
+  "quest.5CF2A069A3CC4EF6.title": "비단결(Silky) 벌",
+  "quest.5D71589555637DB0.title": "앵글사이트(Anglesite) 벌",
+  "quest.5F1784E562C29B66.title": "엔더(Ender) 벌",
+  "quest.60B985069E0E643E.title": "흑요석(Obsidian) 벌",
+  "quest.614937A2F5823F3E.title": "마그마틱(Magmatic) 벌",
+  "quest.655FB110E5F66DF0.title": "이클립스 합금(Eclipse Alloy) 벌",
+  "quest.67482ED4B18F828D.title": "오스뮴(Osmium) 벌",
+  "quest.677D0E27CAD7B145.title": "에테르 가스(Ether Gas) 벌",
+  "quest.68DFFEA05553B67E.title": "서리철(Froststeel) 벌",
+  "quest.692BC8AADCBF76C3.title": "에너지 합금(Energetic Alloy) 벌",
+  "quest.6BFF78D4218DF1F2.title": "스텔라라이트(Stellarite) 벌",
+  "quest.6DC826659699E638.title": "플럭사이트(Fluxite) 벌",
+  "quest.6E4C3B87FABE9EFA.title": "청동(Bronze) 벌",
+  "quest.70C878DB6AE413B2.title": "황(Sulfur) 벌",
+  "quest.70FB4088084018D3.title": "루디크라이트(Ludicrite) 벌",
+  "quest.71667FFC8011525C.title": "석탄(Coal) 벌",
+  "quest.7277D695C4CB7840.title": "나이오틱 수정(Niotic Crystal) 벌",
+  "quest.728189EE56E5CAF7.title": "레드스톤 합금(Redstone Alloy) 벌",
+  "quest.734A72A4C898BDFB.title": "인바(Invar) 벌",
+  "quest.734F61A03FFA13ED.title": "방사성(Radioactive) 벌",
+  "quest.74B3E4B62FA9565E.title": "하늘(Sky) 벌",
+  "quest.75CD4EE6A542D687.title": "구리(Copper) 벌",
+  "quest.78CCD8075249E2B7.title": "BreezBee 벌",
+  "quest.79110ACAAC8412EA.title": "터튬(Tertium) 벌",
+  "quest.7A2B26CF0EDAA724.title": "엔드 스틸(End Steel) 벌",
+  "quest.7AE1459B0B862737.title": "시간(Time) 벌",
+  "quest.7B40A9DAA119DE59.title": "멘릴(Menril) 벌",
+  "quest.7C651B90A738323E.title": "각성(Awakened) 벌",
+  "quest.7E373212AE6B27D0.title": "인사늄(Insanium) 벌",
+  "quest.7E57964F6AD5B060.title": "차(Tea) 벌",
+  "quest.7EAFF64FFE8B5378.title": "아연(Zinc) 벌",
+  "task.34C16667CDF3E53A.title": "CuBee 벌",
+  "quest.618411DCC5C1A13C.title": "우라나이트 수정(Uranite Crystal) 벌"
 }

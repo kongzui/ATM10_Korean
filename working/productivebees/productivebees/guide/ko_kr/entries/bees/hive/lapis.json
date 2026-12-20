@@ -1,12 +1,12 @@
 {
-  "name": "청금석 벌",
+  "name": "청금석(Lapis) 벌",
   "icon": "minecraft:lapis_lazuli",
   "read_by_default": true,
   "category": "productivebees:bees_hive",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "청금석 벌",
+      "title": "청금석(Lapis) 벌",
       "text": "$(l:bees/hive/redstone)레드스톤 벌$(/l)과 $(l:bees/solitary/blue_banded)파란색 줄무늬 벌$(/l)을 교배해 얻습니다.",
       "anchor": "lapis"
     },

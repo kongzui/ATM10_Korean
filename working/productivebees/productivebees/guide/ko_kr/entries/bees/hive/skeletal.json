@@ -1,12 +1,12 @@
 {
-  "name": "해골 벌",
+  "name": "해골(Skeletal) 벌",
   "icon": "minecraft:bone_meal",
   "read_by_default": true,
   "category": "productivebees:bees_hive",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "해골 벌",
+      "title": "해골(Skeletal) 벌",
       "text": "어두운 곳에 빈 고급 벌통이 있으면 들어와 삽니다.",
       "anchor": "skeletal"
     },

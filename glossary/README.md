@@ -508,9 +508,10 @@
 
 | 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
 |---|---|---|---|---|---|
-| 벌 이름 | 재료 확정 이름 + `벌` | 표기 규칙 | Productive Bees와 퀘스트 | 확정 | `철(Iron) 벌`처럼 영어를 괄호로 덧붙이지 않고 `철 벌`. 괄호가 있으면 `철 벌`로 검색되지 않고 퀘스트 제목과 어긋남. 재료 이름은 원래 모드의 확정 이름을 따름 |
+| 벌 이름 | 재료 확정 이름 + `(영어)` + `벌` | 표기 규칙 | Productive Bees와 퀘스트 | 확정 | 벌집 조각을 만드는 자원 벌은 `철(Iron) 벌`처럼 영어를 병기하고 퀘스트·가이드 제목도 똑같이 씀. 벌집 조각 이름이 벌 이름을 끼워 넣어 만들어져 영어 원문을 따로 볼 수 없기 때문. 한글·영어 모두 검색됨. 전용 아이템이 있는 둥지 벌(`농부 벌`)과 퀘스트 본문에서는 병기하지 않음. `Bee of Infinity/the Sky/the Depths`는 `무한(Infinity) 벌`·`하늘(Sky) 벌`·`심연(Depths) 벌`. 재료 이름은 원래 모드의 확정 이름을 따름 |
 | Comb / Hive / Nest / Expansion Box | 벌집 조각 / 벌통 / 둥지 / 확장 상자 | 아이템·블록명 | Productive Bees·Trees와 퀘스트 | 확정 |  |
-| Comb Block | 벌집 조각 블록 | 블록명 | Productive Bees와 퀘스트 | 확정 | 바닐라 Honeycomb Block 표기. 동적 이름은 `%s의 벌집 조각 블록` |
+| RuBee, CreeBee, Brown Shroombee 등 말장난 벌 24종 | 영어 이름 + ` 벌` | 표기 규칙 | Productive Bees와 퀘스트 제목 | 확정 | `RuBee 벌`. 이름이 `벌`로 끝나야 `RuBee 벌집 조각`으로 이어짐. 한글 병기는 하지 않음 |
+| Comb Block | 벌집 조각 블록 | 블록명 | Productive Bees와 퀘스트 | 확정 | 바닐라 Honeycomb Block 표기. 동적 이름은 벌 이름 끝의 `벌`에 이어 붙는 `%s집 조각`·`%s집 조각 블록`(`철(Iron) 벌집 조각`) |
 | Slimy / Withered / Skeletal / Ashy Mining Bee | 슬라임 벌 / 위더 벌 / 해골 벌 / 잿빛 채굴 벌 | 벌 이름 | Productive Bees와 퀘스트 | 확정 | `점액질`, `시든`, `골격`, `애시` X |
 | ~ Shroombee, BlazBee, CreeBee, ZomBee, RuBee | 원문 유지 | 말장난 벌 이름 | Productive Bees와 퀘스트 | 확정 | 음역하면 말장난과 검색어가 모두 사라짐 |
 | Soul Bee / Spirit Bee | 소울 벌 / 영혼 벌 | 벌 이름 | Productive Bees | 확정 | 둘 다 `영혼 벌`이 되면 구별되지 않아 Soul만 음역 |

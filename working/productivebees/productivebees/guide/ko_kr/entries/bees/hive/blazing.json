@@ -1,12 +1,12 @@
 {
-  "name": "BlazBee",
+  "name": "BlazBee 벌",
   "icon": "minecraft:blaze_powder",
   "read_by_default": true,
   "category": "productivebees:bees_hive",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "BlazBee",
+      "title": "BlazBee 벌",
       "text": "$(l:bees/wild/magmatic)마그마틱 벌$(/l)과 $(l:bees/solitary/nomad)유목민 벌$(/l)을 교배해 얻습니다.",
       "anchor": "blazing"
     },

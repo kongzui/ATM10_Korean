@@ -1,12 +1,12 @@
 {
-  "name": "프리즈머린 벌",
+  "name": "프리즈머린(Prismarine) 벌",
   "icon": "minecraft:prismarine_shard",
   "read_by_default": true,
   "category": "productivebees:bees_hive",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "프리즈머린 벌",
+      "title": "프리즈머린(Prismarine) 벌",
       "text": "바다 생물 군계에서 낚시로 얻습니다.",
       "anchor": "prismarine"
     },

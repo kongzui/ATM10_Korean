@@ -48,9 +48,7 @@ INTENTIONAL_ORIGINAL_KEYS = {
     "entity.productivebees.creeper_bee",
     "entity.productivebees.crimson_bee",
     "entity.productivebees.cupid_bee",
-    "entity.productivebees.depth_ingot_bee",
     "entity.productivebees.fbi_bee",
-    "entity.productivebees.infinity_bee",
     "entity.productivebees.kamikaz_bee",
     "entity.productivebees.pepto_bismol_bee",
     "entity.productivebees.phil_bee",
@@ -59,7 +57,6 @@ INTENTIONAL_ORIGINAL_KEYS = {
     "entity.productivebees.ribbeet_bee",
     "entity.productivebees.royal_bee",
     "entity.productivebees.ruby_bee",
-    "entity.productivebees.sky_ingot_bee",
     "entity.productivebees.villager_bee",
     "entity.productivebees.wanna_bee",
     "entity.productivebees.warped_bee",
@@ -76,23 +73,21 @@ INTENTIONAL_ORIGINAL_VALUES = {
     "CuBee",
 }
 BILINGUAL_NAME_EXCEPTIONS = INTENTIONAL_ORIGINAL_KEYS | {
-    "entity.productivebees.grave_bee",
-    "entity.productivebees.patrick_bee",
+    "entity.productivebees.allthemodium_bee",
+    "entity.productivebees.unobtainium_bee",
+    "entity.productivebees.vibranium_bee",
 }
 DYNAMIC_LOCALIZED_NAME_EXCEPTIONS = {
     "entity.productivebees.allthemodium_bee": "Allthemodium 벌",
-    "entity.productivebees.cloggrum_bee": "클로그룸 벌",
-    "entity.productivebees.fluix_bee": "플루익스 벌",
-    "entity.productivebees.forgotten_bee": "잊힌 벌",
-    "entity.productivebees.froststeel_bee": "서리철 벌",
-    "entity.productivebees.regalium_bee": "레갈륨 벌",
+    "entity.productivebees.depth_ingot_bee": "심연(Depths) 벌",
+    "entity.productivebees.infinity_bee": "무한(Infinity) 벌",
+    "entity.productivebees.sky_ingot_bee": "하늘(Sky) 벌",
     "entity.productivebees.unobtainium_bee": "Unobtainium 벌",
-    "entity.productivebees.utheric_bee": "우테릭 벌",
     "entity.productivebees.vibranium_bee": "Vibranium 벌",
 }
 DYNAMIC_NAME_TEMPLATES = {
-    "item.productivebees.honeycomb_configurable": "%s의 벌집 조각",
-    "block.productivebees.comb_configurable": "%s의 벌집 블록",
+    "item.productivebees.honeycomb_configurable": "%s집 조각",
+    "block.productivebees.comb_configurable": "%s집 조각 블록",
 }
 QUALITY_REVIEW_COUNTS = {
     "productivebees": {"reused": 1040, "corrected": 78, "new": 0},
@@ -105,7 +100,7 @@ QUALITY_REVIEW_COUNTS = {
 RELATED_BILINGUAL_BEE = {
     "key": "entity.productivebees.uru_metal_bee",
     "source": "Uru Metal Bee",
-    "target": "우루 금속 벌",
+    "target": "우루 금속(Uru Metal) 벌",
     "jar_prefix": "sgearmetalworks-",
     "definition": "data/productivebees/productivebees/uru_metal.json",
     "work": PROJECT_ROOT / "working/silentgear/sgearmetalworks/ko_kr.json",
@@ -255,7 +250,7 @@ def verify_related_bilingual_bee(instance: Path) -> tuple[dict[str, object], lis
         "source": source,
         "target": target,
         "jar": jar.name,
-        "exact_target_verified": target == "우루 금속 벌",
+        "exact_target_verified": target == RELATED_BILINGUAL_BEE["target"],
     }, errors
 
 
@@ -488,14 +483,6 @@ def verify_languages(instance: Path) -> tuple[list[dict[str, object]], list[str]
                     display_names[target].append((key, source))
         for key, english_name in bilingual_bees.items():
             target = korean[key]
-            localized_target = DYNAMIC_LOCALIZED_NAME_EXCEPTIONS.get(key)
-            if localized_target is not None:
-                if target != localized_target:
-                    errors.append(
-                        f"자원 벌 확정 번역 불일치: {key} -> {target} "
-                        f"(필요한 값: {localized_target})"
-                    )
-                continue
             expected_suffix = f"({english_name}) 벌"
             if not isinstance(target, str) or not target.endswith(expected_suffix):
                 errors.append(
@@ -506,11 +493,17 @@ def verify_languages(instance: Path) -> tuple[list[dict[str, object]], list[str]
             for key, expected in DYNAMIC_NAME_TEMPLATES.items():
                 if korean.get(key) != expected:
                     errors.append(f"가변 벌집 이름 틀 불일치: {key}={korean.get(key)}")
-            for key in INTENTIONAL_ORIGINAL_KEYS:
-                target = korean.get(key)
-                if isinstance(target, str) and "(" in target:
+            for key, expected in DYNAMIC_LOCALIZED_NAME_EXCEPTIONS.items():
+                if korean.get(key) != expected:
                     errors.append(
-                        f"말장난 벌 이름에 불필요한 이중 표기: {key}={target}"
+                        f"자원 벌 확정 번역 불일치: {key} -> {korean.get(key)} "
+                        f"(필요한 값: {expected})"
+                    )
+            for key in INTENTIONAL_ORIGINAL_KEYS:
+                if korean.get(key) != f"{english[key]} 벌":
+                    errors.append(
+                        f"말장난 벌 표기 불일치: {key}={korean.get(key)} "
+                        f"(필요한 값: {english[key]} 벌)"
                     )
         if not output.is_file() or sha256(work) != sha256(output):
             errors.append(f"작업본과 산출물 해시가 다릅니다: {namespace}")
