@@ -9,6 +9,15 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
+## 글꼴 자글거림 개선 · 8.1-stable.20
+
+- [x] 원인 확인(72px 글자를 최근접 샘플링으로 축소)과 글자 셰이더 2개 작성.
+- [x] 그래픽카드에서 컴파일·배율별 화질·속도 시험, 사용자가 8.1 게임 화면에서 확인.
+- [x] 누적 전체 검증, stable.20 ZIP 두 개 생성, 게임 적용(빠져 있던 Auroral·Neo Vitae 포함).
+- [ ] 셰이더팩을 켠 상태와 다른 그래픽카드에서 확인.
+
+[작업 보고](versions/8.1/reports/text_shader.md). 다음 계열은 그대로 10순위 Apotheosis 계열·Gateways예요.
+
 ## 사용자 제보 수정 · 8.1-stable.19
 
 - [x] 네더 시련 금고 열쇠 불일치 원인 확인(금고만 한국어, 전리품은 영어)과 전리품 열쇠 이름 연동.

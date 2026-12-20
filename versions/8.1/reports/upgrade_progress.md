@@ -263,6 +263,19 @@
 - Modern UI + AE2 가이드 글자 겹침 주의를 배포 안내와 README에 적었어요.
 - 재검수 누적 검증, 안정판 검증, ZIP 두 개의 CRC·전체 내용 검사를 통과했어요.
 - 게임 종료 상태에서 stable.18 이후 바뀐 7파일만 선택 적용했고 표시 경로 감사 4개를 갱신했어요.
-- [수정 보고](quality_rereview_user_feedback.md), [배포 안내](../../../docs/releases/8.1-stable.19.md),
+- [수정 보고](quality_rereview_user_feedback.md), [배포 안내](../../../docs/archive/releases/8.1-stable.19.md),
   [패키지 목록](../manifests/8.1-stable.19_packages.json)에 근거를 남겨요.
 - 실제 게임 화면은 미검증이에요. 다음은 10순위 Apotheosis 계열·Gateways예요.
+
+## 2026-12-20 · 글꼴 자글거림 개선 누적 stable.20
+
+- 글자를 부드럽게 줄이는 셰이더 2개를 리소스팩에 더했어요. 번역 문구는 stable.19와 같아요.
+- 같은 셰이더의 시험판을 사용자가 8.1 게임에서 켜 글자가 깔끔해졌다고 확인했어요.
+- 선택 적용만 해 온 게임 폴더에 Auroral·Neo Vitae 리소스팩 파일 31개와 퀘스트 2개가 예전
+  상태로 남아 있던 것을 발견해 함께 채웠어요. 배포 ZIP에는 원래 들어 있었어요.
+- FTB Quests Lang Splitter가 stable.19 적용분을 `ko_kr.snbt`에 합치면서 감사 기록과 파일 목록이
+  달라졌어요. 합쳐진 내용이 산출물과 같을 때만 받아들이는 검사를 `refresh_route_audits.py`에 더했어요.
+- 재검수 누적 검증, 안정판 검증, ZIP 두 개의 CRC·전체 내용 검사를 통과했어요.
+- [작업 보고](text_shader.md), [적용 기록](text_shader_apply.json),
+  [배포 안내](../../../docs/releases/8.1-stable.20.md),
+  [패키지 목록](../manifests/8.1-stable.20_packages.json)에 근거를 남겨요.

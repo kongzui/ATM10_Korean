@@ -1,6 +1,13 @@
 {
   "pack": {
     "pack_format": 34,
-    "description": "ATM10 8.1 한국어 안정판 · 8.1-stable.19"
+    "description": "ATM10 8.1 한국어 안정판 · 8.1-stable.20"
+  },
+  "immediatelyfast": {
+    "compatible_features": [
+      "font_atlas_resizing",
+      "hud_batching",
+      "experimental_screen_batching"
+    ]
   }
 }
