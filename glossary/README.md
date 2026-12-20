@@ -470,6 +470,72 @@
 | Crux | 크룩스 | 블록명 요소 | Mystical Agradditions와 퀘스트 | 확정 | 모드·퀘스트에 굳은 표기 유지 |
 | Speed (상태 효과) | 속도 증가 | Minecraft 공식 효과명 | 전체 프로젝트 | 확정 | 1.21 바닐라 표기. `신속` X. Slowness는 `속도 감소` |
 
+### 품질 재검수 10순위 · Apotheosis 계열·Gateways
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Eterna / Quanta / Arcana | 이터나 / 퀀타 / 아르카나 | 능력치명 | Apothic Enchanting과 퀘스트·가이드 | 확정 | 언어·가이드 다수 표기. `에테르나`, `콴타`, `비전`과 섞지 않음 |
+| Spawner (Apothic Spawners) | 몬스터 생성기 | Minecraft 공식 블록명 | Apotheosis 계열 | 확정 | `스포너` X. 룬·사슬·개조 재료 이름도 `몬스터 생성기 ~`. 모드명은 `Apothic Spawners` |
+| Affix / Invader | 어픽스 / 침략자 | 기술 용어·몹 분류 | Apotheosis 계열 | 확정 | Invader는 바닐라 Raider(`습격자`)와 다른 우두머리 몹 |
+| World Tier | 월드 티어 | 기술 용어 | Apotheosis와 Gateways | 확정 | 굳은 고유 시스템명. 일반 Tier의 `등급`과 구분 |
+
+### 품질 재검수 12순위 · Refined Storage 계열
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Grid / Crafting Grid (블록) | 그리드 / 제작 그리드 | 블록명 | Refined Storage 계열 | 확정 | 블록·장치 이름. 화면 안의 제작 칸은 `제작 칸`(`제작 격자` X) |
+| B / kB (유체 용량) | 대문자 B | 표기 규칙 | Extra Disks·Extra Storage와 퀘스트 | 확정 | 원문과 같은 `16384B`. 소문자 `b`로 쓰지 않음 |
+| Interdimensional | 차원 간 | 이름 요소 | 전체 프로젝트 | 확정 | `차원간`으로 붙여 쓰지 않음 |
+
+### 품질 재검수 13순위 · Create 계열
+
+13~17순위 절은 재검수 전에 미리 정한 기준이다. 해당 계열을 반영하기 전까지 산출물에는 옛 표기가 남아 있다.
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Contraption | 움직이는 구조물 / 구조물 | 기술 용어 | Create 계열과 퀘스트 | 확정 | 처음 나오거나 이름이면 `움직이는 구조물`, 이어지는 문장은 `구조물`. `장치`, `컨트랩션` X |
+| Stress / Stress Units / Stress Capacity / Stress Impact | 피로도 / 피로도 단위(SU) / 피로도 용량 / 피로도 부하 | 기술 용어 | Create 계열과 퀘스트 | 확정 | 모드 공식 한국어. `응력`, `스트레스` X |
+| Rotational Force / Speed | 회전력 / 속도 | 기술 용어 | Create 계열과 퀘스트 | 확정 |  |
+| Package / Schematic / Deployer | 소포 / 설계도 / 배치기 | 아이템·블록명 | Create 계열과 퀘스트 | 확정 | 모드 공식 한국어 |
+| Encased | 케이싱을 씌운 | 이름 요소 | Create 계열 | 확정 | `케이싱를` 조사 오류 교정 |
+
+### 품질 재검수 14순위 · Productive Bees·Trees
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| 벌 이름 | 재료 확정 이름 + `벌` | 표기 규칙 | Productive Bees와 퀘스트 | 확정 | `철(Iron) 벌`처럼 영어를 괄호로 덧붙이지 않고 `철 벌`. 괄호가 있으면 `철 벌`로 검색되지 않고 퀘스트 제목과 어긋남. 재료 이름은 원래 모드의 확정 이름을 따름 |
+| Comb / Hive / Nest / Expansion Box | 벌집 조각 / 벌통 / 둥지 / 확장 상자 | 아이템·블록명 | Productive Bees·Trees와 퀘스트 | 확정 |  |
+
+### 품질 재검수 15순위 · 전력(Powah·Flux·Extreme Reactors·Ender IO)
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Vibrant (Ender IO) | 생동 | 이름 요소 | Ender IO와 연동 콘텐츠 | 확정 | `생동 합금`, `생동 수정`, `생동 축전기 뱅크`. `활기찬` X |
+| Spawner (Ender IO) | 몬스터 생성기 | 블록·아이템명 | Ender IO | 확정 | `동력 몬스터 생성기`, `부서진 몬스터 생성기` |
+| Pressure Plate | 압력판 | Minecraft 공식 블록명 | 전체 프로젝트 | 확정 | `감압판` X. 1.21 바닐라 표기 |
+| Raw ~ (원석) | ~ 원석 | 재료 형태명 | 전체 프로젝트 | 확정 | 바닐라 `철 원석`. `가공 전 ~` X |
+| Reactor (Extreme Reactors·Powah) | 원자로 | 구조물 용어 | Extreme Reactors·Powah와 퀘스트 | 확정 |  |
+| Energizer / Reprocessor / Fluidizer | 에너자이저 / 재처리기 / 유체화기 | 멀티블록명 | Extreme Reactors와 퀘스트 | 확정 |  |
+
+### 품질 재검수 16순위 · Modern Industrialization 계열
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Chemical Reactor | 화학 반응기 | 기계명 | Modern Industrialization | 확정 | 블록·제작법 범주·퀘스트 통일. 원자로와 헷갈리는 `반응로` X |
+| Implosion Compressor | 내파 압축기 | 기계명 | Modern Industrialization | 확정 | 안쪽으로 터지는 내파. `폭발 압축기`, `내폭발 압축기` X |
+| Blastproof | 방폭 | 이름 요소 | Modern Industrialization | 확정 | `폭발내성` X |
+| Distillery / Distillation Tower | 증류기 / 증류탑 | 기계명 | Modern Industrialization | 확정 | Distillery는 기계 한 대라 `증류소` X |
+| Chainsaw | 체인톱 | 도구명 | 전체 프로젝트 | 확정 | `전기 전기톱`, `증기 전기톱` 같은 겹침을 피함 |
+
+### 품질 재검수 17순위 · Draconic Evolution
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Wyvern / Draconic / Chaotic | 와이번 / 드라코닉 / 카오틱 | 등급·이름 요소 | Draconic Evolution과 퀘스트 | 확정 | `용검`, `용곡괭이`처럼 뜻으로 옮기지 않음. Chaos는 `카오스` |
+| Reactor (Draconic Evolution) | 반응로 | 구조물 용어 | Draconic Evolution과 퀘스트 | 확정 | 핵 발전이 아니며 화면 제목과 같은 `드라코닉 반응로`. Extreme Reactors의 `원자로`와 구분 |
+| Core / Capacitor | 코어 / 축전기 | 아이템명 요소 | Draconic Evolution과 퀘스트 | 확정 | `핵`, `커패시터` X |
+| Dislocator | 전위기 | 아이템명 | Draconic Evolution과 퀘스트 | 확정 | 동작은 `순간이동`, 아이템 전위기의 끌어당기는 동작은 문맥에 맞게 풀어 씀 |
+
 ### 보류 해소 · 2026-09-29
 
 바닐라 한국어 파일, 모드 JAR 내장 한국어, 한국어 Minecraft 위키·나무위키와 모드 설명을 확인해 정했다.

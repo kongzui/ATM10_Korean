@@ -126,6 +126,41 @@ def build_pairs(family: str, instance: Path) -> list[str]:
     return errors
 
 
+def guide_paths(root: Path) -> list[Path]:
+    """가이드 폴더의 마크다운과 Patchouli JSON 파일을 경로 순서로 돌려준다."""
+    return sorted(path for path in root.rglob("*") if path.suffix in {".md", ".json"})
+
+
+def json_strings(value: object, where: str = "") -> dict[str, str]:
+    """가이드 JSON의 문자열 값을 위치 이름과 함께 펼친다."""
+    if isinstance(value, str):
+        return {where: value}
+    children: list[tuple[object, object]] = []
+    if isinstance(value, dict):
+        children = list(value.items())
+    elif isinstance(value, list):
+        children = list(enumerate(value))
+    result: dict[str, str] = {}
+    for key, child in children:
+        result.update(json_strings(child, f"{where}/{key}"))
+    return result
+
+
+def json_guide_block(english: str, korean: str) -> list[str]:
+    """Patchouli JSON에서 영어와 한국어가 다르거나 글로 된 값만 세 줄씩 적는다."""
+    source = json_strings(json.loads(english))
+    lines = []
+    for where, text in json_strings(json.loads(korean)).items():
+        original = source.get(where)
+        if text == original and " " not in text:
+            continue
+        lines.append(
+            f"{where}\n  EN: {json.dumps(original, ensure_ascii=False)}\n"
+            f"  KO: {json.dumps(text, ensure_ascii=False)}"
+        )
+    return lines
+
+
 def build_guide_pairs(scope: dict, instance: Path, target: Path) -> list[str]:
     """가이드 영어·한국어를 파일 단위로 이어 붙여 약 GUIDE_CHUNK_BYTES씩 나눠 쓴다."""
     roots = scope.get("guide_roots", {})
@@ -134,29 +169,38 @@ def build_guide_pairs(scope: dict, instance: Path, target: Path) -> list[str]:
     errors: list[str] = []
     wanted: dict[str, list[str]] = {}
     for namespace, root in roots.items():
-        for path in sorted((active_output_root() / root["output"]).rglob("*.md")):
+        for path in guide_paths(active_output_root() / root["output"]):
             relative = path.relative_to(active_output_root() / root["output"])
             wanted[f"{root['english']}/{relative.as_posix()}"] = []
     for jar in sorted((instance / "mods").glob("*.jar")):
         with zipfile.ZipFile(jar) as archive:
             for name in set(archive.namelist()) & set(wanted):
                 text = archive.read(name).decode("utf-8-sig")
-                wanted[name].append(f"=== EN[{jar.name}] ===\n{text.rstrip()}")
+                wanted[name].append(
+                    text
+                    if name.endswith(".json")
+                    else f"=== EN[{jar.name}] ===\n{text.rstrip()}"
+                )
     for namespace, root in roots.items():
         chunk: list[str] = []
         size = 0
         index = 1
         output_root = active_output_root() / root["output"]
-        for path in sorted(output_root.rglob("*.md")):
+        for path in guide_paths(output_root):
             relative = path.relative_to(output_root).as_posix()
             english = wanted[f"{root['english']}/{relative}"]
             if not english:
                 errors.append(f"영어 가이드 없음: {namespace}/{relative}")
-                english = ["=== EN[영어 원문 없음] ==="]
+                english = (
+                    ["{}"] if path.suffix == ".json" else ["=== EN[영어 원문 없음] ==="]
+                )
             korean = path.read_text(encoding="utf-8").replace("\r\n", "\n").rstrip()
-            block = "\n".join(
-                [f"##### 파일: {namespace}/{relative}", *english, "=== KO ===", korean]
+            body = (
+                json_guide_block(english[-1], korean)
+                if path.suffix == ".json"
+                else [*english, "=== KO ===", korean]
             )
+            block = "\n".join([f"##### 파일: {namespace}/{relative}", *body])
             if chunk and size + len(block.encode("utf-8")) > GUIDE_CHUNK_BYTES:
                 write_guide_chunk(target, namespace, index, chunk)
                 chunk, size, index = [], 0, index + 1

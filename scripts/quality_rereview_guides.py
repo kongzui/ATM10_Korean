@@ -15,8 +15,10 @@ from pathlib import Path
 from typing import Any
 
 from quality_rereview_quests import STYLE_SIGNALS
+from rereview_worker_kit import guide_paths
 from verify_quality_rereview import git_text
 from verify_quality_rereview import markdown_guide_errors
+from verify_quality_rereview import same_guide_shape
 from version_context import active_output_root
 from version_context import active_report_dir
 
@@ -36,6 +38,17 @@ def replace_once(text: str, old: str, new: str, every: bool = False) -> str | No
     if count == 0 or (count != 1 and not every):
         return None
     return text.replace(old, new)
+
+
+def guide_errors(new: str, old: str, where: str) -> list[str]:
+    """마크다운은 태그·숫자 보존, Patchouli JSON은 구조·서식 태그 보존을 검사한다."""
+    if where.endswith(".md"):
+        return markdown_guide_errors(new, old, where)
+    try:
+        same_guide_shape(json.loads(new), json.loads(old), where)
+    except ValueError as error:
+        return [str(error)]
+    return []
 
 
 def load_revisions(root: Path) -> tuple[dict[str, list[dict]], list[str]]:
@@ -105,7 +118,7 @@ def main() -> int:
                 else:
                     working = replaced
         baseline = git_text(scope["baseline_commit"], output_relative)
-        errors.extend(markdown_guide_errors(text, baseline, target))
+        errors.extend(guide_errors(text, baseline, target))
         writes[output_path] = text
         if working is not None:
             writes[working_path] = working
@@ -116,7 +129,7 @@ def main() -> int:
 
     signals: dict[str, list[str]] = {}
     for namespace, guide_root in roots.items():
-        for path in sorted((output_root / guide_root["output"]).rglob("*.md")):
+        for path in guide_paths(output_root / guide_root["output"]):
             key = f"{namespace}/{path.relative_to(output_root / guide_root['output']).as_posix()}"
             text = writes.get(path) or read_text(path)
             hits = [signal for signal in STYLE_SIGNALS if signal in text]

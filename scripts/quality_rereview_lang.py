@@ -84,12 +84,11 @@ def main() -> int:
                 scope["baseline_commit"], f"{PACK_ASSETS}/{namespace}/lang/ko_kr.json"
             )
         )
-        revision_path = root / "lang" / f"{namespace}.json"
-        revisions = (
-            json.loads(revision_path.read_text(encoding="utf-8"))
-            if revision_path.is_file()
-            else {}
-        )
+        # 큰 네임스페이스는 `<이름>__NN.json`으로 나눠 받으며, 이름 순서대로 겹쳐 쓴다.
+        revisions: dict[str, str] = {}
+        for revision_path in sorted((root / "lang").glob(f"{namespace}*.json")):
+            if revision_path.stem.split("__")[0] == namespace:
+                revisions.update(json.loads(revision_path.read_text(encoding="utf-8")))
         updated = dict(current)
         for key, value in revisions.items():
             if key not in current:
