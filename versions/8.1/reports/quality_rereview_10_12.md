@@ -46,13 +46,11 @@
 
 - 계열별 `quality_rereview_lang.py`·`quality_rereview_quests.py`·`quality_rereview_guides.py` 오류 0.
 - `verify_quality_rereview.py` 통과(재검수한 전체 계열).
-- `verify_stable_release.py --version 8.1 --no-write`는 게임이 켜져 있어 통과로 끝나지 않았어요. 검증하는 동안 게임이
-  월드·로그·지도 캐시를 저장해 `검증 중 실제 인스턴스가 바뀌었다`는 오류가 나요. 이 비교만 빼고 같은 검사를 임시로
-  실행하면 오류 0으로 통과해요. 게임을 끈 뒤 원래 명령으로 다시 확인해야 해요.
+- 게임을 끈 뒤 `verify_stable_release.py --version 8.1 --no-write`를 원래 명령 그대로 실행해 통과했어요(2026-12-20).
 - 이 과정에서 가려져 있던 문제 두 개를 찾아 고쳤어요. 게임 실행 때 퀘스트 파일이 합쳐져 어긋난 표시 경로 감사 4개를
   `refresh_route_audits.py`로 갱신했고, Step Crafter 검수 기록 `review.json`의 31키를 새 번역과 맞췄어요.
 - 바꾼 Python 파일 3개는 `ruff format --check`·`ruff check` 통과.
-- 게임 적용은 보류했어요. Java 프로세스 2개가 실행 중이었어요. 적용할 파일은 41개(언어 14, 퀘스트 6, 가이드 21)예요.
+- 2026-12-20 게임을 끈 상태에서 41개 파일(언어 14, 퀘스트 6, 가이드 21)을 적용했고 계획 밖 변경은 없어요.
 
 ## 남은 확인 항목
 

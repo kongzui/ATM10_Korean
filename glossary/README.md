@@ -489,17 +489,24 @@
 
 ### 품질 재검수 13순위 · Create 계열
 
-13~17순위 절은 재검수 전에 미리 정한 기준이다. 해당 계열을 반영하기 전까지 산출물에는 옛 표기가 남아 있다.
-
 | 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
 |---|---|---|---|---|---|
 | Contraption | 움직이는 구조물 / 구조물 | 기술 용어 | Create 계열과 퀘스트 | 확정 | 처음 나오거나 이름이면 `움직이는 구조물`, 이어지는 문장은 `구조물`. `장치`, `컨트랩션` X |
 | Stress / Stress Units / Stress Capacity / Stress Impact | 피로도 / 피로도 단위(SU) / 피로도 용량 / 피로도 부하 | 기술 용어 | Create 계열과 퀘스트 | 확정 | 모드 공식 한국어. `응력`, `스트레스` X |
 | Rotational Force / Speed | 회전력 / 속도 | 기술 용어 | Create 계열과 퀘스트 | 확정 |  |
 | Package / Schematic / Deployer | 소포 / 설계도 / 배치기 | 아이템·블록명 | Create 계열과 퀘스트 | 확정 | 모드 공식 한국어 |
-| Encased | 케이싱을 씌운 | 이름 요소 | Create 계열 | 확정 | `케이싱를` 조사 오류 교정 |
+| Encased | 케이싱을 씌운 | 이름 요소 | Create 계열 | 확정 | Encased Fan은 `선풍기`로 예외 |
+| Contraption Controls | 움직이는 구조물 조작기 | 블록명 | Create 계열과 퀘스트 | 확정 | 이어지는 문장은 `조작기`. `조정기` X |
+| Stock Keeper | 재고 담당자 | 역할 이름 | Create 계열과 퀘스트 | 확정 | `재고 관리자`, `표시기 담당자` X |
+| Extendo Grip / Sturdy Sheet / Super Glue | 연장 손잡이 / 견고한 판 / 강력 접착제 | 아이템명 | Create 계열과 퀘스트 | 확정 | `외장형 연장 팔`, `강판`, `초강력 접착제` X |
+| Block / Nugget of Experience | 경험치 블록 / 경험치 조각 | 블록·아이템명 | Create 계열 | 확정 | `경험 블록`, `경험 조각` X |
+| Segment (열차 신호) | 구역 | 기술 용어 | Create 계열 | 확정 | `구간`과 섞지 않음 |
+| Shaped / Shapeless (자동 조합) | 모양 있는 / 모양 없는 | 제작법 분류 | Create 계열 | 확정 | `정형`, `유형`, `무형` X |
+| Dragon's Breath | 드래곤의 숨결 | Minecraft 공식 아이템명 | 전체 프로젝트 | 확정 | `용의 숨결` X |
 
 ### 품질 재검수 14순위 · Productive Bees·Trees
+
+14~17순위 절은 재검수 전에 미리 정한 기준이다. 해당 계열을 반영하기 전까지 산출물에는 옛 표기가 남아 있다.
 
 | 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
 |---|---|---|---|---|---|

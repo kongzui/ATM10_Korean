@@ -1,0 +1,45 @@
+{
+  "family": "Create 계열",
+  "rank": 13,
+  "status": "completed",
+  "baseline_commit": "9691905",
+  "quest_files": [
+    "chapters/create.snbt"
+  ],
+  "language_namespaces": [
+    "create",
+    "create_dragons_plus",
+    "createaddition",
+    "create_enchantment_industry",
+    "create_aquatic_ambitions",
+    "create_hypertube",
+    "bellsandwhistles"
+  ],
+  "language_sources": {
+    "create": [
+      "working/create/create/ko_kr.json"
+    ],
+    "create_dragons_plus": [
+      "working/create/create_dragons_plus/ko_kr.json"
+    ],
+    "createaddition": [
+      "working/create/createaddition/ko_kr.json"
+    ],
+    "create_enchantment_industry": [
+      "working/apotheosis/create_enchantment_industry/ko_kr.json",
+      "working/create/create_enchantment_industry/ko_kr.json"
+    ],
+    "create_aquatic_ambitions": [
+      "working/create/create_aquatic_ambitions/ko_kr.json"
+    ],
+    "create_hypertube": [
+      "working/create/create_hypertube/ko_kr.json"
+    ],
+    "bellsandwhistles": [
+      "working/create/bellsandwhistles/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [],
+  "guide_roots": {},
+  "guide_files": []
+}

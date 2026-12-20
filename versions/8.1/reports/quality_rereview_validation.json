@@ -37,6 +37,12 @@
       "kubejs_files": 0,
       "guide_files": 0
     },
+    "quality_rereview_create": {
+      "language_keys": 4987,
+      "quest_keys": 189,
+      "kubejs_files": 0,
+      "guide_files": 0
+    },
     "quality_rereview_early_infra": {
       "language_keys": 1769,
       "quest_keys": 0,
@@ -526,6 +532,17 @@
     "output/resourcepack/ATM10_Korean/assets/naturescompass/lang/ko_kr.json": "fb8f1a10dec5dcd3cf51a79e75453c8a63277dff4c8b7c63db7e9d9057bbc724",
     "output/resourcepack/ATM10_Korean/assets/explorerscompass/lang/ko_kr.json": "1fc561d4f3f6a1d5a4482c2a069a26d8d3f983d67f60de111e97bad5e3073863",
     "project/working/quality_rereview/common_ui_2/scope.json": "8fdc46dfbddc907c7dc83da5ace3683a914080ba4f094534e97819fbe3afb3dd",
+    "project/working/quality_rereview/create/quests/create.json": "bb12ddf8a581aaa456e9a63596367fb93b5427eace79dc6b5b3bf08e01ab84c1",
+    "instance/config/ftbquests/quests/lang/en_us/chapters/create.snbt_merged": "9f0b1344083f706af1ccfab1c0fc7a0923ff3eeb69945c125a5fffea42a9f579",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/create.snbt": "649c5dd44e2490dceb1086be0eb9fe134698f2e87b53e923214ce49f453a0a5a",
+    "output/resourcepack/ATM10_Korean/assets/create/lang/ko_kr.json": "f0255621c25905d6326b57f6af840e8dcc7fb9fb802bd5208b304458792b83e6",
+    "output/resourcepack/ATM10_Korean/assets/create_dragons_plus/lang/ko_kr.json": "05b83c8f00d5a024476a5a1ed1332f3da59f6914230810ee14f5192b617aab79",
+    "output/resourcepack/ATM10_Korean/assets/createaddition/lang/ko_kr.json": "127dc068399dee5cf4e0ea4f1507f587d35c4c7c73f658091ec5bb047e6ace33",
+    "output/resourcepack/ATM10_Korean/assets/create_enchantment_industry/lang/ko_kr.json": "96105548323f51b84b9bd0e3ff9d092db22493fcd90474d941bfb153b9dc885e",
+    "output/resourcepack/ATM10_Korean/assets/create_aquatic_ambitions/lang/ko_kr.json": "77e1715c97306ba034f96ee7e058d4cc00ea671509e6fec241e535ec68d63a71",
+    "output/resourcepack/ATM10_Korean/assets/create_hypertube/lang/ko_kr.json": "b7316d9b09eb4248c6265ed7b0e5eaabe3bf70134ddb20a4435c7c3f0fb1f8cc",
+    "output/resourcepack/ATM10_Korean/assets/bellsandwhistles/lang/ko_kr.json": "15a4ffb7e4c57e350f238f0370bcde296b775ba14f3eca11bf29461ff678e7a4",
+    "project/working/quality_rereview/create/scope.json": "55a7a313dd68fbdf9848f3e8a0f4e685e3547ed741a2be166be20341edc03cf4",
     "output/resourcepack/ATM10_Korean/assets/ironfurnaces/lang/ko_kr.json": "f7115c7a89e61fefcb5419afc0f1e2a4d57648181babeb14b30804a307cb4b2d",
     "output/resourcepack/ATM10_Korean/assets/mininggadgets/lang/ko_kr.json": "73cfa3798c618435b08b877317cd9f21c6e9733e2db66ba97ff68e0a9a7a119a",
     "output/resourcepack/ATM10_Korean/assets/buildinggadgets2/lang/ko_kr.json": "a5bf4c3158761ae7c4a0f8266819d6f39e35121acf5ec88bf7bd716abbeeb145",
@@ -686,6 +703,6 @@
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/industrial_foregoing.snbt": "8037f36e6d0a5e0ce3f164a17660c34e5f22239c6e96b7768044e5e48dfa572e",
     "project/working/quality_rereview/user_feedback/quests/allthemodium.json": "919078cac26aeafb7cac986b224c546901884ea19cbb56f33c667c58b94e0da9",
     "project/working/quality_rereview/user_feedback/scope.json": "78286f3352fd97aefe150e64ec06b06a797838b638e32cb30c11da6177cb8bca",
-    "project/working/ftbquests/8.1_overrides.json": "756129f90b9d287ee3c3338f4c7618d83161840461b8944182366962f90f4fcc"
+    "project/working/ftbquests/8.1_overrides.json": "630263834fe1e303acf35775e85e9a29d5e8611927382507ed9e6fea131bd239"
   }
 }

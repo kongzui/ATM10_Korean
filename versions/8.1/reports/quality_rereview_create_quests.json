@@ -1,0 +1,47 @@
+{
+  "family": "create",
+  "files": {
+    "chapters/create.snbt": {
+      "english_keys": 217,
+      "translated_keys": 189,
+      "revised": 28,
+      "kept": 161,
+      "revised_keys": [
+        "quest.078C5B50CDC174CB.quest_desc",
+        "quest.127F9EAC7C305BF5.quest_desc",
+        "quest.13AEBC331F29BC3D.quest_desc",
+        "quest.16B0C1F7B951C19D.quest_desc",
+        "quest.1B182A30604655E2.quest_desc",
+        "quest.1E9B2D814F50A265.quest_desc",
+        "quest.2D41B04C75FA02BC.quest_desc",
+        "quest.3029E1E133B91ED8.quest_desc",
+        "quest.38CB5044AB3F859B.quest_desc",
+        "quest.38CB5044AB3F859B.title",
+        "quest.3C99017FD32B6DE2.quest_desc",
+        "quest.3FBCBBEBB78B83FC.quest_desc",
+        "quest.4194397DFD0199C2.quest_desc",
+        "quest.4C31649D721F76B5.quest_desc",
+        "quest.4C77ABCD41383F32.quest_desc",
+        "quest.54EC1C7FC1DA9107.quest_desc",
+        "quest.57A7A5C79389A96A.quest_desc",
+        "quest.5DC892BA79EB52EC.quest_desc",
+        "quest.64860340A5BEBAB9.quest_desc",
+        "quest.64860340A5BEBAB9.quest_subtitle",
+        "quest.69EE22CB4FF1E591.quest_desc",
+        "quest.69EE22CB4FF1E591.title",
+        "quest.71B1B53A03A16296.quest_desc",
+        "quest.72DCE154E1714890.quest_desc",
+        "quest.754B8F1FBCD983C5.quest_desc",
+        "quest.75B14A09FE39EDDA.quest_desc",
+        "quest.7F8E50FA436DB4E6.quest_desc",
+        "quest.7F8E50FA436DB4E6.title"
+      ]
+    }
+  },
+  "english_keys": 217,
+  "translated_keys": 189,
+  "revised": 28,
+  "kept": 161,
+  "remaining_style_signals": {},
+  "errors": []
+}

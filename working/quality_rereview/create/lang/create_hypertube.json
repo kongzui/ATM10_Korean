@@ -1,0 +1,7 @@
+{
+  "placement.create_hypertube.angle_too_high": "지점 간의 각도가 너무 큽니다",
+  "tooltip.create_hypertube.entrance_no_speed": "속도가 부족합니다",
+  "create_hypertube.ponder.entrance.text_3": "회전 속도가 빠를수록 더 빨리 이동할 수 있습니다.",
+  "create_hypertube.ponder.accelerator.text_1": "하이퍼튜브 가속기는 하이퍼튜브 안에서 이동하는 엔티티의 속도를 높입니다.",
+  "create_hypertube.ponder.attachments.text_1": "스캐너 부착물은 하이퍼튜브로 이동하는 엔티티를 감지합니다. 신호 세기는 아기일 때 8, 성체일 때 15입니다."
+}

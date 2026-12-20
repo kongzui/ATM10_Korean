@@ -1,0 +1,22 @@
+{
+  "createaddition.command.cca_api.link": "API 문서를 열려면 이곳을 클릭하세요",
+  "item.createaddition.capacitor": "축전기",
+  "item.createaddition.diamond_grit_sandpaper.tooltip.condition1": "사용했을 때",
+  "createaddition.ponder.electric_motor.text_2": "모터 뒷면 패널에서 스크롤하면 회전 출력의 RPM을 설정할 수 있습니다.",
+  "createaddition.ponder.rolling_mill.header": "금속을 막대기와 철사로 압연하기",
+  "createaddition.ponder.rolling_mill.text_1": "압연기는 회전력을 사용해 금속을 막대기와 철사로 압연합니다.",
+  "createaddition.ponder.automated_rolling_mill.text_1": "압연기는 벨트와 깔때기 두 개로 자동화할 수 있습니다.",
+  "createaddition.ponder.automated_rolling_mill.text_2": "입력 깔때기",
+  "createaddition.ponder.automated_rolling_mill.text_3": "출력 깔때기",
+  "createaddition.ponder.cc_electric_motor.header": "ComputerCraft로 전기 모터 제어하기",
+  "createaddition.ponder.cc_electric_motor.text_1": "전기 모터는 ComputerCraft로 제어할 수 있습니다.",
+  "createaddition.ponder.cc_electric_motor.text_3": "채팅창에 명령어 '/cca_api'를 입력하면 API 문서를 확인할 수 있습니다.",
+  "createaddition.ponder.tesla_coil.text_2": "포지 에너지를 사용하는 아이템을 비롯해 여러 가지 아이템을 충전할 수 있습니다!",
+  "createaddition.ponder.liquid_blaze_burner.text_3": "- 파이프로도 공급할 수 있습니다.",
+  "createaddition.ponder.pei_transfer.header": "움직이는 구조물 에너지 교환",
+  "createaddition.ponder.pei_transfer.text_2": "에너지 인터페이스는 움직이는 구조물을 멈추지 않고도 그 구조물의 축전지와 상호작용할 수 있습니다.",
+  "createaddition.ponder.pei_transfer.text_4": "서로 스쳐 지나갈 때마다 연결됩니다.",
+  "createaddition.ponder.pei_transfer.text_5": "연결된 동안 고정된 인터페이스는 구조물의 모든 축전지를 대신합니다.",
+  "createaddition.ponder.pei_transfer.text_7": "일정 시간 동안 에너지가 교환되지 않으면 구조물은 다시 움직입니다.",
+  "createaddition.ponder.pei_redstone.header": "레드스톤 제어"
+}

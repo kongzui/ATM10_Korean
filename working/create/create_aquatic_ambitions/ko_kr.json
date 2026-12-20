@@ -14,14 +14,14 @@
   "tooltip.create_aquatic_ambitions.effect.cleansing": "정화",
   "tooltip.create_aquatic_ambitions.effect.burning": "연소",
   "create.item_attributes.can_be_channeled": "전달체로 처리 가능",
-  "create_aquatic_ambitions.mechanical_conduit.entity_filter.title": "개체 필터",
+  "create_aquatic_ambitions.mechanical_conduit.entity_filter.title": "엔티티 필터",
   "mechanical_conduit.selection_mode.everyone": "모두",
   "mechanical_conduit.selection_mode.players": "플레이어",
   "mechanical_conduit.selection_mode.friendly_mobs": "우호적 몹",
   "mechanical_conduit.selection_mode.players_friendly_mobs": "플레이어와 우호적 몹",
   "mechanical_conduit.selection_mode.monsters": "몬스터",
   "create_aquatic_ambitions.ponder.conduit_processing.header": "전달체 장치로 아이템 처리",
-  "create_aquatic_ambitions.ponder.conduit_processing.text_1": "각성한 전달체를 선풍기 가공에 사용할 수 있습니다.",
+  "create_aquatic_ambitions.ponder.conduit_processing.text_1": "깨어난 전달체를 선풍기 가공에 사용할 수 있습니다.",
   "create_aquatic_ambitions.ponder.conduit_processing.text_2": "전달체의 물을 통과한 바람은 활성화 가공 장치를 만듭니다.",
   "create_aquatic_ambitions.ponder.conduit_processing.text_3": "물층을 더 쌓으면 전달체의 힘이 약해져 대신 세척 가공 장치가 됩니다.",
   "create_aquatic_ambitions.ponder.conduit_processing.text_4": "활성화 흐름에 닿은 아이템이 처리됩니다.",
@@ -34,8 +34,8 @@
   "create_aquatic_ambitions.ponder.mechanical_conduit_processing.text_2": "전달체 케이지를 통과한 바람은 활성화 가공 장치를 만듭니다.",
   "create_aquatic_ambitions.ponder.mechanical_conduit_processing.text_3": "활성화 흐름에 닿은 아이템이 처리됩니다.",
   "create_aquatic_ambitions.ponder.mechanical_conduit_effects.header": "전달체 케이지로 효과 부여",
-  "create_aquatic_ambitions.ponder.mechanical_conduit_effects.text_1": "각성한 전달체 케이지는 주변 개체에 영향을 줄 수 있습니다.",
+  "create_aquatic_ambitions.ponder.mechanical_conduit_effects.text_1": "깨어난 전달체 케이지는 주변 엔티티에 영향을 줄 수 있습니다.",
   "create_aquatic_ambitions.ponder.mechanical_conduit_effects.text_2": "물로 깨운 전달체 케이지는 전달체의 힘 효과를 부여합니다.",
   "create_aquatic_ambitions.ponder.mechanical_conduit_effects.text_3": "다른 유체는 서로 다른 효과를 부여합니다.",
-  "create_aquatic_ambitions.ponder.mechanical_conduit_effects.text_4": "모드 슬롯에서 영향을 받을 개체를 선택할 수 있습니다."
+  "create_aquatic_ambitions.ponder.mechanical_conduit_effects.text_4": "모드 슬롯에서 영향을 받을 엔티티를 선택할 수 있습니다."
 }
