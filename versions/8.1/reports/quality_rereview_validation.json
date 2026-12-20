@@ -677,15 +677,15 @@
     "output/overrides/kubejs/client_scripts/tooltips.js": "bf4defe2058502861c9866fd8731d6b2a6eec476266c8cb15d431111c4af27cc",
     "output/overrides/kubejs/startup_scripts/CustomAdditions.js": "696204cdaa81b4b8b4e1130da0b313c16f6b049e95f30b845eb2502202acdda7",
     "project/working/quality_rereview/pack_progress/scope.json": "0113ac4350e9d887ae8ec427f41b4b599620b10cca9fab1e37f33b310f4343e2",
-    "project/working/quality_rereview/productive/quests/productive_bees.json": "f6c78584107b3547fb7951504c588b61e69fcc6030194bc91ba624b5a915cd10",
+    "project/working/quality_rereview/productive/quests/productive_bees.json": "b7f300f05f3a645d3bee1535f78eed5b48e78437f6d4c559b8a9bfe614551c72",
     "instance/config/ftbquests/quests/lang/en_us/chapters/productive_bees.snbt_merged": "5197e33f6ac3f47714f9b18814fa66e70c7916478cda4ceb4409d45689790d86",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/productive_bees.snbt": "bd7f72185dc41c88d12ef4916f9f766b6d5d31fc65b3ac527b64d43504f72a89",
-    "project/working/quality_rereview/productive/quests/productive_trees.json": "0f5cb4ae33e552e7d3d7699fdd15b3fb69732347bb1339d69921d961a9b74730",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/productive_bees.snbt": "e70835c85b298c836c2672c567bb7623f1715bd157dcec01e65759dc0a165b33",
+    "project/working/quality_rereview/productive/quests/productive_trees.json": "6cf1afebb07fbe40f8d8b11448978cf903251eee230c9ed55fd3963a4f6b5779",
     "instance/config/ftbquests/quests/lang/en_us/chapters/productive_trees.snbt_merged": "078374ae05c5b6bd9c5e9787830802d5024b61e2f0722d07d624b5192ccb4a26",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/productive_trees.snbt": "7404acbc4f544ea0b72fe6e159ff0ea3e67838e3215e56f1dcb9540c460d0b9c",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/productive_trees.snbt": "31c1c6c8c4e79e086d0fffd658fe09c54cdf8e7794a3eb5466e34a5dc8b4d8d4",
     "output/resourcepack/ATM10_Korean/assets/productivebees/lang/ko_kr.json": "298aff91f873ca19c81230af53de7417575ea5f3301172844de922f22f8507db",
     "output/resourcepack/ATM10_Korean/assets/modularbees/lang/ko_kr.json": "a9b4d50c089f4e80e84d32456ded2e2f2f8c22d07d99219a2f3825e75f6200df",
-    "output/resourcepack/ATM10_Korean/assets/productivetrees/lang/ko_kr.json": "8243a5aa88b7d8f7acfb81216b4fb0ee2da0f251f1a547060e21e32c704c40e6",
+    "output/resourcepack/ATM10_Korean/assets/productivetrees/lang/ko_kr.json": "1d727bb4ddd22c18eba143ef1fc03fb977325883b4341a547632756c53c99a59",
     "output/resourcepack/ATM10_Korean/assets/sgearmetalworks/lang/ko_kr.json": "17b45504cf2f44e941d71cf0d858b3760ca7ac3bdd608cc56dccc13fdc8e9441",
     "output/resourcepack/ATM10_Korean/assets/productivebees/patchouli_books/guide/ko_kr/categories/bees.json": "e153ef0753eb3b3b37b8ac1529d3304668cba7b1ec287f76c7a6dc9f24d57b21",
     "output/resourcepack/ATM10_Korean/assets/productivebees/patchouli_books/guide/ko_kr/categories/bees_hive.json": "f57e781e8547b863e3a51e333093ea524621d38102402fea84c1902b727abf69",
@@ -832,6 +832,6 @@
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/industrial_foregoing.snbt": "8037f36e6d0a5e0ce3f164a17660c34e5f22239c6e96b7768044e5e48dfa572e",
     "project/working/quality_rereview/user_feedback/quests/allthemodium.json": "919078cac26aeafb7cac986b224c546901884ea19cbb56f33c667c58b94e0da9",
     "project/working/quality_rereview/user_feedback/scope.json": "78286f3352fd97aefe150e64ec06b06a797838b638e32cb30c11da6177cb8bca",
-    "project/working/ftbquests/8.1_overrides.json": "d0709de327995e539dcafa18290153cd120a7d2879216cf40495f2e5775182aa"
+    "project/working/ftbquests/8.1_overrides.json": "9660d286f3f0659fb05ed5a0fef843c1f881fd05dc121c96d0d63a7ee8a9bf46"
   }
 }

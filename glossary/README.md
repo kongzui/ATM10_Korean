@@ -518,12 +518,12 @@
 | Feeding Slab | 먹이 반 블록 | 블록명 | Productive Bees와 퀘스트 | 확정 | 바닐라 반 블록 띄어쓰기. `먹이 반블록` X |
 | Modular (Modular Bees) | 모듈식 | 이름 요소 | Modular Bees | 확정 | `모듈식 벌통`, `모듈식 원심분리기`. `모듈형` X |
 | Export / Import Hatch | 출력 해치 / 입력 해치 | 블록명 | Modular Bees | 확정 | `내보내기 해치` X |
-| Upgrade: ~ (Productive Lib) | ~ 업그레이드 | 아이템명 | Productive 계열 공용 업그레이드 | 확정 | Productivity Alpha~Omega는 `생산성 업그레이드 알파~오메가`, Speedier는 `고속`, BaBee는 `새끼 벌`, AdultBee는 `성체 벌` |
+| Upgrade: ~ (Productive Lib) | 업그레이드: ~ | 아이템명 | Productive 계열 공용 업그레이드 | 확정 | 원문 형식을 따름. `업그레이드: 생산성 알파~오메가`, Speedier는 `고속`. BaBee·AdultBee는 Baby·Adult 말장난이라 원문 유지(`업그레이드: BaBee`, `BaBee 부화기`). 문장 속에서는 `BaBee 업그레이드`처럼 써도 됨. `새끼 벌 업그레이드` X |
 | Breeding (벌) | 교배 | 게임 용어 | Productive Bees와 퀘스트 | 확정 | 벌 둘을 짝지어 다른 벌을 얻는 기능. `번식` X |
 | Leaves / Stripped ~ / Potted ~ | ~ 잎 / 껍질 벗긴 ~ / 화분에 심은 ~ 묘목 | 블록명 어순 | Productive Trees | 확정 | 바닐라 어순. 문장 속 일반 명사는 `나뭇잎` 허용. 월계수만 아이템 `월계수 잎`과 구별해 `월계수 나뭇잎` |
 | Hanging Sign / Pressure Plate | 매다는 표지판 / 압력판 | Minecraft 공식 블록명 | 전체 프로젝트 | 확정 | `매달린 표지판`, `감압판` X. 다른 나무 모드에 남은 표기는 해당 계열 검수 때 교체 |
 | Red / Golden Delicious, Beliy Naliv (Apple) | 레드 딜리셔스 / 골든 딜리셔스 / 벨리 날리브 사과 | 실제 품종명 | Productive Trees와 퀘스트 | 확정 | `그래니 스미스 사과`와 같은 음역. `빨간색 맛있는 사과` X |
-| 창작 나무 이름 | 음역 | 표기 규칙 | Productive Trees와 퀘스트 | 확정 | 블랙 엠버, 블루 욘더, 브라운 앰버, 케이브 드웰러, 파이어크래커, 플리커링 선, 퍼플 스파이럴, 리플링 버드나무, 슬라이미 딜라이트, 소울 트리, 스파클 체리, 썬더 볼트, 타임 트래블러, 워터 원더, 문라이트 매직 배롱나무. Foggy Blast는 `포기`로 읽히지 않게 `포그 블라스트` |
+| 창작 나무 이름 | 원문 유지 | 표기 규칙 | Productive Trees와 퀘스트 | 확정 | Black Ember, Blue Yonder, Brown Amber, Cave Dweller, Firecracker, Flickering Sun, Purple Spiral, Rippling Willow, Slimy Delight, Soul Tree, Sparkle Cherry, Thunder Bolt, Time Traveller, Water Wonder, Moonlight Magic Crepe Myrtle, Foggy Blast. 영어 관용구·말장난에서 온 이름이라 음역하면 뜻이 전해지지 않음(`블루 욘더` X). 실제 사과 품종은 위 행처럼 음역 |
 
 ### 품질 재검수 15순위 · 전력(Powah·Flux·Extreme Reactors·Ender IO)
 
