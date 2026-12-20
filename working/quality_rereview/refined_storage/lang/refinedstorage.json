@@ -1,0 +1,8 @@
+{
+  "text.autoconfig.refinedstorage.option.craftingGrid.craftingMatrixCloseBehavior": "제작 그리드를 닫을 때 제작 칸 처리",
+  "text.autoconfig.refinedstorage.option.craftingGrid.craftingMatrixCloseBehavior.tooltip": "제작 그리드를 닫을 때 제작 칸의 내용물을 어떻게 처리할지 설정합니다.",
+  "gui.refinedstorage.crafting_grid.press_shift_ctrl_to_only_show_items_used_in_crafting": "SHIFT + CTRL을 누르면 제작법에 사용되는 아이템만 표시합니다.",
+  "gui.refinedstorage.crafting_grid.press_shift_cmd_to_only_show_items_used_in_crafting": "SHIFT + CMD를 누르면 제작법에 사용되는 아이템만 표시합니다.",
+  "item.refinedstorage.pattern.help": "자동 제작할 제작법을 저장합니다. 웅크린 채 사용하면 내용을 지웁니다.",
+  "item.refinedstorage.interface.help": "중간 슬롯에서 반입과 반출을 함께 처리합니다. 외부 인벤토리가 직접 아이템을 넣고 꺼내야 합니다."
+}

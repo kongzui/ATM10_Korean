@@ -1,0 +1,67 @@
+{
+  "family": "Refined Storage 계열",
+  "rank": 12,
+  "status": "completed",
+  "baseline_commit": "9691905",
+  "quest_files": [
+    "chapters/refined_storage.snbt"
+  ],
+  "language_namespaces": [
+    "refinedstorage",
+    "extradisks",
+    "extrastorage",
+    "universalgrid",
+    "refinedtypes",
+    "cabletiers",
+    "interdimensionalwirelesstransmitter",
+    "refinedstorage_quartz_arsenal",
+    "stepcrafter",
+    "refinedstorage_curios_integration",
+    "refinedstorage_jei_integration",
+    "refinedstorage_mekanism_integration"
+  ],
+  "language_sources": {
+    "refinedstorage": [
+      "working/refined_storage/refinedstorage/ko_kr.json"
+    ],
+    "extradisks": [
+      "working/refined_storage/extradisks/ko_kr.json"
+    ],
+    "extrastorage": [
+      "working/refined_storage/extrastorage/ko_kr.json"
+    ],
+    "universalgrid": [
+      "working/refined_storage/universalgrid/ko_kr.json"
+    ],
+    "refinedtypes": [
+      "working/refined_storage/refinedtypes/ko_kr.json"
+    ],
+    "cabletiers": [
+      "working/refined_storage/cabletiers/ko_kr.json"
+    ],
+    "interdimensionalwirelesstransmitter": [
+      "working/refined_storage/interdimensionalwirelesstransmitter/ko_kr.json"
+    ],
+    "refinedstorage_quartz_arsenal": [
+      "working/refined_storage/refinedstorage_quartz_arsenal/ko_kr.json"
+    ],
+    "stepcrafter": [
+      "working/stepcrafter/ko_kr.json"
+    ],
+    "refinedstorage_curios_integration": [
+      "working/common_ui/curios_effects/slot_integrations.json",
+      "working/refined_storage/refinedstorage_curios_integration/ko_kr.json"
+    ],
+    "refinedstorage_jei_integration": [
+      "working/common_ui/jei/refinedstorage_jei_integration/ko_kr.json",
+      "working/refined_storage/refinedstorage_jei_integration/ko_kr.json"
+    ],
+    "refinedstorage_mekanism_integration": [
+      "working/mekanism/refinedstorage_mekanism_integration/ko_kr.json",
+      "working/refined_storage/refinedstorage_mekanism_integration/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [],
+  "guide_roots": {},
+  "guide_files": []
+}

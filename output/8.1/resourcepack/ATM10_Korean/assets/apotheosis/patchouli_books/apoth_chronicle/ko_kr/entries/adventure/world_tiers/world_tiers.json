@@ -16,7 +16,7 @@
     {
       "type": "patchouli:text",
       "title": "티어 증강",
-      "text": "각 티어에는 해당 티어의 플레이어와 그 티어에서 생성된 몹에게 적용되는 고유한 증강 효과가 있습니다.$(p)티어별 증강 효과는 $(l:apotheosis:adventure/world_tiers/select_screen)월드 티어 선택 화면$()에서 모두 확인할 수 있습니다."
+      "text": "각 티어에는 해당 티어의 플레이어와 그 티어에서 스폰된 몹에게 적용되는 고유한 증강 효과가 있습니다.$(p)티어별 증강 효과는 $(l:apotheosis:adventure/world_tiers/select_screen)월드 티어 선택 화면$()에서 모두 확인할 수 있습니다."
     },
     {
       "type": "patchouli:text",

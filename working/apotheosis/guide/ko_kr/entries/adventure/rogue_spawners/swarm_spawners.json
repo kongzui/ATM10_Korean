@@ -1,5 +1,5 @@
 {
-  "name": "무리 스포너",
+  "name": "무리 몬스터 생성기",
   "icon": "minecraft:spider_eye",
   "category": "apotheosis:adventure/rogue_spawners",
   "flag": "apotheosis:adventure",
@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "무리 스포너는 짧은 시간에 아주 많은 몹을 생성하는 사악한 야생 스포너입니다.$(p)대개 거미류처럼 약한 몹만 생성하므로 감당할 수 없을 만큼 무시무시하지는 않습니다."
+      "text": "무리 몬스터 생성기는 짧은 시간에 아주 많은 몹을 스폰하는 사악한 야생 몬스터 생성기입니다.$(p)대개 거미류처럼 약한 몹만 스폰하므로 감당할 수 없을 만큼 무시무시하지는 않습니다."
     }
   ]
 }

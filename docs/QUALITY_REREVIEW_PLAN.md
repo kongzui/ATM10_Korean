@@ -375,7 +375,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | A | 1~6 | 1 완료(stable.8), 2 완료(1부 stable.9, 2부 stable.11), 3 완료(stable.12), 4 완료(stable.13), 5 완료(stable.14), 6 완료(stable.15) |
 | 후속 | 1·2순위 용어 교체 | 완료(stable.10). `솔라리움`만 Ender IO 계열 때 교체 |
 | 제보 | 사용자 제보 수정 | 완료(stable.19). 계열 순서와 별개 |
-| B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~17 미착수 |
+| B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~12 완료(배포 대기), 13~15 초안 있음, 16·17 미착수 |
 | C | 18~30 | 미착수 |
 | D | 31~39 | 미착수 |
 | E | 40~41 | 미착수 |
@@ -396,6 +396,29 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 7 | Applied Energistics 2와 애드온 | 언어 17개 2,099키, 퀘스트 266키, 가이드 223파일 | 언어 42(+압축 27), 퀘스트 24, 가이드 129파일 263곳 | 언어 2,057, 퀘스트 242, 가이드 94파일 | 8.1-stable.16 | [보고](../versions/8.1/reports/quality_rereview_ae2.md) |
 | 8 | Mekanism 계열 | 언어 8개 5,216키, 퀘스트 468키, KubeJS 1파일 | 언어 1,398, 퀘스트 296(+기초 전력 1), KubeJS 1줄 | 언어 3,818, 퀘스트 172 | 8.1-stable.17 | [보고](../versions/8.1/reports/quality_rereview_mekanism.md) |
 | 9 | Mystical Agriculture | 언어 2개 849키, 퀘스트 277키, 작물 설정 13파일 | 언어 60, 퀘스트 140(+ATM의 별 1), 작물 설정 3 | 언어 789, 퀘스트 137 | 8.1-stable.18 | [보고](../versions/8.1/reports/quality_rereview_mystical.md) |
+| 10 | Apotheosis 계열·Gateways | 언어 5개 1,547키, 퀘스트 267키, 가이드 126파일 | 언어 154, 퀘스트 101, 가이드 21파일 69곳 | 언어 1,393, 퀘스트 166, 가이드 105파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_10_12.md) |
+| 11 | Artifacts·Relics | 언어 3개 1,568키, 퀘스트 234키 | 언어 556, 퀘스트 53 | 언어 1,012, 퀘스트 181 | 대기 | [보고](../versions/8.1/reports/quality_rereview_10_12.md) |
+| 12 | Refined Storage 계열 | 언어 12개 1,490키, 퀘스트 126키 | 언어 82, 퀘스트 8 | 언어 1,408, 퀘스트 118 | 대기 | [보고](../versions/8.1/reports/quality_rereview_10_12.md) |
+
+### 13순위 이후 초안
+
+사용자 요청으로 12순위에서 멈췄어요. 아래 초안은 산출물에 반영하지 않았고 커밋하지 않은 작업 트리에만 있어요.
+다음에는 초안을 검토·보정하는 일부터 이어서 해요.
+
+| 순위 | 초안 위치 | 상태 |
+|---:|---|---|
+| 13 | `working/quality_rereview/create/` | 언어·퀘스트 워커 수정본 완성, 검토 전 |
+| 14 | `working/quality_rereview/productive/` | 벌 이름 385개 완성, 나머지는 중간에 멈춤. `productivetrees` 언어는 시작 전 |
+| 15 | `working/quality_rereview/power/` | 언어·퀘스트·Powah 가이드 완성, 검토 전. Extreme Reactors 가이드는 중간에 멈춤 |
+| 16·17 | `modern_industrialization/`, `draconic/` | 범위 파일만 있음 |
+
+이어서 할 때 주의할 점:
+
+- 용어집의 13~17순위 절은 미리 정한 기준이라 산출물에는 아직 옛 이름이 남아 있어요.
+- `솔라리움`·`활기찬 합금`은 `achapter_2r_6the_atm_star`·`productive_bees` 퀘스트, allthecompressed, Ender IO와
+  Productive Bees에 함께 나오므로 15순위에서 한 번에 바꿔요.
+- `동력 스포너`·`안정화된 스포너`를 바꿀 때 `apotheosis_2` 퀘스트 두 개도 바꿔요(10~12순위 보고 참고).
+- 남은 마지막 일은 AE2(7순위)와 Mekanism(8순위) 재점검이에요.
 
 계열 작업 자료는 `working/quality_rereview/<계열>/`에 두고, 퀘스트 수정본은
 `scripts/quality_rereview_quests.py <계열> --write-output`으로 산출물과 8.1 수동 검수 목록에

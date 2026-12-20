@@ -1,0 +1,115 @@
+{
+  "family": "apotheosis",
+  "guide_files": 126,
+  "revised_files": 21,
+  "edits": 69,
+  "files": {
+    "apotheosis/categories/adventure/rogue_spawners.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "apotheosis/categories/potion/potion.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "apotheosis/categories/potion/recipes.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "apotheosis/categories/spawner/spawner.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "apotheosis/entries/adventure/gems/gem_case.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "apotheosis/entries/adventure/mobs/invaders.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "apotheosis/entries/adventure/rogue_spawners/brutal_spawners.json": {
+      "edits": 4,
+      "style_signals": [
+        "것입니다"
+      ]
+    },
+    "apotheosis/entries/adventure/rogue_spawners/swarm_spawners.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "apotheosis/entries/adventure/world_tiers/select_screen.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "apotheosis/entries/adventure/world_tiers/world_tiers.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "apotheosis/entries/enchanting/enchantments/rebounding.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "apotheosis/entries/enchanting/enchantments/scavenger.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "apotheosis/entries/enchanting/progression/levels60_80.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "apotheosis/entries/enchanting/table/infusion.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "apotheosis/entries/enchanting/utility/treasure.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "apotheosis/entries/potion/charms/unbreakable.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "apotheosis/entries/spawner/capturing.json": {
+      "edits": 5,
+      "style_signals": []
+    },
+    "apotheosis/entries/spawner/modifiers.json": {
+      "edits": 6,
+      "style_signals": []
+    },
+    "apotheosis/entries/spawner/spawners.json": {
+      "edits": 7,
+      "style_signals": []
+    },
+    "apotheosis/entries/spawner/stats.json": {
+      "edits": 23,
+      "style_signals": []
+    },
+    "apotheosis/entries/village/wandering_trader.json": {
+      "edits": 1,
+      "style_signals": []
+    }
+  },
+  "remaining_style_signals": {
+    "apotheosis/entries/adventure/affix_loot/augmenting.json": [
+      "것입니다"
+    ],
+    "apotheosis/entries/adventure/attributes/armor.json": [
+      "것입니다"
+    ],
+    "apotheosis/entries/adventure/mobs/elites.json": [
+      "것입니다"
+    ],
+    "apotheosis/entries/adventure/mobs/invader_items.json": [
+      "것입니다"
+    ],
+    "apotheosis/entries/adventure/rogue_spawners/brutal_spawners.json": [
+      "것입니다"
+    ],
+    "apotheosis/entries/enchanting/table/info.json": [
+      "것입니다"
+    ]
+  },
+  "errors": []
+}

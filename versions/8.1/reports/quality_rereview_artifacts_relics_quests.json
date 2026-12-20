@@ -1,0 +1,105 @@
+{
+  "family": "artifacts_relics",
+  "files": {
+    "chapters/artifacts.snbt": {
+      "english_keys": 149,
+      "translated_keys": 149,
+      "revised": 33,
+      "kept": 116,
+      "revised_keys": [
+        "quest.0A1D4228271DECA3.quest_desc",
+        "quest.0E716B90E60C486B.quest_desc",
+        "quest.11C5F17C6BB1237B.quest_desc",
+        "quest.122E6E7CABCB17E7.quest_desc",
+        "quest.161A90E134592D0E.quest_desc",
+        "quest.19B393433FB0C62F.quest_desc",
+        "quest.1E40ACF3E69A4100.quest_desc",
+        "quest.2215FB0777D7029D.quest_desc",
+        "quest.221C9EDA651144BA.quest_desc",
+        "quest.2607F3DC07049785.quest_desc",
+        "quest.29448D08C8777425.quest_desc",
+        "quest.2AD78E22988A92D3.quest_desc",
+        "quest.321F16645640C462.quest_desc",
+        "quest.3446803FB59D8875.quest_desc",
+        "quest.3525D5DCC3A534D9.quest_desc",
+        "quest.3E1A3BC8642390B3.quest_desc",
+        "quest.3EC8A0B89788D079.quest_desc",
+        "quest.436E4E3515BCCDE9.quest_desc",
+        "quest.4564B577CB4EC046.quest_desc",
+        "quest.4933CF4675E77D50.quest_desc",
+        "quest.5040B3D29F238BC0.quest_desc",
+        "quest.50A32AC6EDBC5854.quest_desc",
+        "quest.589F1D502F680075.quest_desc",
+        "quest.5CE44C58A470E48E.quest_desc",
+        "quest.5DE7C4FD5FA29236.quest_desc",
+        "quest.5FD6A738754F6013.quest_desc",
+        "quest.62622137648A4F56.quest_desc",
+        "quest.6FBE5B5D5027B32C.quest_desc",
+        "quest.72D6265E35814927.quest_desc",
+        "quest.73FC51144FC2DA52.quest_desc",
+        "quest.74B352457BF1541B.quest_desc",
+        "quest.7503823ACDDB0491.quest_desc",
+        "quest.789AF6D0A6321945.quest_desc"
+      ]
+    },
+    "chapters/relics.snbt": {
+      "english_keys": 85,
+      "translated_keys": 85,
+      "revised": 20,
+      "kept": 65,
+      "revised_keys": [
+        "image.491C10F66B7879B3.title",
+        "quest.12449D23295CF9ED.quest_desc",
+        "quest.12449D23295CF9ED.quest_subtitle",
+        "quest.18DB8C875F2331B2.quest_desc",
+        "quest.1E2A9446594638E2.quest_desc",
+        "quest.21BEE9867796933A.quest_desc",
+        "quest.2B08B19B35EEBCBA.quest_desc",
+        "quest.2B08B19B35EEBCBA.quest_subtitle",
+        "quest.3E8BA5E075ABD136.quest_desc",
+        "quest.3E99F4CD379DE9D7.quest_desc",
+        "quest.40AB457E37919ABE.quest_desc",
+        "quest.40AB457E37919ABE.quest_subtitle",
+        "quest.54822638CC243004.quest_subtitle",
+        "quest.5EB87CE5F6DEFAAA.quest_desc",
+        "quest.60CECAAE2D43EC6E.quest_desc",
+        "quest.677A701E06422CF3.quest_desc",
+        "quest.6A715F4AE22D2439.quest_desc",
+        "quest.748A01B5607C475B.quest_desc",
+        "quest.75DA0A46E41E6690.quest_desc",
+        "quest.7C3F65B5DAC7E57B.quest_desc"
+      ]
+    }
+  },
+  "english_keys": 234,
+  "translated_keys": 234,
+  "revised": 53,
+  "kept": 181,
+  "remaining_style_signals": {
+    "chapters/relics.snbt:quest.18DB8C875F2331B2.quest_desc": [
+      "을 위한"
+    ],
+    "chapters/relics.snbt:quest.21BEE9867796933A.quest_desc": [
+      "를 위한"
+    ],
+    "chapters/relics.snbt:quest.3BD73FEAE853D350.quest_desc": [
+      "을 위한"
+    ],
+    "chapters/relics.snbt:quest.3E8BA5E075ABD136.quest_desc": [
+      "를 위한"
+    ],
+    "chapters/relics.snbt:quest.54822638CC243004.quest_subtitle": [
+      "것입니다"
+    ],
+    "chapters/relics.snbt:quest.60CECAAE2D43EC6E.quest_desc": [
+      "를 위한"
+    ],
+    "chapters/relics.snbt:quest.75DA0A46E41E6690.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/relics.snbt:quest.7F2D696AC9F4C4E4.quest_desc": [
+      "를 위한"
+    ]
+  },
+  "errors": []
+}

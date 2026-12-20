@@ -9,6 +9,16 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
+## 재검수 10~12순위 · Apotheosis, Artifacts·Relics, Refined Storage · 배포 대기
+
+- [x] 언어 4,605키, 퀘스트 627키, 가이드 126파일 검토. 언어 792키, 퀘스트 162키, 가이드 21파일 수정.
+- [x] 계열별 검증과 `verify_quality_rereview.py` 통과, 표시 경로 감사와 Step Crafter 검수 기록 갱신.
+- [ ] 게임을 끈 뒤 `verify_stable_release.py --version 8.1 --no-write` 재확인과 41파일 선택 적용.
+- [ ] 사용자가 게임 화면을 확인한 뒤 8.1-stable.21 제작 여부 결정.
+- [ ] 13순위 Create 계열부터 이어서 진행. 초안 상태는 재검수 계획의 `13순위 이후 초안`에 있어요.
+
+[재검수 보고](versions/8.1/reports/quality_rereview_10_12.md).
+
 ## 글꼴 자글거림 개선 · 8.1-stable.20
 
 - [x] 원인 확인(72px 글자를 최근접 샘플링으로 축소)과 글자 셰이더 2개 작성.
@@ -16,7 +26,7 @@
 - [x] 누적 전체 검증, stable.20 ZIP 두 개 생성, 게임 적용(빠져 있던 Auroral·Neo Vitae 포함).
 - [ ] 셰이더팩을 켠 상태와 다른 그래픽카드에서 확인.
 
-[작업 보고](versions/8.1/reports/text_shader.md). 다음 계열은 그대로 10순위 Apotheosis 계열·Gateways예요.
+[작업 보고](versions/8.1/reports/text_shader.md). 이후 10~12순위를 진행했어요.
 
 ## 사용자 제보 수정 · 8.1-stable.19
 

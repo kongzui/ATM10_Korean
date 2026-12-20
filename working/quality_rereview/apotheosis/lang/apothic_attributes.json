@@ -1,0 +1,16 @@
+{
+  "attribute.name.generic.knockback_resistance.desc": "밀침을 얼마나 무시하는지 나타냅니다.",
+  "neoforge.entity_reach.desc": "엔티티와 상호 작용할 수 있는 거리입니다. 단위는 블록입니다.",
+  "neoforge.block_reach.desc": "블록과 상호 작용할 수 있는 거리입니다. 단위는 블록입니다.",
+  "apothic_attributes:crit_damage.desc": "치명타의 피해 배율입니다. 바닐라 점프 치명타도 포함됩니다.",
+  "apothic_attributes:arrow_velocity.desc": "화살의 속도 배율입니다. 화살 피해량은 속도에 따라 조정됩니다.",
+  "apothic_attributes:experience_gained.desc": "블록을 파괴하고 몹을 처치하여 얻는 경험치의 배율입니다.",
+  "apothic_attributes:elytra_flight": "겉날개 비행",
+  "apothic_attributes:elytra_flight.desc": "겉날개를 착용한 것처럼 날 수 있는지 여부입니다.",
+  "apothic_attributes:cooldown_reduction": "쿨타임 감소",
+  "apothic_attributes:cooldown_reduction.desc": "발동형 능력과 효과의 쿨타임을 줄입니다. 쿨타임은 ⌛ 기호로 표시됩니다.",
+  "effect.minecraft.regeneration.desc": "체력을 서서히 회복합니다.",
+  "death.attack.apothic_attributes:current_hp_damage.player": "%1$s이(가) %2$s와(과) 싸우다 쓰러졌습니다",
+  "death.attack.apothic_attributes:fire_damage.player": "%1$s이(가) %2$s와(과) 싸우다 불에 타 죽었습니다",
+  "death.attack.apothic_attributes:cold_damage.player": "%1$s이(가) %2$s와(과) 싸우다 얼어 죽었습니다"
+}

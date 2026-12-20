@@ -17,8 +17,8 @@
   "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.craftingEnergyUsage.tooltip": "무선 제작 그리드에서 아이템을 제작할 때 사용하는 에너지입니다.",
   "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.autocraftingEnergyUsage": "자동 제작 에너지 사용량",
   "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.autocraftingEnergyUsage.tooltip": "무선 제작 그리드로 자원을 자동 제작할 때 사용하는 에너지입니다.",
-  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.clearMatrixEnergyUsage": "제작 격자 비우기 에너지 사용량",
-  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.clearMatrixEnergyUsage.tooltip": "무선 제작 그리드의 제작 격자를 비울 때 사용하는 에너지입니다.",
-  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.recipeTransferEnergyUsage": "조합법 전송 에너지 사용량",
-  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.recipeTransferEnergyUsage.tooltip": "무선 제작 그리드로 조합법을 전송할 때 사용하는 에너지입니다."
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.clearMatrixEnergyUsage": "제작 칸 비우기 에너지 사용량",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.clearMatrixEnergyUsage.tooltip": "무선 제작 그리드의 제작 칸을 비울 때 사용하는 에너지입니다.",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.recipeTransferEnergyUsage": "제작법 전송 에너지 사용량",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.recipeTransferEnergyUsage.tooltip": "무선 제작 그리드로 제작법을 전송할 때 사용하는 에너지입니다."
 }

@@ -1,0 +1,22 @@
+{
+  "block.apothic_enchanting.treasure_shelf": "아르카나 보물의 깊은 책장",
+  "info.apothic_enchanting.arcana_bonus": "아르카나 강화 효과",
+  "info.apothic_enchanting.quanta_buff": "퀀타 워핑",
+  "item.apothic_enchanting.occult_ender_lead.desc": "대부분의 엔티티를 포획해 옮기고 몬스터 생성기에 결박할 수 있습니다.",
+  "info.apothic_enchanting.leash_no_entity": "포획한 엔티티: 없음",
+  "info.apothic_enchanting.leashed_entity": "포획한 엔티티: %s",
+  "enchantment.apothic_enchanting.chainsaw": "체인톱",
+  "enchantment.apothic_enchanting.growth_serum.desc": "50% 확률로 양의 털이 즉시 다시 자랍니다.",
+  "death.attack.apothic_enchanting:corrupted.player": "%s이(가) %s 때문에 타락했습니다.",
+  "advancements.apothic_enchanting.upgrade_hellshelf.desc": "주입된 지옥 책장을 업그레이드하세요.",
+  "advancements.apothic_enchanting.deepshelf.desc": "잠든 깊은 책장을 활성화하세요.",
+  "advancements.apothic_enchanting.upgrade_endshelf.desc": "엔드 책장을 용의 엔드 책장으로 업그레이드하세요.",
+  "advancements.apothic_enchanting.upgrade_seashelf.desc": "주입된 바다 책장을 업그레이드하세요.",
+  "advancements.apothic_enchanting.shieldench.desc": "방패에 마법을 부여하세요.",
+  "advancements.apothic_enchanting.quanta50.desc": "퀀타가 50%인 상태에서 아이템에 마법을 부여하세요.",
+  "advancements.apothic_enchanting.arcana50.desc": "아르카나가 50%인 상태에서 아이템에 마법을 부여하세요.",
+  "advancements.apothic_enchanting.max_rectified.desc": "모든 능력치가 최대치이고 퀀타 안정성이 있는 상태에서 마법을 부여하세요.",
+  "enchantment.apothic_enchanting.tempting.desc": "주위의 농장 동물을 유인합니다.",
+  "advancements.apothic_enchanting.infuse_seashelf.desc": "주입 마법 부여로 주입된 바다 책장을 얻으세요.",
+  "advancements.apothic_enchanting.infuse_hellshelf.desc": "주입 마법 부여로 주입된 지옥 책장을 얻으세요."
+}

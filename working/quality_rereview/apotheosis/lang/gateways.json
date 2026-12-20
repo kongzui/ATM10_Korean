@@ -1,0 +1,10 @@
+{
+  "info.gateways.gate_pearl.2": "열린 게이트웨이는 몹을 스폰하지 못하거나, 활성 몹이 너무 멀리 이동하거나, 웨이브 타이머가 끝나면 번개와 함께 실패합니다.\n\n획득한 보상은 게이트웨이에서 스폰됩니다.",
+  "tooltip.gateways.entities": "엔티티: ",
+  "rule.gateways.spawn_range": "스폰 범위: %s",
+  "rule.gateways.allow_discarding": "엔티티 제거 허용: %s",
+  "error.gateways.wave_failed": "다음 웨이브를 스폰할 공간이 부족해 게이트웨이가 붕괴했습니다",
+  "error.gateways.too_far": "웨이브 엔티티가 너무 멀리 이동해 게이트웨이가 붕괴했습니다",
+  "error.gateways.entity_discarded": "엔티티가 처치되지 않고 제거되어 게이트웨이가 붕괴했습니다",
+  "subtitle.gateways.gate_warp": "게이트웨이가 물체를 스폰함"
+}

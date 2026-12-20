@@ -1,0 +1,34 @@
+{
+  "family": "Artifacts·Relics",
+  "rank": 11,
+  "status": "completed",
+  "baseline_commit": "9691905",
+  "quest_files": [
+    "chapters/artifacts.snbt",
+    "chapters/relics.snbt"
+  ],
+  "language_namespaces": [
+    "artifacts",
+    "relics",
+    "reliquified_artifacts"
+  ],
+  "language_sources": {
+    "artifacts": [
+      "working/cataclysm/cataclysm/ko_kr.json",
+      "working/common_ui/curios_effects/slot_integrations.json",
+      "working/relics/artifacts/ko_kr.json"
+    ],
+    "relics": [
+      "working/cataclysm/cataclysm/ko_kr.json",
+      "working/common_ui/curios_effects/slot_integrations.json",
+      "working/relics/artifacts/ko_kr.json",
+      "working/relics/relics/ko_kr.json"
+    ],
+    "reliquified_artifacts": [
+      "working/relics/reliquified_artifacts/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [],
+  "guide_roots": {},
+  "guide_files": []
+}

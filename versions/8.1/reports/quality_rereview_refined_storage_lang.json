@@ -1,0 +1,194 @@
+{
+  "family": "refined_storage",
+  "files": {
+    "refinedstorage": {
+      "english_keys": 788,
+      "translated_keys": 788,
+      "keys_without_jar_english": 0,
+      "revised": 6,
+      "kept": 782,
+      "revised_keys": [
+        "gui.refinedstorage.crafting_grid.press_shift_ctrl_to_only_show_items_used_in_crafting",
+        "gui.refinedstorage.crafting_grid.press_shift_cmd_to_only_show_items_used_in_crafting",
+        "item.refinedstorage.interface.help",
+        "item.refinedstorage.pattern.help",
+        "text.autoconfig.refinedstorage.option.craftingGrid.craftingMatrixCloseBehavior",
+        "text.autoconfig.refinedstorage.option.craftingGrid.craftingMatrixCloseBehavior.tooltip"
+      ]
+    },
+    "extradisks": {
+      "english_keys": 127,
+      "translated_keys": 127,
+      "keys_without_jar_english": 0,
+      "revised": 0,
+      "kept": 127,
+      "revised_keys": []
+    },
+    "extrastorage": {
+      "english_keys": 46,
+      "translated_keys": 46,
+      "keys_without_jar_english": 0,
+      "revised": 13,
+      "kept": 33,
+      "revised_keys": [
+        "block.extrastorage.block_1048576b_fluid",
+        "block.extrastorage.block_16384b_fluid",
+        "block.extrastorage.block_262144b_fluid",
+        "block.extrastorage.block_65536b_fluid",
+        "item.extrastorage.disk_1048576b_fluid",
+        "item.extrastorage.disk_16384b_fluid",
+        "item.extrastorage.disk_262144b_fluid",
+        "item.extrastorage.disk_65536b_fluid",
+        "item.extrastorage.storagepart_1048576b_fluid",
+        "item.extrastorage.storagepart_16384b_fluid",
+        "item.extrastorage.storagepart_262144b_fluid",
+        "item.extrastorage.storagepart_65536b_fluid",
+        "top.extrastorage.limitedSpeed"
+      ]
+    },
+    "universalgrid": {
+      "english_keys": 16,
+      "translated_keys": 16,
+      "keys_without_jar_english": 0,
+      "revised": 0,
+      "kept": 16,
+      "revised_keys": []
+    },
+    "refinedtypes": {
+      "english_keys": 164,
+      "translated_keys": 164,
+      "keys_without_jar_english": 0,
+      "revised": 0,
+      "kept": 164,
+      "revised_keys": []
+    },
+    "cabletiers": {
+      "english_keys": 190,
+      "translated_keys": 190,
+      "keys_without_jar_english": 0,
+      "revised": 23,
+      "kept": 167,
+      "revised_keys": [
+        "gui.cabletiers.omni_side_pattern_grid.up",
+        "item.cabletiers.tiered_interface.help",
+        "text.autoconfig.cabletiers.option.tieredImporters.eliteEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredImporters.ultraEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredImporters.megaEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredExporters.eliteEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredExporters.ultraEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredExporters.megaEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredDestructors.eliteEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredDestructors.ultraEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredDestructors.megaEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredConstructors.eliteEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredConstructors.ultraEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredConstructors.megaEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredDiskInterface.eliteEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredDiskInterface.ultraEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredDiskInterface.megaEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredAutocrafters.eliteEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredAutocrafters.ultraEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredAutocrafters.megaEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredInterfaces.eliteEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredInterfaces.ultraEnergyUsage.tooltip",
+        "text.autoconfig.cabletiers.option.tieredInterfaces.megaEnergyUsage.tooltip"
+      ]
+    },
+    "interdimensionalwirelesstransmitter": {
+      "english_keys": 10,
+      "translated_keys": 10,
+      "keys_without_jar_english": 0,
+      "revised": 5,
+      "kept": 5,
+      "revised_keys": [
+        "block.interdimensionalwirelesstransmitter.interdimensional_wireless_transmitter",
+        "text.autoconfig.interdimensionalwirelesstransmitter.option.interdimensionalWirelessTransmitter",
+        "text.autoconfig.interdimensionalwirelesstransmitter.option.interdimensionalWirelessTransmitter.tooltip",
+        "text.autoconfig.interdimensionalwirelesstransmitter.option.interdimensionalWirelessTransmitter.energyUsage.tooltip",
+        "advancements.interdimensionalwirelesstransmitter.interdimensional_wireless_transmitter.description"
+      ]
+    },
+    "refinedstorage_quartz_arsenal": {
+      "english_keys": 22,
+      "translated_keys": 22,
+      "keys_without_jar_english": 0,
+      "revised": 4,
+      "kept": 18,
+      "revised_keys": [
+        "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.clearMatrixEnergyUsage",
+        "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.clearMatrixEnergyUsage.tooltip",
+        "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.recipeTransferEnergyUsage",
+        "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.recipeTransferEnergyUsage.tooltip"
+      ]
+    },
+    "stepcrafter": {
+      "english_keys": 79,
+      "translated_keys": 79,
+      "keys_without_jar_english": 0,
+      "revised": 31,
+      "kept": 48,
+      "revised_keys": [
+        "item.stepcrafter.step_crafter.help",
+        "item.stepcrafter.step_requester.help",
+        "item.stepcrafter.step_crafter_manager.help",
+        "item.stepcrafter.step_crafting_monitor.help",
+        "item.stepcrafter.step_requester_manager.help",
+        "gui.stepcrafter.step_crafter.filter_help",
+        "gui.stepcrafter.step_requester.filter_help",
+        "gui.stepcrafter.step_crafter.visible_to_the_step_crafter_manager.help",
+        "gui.stepcrafter.step_requester.visible_to_the_step_requester_manager.help",
+        "gui.stepcrafter.step_crafter.insert_into_pointed_container.help",
+        "gui.stepcrafter.filter_slot.network_full",
+        "gui.stepcrafter.filter_slot.external_container_full",
+        "gui.stepcrafter.step_crafter_manager.search_mode.step_crafter_manager_names.help",
+        "gui.stepcrafter.step_requester_manager.search_mode.step_requester_manager_names.help",
+        "gui.stepcrafter.step_crafting_monitor.may_not_reflect_actual_amount",
+        "gui.stepcrafter.step_crafting_monitor.state.ready",
+        "gui.stepcrafter.step_crafting_monitor.state.running",
+        "text.autoconfig.stepcrafter.option.stepCrafter.energyUsage.tooltip",
+        "text.autoconfig.stepcrafter.option.stepCrafter.speedMultiplier.tooltip",
+        "text.autoconfig.stepcrafter.option.stepRequester.energyUsage.tooltip",
+        "text.autoconfig.stepcrafter.option.stepCrafterManager.energyUsage.tooltip",
+        "text.autoconfig.stepcrafter.option.stepCrafterManager.searchMode.tooltip",
+        "text.autoconfig.stepcrafter.option.stepCrafterManager.viewType.tooltip",
+        "text.autoconfig.stepcrafter.option.stepCraftingMonitor.energyUsage.tooltip",
+        "text.autoconfig.stepcrafter.option.stepRequesterManager.energyUsage.tooltip",
+        "text.autoconfig.stepcrafter.option.stepRequesterManager.searchMode.tooltip",
+        "text.autoconfig.stepcrafter.option.stepRequesterManager.viewType.tooltip",
+        "text.autoconfig.stepcrafter.option.slotUpgrade.energyUsage.tooltip",
+        "text.autoconfig.stepcrafter.option.resourceConfigurationDefaults.defaultMinAmount.tooltip",
+        "text.autoconfig.stepcrafter.option.resourceConfigurationDefaults.defaultMaxAmount.tooltip",
+        "text.autoconfig.stepcrafter.option.resourceConfigurationDefaults.defaultBatchSize.tooltip"
+      ]
+    },
+    "refinedstorage_curios_integration": {
+      "english_keys": 1,
+      "translated_keys": 1,
+      "keys_without_jar_english": 0,
+      "revised": 0,
+      "kept": 1,
+      "revised_keys": []
+    },
+    "refinedstorage_jei_integration": {
+      "english_keys": 10,
+      "translated_keys": 10,
+      "keys_without_jar_english": 0,
+      "revised": 0,
+      "kept": 10,
+      "revised_keys": []
+    },
+    "refinedstorage_mekanism_integration": {
+      "english_keys": 37,
+      "translated_keys": 37,
+      "keys_without_jar_english": 0,
+      "revised": 0,
+      "kept": 37,
+      "revised_keys": []
+    }
+  },
+  "translated_keys": 1490,
+  "revised": 82,
+  "kept": 1408,
+  "remaining_style_signals": {},
+  "errors": []
+}

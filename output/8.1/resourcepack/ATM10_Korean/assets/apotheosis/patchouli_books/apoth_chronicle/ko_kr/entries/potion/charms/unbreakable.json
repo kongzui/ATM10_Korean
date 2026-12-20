@@ -11,7 +11,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "파괴 불가 부적의 주입 제조법은 상당히 어렵습니다.$(p)완성하려면 $(l:apotheosis:enchanting/table/stats)마법 부여 능력치$()를 확실히 이해해야 합니다."
+      "text": "파괴 불가 부적의 주입 제작법은 상당히 어렵습니다.$(p)완성하려면 $(l:apotheosis:enchanting/table/stats)마법 부여 능력치$()를 확실히 이해해야 합니다."
     }
   ]
 }
