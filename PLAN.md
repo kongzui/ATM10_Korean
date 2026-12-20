@@ -11,7 +11,8 @@
 
 ## 재검수 10~12순위 · Apotheosis, Artifacts·Relics, Refined Storage · 배포 대기
 
-- [x] 언어 4,605키, 퀘스트 627키, 가이드 126파일 검토. 언어 792키, 퀘스트 162키, 가이드 21파일 수정.
+- [x] 언어 4,605키, 퀘스트 627키, 가이드 126파일 검토. 언어 792키, 퀘스트 135키, 가이드 21파일 수정.
+- [x] 사용자 의견에 따라 퀘스트 농담 문장 51개를 해요체로 되돌리고 말투 지침을 `AGENTS.md`에 추가.
 - [x] 계열별 검증과 `verify_quality_rereview.py` 통과, 표시 경로 감사와 Step Crafter 검수 기록 갱신.
 - [ ] 게임을 끈 뒤 `verify_stable_release.py --version 8.1 --no-write` 재확인과 41파일 선택 적용.
 - [ ] 사용자가 게임 화면을 확인한 뒤 8.1-stable.21 제작 여부 결정.

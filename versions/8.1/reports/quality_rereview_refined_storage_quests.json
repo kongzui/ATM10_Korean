@@ -4,13 +4,11 @@
     "chapters/refined_storage.snbt": {
       "english_keys": 126,
       "translated_keys": 126,
-      "revised": 8,
-      "kept": 118,
+      "revised": 6,
+      "kept": 120,
       "revised_keys": [
-        "quest.0F00BBDF3618B3BA.quest_desc",
         "quest.30700E99091B712A.quest_desc",
         "quest.34F7325C2AFA6DA7.quest_desc",
-        "quest.43E8912CB307E421.quest_desc",
         "quest.44881E39AB1D62AA.quest_desc",
         "quest.59F5ED931FD70C55.quest_desc",
         "quest.5CAC395680027354.quest_desc",
@@ -20,8 +18,8 @@
   },
   "english_keys": 126,
   "translated_keys": 126,
-  "revised": 8,
-  "kept": 118,
+  "revised": 6,
+  "kept": 120,
   "remaining_style_signals": {
     "chapters/refined_storage.snbt:quest.65C8A43FEDBA3835.quest_desc": [
       "것입니다"
