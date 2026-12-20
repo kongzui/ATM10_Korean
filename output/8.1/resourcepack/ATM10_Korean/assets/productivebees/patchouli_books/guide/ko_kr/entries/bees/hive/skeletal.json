@@ -1,13 +1,13 @@
 {
-  "name": "골격 벌",
+  "name": "해골 벌",
   "icon": "minecraft:bone_meal",
   "read_by_default": true,
   "category": "productivebees:bees_hive",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "골격 벌",
-      "text": "벌집이 어둠 속에서 비어 있으면 고급 벌통으로 이동합니다.",
+      "title": "해골 벌",
+      "text": "어두운 곳에 빈 고급 벌통이 있으면 들어와 삽니다.",
       "anchor": "skeletal"
     },
     {

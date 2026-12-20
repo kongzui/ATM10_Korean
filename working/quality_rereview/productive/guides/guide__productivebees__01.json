@@ -1,0 +1,393 @@
+{
+  "productivebees/categories/bees_hive.json": [
+    {
+      "old": "\"name\": \"벌집 벌\",",
+      "new": "\"name\": \"벌통 벌\","
+    }
+  ],
+  "productivebees/categories/bees_solitary.json": [
+    {
+      "old": "\"description\": \"단독 벌은 오버월드의 단독 둥지에서 생성됩니다.$(br2)$(l:hives/nests)둥지 설명 보기$(/l)\",",
+      "new": "\"description\": \"단독 벌은 오버월드의 단독 벌 둥지에서 스폰됩니다.$(br2)$(l:hives/nests)둥지 설명 보기$(/l)\","
+    }
+  ],
+  "productivebees/categories/bees_worker.json": [
+    {
+      "old": "\"description\": \"자원을 생산하는 벌 외에도 특별한 임무를 수행하는 몇 마리의 벌이 있습니다.\",",
+      "new": "\"description\": \"자원을 생산하는 벌 외에 특별한 일을 하는 벌도 있습니다.\","
+    }
+  ],
+  "productivebees/categories/genetics.json": [
+    {
+      "old": "\"description\": \"여기에는 벌의 유전학과 이를 다루는 방법에 대한 정보가 있어야 합니다.\",",
+      "new": "\"description\": \"벌 유전학과 유전자를 주무르는 방법이 여기 어딘가에 있을 거예요.\","
+    }
+  ],
+  "productivebees/categories/guide.json": [
+    {
+      "old": "\"description\": \"기본!\",",
+      "new": "\"description\": \"기초부터!\","
+    }
+  ],
+  "productivebees/categories/misc.json": [
+    {
+      "old": "\"description\": \"이 모드로 추가된 아이템\",",
+      "new": "\"description\": \"이 모드가 추가하는 아이템\","
+    }
+  ],
+  "productivebees/entries/bees/hive/blazing.json": [
+    {
+      "old": "\"name\": \"타오르는 벌\",",
+      "new": "\"name\": \"BlazBee\","
+    },
+    {
+      "old": "\"title\": \"타오르는 벌\",",
+      "new": "\"title\": \"BlazBee\","
+    }
+  ],
+  "productivebees/entries/bees/hive/experience.json": [
+    {
+      "old": "\"name\": \"경험 벌\",",
+      "new": "\"name\": \"경험치 벌\","
+    },
+    {
+      "old": "\"title\": \"경험 벌\",",
+      "new": "\"title\": \"경험치 벌\","
+    }
+  ],
+  "productivebees/entries/bees/hive/iron.json": [
+    {
+      "old": "\"text\": \"$(l:bees/wild/crystalline)결정질 벌$(/l)과 $(l:bees/solitary/ashy_mining)애시 채굴 벌$(/l)을 교배해 얻습니다.\",",
+      "new": "\"text\": \"$(l:bees/wild/crystalline)결정질 벌$(/l)과 $(l:bees/solitary/ashy_mining)잿빛 채굴 벌$(/l)을 교배해 얻습니다.\","
+    }
+  ],
+  "productivebees/entries/bees/hive/netherite.json": [
+    {
+      "old": "\"name\": \"고대의 벌\",",
+      "new": "\"name\": \"고대 벌\","
+    },
+    {
+      "old": "\"title\": \"고대의 벌\",",
+      "new": "\"title\": \"고대 벌\","
+    }
+  ],
+  "productivebees/entries/bees/hive/prismarine.json": [
+    {
+      "old": "\"text\": \"바다 생물 군계에서 낚시를 통해 획득합니다.\",",
+      "new": "\"text\": \"바다 생물 군계에서 낚시로 얻습니다.\","
+    }
+  ],
+  "productivebees/entries/bees/hive/skeletal.json": [
+    {
+      "old": "\"name\": \"골격 벌\",",
+      "new": "\"name\": \"해골 벌\","
+    },
+    {
+      "old": "\"title\": \"골격 벌\",",
+      "new": "\"title\": \"해골 벌\","
+    },
+    {
+      "old": "\"text\": \"벌집이 어둠 속에서 비어 있으면 고급 벌통으로 이동합니다.\",",
+      "new": "\"text\": \"어두운 곳에 빈 고급 벌통이 있으면 들어와 삽니다.\","
+    }
+  ],
+  "productivebees/entries/bees/hive/withered.json": [
+    {
+      "old": "\"name\": \"시든 벌\",",
+      "new": "\"name\": \"위더 벌\","
+    },
+    {
+      "old": "\"title\": \"시든 벌\",",
+      "new": "\"title\": \"위더 벌\","
+    },
+    {
+      "old": "\"text\": \"$(l:bees/hive/skeletal)골격 벌$(/l)에게 위더 장미를 먹이면 얻을 수 있습니다.\",",
+      "new": "\"text\": \"$(l:bees/hive/skeletal)해골 벌$(/l)에게 위더 장미를 먹이면 얻을 수 있습니다.\","
+    }
+  ],
+  "productivebees/entries/bees/hive/zombie.json": [
+    {
+      "old": "\"text\": \"벌집이 어둠 속에서 비어 있으면 고급 벌통으로 이동합니다.\",",
+      "new": "\"text\": \"어두운 곳에 빈 고급 벌통이 있으면 들어와 삽니다.\","
+    }
+  ],
+  "productivebees/entries/bees/solitary/ashy_mining.json": [
+    {
+      "old": "\"text\": \"[안드레나 시네라리아]\",",
+      "new": "\"text\": \"[Andrena cineraria]\","
+    }
+  ],
+  "productivebees/entries/bees/solitary/blue_banded.json": [
+    {
+      "old": "\"text\": \"[아메길라싱굴라타]\",",
+      "new": "\"text\": \"[Amegilla cingulata]\","
+    }
+  ],
+  "productivebees/entries/bees/solitary/chocolate_mining.json": [
+    {
+      "old": "\"text\": \"[안드레나 스코티카]\",",
+      "new": "\"text\": \"[Andrena scotica]\","
+    }
+  ],
+  "productivebees/entries/bees/solitary/digger.json": [
+    {
+      "old": "\"text\": \"[안토포라 어바나]\",",
+      "new": "\"text\": \"[Anthophora urbana]\","
+    }
+  ],
+  "productivebees/entries/bees/solitary/green_carpenter.json": [
+    {
+      "old": "\"text\": \"[자일로코파 아에라타]\",",
+      "new": "\"text\": \"[Xylocopa aerata]\","
+    }
+  ],
+  "productivebees/entries/bees/solitary/leafcutter.json": [
+    {
+      "old": "\"text\": \"[메가칠레 브레비스]\",",
+      "new": "\"text\": \"[Megachile brevis]\","
+    }
+  ],
+  "productivebees/entries/bees/solitary/mason.json": [
+    {
+      "old": "\"text\": \"[오스미아 리그나리아]\",",
+      "new": "\"text\": \"[Osmia lignaria]\","
+    }
+  ],
+  "productivebees/entries/bees/solitary/neon_cuckoo.json": [
+    {
+      "old": "\"text\": \"[티레우스 니티둘루스]\",",
+      "new": "\"text\": \"[Thyreus nitidulus]\","
+    }
+  ],
+  "productivebees/entries/bees/solitary/nomad.json": [
+    {
+      "old": "\"text\": \"[노마다 마르샤멜라]\",",
+      "new": "\"text\": \"[Nomada marshamella]\","
+    }
+  ],
+  "productivebees/entries/bees/solitary/reed.json": [
+    {
+      "old": "\"text\": \"[엑소네우라 로부스타]\",",
+      "new": "\"text\": \"[Exoneura robusta]\","
+    }
+  ],
+  "productivebees/entries/bees/solitary/resin.json": [
+    {
+      "old": "\"text\": \"[메가칠레 미스타세아나]\",",
+      "new": "\"text\": \"[Megachile mystaceana]\","
+    }
+  ],
+  "productivebees/entries/bees/solitary/sweat.json": [
+    {
+      "old": "\"text\": \"[할릭투스 루비쿤두스]\",",
+      "new": "\"text\": \"[Halictus rubicundus]\","
+    }
+  ],
+  "productivebees/entries/bees/solitary/yellow_black_carpenter.json": [
+    {
+      "old": "\"name\": \"노란색과 검은색 목수벌\",",
+      "new": "\"name\": \"노란 목수 벌\","
+    },
+    {
+      "old": "\"title\": \"노란색과 검은색 목수벌\",",
+      "new": "\"title\": \"노란 목수 벌\","
+    },
+    {
+      "old": "\"text\": \"[자일로코파 아루아나]\",",
+      "new": "\"text\": \"[Xylocopa aruana]\","
+    }
+  ],
+  "productivebees/entries/bees/wild/draconic.json": [
+    {
+      "old": "\"text\": \"엔드 본섬의 흑요석 기둥에서 드물게 발견됩니다. 드라코닉 벌은 엔드를 날아다니며 공기 중의 에센스를 모아 수분합니다. 기회가 생기면 드래곤 알도 갉아 먹습니다.\",",
+      "new": "\"text\": \"엔드 본섬의 흑요석 기둥에서 드물게 발견됩니다. 드라코닉 벌은 엔드를 날아다니며 공기 중의 화밀을 모아 수분합니다. 기회가 생기면 드래곤 알도 갉아 먹습니다.\","
+    }
+  ],
+  "productivebees/entries/bees/wild/ender.json": [
+    {
+      "old": "\"text\": \"엔드 섬의 엔드 돌 둥지에서 발견됩니다. 현지의 후렴 식물을 수분 대상으로 선호합니다.\",",
+      "new": "\"text\": \"엔드 섬의 엔드 스톤 둥지에서 발견됩니다. 현지의 후렴 식물을 수분 대상으로 선호합니다.\","
+    }
+  ],
+  "productivebees/entries/bees/wild/slimy.json": [
+    {
+      "old": "\"name\": \"점액질 벌\",",
+      "new": "\"name\": \"슬라임 벌\","
+    },
+    {
+      "old": "\"title\": \"점액질 벌\",",
+      "new": "\"title\": \"슬라임 벌\","
+    },
+    {
+      "old": "\"text\": \"늪 생물 군계의 점액질 둥지에서 발견됩니다. 늪에서 자라는 꽃을 선호하지만 다른 생물 군계의 꽃도 이용합니다.\",",
+      "new": "\"text\": \"늪 생물 군계의 슬라임 둥지에서 발견됩니다. 늪에서 자라는 꽃을 선호하지만 다른 생물 군계의 꽃도 이용합니다.\","
+    }
+  ],
+  "productivebees/entries/bees/worker/lumber.json": [
+    {
+      "old": "\"text\": \"근처의 나무를 조금씩 갉아먹고 벌집에 모읍니다.\"",
+      "new": "\"text\": \"근처의 나무를 조금씩 갉아먹고 벌통에 모읍니다.\""
+    }
+  ],
+  "productivebees/entries/bees/worker/quarry.json": [
+    {
+      "old": "\"text\": \"근처의 돌, 모래, 자갈을 갉아 먹고 벌통에 돌 조각을 모읍니다. 돌 조각은 원래 블록으로 다시 제작할 수 있습니다.\"",
+      "new": "\"text\": \"근처의 돌, 모래, 자갈을 갉아 먹고 벌통에 돌 칩을 모읍니다. 돌 칩은 원래 블록으로 다시 제작할 수 있습니다.\""
+    }
+  ],
+  "productivebees/entries/blocks/bee_jar.json": [
+    {
+      "old": "\"text\": \"벌을 담기에 완벽하게 어울리는 이 멋진 유리 용기로 여러분의 벌 컬렉션을 세상에 보여주세요. 호퍼나 파이프를 사용하여 선택한 벌이 들어 있는 $(l:items/bee_cage)벌 케이지$(/l)을 삽입합니다.\"",
+      "new": "\"text\": \"벌을 담기에 완벽하게 어울리는 이 멋진 유리 용기로 벌 컬렉션을 세상에 뽐내 보세요. 호퍼나 파이프로 원하는 벌이 든 $(l:items/bee_cage)벌 케이지$(/l)를 넣으세요.\""
+    }
+  ],
+  "productivebees/entries/blocks/bottler.json": [
+    {
+      "old": "\"name\": \"보틀러 및 원심분리기\",",
+      "new": "\"name\": \"보틀러와 원심분리기\","
+    }
+  ],
+  "productivebees/entries/blocks/catcher.json": [
+    {
+      "old": "\"text\": \"케이지를 넣어 두면 위를 날아가는 벌을 잡습니다. 벌을 유인하려면 꽃이나 $(l:blocks/feeder)먹이 반블록$(/l)을 위에 놓으세요.\"",
+      "new": "\"text\": \"케이지를 넣어 두면 위를 날아가는 벌을 잡습니다. 벌을 유인하려면 꽃이나 $(l:blocks/feeder)먹이 반 블록$(/l)을 위에 놓으세요.\""
+    },
+    {
+      "old": "\"text\": \"포획기에는 세 가지 업그레이드를 설치할 수 있습니다. $(l:items/upgrades#babee)BaBee 업그레이드$(/l)는 성체를 제외하고 새끼 벌만 잡습니다. $(l:items/upgrades#filter)필터 업그레이드$(/l)는 등록된 벌만 잡고, $(l:items/upgrades#range)범위 업그레이드$(/l)는 작동 범위를 넓힙니다. 범위 업그레이드는 여러 개 설치할 수 있습니다.\"",
+      "new": "\"text\": \"포획기에는 세 가지 업그레이드를 설치할 수 있습니다. $(l:items/upgrades#babee)새끼 벌 업그레이드$(/l)는 성체를 제외하고 새끼 벌만 잡습니다. $(l:items/upgrades#filter)필터 업그레이드$(/l)는 등록된 벌만 잡고, $(l:items/upgrades#range)범위 업그레이드$(/l)는 작동 범위를 넓힙니다. 범위 업그레이드는 여러 개 설치할 수 있습니다.\""
+    }
+  ],
+  "productivebees/entries/blocks/feeder.json": [
+    {
+      "old": "\"name\": \"먹이 반블록\",",
+      "new": "\"name\": \"먹이 반 블록\","
+    },
+    {
+      "old": "\"text\": \"먹이 반블록에 꿀 유체를 채우면 벌이 발을 담그고 긴 하루의 작업에서 회복할 수 있습니다. 즉, 벌에게 재생 효과를 줍니다.\"",
+      "new": "\"text\": \"먹이 반 블록에 꿀 유체를 채우면 벌이 발을 담그고 긴 하루의 작업에서 회복할 수 있습니다. 즉, 벌에게 재생 효과를 줍니다.\""
+    },
+    {
+      "old": "\"text\": \"$(l:items/upgrades#simulator)모의 처리 벌통$(/l)은 꽃 블록을 놓을 자리가 하나뿐이지만, 먹이 반블록을 사용하면 서로 다른 벌을 최대 3종까지 한 벌통에서 일하게 할 수 있습니다.\"",
+      "new": "\"text\": \"$(l:items/upgrades#simulator)시뮬레이션 벌통$(/l)은 꽃 블록을 놓을 자리가 하나뿐이지만, 먹이 반 블록을 사용하면 서로 다른 벌을 최대 3종까지 한 벌통에서 일하게 할 수 있습니다.\""
+    }
+  ],
+  "productivebees/entries/blocks/gene_indexer.json": [
+    {
+      "old": "\"text\": \"이 초대형 용기에 주변에 있는 모든 유전자를 채우고, 스위치를 켜고 자동화된 내부 유전자 색인 장치가 유전자를 결합하는 모습을 지켜보세요. 가장 효율적인 방법은 아닐 수도 있지만...자동화되어 있습니다!$(br2)레드스톤 신호가 필요합니다.\"",
+      "new": "\"text\": \"굴러다니는 유전자를 이 초대형 보관함에 몽땅 넣고 스위치를 켜면, 안에 든 자동 유전자 정리 장치가 알아서 합쳐 줍니다. 가장 효율적인 방법은 아닐지 몰라도... 자동이잖아요!$(br2)레드스톤 신호가 필요합니다.\""
+    }
+  ],
+  "productivebees/entries/blocks/incubator.json": [
+    {
+      "old": "\"text\": \"작고 연약한 새끼 벌이 자랄 때까지 기다리기 지겹나요? 부화기로 성장 속도를 높이세요. BaBee를 케이지에 넣고 꿀 간식과 함께 부화기에 넣으면 됩니다.\"",
+      "new": "\"text\": \"작고 연약한 새끼 벌이 자랄 때까지 기다리기 지겹나요? 부화기로 성장 속도를 높이세요. 새끼 벌을 케이지에 넣고 꿀 간식과 함께 부화기에 넣으면 됩니다.\""
+    }
+  ],
+  "productivebees/entries/genetics/attributes.json": [
+    {
+      "old": "\"text\": \"벌의 속성은 분리된 유전자를 꿀 간식에 넣고 벌에게 먹이면 한 벌에서 다른 벌로 옮겨질 수 있습니다. $(br)$(l:genetics/collecting#crystalline)유전자 수집$(/l) 페이지를 참조하세요.\"",
+      "new": "\"text\": \"분리한 유전자를 꿀 간식에 넣어 벌에게 먹이면 속성을 다른 벌에게 옮길 수 있습니다. $(br)$(l:genetics/collecting#crystalline)유전자 수집$(/l) 페이지를 확인하세요.\""
+    },
+    {
+      "old": "\"text\": \"일반적으로 벌은 비나 천둥번개가 치는 동안 안전한 벌집으로 후퇴합니다. 벌은 악천후 시 외부에 묶어두어 가혹한 기상 조건에 대한 내성을 갖게 됩니다. 하지만 익숙해질 때까지 피해를 입고 사망할 위험이 있으니 주의하고 꿀 간식을 준비하세요.\"",
+      "new": "\"text\": \"일반적으로 벌은 비나 천둥번개가 치는 동안 안전한 벌통으로 돌아갑니다. 악천후에 벌을 밖에 묶어 두면 가혹한 날씨에 대한 내성이 생길 수 있습니다. 다만 익숙해질 때까지 피해를 입어 죽을 수 있으니 주의하고 꿀 간식을 준비하세요.\""
+    },
+    {
+      "old": "\"text\": \"대부분의 벌은 낮에만 일하지만 습성을 바꿀 수 있습니다. 일주성 벌을 밤에 줄로 묶어 두면 야행성으로 변할 수 있습니다.$(br)야행성 벌을 낮에 묶어 두면 주야 활동으로 변할 수 있습니다.$(br)익숙하지 않은 환경에 묶인 벌은 피해를 입을 수 있으니 주의하세요.\"",
+      "new": "\"text\": \"대부분의 벌은 낮에만 일하지만 습성을 바꿀 수 있습니다. 주행성 벌을 밤에 줄로 묶어 두면 야행성으로 변할 수 있습니다.$(br)야행성 벌을 낮에 묶어 두면 주야 활동으로 변할 수 있습니다.$(br)익숙하지 않은 환경에 묶인 벌은 피해를 입을 수 있으니 주의하세요.\""
+    },
+    {
+      "old": "\"text\": \"단계:$(br)일주성 - 낮에만 활동$(br)야행성 - 밤에만 활동$(br)주야 활동 - 밤낮 모두 활동\"",
+      "new": "\"text\": \"단계:$(br)주행성 - 낮에만 활동$(br)야행성 - 밤에만 활동$(br)주야 활동 - 밤낮 모두 활동\""
+    },
+    {
+      "old": "\"text\": \"벌의 최대 체력에 영향을 줍니다.$(br)높은 지구력으로 벌은 공격할 때 독침을 잃지 않을 가능성이 있습니다.$(br)레벨은 다음과 같습니다:$(br)약함$(br)보통$(br)중간$(br)강함\"",
+      "new": "\"text\": \"벌의 최대 체력에 영향을 줍니다.$(br)지구력이 높으면 벌이 공격해도 독침을 잃지 않을 수 있습니다.$(br)단계:$(br)약함$(br)보통$(br)중간$(br)강함\""
+    },
+    {
+      "old": "\"title\": \"성질\",",
+      "new": "\"title\": \"성향\","
+    },
+    {
+      "old": "\"text\": \"일부 벌은 근처 플레이어에게 긍정적인 효과와 부정적인 효과를 모두 적용할 수 있습니다.\"",
+      "new": "\"text\": \"일부 벌은 근처 플레이어에게 좋은 효과와 나쁜 효과를 모두 줄 수 있습니다.\""
+    }
+  ],
+  "productivebees/entries/genetics/collecting.json": [
+    {
+      "old": "\"text\": \"보틀러는 피스톤과 함께 사용하여 벌을 병에 담을 수 있습니다. 중앙에 벌을 놓고 레버를 당깁니다. 보틀러 안에 빈 병이 있는지 확인하세요. 병에 담긴 벌을 원심분리기에 넣어 유용한 물질과 쓰레기를 분리하세요.\"",
+      "new": "\"text\": \"보틀러와 피스톤을 함께 사용하면 벌을 병에 담을 수 있습니다. 보틀러에 빈 병을 넣어 두고, 가운데에 벌을 놓은 뒤 레버를 당기세요. 병에 담긴 벌을 원심분리기에 넣으면 쓸모 있는 물질만 분리됩니다.\""
+    }
+  ],
+  "productivebees/entries/genetics/transferring.json": [
+    {
+      "old": "\"text\": \"유전자의 순도는 두 개의 동일한 유전자를 결합하거나 동일한 유전자를 더 많이 첨가하여 증가시킬 수 있습니다.\"",
+      "new": "\"text\": \"유전자의 순도는 같은 유전자 두 개를 결합하거나 같은 유전자를 간식에 더 얹으면 높일 수 있습니다.\""
+    }
+  ],
+  "productivebees/entries/guide/start.json": [
+    {
+      "old": "\"text\": \"충분한 벌집을 모은 후에는 $(l:hives/advanced_hives)고급 벌통$(/l)과 $(l:hives/expansion_boxes)확장 상자$(/l)를 직접 만들어보세요. $(l:hives/advanced_hives)고급 벌통$(/l)을 사용하면 내부를 들여다보고 벌과 그들이 생산하는 것을 계속 관찰할 수 있습니다.\"",
+      "new": "\"text\": \"벌집 조각을 충분히 모았다면 $(l:hives/advanced_hives)고급 벌통$(/l)과 $(l:hives/expansion_boxes)확장 상자$(/l)를 직접 만들어 보세요. $(l:hives/advanced_hives)고급 벌통$(/l)을 사용하면 내부를 들여다보며 벌과 생산물을 계속 관찰할 수 있습니다.\""
+    },
+    {
+      "old": "\"text\": \"일부 벌은 다른 차원에서만 발견되거나 번식을 통해서만 얻을 수 있습니다. JEI를 사용하여 번식 레시피를 찾아보고 어떤 벌을 찾아야 하는지 알 수 있습니다.\"",
+      "new": "\"text\": \"일부 벌은 다른 차원에서만 발견되거나 교배로만 얻을 수 있습니다. JEI에서 교배 제작법을 찾아보면 어떤 벌을 구해야 하는지 알 수 있습니다.\""
+    }
+  ],
+  "productivebees/entries/hives/advanced_hives.json": [
+    {
+      "old": "\"text\": \"팩에 포함된 다른 목재에 따라 다양한 고급 벌통 변형이 가능합니다.\"",
+      "new": "\"text\": \"모드팩에 들어 있는 목재에 따라 여러 종류의 고급 벌통을 만들 수 있습니다.\""
+    }
+  ],
+  "productivebees/entries/hives/dragon_egg_hive.json": [
+    {
+      "old": "\"text\": \"다른 방법으로 얻기 어려운 드라코닉 벌집 조각을 수확할 수 있도록 만든 특별한 벌통입니다. 드라코닉 벌은 원래 흑요석 둥지에 살지만 속을 비운 드래곤 알에도 삽니다. 고급 벌통으로 옮길 수도 있지만 그곳에서는 드래곤 브레스를 생산하지 않습니다.\"",
+      "new": "\"text\": \"다른 방법으로 얻기 어려운 드라코닉 벌집 조각을 수확할 수 있도록 만든 특별한 벌통입니다. 드라코닉 벌은 원래 흑요석 둥지에 살지만 속을 비운 드래곤 알에도 삽니다. 고급 벌통으로 옮길 수도 있지만 그곳에서는 드래곤의 숨결을 생산하지 않습니다.\""
+    },
+    {
+      "old": "\"text\": \"남은 음식으로 만족스러운 오믈렛을 만들 수 있어요\"",
+      "new": "\"text\": \"남은 걸로 든든한 오믈렛을 만들 수 있어요\""
+    }
+  ],
+  "productivebees/entries/hives/expansion_boxes.json": [
+    {
+      "old": "\"name\": \"수평으로 확장됨\",",
+      "new": "\"name\": \"수평 확장\","
+    }
+  ],
+  "productivebees/entries/hives/nests.json": [
+    {
+      "old": "\"text\": \"빈 둥지에 꿀 간식을 하나 이상 넣으면 새로운 벌을 유인할 수 있습니다. 꿀 간식을 들고 둥지를 우클릭하면 다시 채우기 대기 시간이 시작됩니다.\"",
+      "new": "\"text\": \"빈 둥지에 꿀 간식을 하나 이상 넣으면 새로운 벌을 유인할 수 있습니다. 꿀 간식을 들고 둥지를 우클릭하면 다시 채우기 쿨타임이 시작됩니다.\""
+    }
+  ],
+  "productivebees/entries/items/bee_helmet.json": [
+    {
+      "old": "\"name\": \"벌 헬멧\",",
+      "new": "\"name\": \"벌 둥지 투구\","
+    },
+    {
+      "old": "\"text\": \"다이아몬드 헬멧에 벌 둥지를 단단히 눌러 붙여 보세요. 둥지의 벌은 플레이어에게 익숙해져 위험할 때 지켜줄 수도 있습니다. 이 헬멧을 쓰면 다른 벌도 플레이어를 적으로 여기지 않아 공격하지 않습니다.\"",
+      "new": "\"text\": \"다이아몬드 투구에 벌 둥지를 단단히 눌러 붙여 보세요. 둥지의 벌은 플레이어에게 익숙해져 위험할 때 지켜줄 수도 있습니다. 이 투구를 쓰면 다른 벌도 플레이어를 적으로 여기지 않아 공격하지 않습니다.\""
+    }
+  ],
+  "productivebees/entries/items/upgrades.json": [
+    {
+      "old": "\"text\": \"벌통에 설치하면 벌이 밖으로 나오지 않고 수분 과정을 모의 처리해 서버 부하를 줄입니다. 필요한 꽃 블록이나 꽃 블록을 담은 먹이 반블록은 벌통 정면을 막지 않도록 바로 아래에 놓아야 합니다.\"",
+      "new": "\"text\": \"벌통에 설치하면 벌이 밖으로 나오지 않고 수분 과정을 모의 처리해 서버 부하를 줄입니다. 필요한 꽃 블록이나 꽃 블록을 담은 먹이 반 블록은 벌통 정면을 막지 않도록 바로 아래에 놓아야 합니다.\""
+    },
+    {
+      "old": "\"name\": \"시뮬레이션된 벌집\",",
+      "new": "\"name\": \"시뮬레이션 벌통\",",
+      "all": true
+    }
+  ],
+  "productivebees/entries/misc/performance.json": [
+    {
+      "old": "\"text\": \"벌은 블록이나 아이템이 아닌 개체이므로 더 많은 시스템 자원을 사용합니다. 특히 벌의 길 찾기와 AI 계산이 큰 부담입니다. 불필요한 계산을 줄이려면 모든 벌에게 집과 필요한 꽃 블록을 마련하고 사육장을 너무 크게 만들지 마세요. 또는 벌통에 시뮬레이터 업그레이드를 설치해 벌 개체가 세계에 나오지 않게 할 수 있습니다.\"",
+      "new": "\"text\": \"벌은 블록이나 아이템이 아닌 엔티티이므로 더 많은 시스템 자원을 사용합니다. 특히 벌의 길 찾기와 AI 계산이 큰 부담입니다. 불필요한 계산을 줄이려면 모든 벌에게 집과 필요한 꽃 블록을 마련하고 사육장을 너무 크게 만들지 마세요. 또는 벌통에 시뮬레이터 업그레이드를 설치해 벌 엔티티가 월드에 나오지 않게 할 수 있습니다.\""
+    }
+  ]
+}

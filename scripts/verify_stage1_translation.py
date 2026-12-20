@@ -78,6 +78,9 @@ TEXT_SHADERS = (
     "assets/minecraft/shaders/core/rendertype_text_intensity.fsh",
     "assets/minecraft/shaders/core/rendertype_text_intensity_see_through.fsh",
 )
+# Productive 계열 JAR 안에 든 공용 라이브러리의 업그레이드 이름이에요. 이후 배포를 추가할 때 함께 늘려요.
+PRODUCTIVELIB_RELEASES = {"8.1-stable.20"}
+PRODUCTIVELIB_LANG = "assets/productivelib/lang/ko_kr.json"
 CHAPTERS = {"auroral": "auroral", "neovitae": "neo_vitae"}
 PACK = "resourcepack/ATM10_Korean"
 QUEST_ROOT = "config/ftbquests/quests"
@@ -246,6 +249,8 @@ def allowed_paths(release_id: str) -> set[str]:
         paths.update(f"overrides/kubejs/{path}" for path in hellish.KEY_LOOT_TABLES)
     if release_id in TEXT_SHADER_RELEASES:
         paths.update(f"{PACK}/{path}" for path in TEXT_SHADERS)
+    if release_id in PRODUCTIVELIB_RELEASES:
+        paths.add(f"{PACK}/{PRODUCTIVELIB_LANG}")
     return paths
 
 

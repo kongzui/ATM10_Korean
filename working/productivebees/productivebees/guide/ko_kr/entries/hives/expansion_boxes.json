@@ -42,7 +42,7 @@
     },
     {
       "type": "multiblock",
-      "name": "수평으로 확장됨",
+      "name": "수평 확장",
       "multiblock": {
         "mapping": {
           "H": "productivebees:advanced_oak_beehive[expanded=left]",

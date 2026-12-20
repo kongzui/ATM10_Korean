@@ -1,17 +1,17 @@
 {
-  "name": "모듈형 원심분리기 코어",
+  "name": "모듈식 원심분리기 코어",
   "icon": "modularbees:modular_centrifuge_core",
   "read_by_default": true,
   "category": "modularbees:centrifuge",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "모듈형 원심분리기 코어",
+      "title": "모듈식 원심분리기 코어",
       "text": "모듈식 원심분리기 멀티블록의 컨트롤러입니다. 구조는 3x3x3이며 아래층 네 모서리는 비웁니다.$(br)원심분리기 구조 벽을 기능 블록으로 바꿔 성능을 높일 수 있습니다.$(br)모듈식 원심분리기끼리는 블록을 공유할 수 없습니다."
     },
     {
       "type": "patchouli:multiblock",
-      "name": "모듈형 원심분리기",
+      "name": "모듈식 원심분리기",
       "multiblock": {
         "pattern": [
           [

@@ -131,7 +131,7 @@
 | Advanced Pattern Provider | 고급 패턴 공급기 | 장치명 | Advanced AE 및 관련 퀘스트 | 확정 | Extended AE의 `확장 패턴 공급기`와 구분 |
 | FE Storage Cell | FE 저장 셀 | 아이템·가이드 분류명 | Applied Flux | 확정 | 개별 아이템명에서는 원문의 `ME`와 용량 등급을 함께 보존 |
 | Flux Accessor | 플럭스 접근기 | 장치명 | Applied Flux | 확정 | `Flux Networks`의 플럭스 플러그·포인트와 구분 |
-| Redstone Crystal | 레드스톤 결정 | 재료명 | Applied Flux | 확정 | Productive Bees의 동적 벌 이름은 검색성을 위해 `레드스톤 크리스탈`을 유지 |
+| Redstone Crystal | 레드스톤 결정 | 재료명 | Applied Flux | 확정 | Productive Bees의 벌 이름도 `레드스톤 결정 벌` |
 | Energy Processor | 에너지 프로세서 | 회로명 | Applied Flux | 확정 | 인쇄 회로와 프레스는 AE2 회로 계열 명명 규칙을 따름 |
 | Expanded Pattern Provider | ME 확대 패턴 공급기 | 장치명 | Expanded AE | 확정 | Extended AE의 `ME 확장 패턴 공급기`, Advanced AE의 `고급 패턴 공급기`와 구분 |
 | Ender Storage Component | 엔더 저장 부품 | 아이템명 | EnderDrives | 확정 | AE2의 `저장 부품` 계열 명명 규칙을 따름 |
@@ -506,20 +506,32 @@
 
 ### 품질 재검수 14순위 · Productive Bees·Trees
 
-14~17순위 절은 재검수 전에 미리 정한 기준이다. 해당 계열을 반영하기 전까지 산출물에는 옛 표기가 남아 있다.
-
 | 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
 |---|---|---|---|---|---|
 | 벌 이름 | 재료 확정 이름 + `벌` | 표기 규칙 | Productive Bees와 퀘스트 | 확정 | `철(Iron) 벌`처럼 영어를 괄호로 덧붙이지 않고 `철 벌`. 괄호가 있으면 `철 벌`로 검색되지 않고 퀘스트 제목과 어긋남. 재료 이름은 원래 모드의 확정 이름을 따름 |
 | Comb / Hive / Nest / Expansion Box | 벌집 조각 / 벌통 / 둥지 / 확장 상자 | 아이템·블록명 | Productive Bees·Trees와 퀘스트 | 확정 |  |
+| Comb Block | 벌집 조각 블록 | 블록명 | Productive Bees와 퀘스트 | 확정 | 바닐라 Honeycomb Block 표기. 동적 이름은 `%s의 벌집 조각 블록` |
+| Slimy / Withered / Skeletal / Ashy Mining Bee | 슬라임 벌 / 위더 벌 / 해골 벌 / 잿빛 채굴 벌 | 벌 이름 | Productive Bees와 퀘스트 | 확정 | `점액질`, `시든`, `골격`, `애시` X |
+| ~ Shroombee, BlazBee, CreeBee, ZomBee, RuBee | 원문 유지 | 말장난 벌 이름 | Productive Bees와 퀘스트 | 확정 | 음역하면 말장난과 검색어가 모두 사라짐 |
+| Soul Bee / Spirit Bee | 소울 벌 / 영혼 벌 | 벌 이름 | Productive Bees | 확정 | 둘 다 `영혼 벌`이 되면 구별되지 않아 Soul만 음역 |
+| Feeding Slab | 먹이 반 블록 | 블록명 | Productive Bees와 퀘스트 | 확정 | 바닐라 반 블록 띄어쓰기. `먹이 반블록` X |
+| Modular (Modular Bees) | 모듈식 | 이름 요소 | Modular Bees | 확정 | `모듈식 벌통`, `모듈식 원심분리기`. `모듈형` X |
+| Export / Import Hatch | 출력 해치 / 입력 해치 | 블록명 | Modular Bees | 확정 | `내보내기 해치` X |
+| Upgrade: ~ (Productive Lib) | ~ 업그레이드 | 아이템명 | Productive 계열 공용 업그레이드 | 확정 | Productivity Alpha~Omega는 `생산성 업그레이드 알파~오메가`, Speedier는 `고속`, BaBee는 `새끼 벌`, AdultBee는 `성체 벌` |
+| Breeding (벌) | 교배 | 게임 용어 | Productive Bees와 퀘스트 | 확정 | 벌 둘을 짝지어 다른 벌을 얻는 기능. `번식` X |
+| Leaves / Stripped ~ / Potted ~ | ~ 잎 / 껍질 벗긴 ~ / 화분에 심은 ~ 묘목 | 블록명 어순 | Productive Trees | 확정 | 바닐라 어순. 문장 속 일반 명사는 `나뭇잎` 허용. 월계수만 아이템 `월계수 잎`과 구별해 `월계수 나뭇잎` |
+| Hanging Sign / Pressure Plate | 매다는 표지판 / 압력판 | Minecraft 공식 블록명 | 전체 프로젝트 | 확정 | `매달린 표지판`, `감압판` X. 다른 나무 모드에 남은 표기는 해당 계열 검수 때 교체 |
+| Red / Golden Delicious, Beliy Naliv (Apple) | 레드 딜리셔스 / 골든 딜리셔스 / 벨리 날리브 사과 | 실제 품종명 | Productive Trees와 퀘스트 | 확정 | `그래니 스미스 사과`와 같은 음역. `빨간색 맛있는 사과` X |
+| 창작 나무 이름 | 음역 | 표기 규칙 | Productive Trees와 퀘스트 | 확정 | 블랙 엠버, 블루 욘더, 브라운 앰버, 케이브 드웰러, 파이어크래커, 플리커링 선, 퍼플 스파이럴, 리플링 버드나무, 슬라이미 딜라이트, 소울 트리, 스파클 체리, 썬더 볼트, 타임 트래블러, 워터 원더, 문라이트 매직 배롱나무. Foggy Blast는 `포기`로 읽히지 않게 `포그 블라스트` |
 
 ### 품질 재검수 15순위 · 전력(Powah·Flux·Extreme Reactors·Ender IO)
+
+15~17순위 절은 재검수 전에 미리 정한 기준이다. 해당 계열을 반영하기 전까지 산출물에는 옛 표기가 남아 있다.
 
 | 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
 |---|---|---|---|---|---|
 | Vibrant (Ender IO) | 생동 | 이름 요소 | Ender IO와 연동 콘텐츠 | 확정 | `생동 합금`, `생동 수정`, `생동 축전기 뱅크`. `활기찬` X |
 | Spawner (Ender IO) | 몬스터 생성기 | 블록·아이템명 | Ender IO | 확정 | `동력 몬스터 생성기`, `부서진 몬스터 생성기` |
-| Pressure Plate | 압력판 | Minecraft 공식 블록명 | 전체 프로젝트 | 확정 | `감압판` X. 1.21 바닐라 표기 |
 | Raw ~ (원석) | ~ 원석 | 재료 형태명 | 전체 프로젝트 | 확정 | 바닐라 `철 원석`. `가공 전 ~` X |
 | Reactor (Extreme Reactors·Powah) | 원자로 | 구조물 용어 | Extreme Reactors·Powah와 퀘스트 | 확정 |  |
 | Energizer / Reprocessor / Fluidizer | 에너자이저 / 재처리기 / 유체화기 | 멀티블록명 | Extreme Reactors와 퀘스트 | 확정 |  |

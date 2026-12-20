@@ -1,0 +1,262 @@
+{
+  "family": "productive",
+  "guide_files": 112,
+  "revised_files": 63,
+  "edits": 94,
+  "files": {
+    "modularbees/categories/centrifuge.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "modularbees/entries/beehive/core.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "modularbees/entries/beehive/dragon.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "modularbees/entries/beehive/export.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "modularbees/entries/beehive/feeder.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "modularbees/entries/beehive/overclocker.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "modularbees/entries/beehive/stacker.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "modularbees/entries/centrifuge/core.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "modularbees/entries/centrifuge/export.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "modularbees/entries/centrifuge/overclocker.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/categories/bees_hive.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/categories/bees_solitary.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/categories/bees_worker.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/categories/genetics.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/categories/guide.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/categories/misc.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/hive/blazing.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/hive/experience.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/hive/iron.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/hive/netherite.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/hive/prismarine.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/hive/skeletal.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/hive/withered.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/hive/zombie.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/solitary/ashy_mining.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/solitary/blue_banded.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/solitary/chocolate_mining.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/solitary/digger.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/solitary/green_carpenter.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/solitary/leafcutter.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/solitary/mason.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/solitary/neon_cuckoo.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/solitary/nomad.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/solitary/reed.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/solitary/resin.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/solitary/sweat.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/solitary/yellow_black_carpenter.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/wild/draconic.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/wild/ender.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/wild/slimy.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/worker/lumber.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/bees/worker/quarry.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/blocks/bee_jar.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/blocks/bottler.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/blocks/catcher.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "productivebees/entries/blocks/feeder.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "productivebees/entries/blocks/gene_indexer.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/blocks/incubator.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/genetics/attributes.json": {
+      "edits": 7,
+      "style_signals": []
+    },
+    "productivebees/entries/genetics/collecting.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/genetics/transferring.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/guide/start.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "productivebees/entries/hives/advanced_hives.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/hives/dragon_egg_hive.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "productivebees/entries/hives/expansion_boxes.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/hives/nests.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivebees/entries/items/bee_helmet.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "productivebees/entries/items/upgrades.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "productivebees/entries/misc/performance.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivetrees/categories/stuff.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivetrees/categories/treetap.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivetrees/categories/treetap_missing.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "productivetrees/entries/guide/start.json": {
+      "edits": 1,
+      "style_signals": []
+    }
+  },
+  "remaining_style_signals": {},
+  "errors": []
+}

@@ -1,0 +1,10 @@
+{
+  "block.modularbees.modular_export": "벌통 출력 해치",
+  "block.modularbees.dragon_breath": "드래곤의 숨결",
+  "block.modularbees.modular_centrifuge_core": "모듈식 원심분리기",
+  "block.modularbees.me_centrifuge_export": "원심분리기 ME 출력 해치",
+  "item.modularbees.dragon_breath_bucket": "드래곤의 숨결 양동이",
+  "fluid_type.modularbees.dragon_breath": "드래곤의 숨결",
+  "modularbees.tooltip.electrode_power": "속도 향상: x%s",
+  "modularbees.chat.multiple_heater": "원심분리기 하나에 히터가 여러 개 있습니다."
+}

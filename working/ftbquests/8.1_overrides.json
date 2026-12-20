@@ -1888,7 +1888,7 @@
     "첫 번째이자 가장 쉬운 재료는 &5다크 막대기&r입니다. 직접 캐는 &8다크 젬&r과 &c언데드 나무&r에서 얻는 &c언데드 판자&r만 있으면 됩니다. \\n\\n다음은 &5강화된 반전된 포텐시아&r입니다. 만들기 어렵지 않습니다. &7반전된 포텐시아&r를 만든 뒤 &a환경 축전기&r에 넣어 두고 번개를 맞히면 됩니다! \\n\\n마지막 재료는 &a빈 약속&r이 줄줄이 필요한 작업입니다. 주입을 아주 많이 해야 합니다. \\n\\n&4피&r를 넉넉히 준비해 두셨길 바랍니다! 말 나온 김에, &5철퇴&r도 &4피&r로 가득 채워야 합니다."
   ],
   "quest.750B6316267CF574.quest_desc": [
-    "벌집이 비어 있고 어두운 곳에 있으면 작은 벌 손님, 해골 벌이 찾아올 수 있습니다. \\n\\n이 손님에게 &8위더 장미&r를 먹이면 &8시든 벌&r이 됩니다."
+    "벌통이 비어 있고 어두운 곳에 있으면 작은 벌 손님, 해골 벌이 찾아올 수 있습니다. \\n\\n이 손님에게 &8위더 장미&r를 먹이면 &8위더 벌&r이 됩니다."
   ],
   "quest.752DD0BF36B70D88.quest_desc": [
     "바닐라 &2&lMinecraft&r에서도 화로는 충분히 빠르지 않은데, 모드 환경에서는 오죽할까요!?\\n\\n다행히 &7&lIron Furnaces&r가 제련 속도를 크게 높여 줍니다! \\n\\n이 모드의 퀘스트는 &c&lGenerator Galore&r와 같은 챕터에 있습니다."
@@ -4245,5 +4245,391 @@
   "quest.7F8E50FA436DB4E6.quest_desc": [
     "&d케이싱을 씌운 체인 드라이브&r는 벨트처럼 여러 축을 한 줄로 연결합니다.\\n\\n렌치로 회전할 수 있고 서로 바로 붙어 있어야 회전을 이어 전달한다는 차이가 있습니다.\\n\\n벨트와 마찬가지로 원래 축의 속도, 피로도 단위, 회전 방향을 그대로 전달합니다.&d&r&e&r&8&r&d&r&6&r&d&r&r&e&r&8"
   ],
-  "quest.7F8E50FA436DB4E6.title": "&d케이싱을 씌운 체인 드라이브"
+  "quest.7F8E50FA436DB4E6.title": "&d케이싱을 씌운 체인 드라이브",
+  "quest.003AA945CACCD641.quest_subtitle": "공물대에서 제작",
+  "quest.003FF3813A864BA1.quest_subtitle": "용암 벌에게 기묘한 물질 양동이를 먹이세요",
+  "quest.003FF3813A864BA1.title": "기묘한 물질 벌",
+  "quest.00A17728A387B426.quest_desc": [
+    "나무 둥지는 목수 벌과 파란색 줄무늬 벌을 유인합니다.\\n\\n짙은 참나무 둥지는 3종류의 벌을 유인합니다.\\n\\n나무 둥지는 오버월드의 어느 생물 군계에나 설치할 수 있습니다."
+  ],
+  "quest.00FD36C207845895.quest_desc": [
+    "이 벌을 유인하려면 엔드에 흑요석 둥지를 설치하세요."
+  ],
+  "quest.019CC48531E7759B.quest_subtitle": "드래곤 스틸 대장간에서 제작",
+  "quest.019CC48531E7759B.title": "얼음 드래곤 스틸 벌",
+  "quest.01F7F3589EBD8872.quest_subtitle": "Shroombee에게 갈색 버섯을 먹이세요",
+  "quest.02F3133A9006BC1E.quest_subtitle": "철/석탄 벌 생성 알 위에 용융 강철을 부으세요",
+  "quest.041CDB45450A67E0.title": "듀라티움 벌",
+  "quest.05422E444126FDA6.title": "진홍빛 철 벌",
+  "quest.05F8458AB4A6950B.quest_subtitle": "다이아몬드 벌에게 보이드시머 구를 먹이세요",
+  "quest.06044B4452A6B720.quest_desc": [
+    "모래 둥지를 사막 생물 군계에 설치하면 초콜릿 채굴 벌이나 잿빛 채굴 벌을 유인합니다."
+  ],
+  "quest.065196033249A0AA.quest_subtitle": "철 벌 생성 알을 가공 전 바이오폴리머와 합금하세요",
+  "quest.06B352AE90DD0D3E.quest_desc": [
+    "&8BlazBee&r가 &4흑요석 벌 생성 알&r을 수분시키면 &2무한의 벌 생성 알&r로 바뀝니다."
+  ],
+  "quest.06B6786122F3DAF9.quest_desc": [
+    "벌이 일할 수 있는 시간대에 영향을 줍니다. 이 특성은 &a주행성&r, &d야행성&r, &c주야 활동&r의 3단계입니다. &a주행성&r 벌은 낮에만, &d야행성&r 벌은 밤에만 일하며, &c주야 활동&r 벌은 밤낮 언제든지 일할 수 있습니다. 우리가 원하는 것은 &c주야 활동&r입니다. BeeBee는 기본적으로 &c주야 활동&r 특성을 지닙니다. &a&l생산성&r 퀘스트에서 설명했듯이 이 벌은 디 아더에서 발견되는 매우 치명적인 벌입니다.\\n\\n그 벌을 상대하고 싶지 않다면 다른 방법도 있습니다. 밤에 벌을 울타리에 묶어 두면 &d야행성&r이 되고, 그 벌을 낮에도 울타리에 묶어 두면 &c주야 활동&r으로 변할 수 있습니다. 기본적으로 &d야행성&r인 유령 벌이나 Shroombee를 사용하면 한 단계를 건너뛸 수 있습니다."
+  ],
+  "quest.06B6786122F3DAF9.quest_subtitle": "잠은 약한 자들이나 자는 거죠",
+  "quest.06B6786122F3DAF9.title": "&e&l행동",
+  "quest.08A3292277D2FDE2.title": "물 정수 벌",
+  "quest.097DE7038A746847.quest_subtitle": "갈대 둥지에서 스폰됩니다",
+  "quest.09FD3D0B9BCAEB5A.quest_desc": [
+    "자갈 둥지는 강이나 해변 생물 군계에서 벌을 유인합니다.",
+    "",
+    "잿빛 채굴 벌, 초콜릿 채굴 벌, 땅파기 벌을 유인합니다."
+  ],
+  "quest.09FD3D0B9BCAEB5A.quest_subtitle": "강과 해변 생물 군계의 벌을 유인합니다",
+  "quest.0B2210804594E7B8.quest_subtitle": "그냥 제작하면 됩니다",
+  "quest.0B2210804594E7B8.title": "비전 정수 벌",
+  "quest.0BCB7E97BC566683.quest_subtitle": "철 벌 생성 알 6개를 원심분리해 망간 벌 생성 알 1개를 만드세요",
+  "quest.0D5D76B3551CD5A7.quest_desc": [
+    "네, 이름이 Aluminium Bee예요."
+  ],
+  "quest.0D97CDE92F3B1A83.quest_subtitle": "납/다이아몬드/백금 벌 생성 알 위에 용융 엔더리움을 부으세요",
+  "quest.0D97CDE92F3B1A83.title": "엔더리움 벌",
+  "quest.0E345B5B625E6235.title": "대지 정수 벌",
+  "quest.0FB1FC640471363A.title": "경험치 벌",
+  "quest.104BF57D4A006688.quest_subtitle": "땅파기 벌에게 스컬크 블록을 먹이세요",
+  "quest.109AD73F016D576B.quest_desc": [
+    "바닐라 방식으로 &9벌통&r을 만들어 작은 양봉장을 꾸려 보세요!\\n\\n벌통 하나에는 벌을 3마리까지 넣을 수 있지만, 오래 쓰지는 않을 거예요.\\n\\n벌은 알맞은 꽃이 있어야 꿀과 벌집 조각을 만듭니다. 바닐라 벌은 어떤 꽃이든 사용할 수 있지만, 이 모드의 벌 대부분은 특정 블록이 필요합니다! 자세한 내용은 JEI에서 확인하세요."
+  ],
+  "quest.10DF9DE4B6C03D6B.quest_subtitle": "자연의 제단에서 제작",
+  "quest.10DF9DE4B6C03D6B.title": "타락한 금 벌",
+  "quest.114D668C691A2BDF.quest_subtitle": "잿빛 채굴 + 결정질",
+  "quest.117241986C99E475.quest_desc": [
+    "빛나는 벌을 초콜릿 채굴 벌과 교배하여 레드스톤 벌을 얻으세요!"
+  ],
+  "quest.117241986C99E475.quest_subtitle": "빛나는 + 초콜릿 채굴",
+  "quest.128A14A3842325FE.quest_desc": [
+    "고급 벌통에 설치하면 벌이 더 이상 벌통 밖으로 직접 나오지 않고, 꽃 블록까지 다녀오는 과정이 모의 처리됩니다.\\n\\n벌통 앞에 필요한 꽃 블록을 놓거나, 벌이 필요로 하는 블록 또는 아이템을 담은 먹이 반 블록을 놓으세요. 올바른 설치법은 먹이 반 블록 퀘스트에서 확인할 수 있습니다.\\n\\n벌이 사라지는 일을 막고 벌통에 벌을 넣고 빼기 쉬워지므로 설치를 적극 권장합니다."
+  ],
+  "quest.128A14A3842325FE.quest_subtitle": "벌은 아직 진짜일까요?",
+  "quest.13CAD46F4B229AB4.quest_subtitle": "자연의 제단에서 제작",
+  "quest.13CAD46F4B229AB4.title": "주입된 철 벌",
+  "quest.1404BB8956D5F8C7.quest_subtitle": "중요한 것 중에서는 가장 덜 중요한 특성",
+  "quest.14623D25561BA61B.quest_desc": [
+    "주로 포획기에 사용합니다."
+  ],
+  "quest.14623D25561BA61B.quest_subtitle": "기계의 작동 범위를 넓힙니다",
+  "quest.150FB369BEFFCBBF.quest_subtitle": "은/주석 벌 생성 알 위에 용융 루미움을 부으세요",
+  "quest.15288215A4BA2596.quest_subtitle": "다이아몬드 벌에게 장밋빛 석영 블록을 먹이세요",
+  "quest.15288215A4BA2596.title": "장밋빛 석영 벌",
+  "quest.15C9CCCC8E06D430.title": "검은 석영 벌",
+  "quest.170C31F3BAF050BC.quest_subtitle": "재처리기에서 제작",
+  "quest.17419401147B5C02.quest_desc": [
+    "둥지로 벌을 유인하는 방법 외에도, 대부분의 벌은 &e교배&r나 &9변환&r으로 만들어야 합니다.",
+    "",
+    "&e벌 교배&r는 벌 2마리에게 특정 아이템을 먹여 짝짓게 하는 방식입니다.",
+    "",
+    "&9벌 변환&r은 벌에게 특정 아이템을 먹여 새로운 벌로 바꾸는 방식입니다."
+  ],
+  "quest.17419401147B5C02.quest_subtitle": "벌과 벌의 이야기",
+  "quest.176ACC61DC206E55.quest_subtitle": "Shroombee에게 진홍빛 균을 먹이세요",
+  "quest.17989643018D00C1.quest_desc": [
+    "벌통에서 꿀이 뚝뚝 떨어지는 게 거슬리나요? 다행히 쉬운 해결책이 있어요.\\n\\n고급 벌통의 병 슬롯에 &e스펀지&r를 넣으면 더 이상 떨어지지 않습니다."
+  ],
+  "quest.17989643018D00C1.quest_subtitle": "이제 뚝!",
+  "quest.17989643018D00C1.title": "뚝뚝 떨어지는 꿀 막기",
+  "quest.17B18040EFA37F86.quest_subtitle": "방사성 벌에게 폴로늄 알갱이를 먹이세요",
+  "quest.17B18040EFA37F86.title": "폐방사성 벌",
+  "quest.196E55B64667AE35.quest_desc": [
+    "아래 이미지처럼 벌통 앞에 먹이 반 블록을 놓고 벌이 필요로 하는 꽃을 올려둘 수 있습니다.\\n",
+    "{image:atm:textures/questpics/bees/feeder.png width:175 height:100 align:center fit:true}"
+  ],
+  "quest.196E55B64667AE35.quest_subtitle": "먹이 반 블록 놓기",
+  "quest.198EDBAC1D6E2339.quest_desc": [
+    "엔더 벌을 키울 때 필요합니다."
+  ],
+  "quest.1A0672C7509271B3.quest_subtitle": "다이아몬드 벌에게 형석을 먹이세요",
+  "quest.1A4FAE5705B53753.title": "공기 정수 벌",
+  "quest.1ACB3EDBCB732514.quest_subtitle": "황 벌에게 모나자이트 블록을 먹이세요",
+  "quest.1B79F794EDAA810A.quest_desc": [
+    "교배실에서는 벌 두 마리를 자동으로 교배할 수 있습니다. 같은 종류끼리 교배하거나 서로 다른 2종류를 교배해 세 번째 종류를 만들 수 있습니다(예: 잿빛 채굴 + 결정질 → 철). 같은 조합에서 나올 수 있는 벌이 여러 종류라면(예: 잿빛 채굴 + 결정질 → 알루미늄) 벌 한 마리를 꺼냈다가 다시 넣어 결과를 바꾸세요.\\n\\n각 슬롯에 교배 재료(보통 꽃)와 벌 케이지를 넣으세요. 벌이 든 벌 케이지에 마우스를 올리고 Shift를 누르면 교배 재료를 확인할 수 있습니다(예: 드라코닉 벌은 드라코닉 가루 2개).\\n\\n그리고... 무슨 일이 있어도 F.Bee.I가 쫓아올 짓은 하지 마세요. 정말 쫓아온다면 수치의 전당에 이름을 올려 드릴게요."
+  ],
+  "quest.1B79F794EDAA810A.quest_subtitle": "아기 만들기 2: 전기 벌갈루",
+  "quest.1C0F4D1610530FEC.quest_subtitle": "드래곤 스틸 대장간에서 제작",
+  "quest.1C0F4D1610530FEC.title": "화염 드래곤 스틸 벌",
+  "quest.1C474B46AECCCFE9.quest_subtitle": "자갈 또는 돌 둥지에서 스폰",
+  "quest.1D995548A159F291.quest_subtitle": "유령 벌에게 소울륨 단검을 먹이세요",
+  "quest.1DC407272D9D9CCE.quest_subtitle": "각성 제작",
+  "quest.1EBD5E4410A6DF34.quest_subtitle": "유령 벌에게 소울륨 단검을 먹이세요",
+  "quest.2182492BCC1B33D8.quest_desc": [
+    "벌통에 설치하면 꿀이 전달될 때마다 5% 확률로 새끼 벌이 스폰됩니다.\\n\\n포획기에 설치하면 새끼 벌만 잡습니다.\\n\\n여러 개를 설치하면 확률이 더 높아집니다."
+  ],
+  "quest.21FDF07571B5DCA7.quest_subtitle": "철 벌에게 프라이모젤 구를 먹이세요",
+  "quest.2226555D9552236E.quest_subtitle": "대부분의 나무 둥지에서 스폰됩니다",
+  "quest.22647504C37E547C.quest_subtitle": "방사성 벌에게 시아나이트 블록을 먹이세요",
+  "quest.22CF5AD56C1BB8D5.quest_subtitle": "다이아몬드 벌에게 다크 블록을 먹이세요",
+  "quest.244ACD7024566001.quest_subtitle": "땀 벌에게 얼음을 먹이세요",
+  "quest.24888CAD50B32B04.quest_subtitle": "돌 둥지에서 스폰",
+  "quest.24B147D251D0CFFF.quest_subtitle": "금 벌에게 블레이즈블룸 구를 먹이세요",
+  "quest.264BFB8C5F79616F.quest_desc": [
+    "눈 덮인 생물 군계에 눈 둥지를 설치하면 땀 벌을 유인합니다."
+  ],
+  "quest.26B3AE1E77A84BCB.quest_desc": [
+    "&9오스뮴 벌 생성 알&r, &b충전된 서투스 석영&r, &8천령석&r을 용암에 던지면 &e천령 오스뮴 벌 생성 알이 만들어집니다."
+  ],
+  "quest.26B3AE1E77A84BCB.title": "천령 오스뮴 벌",
+  "quest.26FB7A789981BD3C.quest_subtitle": "석탄 벌에게 흑연 블록을 먹이세요",
+  "quest.26FB7A789981BD3C.title": "흑연 벌",
+  "quest.2982D38BD5EE6349.quest_desc": [
+    "뒤틀린 숲에서 이 벌을 찾을 수 있습니다. 뒤틀린 균을 키울 때도 2% 확률로 둥지를 얻습니다."
+  ],
+  "quest.2982D38BD5EE6349.quest_subtitle": "Shroombee에게 뒤틀린 균을 먹이세요",
+  "quest.2A559D527BC88DEC.quest_desc": [
+    "&9공간 벌 생성 알&r과 &8천령 강철 블록&r을 용암에 던지면 천령 강철 벌 생성 알이 만들어집니다."
+  ],
+  "quest.2A559D527BC88DEC.title": "천령 강철 벌",
+  "quest.2AEC294578952BFD.quest_subtitle": "청금석 + 해골",
+  "quest.2BE538246C672689.quest_desc": [
+    "주조소에서 &#F2EB2EVibranium 벌 생성 알&r 위에 &#9332D9용융 Unobtainium&r을 부으세요."
+  ],
+  "quest.2C29683DA28A8D47.quest_subtitle": "재처리기에서 제작",
+  "quest.2C29683DA28A8D47.title": "인사나이트 벌",
+  "quest.2CA4D7253DA1825F.quest_subtitle": "나무 둥지에서 스폰",
+  "quest.2E0275C21D3F0DA3.quest_desc": [
+    "드라코닉 벌과 혼동하지 마세요."
+  ],
+  "quest.2E0275C21D3F0DA3.quest_subtitle": "와이번 융합 제작",
+  "quest.2E51F09F6D9E5EF8.quest_desc": [
+    "교배를 담당하는 벌입니다."
+  ],
+  "quest.2F2597122C6202EF.quest_subtitle": "원자 단조기에서 제작",
+  "quest.3054D016D2EF25FF.quest_subtitle": "금/은 벌 생성 알 위에 용융 일렉트럼을 부으세요",
+  "quest.309059DEDEE7AECD.quest_subtitle": "수집 벌에게 셜커 껍데기를 먹이세요",
+  "quest.3155E4212045BC8E.quest_desc": [
+    "흑요석 둥지를 엔드에 설치하면 드라코닉 벌을 유인합니다.",
+    "",
+    "이 둥지에는 꿀 간식 대신 드래곤의 숨결이 필요합니다."
+  ],
+  "quest.3157BD833FCE8CD3.quest_subtitle": "용암 벌에게 스올의 불 양동이를 먹이세요",
+  "quest.3157BD833FCE8CD3.title": "스올의 불 벌",
+  "quest.31ED0C236C41A837.quest_subtitle": "마그마틱 벌에게 용암 양동이를 먹이세요",
+  "quest.33A0E06FE5CFD8F3.quest_desc": [
+    "&9원심분리기&r는 벌집 조각을 유용한 아이템과 꿀로 가공합니다! 처음에는 일반 &9원심분리기&r를 써도 되지만, 곧 &6전동 원심분리기&r를 마련하는 것이 좋습니다. 전력으로 작동하며 더 빠릅니다!\\n\\n벌집 조각을 가장 잘 처리하는 방법은 &c가열 원심분리기&r입니다. 속도가 훨씬 빠르고, 벌집 조각 대신 &a벌집 조각 블록&r을 처리합니다!\\n\\n모든 원심분리기는 속도 업그레이드로 더 빠르게 만들 수 있습니다."
+  ],
+  "quest.3466C70EB256026B.title": "화염 정수 벌",
+  "quest.35FE9C3395491433.quest_subtitle": "철 벌 생성 알에 압력을 가하세요",
+  "quest.36541A2179A7E76B.quest_subtitle": "BlazBee에게 베니토아이트 광석을 먹이세요",
+  "quest.37045B986619A03D.quest_subtitle": "노란 목수 벌 + 녹색 목수 벌",
+  "quest.371E09ED2A3F6BDC.quest_desc": [
+    "밤에요!"
+  ],
+  "quest.371E09ED2A3F6BDC.quest_subtitle": "어두운 곳의 빈 고급 벌통에서 스폰",
+  "quest.37367101B3DAA70F.quest_desc": [
+    "잿빛 채굴 벌은 흙, 자갈, 모래 둥지에서 스폰됩니다."
+  ],
+  "quest.37367101B3DAA70F.quest_subtitle": "흙 둥지에서 스폰됩니다",
+  "quest.379B33D0BCBC47AA.quest_subtitle": "재처리기에서 제작",
+  "quest.37CD9BF281903F56.quest_subtitle": "Shroombee에게 빨간색 버섯을 먹이세요",
+  "quest.399882F3C51DD282.quest_subtitle": "해골 벌에게 위더 장미를 먹이세요",
+  "quest.399882F3C51DD282.title": "위더 벌",
+  "quest.39A19138C501B16F.quest_desc": [
+    "늪 생물 군계에서 슬라임 둥지를 사용해 슬라임 벌을 유인할 수 있습니다."
+  ],
+  "quest.39A19138C501B16F.quest_subtitle": "&9슬라임 둥지 필요",
+  "quest.3B5095CEDD9FB323.quest_subtitle": "에너자이저로 제작",
+  "quest.3CB7AB928D3E1CC6.quest_subtitle": "에너자이저로 제작",
+  "quest.3D63868AC4393EBC.title": "경험치 벌",
+  "quest.3DA5F622E3266AE5.quest_subtitle": "재처리기에서 제작",
+  "quest.3DB5874FA93FDA50.quest_subtitle": "에메랄드 벌 생성 알 3개를 전기분해해 베릴륨 벌 생성 알을 만드세요",
+  "quest.3E301F3EEC8C763A.quest_desc": [
+    "새끼 벌의 성장 속도를 높이거나 새로운 생성 알을 만드는 데 사용할 수 있습니다.\\n\\n새끼 벌이 든 벌 케이지와 꿀 간식 20개를 넣으면 성체로 자랍니다.\\n\\n생성 알을 만들려면 원하는 벌의 유전자를 꿀 간식과 결합한 뒤, 이 기계에 해당 꿀 간식과 알을 넣으세요.\\n\\n유전자의 최대 순도는 100%이며, 이때 알이 벌 생성 알로 바뀔 확률도 100%입니다.",
+    "{@pagebreak}",
+    "벌을 케이지에서 꺼내지 않고도 유전자를 적용할 수 있습니다. 원하는 유전자 샘플이 든 꿀 간식과 대상 벌이 든 벌 케이지를 부화기에 함께 넣으세요."
+  ],
+  "quest.3E301F3EEC8C763A.quest_subtitle": "새끼 벌 어린이집",
+  "quest.3EB6CBA0B1374BDD.quest_subtitle": "드래곤 스틸 대장간에서 제작",
+  "quest.3EB6CBA0B1374BDD.title": "번개 드래곤 스틸 벌",
+  "quest.40E4F1172A164DD1.quest_subtitle": "정글에서 코코아 꼬투리를 부수면 확률적으로 스폰됩니다",
+  "quest.41CF7CAEE4F60CCD.quest_subtitle": "네더에서 빛나는 벌을 유인합니다",
+  "quest.41D0CC616B762F4C.quest_desc": [
+    "&9플루익스 벌 생성 알&r과 &8엔트로 가루&r를 물에 던지면 엔트로 벌 생성 알이 만들어집니다."
+  ],
+  "quest.41FD145B911BD625.quest_subtitle": "은 벌 생성 알을 영혼 불에 던지세요",
+  "quest.421851D4D39910DB.quest_desc": [
+    "벌이 대상을 공격할 때 독침을 잃을 확률에 영향을 줍니다. 앞에서 설명한 3가지 특성보다는 덜 중요하지만 그래도 알아둘 만합니다. 이 특성은 &a약함&r, &9보통&r, &d중간&r, &c강함&r의 4단계이며, 우리가 원하는 것은 &c강함&r입니다. 드라코닉 벌과 흑요석 벌 등 일부 벌은 기본 지구력이 강해 공격해도 독침을 유지할 수 있습니다."
+  ],
+  "quest.421851D4D39910DB.quest_subtitle": "덜 중요한 특성 중 하나",
+  "quest.439B5FDAC84271A2.title": "티타늄 벌",
+  "quest.447CAC472A99835B.quest_subtitle": "눈 둥지에서 스폰됩니다",
+  "quest.47A57DF7964D71B9.quest_subtitle": "그냥 제작하면 됩니다",
+  "quest.486060882E507CF1.quest_subtitle": "흙 둥지에서 스폰됩니다",
+  "quest.49776AC58E535E6A.quest_subtitle": "재처리기에서 제작",
+  "quest.4C47EB9D2CE26BC6.quest_subtitle": "네더의 석영 둥지에서 스폰됩니다",
+  "quest.4ED01E04D55999D9.quest_subtitle": "BeeBee 생성 알 위에 녹은 우루 금속을 부으세요",
+  "quest.50ED69AEEE808B24.quest_subtitle": "물 벌에게 액체 리튬 양동이를 먹이세요",
+  "quest.516289A040EE9FDC.quest_subtitle": "결정질 + 네온 뻐꾸기",
+  "quest.52B22C07818981D0.quest_subtitle": "니켈/구리 벌 생성 알 위에 용융 콘스탄탄을 부으세요",
+  "quest.54CBCD9D2F1AD907.quest_subtitle": "다이아몬드 벌에게 비전 수정 블록을 먹이세요",
+  "quest.5563BD4934297522.quest_desc": [
+    "다이아몬드 벌과 슬라임 벌을 교배해 에메랄드 벌을 만드세요!"
+  ],
+  "quest.5563BD4934297522.quest_subtitle": "다이아몬드 + 슬라임",
+  "quest.5867713D016143A6.title": "비전 벌",
+  "quest.589EB4602E3F9EEE.quest_desc": [
+    "주석 벌은 결정질 벌과 잿빛 채굴 벌을 교배해 얻습니다."
+  ],
+  "quest.589EB4602E3F9EEE.quest_subtitle": "잿빛 채굴 + 결정질",
+  "quest.59135B04FC7C3E61.quest_subtitle": "철 벌에게 클로그룸 블록을 먹이세요",
+  "quest.5962DC39E5874FB9.quest_subtitle": "청금석 + 해골",
+  "quest.5A9B2246E33065A5.quest_desc": [
+    "벌이 생산 주기마다 만드는 벌집 조각의 양에 영향을 줍니다. 이 특성은 &a보통&r, &9중간&r, &d높음&r, &c매우 높음&r의 4단계이며, 우리가 원하는 것은 &c매우 높음&r입니다.\\n\\n이 특성은 KamikazBee와 BeeBee에서 얻을 수 있습니다. BeeBee는 디 아더에서 자연적으로 스폰되지만 매우 치명적입니다. 그런 벌을 상대하고 싶지 않다면 KamikazBee를 이용하세요.\\n\\nKamikazBee를 얻으려면 벌 둥지 투구가 필요합니다. 투구를 쓴 상태에서 몹에게 공격받으면(또는 스스로 화살을 쏴 맞으면) 30% 확률로 KamikazBee가 나타납니다. 매우 빠르고 공격자를 찌르므로(공격자가 플레이어 자신이면 예외) 재빨리 잡거나 포획기를 사용하는 편이 좋습니다."
+  ],
+  "quest.5A9B2246E33065A5.quest_subtitle": "가장 중요한 특성",
+  "quest.5AE851B8074BC7E6.title": "레드스톤 결정 벌",
+  "quest.5B969BF6F00A84D8.quest_subtitle": "RuBee 생성 알 6개를 원심분리해 크롬 벌 생성 알 1개를 만드세요",
+  "quest.5CC9CB0911954215.quest_desc": [
+    "갈대 둥지는 모든 오버월드 생물 군계에서 작동하며, 석공 벌이나 갈대 벌을 유인합니다."
+  ],
+  "quest.5D71589555637DB0.quest_subtitle": "드라코닉 벌에게 앵글사이트 광석을 먹이세요",
+  "quest.5DF26D712B643655.quest_subtitle": "아연/구리 벌 생성 알 위에 용융 황동을 부으세요",
+  "quest.5DF26D712B643655.title": "황동 벌",
+  "quest.5F080CFA1DC7F435.quest_subtitle": "네더의 영혼 모래 둥지에서 스폰",
+  "quest.5F1784E562C29B66.quest_desc": [
+    "&5엔드 스톤 둥지&r를 만들고 엔드로 가서 엔더 벌을 잡아 보세요!"
+  ],
+  "quest.5F1784E562C29B66.quest_subtitle": "&9엔드 스톤 둥지 필요",
+  "quest.614937A2F5823F3E.quest_subtitle": "네더의 네더 벽돌 둥지에서 스폰",
+  "quest.618411DCC5C1A13C.quest_subtitle": "방사성 벌에게 플루토늄 가루를 먹이세요",
+  "quest.655FB110E5F66DF0.quest_subtitle": "고대 벌에게 섀도우펄스 구를 먹이세요",
+  "quest.65A7307F9858ECB5.quest_desc": [
+    "벌의 공격성과 플레이어를 찌를 가능성에 영향을 줍니다. 덜 중요한 특성이지만, 벌을 밖에 꺼내 두고 작업할 때는 공격적이지 않은 편이 좋습니다. 이 특성은 &a온순함&r, &9보통&r, &c적대적&r, &d공격적&r의 4단계입니다. 솔직히 단계마다 어떤 차이가 있는지는 저도 잘 몰라요. 확실한 건 &d공격적&r 벌은 건드리지 않아도 플레이어를 찌른다는 점입니다. 꿀 간식을 먹이면 벌의 공격성이 낮아집니다."
+  ],
+  "quest.65A7307F9858ECB5.quest_subtitle": "제발 그만 좀 쏴요!",
+  "quest.66324D7D0C51AEAC.quest_desc": [
+    "업그레이드 기반은 Productive Bees의 여러 업그레이드를 제작하는 재료입니다."
+  ],
+  "quest.677D0E27CAD7B145.quest_subtitle": "분홍 슬라임 벌에게 에테르 가스 양동이를 먹이세요",
+  "quest.6786B08C30D26037.quest_desc": [
+    "이 벌을 얻으려면 먼저 잿빛 채굴 벌이 필요합니다.",
+    "",
+    "잿빛 채굴 벌이 둥지에 자리 잡으면 유목민 벌이 그 둥지를 차지할 수 있습니다."
+  ],
+  "quest.6786B08C30D26037.quest_subtitle": "잿빛 채굴 벌이 있는 둥지에서 스폰됩니다",
+  "quest.683B58B699D4D381.quest_subtitle": "파란색 줄무늬 벌이 있는 둥지에서 스폰됩니다",
+  "quest.6BEE3578BD2C713C.quest_subtitle": "흙 둥지에서 스폰됩니다",
+  "quest.6D484150536536B9.quest_desc": [
+    "이 둥지는 &e결정질 벌&r을 유인합니다. 꿀 간식 대신 네더 석영이 필요합니다.",
+    "",
+    "석영 블록은 섬세한 손길 곡괭이로 캐는 것이 가장 쉽습니다.",
+    "",
+    "팁: Silent Gear 도구를 황동으로 만들면 섬세한 손길 특성이 붙습니다."
+  ],
+  "quest.6DBF9CAB37B9BBF3.quest_subtitle": "벌의 생산성이 120% 증가합니다",
+  "quest.6DC826659699E638.quest_subtitle": "레드스톤 벌 생성 알과 일렉트럼 벌 생성 알을 충돌시키세요",
+  "quest.6DF215923418F56F.quest_subtitle": "경험치 벌에게 슈퍼 마법 부여 형판을 먹이세요",
+  "quest.6DF215923418F56F.title": "슈퍼 경험치 벌",
+  "quest.6E4C3B87FABE9EFA.quest_subtitle": "구리/주석 벌 생성 알 위에 용융 청동을 부으세요",
+  "quest.6E819CCD57B15D54.quest_desc": [
+    "주조소에서 &#F2EB2EAllthemodium 벌 생성 알&r 위에 &#4CE688용융 Vibranium&r을 부으세요."
+  ],
+  "quest.6EFFF0DC80C1C8A3.quest_desc": [
+    "주조소에서 &#944A12고대 벌 생성 알&r 위에 &#F2EB2E용융 Allthemodium&r을 부으세요."
+  ],
+  "quest.6F7AC41B703028CC.quest_subtitle": "구리/은 벌 생성 알 위에 용융 시그널륨을 부으세요",
+  "quest.6F7AC41B703028CC.title": "시그널륨 벌",
+  "quest.6F978C4D561F35EC.quest_desc": [
+    "보틀러는 두 가지 일을 합니다. 꿀을 병에 담고, 벌을 짓눌러 유전자를 얻습니다.\\n\\n벌에게서 유전자를 얻으려면 보틀러 위에 한 블록을 비우고 피스톤을 설치하세요.\\n\\n벌을 보틀러 위에 두고 피스톤을 작동시키면 벌이 짓눌려 유전자가 나옵니다. 이렇게 나온 병을 원심분리기에 넣으세요.\\n\\n참고: 보틀러에 빈 병을 꼭 넣어 두세요.",
+    "{image:atm:textures/questpics/bees/bottler.png width:100 height:150 align:1}"
+  ],
+  "quest.6F978C4D561F35EC.quest_subtitle": "여보, 벌들이 납작해졌어요",
+  "quest.70FB4088084018D3.quest_subtitle": "재처리기에서 제작",
+  "quest.715588642623A8A1.title": "석영 농축 철 벌",
+  "quest.7277D695C4CB7840.quest_subtitle": "에너자이저로 제작",
+  "quest.734A72A4C898BDFB.quest_subtitle": "주석/철 벌 생성 알 위에 용융 인바를 부으세요",
+  "quest.73C70B15582958A5.quest_desc": [
+    "&e흙 둥지&r는 오버월드의 어느 생물 군계에나 설치해 벌을 유인할 수 있습니다.",
+    "",
+    "잿빛 채굴 벌, 초콜릿 채굴 벌, 가위벌을 유인합니다."
+  ],
+  "quest.73C70B15582958A5.quest_subtitle": "모든 오버월드 생물 군계",
+  "quest.74B3E4B62FA9565E.quest_subtitle": "공물대에서 제작",
+  "quest.75CD4EE6A542D687.quest_subtitle": "결정질 + 잿빛 채굴",
+  "quest.761D21C6FBD13EE1.title": "페리도트 벌",
+  "quest.76E94639E90FEB4E.quest_subtitle": "어두운 곳의 빈 고급 벌통에서 스폰",
+  "quest.76E94639E90FEB4E.title": "해골 벌",
+  "quest.7941938014E97A30.quest_desc": [
+    "벌을 타고 날고 싶었던 적이 있나요?\\n\\n범블 벌은 월드에 자연적으로 스폰되며 탈것으로 사용할 수 있습니다!\\n\\n&6막대 간식&r을 만들고 범블 벌에 안장을 얹은 뒤 하늘로 날아 보세요!"
+  ],
+  "quest.7941938014E97A30.quest_subtitle": "오버월드의 범블 벌 둥지에서 스폰됩니다",
+  "quest.79CA2F401982C04F.quest_subtitle": "아르카누스 벌에게 룬 블록을 먹이세요",
+  "quest.79CA2F401982C04F.title": "룬 벌",
+  "quest.79D6A251FE3761B3.quest_desc": [
+    "슬라임 둥지를 늪 생물 군계에 설치하면 슬라임 벌을 유인합니다."
+  ],
+  "quest.7AE1459B0B862737.quest_subtitle": "그냥 제작하면 됩니다",
+  "quest.7B0CE182D3FE3035.quest_subtitle": "2칸 높이 꽃은 MA 에센스로 제작할 수 있습니다",
+  "quest.7B40A9DAA119DE59.quest_subtitle": "결정질 + 네온 뻐꾸기",
+  "quest.7B5A0BFD47D96BDE.quest_desc": [
+    "주변을 날아다니는 벌을 잡는 데 사용됩니다.\\n\\n필터 업그레이드로 잡을 벌을 지정할 수 있고, 새끼 벌 업그레이드로 새끼 벌만 잡을 수도 있습니다."
+  ],
+  "quest.7B72CF322A3C985D.quest_desc": [
+    "&8흑요석 벌&r이 &4레드스톤 벌 생성 알&r을 수분시키면 &2플럭스 가루 벌 생성 알&r로 바뀝니다."
+  ],
+  "quest.7B72CF322A3C985D.title": "플럭스 가루 벌",
+  "quest.7B99AA20DC55263C.title": "안티모니 벌",
+  "quest.7C651B90A738323E.quest_subtitle": "드라코닉 융합 제작",
+  "quest.7E57964F6AD5B060.quest_subtitle": "가위벌이 목마른가 봐요",
+  "quest.7FD3C1784F32F2AF.quest_subtitle": "카오틱 융합 제작",
+  "quest.7FD3C1784F32F2AF.title": "카오스 벌",
+  "task.2153473228DA4678.title": "벌 교배와 변환",
+  "task.359396879CBA62D5.title": "둥지로 벌 스폰하기",
+  "quest.0A11725B41AB45F6.quest_desc": [
+    "이 퀘스트는 AllTheMods 모드팩에 쓰기 위해 &6AllTheMods 스태프&r 또는 &2커뮤니티 기여자&r가 작성했습니다.\\n\\n모든 &6AllTheMods&r 모드팩은 &eAll Rights Reserved&r 라이선스를 따르므로, &6AllTheMods 팀&r이 배포하지 않은 공개 모드팩에서는 명시적인 허가 없이 이 퀘스트를 사용할 수 없습니다.\\n\\n이 퀘스트는 일부러 숨겨 두었습니다. 이 메시지가 보인다면 편집 모드인 상태입니다."
+  ],
+  "quest.05F428C34DD00B61.quest_subtitle": "블루 욘더 + 리플링 버드나무",
+  "quest.10162AD188CB3327.quest_subtitle": "자두 + 레드 딜리셔스 사과",
+  "quest.18A2F6BA778D96B1.quest_desc": [
+    "이 묘목은 보루 잔해 안의 상자에서 찾을 수 있습니다."
+  ],
+  "quest.1D31C515533DAD36.quest_subtitle": "케이브 드웰러 + 소울 트리",
+  "quest.20DDAC076A2479A8.quest_subtitle": "퍼플 스파이럴 + 스파클 체리",
+  "quest.22151D56616559CB.quest_desc": [
+    "이 묘목은 난파선 안의 상자에서 찾을 수 있습니다."
+  ],
+  "quest.25F4D4A723B298A4.quest_subtitle": "레드 딜리셔스 사과 + 자작나무",
+  "quest.289B30DAC960BFF2.quest_desc": [
+    "이 묘목은 엔드 도시 안의 상자에서 찾을 수 있습니다."
+  ],
+  "quest.289B30DAC960BFF2.quest_subtitle": "엔드 도시 상자",
+  "quest.291EE514A1602C46.quest_subtitle": "발사 + 꽃 핀 진달래",
+  "quest.3707C3EDA1C5A0B2.quest_subtitle": "파이어크래커 + 플리커링 선",
+  "quest.427B9C6D95885DE2.quest_subtitle": "레드 딜리셔스 사과 + 꽃 핀 진달래",
+  "quest.4281BCDCE233F65B.quest_desc": [
+    "이 묘목은 고대 도시 안의 상자에서 찾을 수 있습니다."
+  ],
+  "quest.4AEB4BF7624ABA0F.quest_subtitle": "파이어크래커 + 소울 트리",
+  "quest.4C3B7BAEA653587B.quest_desc": [
+    "이 묘목은 사막 피라미드 안의 상자에서 찾을 수 있습니다."
+  ],
+  "quest.526CED9509FAA79B.quest_subtitle": "블루 욘더 + 파이어크래커",
+  "quest.52B2ADE472707372.quest_subtitle": "골든 딜리셔스 사과 + 그래니 스미스 사과",
+  "quest.543F00603790AD3E.quest_subtitle": "제발 이러지 마세요",
+  "quest.5577F49A93ADB19C.quest_desc": [
+    "&lProductive Trees&r는 &lProductive Bees&r의 자매 모드입니다.\\n\\n여러 나무를 얻으려면 수분된 나뭇잎이 필요합니다. 나뭇잎을 수분하려면 꽃가루가, 꽃가루를 얻으려면 벌이 필요합니다.\\n\\n나무 근처에서 꽃을 찾아다니는 벌은 나뭇잎을 자동으로 수분합니다. 벌통에 꽃가루 체 업그레이드를 설치해 꽃가루를 직접 얻어 쓸 수도 있습니다! 하나는 서비스로 드릴게요!"
+  ],
+  "quest.5C26EBA2F58F28F1.quest_subtitle": "레드 딜리셔스 사과 + 벚나무",
+  "quest.5FC92F3794004A98.quest_subtitle": "리플링 버드나무 + 소울 트리",
+  "quest.5FD88ED4937971D7.title": "문라이트 매직 배롱나무 묘목",
+  "quest.6AE0A69DB3CDBCAA.quest_subtitle": "스위트 크랩애플 + 꽃 핀 진달래",
+  "quest.6BF6C7C04F26D8BA.quest_subtitle": "블랙 엠버 + 소울 트리",
+  "quest.71AA40CB2948A8D7.quest_subtitle": "블루 욘더 + 소울 트리",
+  "quest.747BA0DB44A49A4F.quest_subtitle": "레드 딜리셔스 사과 + 동양배",
+  "quest.74CD3FC35F245DF2.quest_subtitle": "블루 욘더 + 플리커링 선",
+  "quest.75CE67D3AA75C798.quest_subtitle": "레드 딜리셔스 사과 + 그래니 스미스 사과",
+  "quest.768C07D1B5EB1FEB.quest_desc": [
+    "이 묘목은 차가운 바다 폐허의 수상한 모래와 수상한 자갈에서 찾을 수 있습니다."
+  ],
+  "quest.76A0592F4C294545.quest_desc": [
+    "제재소는 원목을 잘라 톱밥과 판자를 만듭니다. 판자는 제작대에서 만들 때보다 더 많이 나오고, 톱밥으로는 종이를 만들 수 있습니다.\\n\\n - 올드 퓨스틱 원목에서는 퓨스틱도 나옵니다.\\n - 브라질우드 원목과 로그우드 원목에서는 헤마톡실린도 나옵니다."
+  ],
+  "quest.7A3DD8CAD6A5692D.quest_subtitle": "레드 딜리셔스 사과 + 설탕단풍나무",
+  "quest.25D8BE0280B6E7F1.quest_desc": [
+    "이 퀘스트는 AllTheMods 모드팩에 쓰기 위해 &6AllTheMods 스태프&r 또는 &2커뮤니티 기여자&r가 작성했습니다.\\n\\n모든 &6AllTheMods&r 모드팩은 &eAll Rights Reserved&r 라이선스를 따르므로, &6AllTheMods 팀&r이 배포하지 않은 공개 모드팩에서는 명시적인 허가 없이 이 퀘스트를 사용할 수 없습니다.\\n\\n이 퀘스트는 일부러 숨겨 두었습니다. 이 메시지가 보인다면 편집 모드인 상태입니다."
+  ],
+  "quest.750B6316267CF574.title": "&8위더 벌의 벌집 조각 블록"
 }

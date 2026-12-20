@@ -101,11 +101,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "벌통에 설치하면 벌이 밖으로 나오지 않고 수분 과정을 모의 처리해 서버 부하를 줄입니다. 필요한 꽃 블록이나 꽃 블록을 담은 먹이 반블록은 벌통 정면을 막지 않도록 바로 아래에 놓아야 합니다."
+      "text": "벌통에 설치하면 벌이 밖으로 나오지 않고 수분 과정을 모의 처리해 서버 부하를 줄입니다. 필요한 꽃 블록이나 꽃 블록을 담은 먹이 반 블록은 벌통 정면을 막지 않도록 바로 아래에 놓아야 합니다."
     },
     {
       "type": "multiblock",
-      "name": "시뮬레이션된 벌집",
+      "name": "시뮬레이션 벌통",
       "multiblock": {
         "mapping": {
           "H": "productivebees:advanced_oak_beehive[expanded=up]",
@@ -133,7 +133,7 @@
     },
     {
       "type": "multiblock",
-      "name": "시뮬레이션된 벌집",
+      "name": "시뮬레이션 벌통",
       "multiblock": {
         "mapping": {
           "H": "productivebees:advanced_oak_beehive[expanded=left,facing=east]",

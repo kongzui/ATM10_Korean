@@ -445,6 +445,7 @@
     "config/ftbquests/quests/lang/ko_kr/chapters/bumblezone.snbt_merged": "9eb279aa6fa63d0247e88a61ddb814863d98473002fb5496b511543d42fda4f9",
     "config/ftbquests/quests/lang/ko_kr/chapters/cataclysm.snbt": "b5c6c993522c74e096ce2b96d8045802a5141fc2b2d55962d128a1a6ef8b8588",
     "config/ftbquests/quests/lang/ko_kr/chapters/cataclysm.snbt_merged": "b5c6c993522c74e096ce2b96d8045802a5141fc2b2d55962d128a1a6ef8b8588",
+    "config/ftbquests/quests/lang/ko_kr/chapters/chapter_2_the_star.snbt": "90c76468b0895ad9879416d90a23c68d36b6fd61ba88910e97c649ca083c8e29",
     "config/ftbquests/quests/lang/ko_kr/chapters/chapter_2_the_star.snbt_merged": "303e86d1b34e903b109360f0ed7cdb224486f41d5f022ca6f4ccaf1b4e79162c",
     "config/ftbquests/quests/lang/ko_kr/chapters/create.snbt": "649c5dd44e2490dceb1086be0eb9fe134698f2e87b53e923214ce49f453a0a5a",
     "config/ftbquests/quests/lang/ko_kr/chapters/create.snbt_merged": "9448ae9750948791b37a6201d7fb1f7e44cf8586cdeb0839207076b3e86557fd",
@@ -502,9 +503,9 @@
     "config/ftbquests/quests/lang/ko_kr/chapters/pneumaticcraft.snbt_merged": "7ead325d1e2e75f2c081c3031485a501761d11f47413d0fa230d6053ff07d375",
     "config/ftbquests/quests/lang/ko_kr/chapters/powah.snbt": "aae3b384377f6a318f4ff415df99c3650d12c0577160b37f5e983015193411cf",
     "config/ftbquests/quests/lang/ko_kr/chapters/powah.snbt_merged": "aae3b384377f6a318f4ff415df99c3650d12c0577160b37f5e983015193411cf",
-    "config/ftbquests/quests/lang/ko_kr/chapters/productive_bees.snbt": "6893df3a8557f8e506fca3ca7faf594d27f59780dce76a98b502e0b2773b7e90",
+    "config/ftbquests/quests/lang/ko_kr/chapters/productive_bees.snbt": "f227f2fd35da5ea9d1e90c85049f14c6e26f3a37fe721f21d6e1adb2f40e41f4",
     "config/ftbquests/quests/lang/ko_kr/chapters/productive_bees.snbt_merged": "6893df3a8557f8e506fca3ca7faf594d27f59780dce76a98b502e0b2773b7e90",
-    "config/ftbquests/quests/lang/ko_kr/chapters/productive_trees.snbt": "626aa4f60f7b75df16393a6d88161f82e4f22702a55986869737e315b9be50f8",
+    "config/ftbquests/quests/lang/ko_kr/chapters/productive_trees.snbt": "7404acbc4f544ea0b72fe6e159ff0ea3e67838e3215e56f1dcb9540c460d0b9c",
     "config/ftbquests/quests/lang/ko_kr/chapters/productive_trees.snbt_merged": "626aa4f60f7b75df16393a6d88161f82e4f22702a55986869737e315b9be50f8",
     "config/ftbquests/quests/lang/ko_kr/chapters/pylons.snbt": "a147e5af50c4efceb5e2b1a6f491f4790aa3ac7a22c57b498074deffebc22117",
     "config/ftbquests/quests/lang/ko_kr/chapters/pylons.snbt_merged": "a147e5af50c4efceb5e2b1a6f491f4790aa3ac7a22c57b498074deffebc22117",
@@ -1849,7 +1850,7 @@
   },
   "matches": [],
   "counts": {
-    "quest_files": 973,
+    "quest_files": 974,
     "kubejs_files": 873,
     "quest_chapters": 66
   },

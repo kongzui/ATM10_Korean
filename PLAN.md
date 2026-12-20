@@ -9,13 +9,22 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
+## 재검수 14순위 · Productive Bees·Trees · 게임 적용 완료, 배포 대기
+
+- [x] 언어 5,326키 중 1,991키, 퀘스트 721키 중 247키, 가이드 112파일 중 63파일 수정.
+- [x] 번역이 빠져 있던 `productivelib` 업그레이드 이름·안내 27키 추가.
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 71파일 선택 적용.
+- [ ] 사용자가 게임 화면을 확인한 뒤 8.1-stable.21 제작 여부 결정.
+- [ ] 15순위 전력 계열부터 이어서 진행. 초안 상태는 재검수 계획의 `15순위 이후 초안`에 있어요.
+
+[재검수 보고](versions/8.1/reports/quality_rereview_productive.md).
+
 ## 재검수 13순위 · Create 계열 · 게임 적용 완료, 배포 대기
 
 - [x] 워커 초안 전체 검토와 보정. 언어 4,987키 중 713키, 퀘스트 189키 중 28키 수정.
 - [x] 설명·발전 과제·퀘스트 속 이름을 실제 아이템 이름과 대조해 통일.
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 7파일 선택 적용.
 - [ ] 사용자가 게임 화면을 확인한 뒤 8.1-stable.21 제작 여부 결정.
-- [ ] 14순위 Productive Bees·Trees부터 이어서 진행. 초안 상태는 재검수 계획의 `14순위 이후 초안`에 있어요.
 
 [재검수 보고](versions/8.1/reports/quality_rereview_create.md).
 

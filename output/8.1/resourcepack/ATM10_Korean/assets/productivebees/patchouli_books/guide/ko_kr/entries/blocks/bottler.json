@@ -10,7 +10,7 @@
     },
     {
       "type": "multiblock",
-      "name": "보틀러 및 원심분리기",
+      "name": "보틀러와 원심분리기",
       "multiblock": {
         "mapping": {
           "H": "productivebees:centrifuge",

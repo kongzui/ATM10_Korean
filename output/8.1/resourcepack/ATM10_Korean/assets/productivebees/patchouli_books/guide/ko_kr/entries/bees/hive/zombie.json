@@ -7,7 +7,7 @@
     {
       "type": "patchouli:text",
       "title": "ZomBee",
-      "text": "벌집이 어둠 속에서 비어 있으면 고급 벌통으로 이동합니다.",
+      "text": "어두운 곳에 빈 고급 벌통이 있으면 들어와 삽니다.",
       "anchor": "zombie"
     },
     {

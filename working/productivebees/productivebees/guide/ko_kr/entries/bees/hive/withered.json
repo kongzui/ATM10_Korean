@@ -1,13 +1,13 @@
 {
-  "name": "시든 벌",
+  "name": "위더 벌",
   "icon": "productivebees:wither_skull_chip",
   "read_by_default": true,
   "category": "productivebees:bees_hive",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "시든 벌",
-      "text": "$(l:bees/hive/skeletal)골격 벌$(/l)에게 위더 장미를 먹이면 얻을 수 있습니다.",
+      "title": "위더 벌",
+      "text": "$(l:bees/hive/skeletal)해골 벌$(/l)에게 위더 장미를 먹이면 얻을 수 있습니다.",
       "anchor": "withered"
     },
     {
