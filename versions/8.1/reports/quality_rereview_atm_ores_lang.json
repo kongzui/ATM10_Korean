@@ -78,8 +78,8 @@
       "english_keys": 1796,
       "translated_keys": 1796,
       "keys_without_jar_english": 0,
-      "revised": 181,
-      "kept": 1615,
+      "revised": 190,
+      "kept": 1606,
       "revised_keys": [
         "block.allthecompressed.baobab_log_1x",
         "block.allthecompressed.baobab_log_2x",
@@ -217,6 +217,15 @@
         "block.allthecompressed.spirited_crystal_block_7x",
         "block.allthecompressed.spirited_crystal_block_8x",
         "block.allthecompressed.spirited_crystal_block_9x",
+        "block.allthecompressed.vibrant_alloy_block_1x",
+        "block.allthecompressed.vibrant_alloy_block_2x",
+        "block.allthecompressed.vibrant_alloy_block_3x",
+        "block.allthecompressed.vibrant_alloy_block_4x",
+        "block.allthecompressed.vibrant_alloy_block_5x",
+        "block.allthecompressed.vibrant_alloy_block_6x",
+        "block.allthecompressed.vibrant_alloy_block_7x",
+        "block.allthecompressed.vibrant_alloy_block_8x",
+        "block.allthecompressed.vibrant_alloy_block_9x",
         "block.allthecompressed.xychorium_storage_blue_1x",
         "block.allthecompressed.xychorium_storage_blue_2x",
         "block.allthecompressed.xychorium_storage_blue_3x",
@@ -266,8 +275,8 @@
     }
   },
   "translated_keys": 2662,
-  "revised": 219,
-  "kept": 2443,
+  "revised": 228,
+  "kept": 2434,
   "remaining_style_signals": {},
   "errors": []
 }

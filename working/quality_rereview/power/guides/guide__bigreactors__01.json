@@ -1,0 +1,318 @@
+{
+  "bigreactors/entries/energizer/part-cell.json": [
+    {
+      "old": "\"crafting.title1\": \"Energy Cell\"",
+      "new": "\"crafting.title1\": \"에너지 셀\""
+    },
+    {
+      "old": "$(l)Mandatory:$() yes$(br)$(l)Valid positions:$() inside the Energizer$(br)$(l)Graphical interface:$() no",
+      "new": "$(l)필수 여부:$() 있음$(br)$(l)설치 가능 위치:$() 에너자이저 내부$(br)$(l)화면:$() 없음"
+    }
+  ],
+  "bigreactors/entries/energizer/part-computerport.json": [
+    {
+      "old": "\"crafting.title1\": \"Computer Port\"",
+      "new": "\"crafting.title1\": \"컴퓨터 포트\""
+    },
+    {
+      "old": "$(l)Mandatory:$() no$(br)$(l)Valid positions:$() any face (not on frame)$(br)$(l)Graphical interface:$() no",
+      "new": "$(l)필수 여부:$() 없음$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)화면:$() 없음"
+    }
+  ],
+  "bigreactors/entries/energizer/part-fechargingport.json": [
+    {
+      "old": "\"crafting.title1\": \"FE Charging Port\"",
+      "new": "\"crafting.title1\": \"FE 충전 포트\""
+    },
+    {
+      "old": "$(l)Mandatory:$() no$(br)$(l)Valid positions:$() any face (not on frame)$(br)$(l)Graphical interface:$() yes",
+      "new": "$(l)필수 여부:$() 없음$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)화면:$() 있음"
+    },
+    {
+      "old": "Forge 충전 포트는 에너자이저",
+      "new": "FE 충전 포트는 에너자이저"
+    }
+  ],
+  "bigreactors/entries/energizer/part-powerportfe.json": [
+    {
+      "old": "\"crafting.title1\": \"Passive FE Power Port\"",
+      "new": "\"crafting.title1\": \"수동형 FE 전력 포트\""
+    },
+    {
+      "old": "$(l)Mandatory:$() no$(br)$(l)Valid positions:$() any face (not on frame)$(br)$(l)Graphical interface:$() yes",
+      "new": "$(l)필수 여부:$() 없음$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)화면:$() 있음"
+    }
+  ],
+  "bigreactors/entries/energizer/part-powerportfe_active.json": [
+    {
+      "old": "\"crafting.title1\": \"Active FE Power Port\"",
+      "new": "\"crafting.title1\": \"능동형 FE 전력 포트\""
+    },
+    {
+      "old": "$(l)Mandatory:$() no$(br)$(l)Valid positions:$() any face (not on frame)$(br)$(l)Graphical interface:$() yes",
+      "new": "$(l)필수 여부:$() 없음$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)화면:$() 있음"
+    }
+  ],
+  "bigreactors/entries/fluidizer/part-fluidinjector.json": [
+    {
+      "old": "\"crafting.title1\": \"Fluid Injector\"",
+      "new": "\"crafting.title1\": \"유체 주입기\""
+    },
+    {
+      "old": "$(l)Mandatory:$() see $(l:bigreactors:fluidizer/operational_mode)operational mode$(/l)$(br)$(l)Valid positions:$() any face (not on frame)$(br)$(l)Graphical interface:$() no",
+      "new": "$(l)필수 여부:$() $(l:bigreactors:fluidizer/operational_mode)작동 방식$(/l) 참고$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)화면:$() 없음"
+    }
+  ],
+  "bigreactors/entries/fluidizer/part-outputport.json": [
+    {
+      "old": "\"crafting.title1\": \"Output Port\"",
+      "new": "\"crafting.title1\": \"출력 포트\""
+    },
+    {
+      "old": "$(l)Mandatory:$() at least one is required$(br)$(l)Valid positions:$() any face (not on frame)$(br)$(l)Graphical interface:$() no",
+      "new": "$(l)필수 여부:$() 최소 하나$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)화면:$() 없음"
+    }
+  ],
+  "bigreactors/entries/fluidizer/part-powerport.json": [
+    {
+      "old": "\"crafting.title1\": \"Power Port\"",
+      "new": "\"crafting.title1\": \"전력 포트\""
+    },
+    {
+      "old": "$(l)Mandatory:$() at least one is required$(br)$(l)Valid positions:$() any face (not on frame)$(br)$(l)Graphical interface:$() no",
+      "new": "$(l)필수 여부:$() 최소 하나$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)화면:$() 없음"
+    }
+  ],
+  "bigreactors/entries/fluidizer/part-solidinjector.json": [
+    {
+      "old": "\"crafting.title1\": \"Solid Injector\"",
+      "new": "\"crafting.title1\": \"고체 주입기\""
+    },
+    {
+      "old": "$(l)Mandatory:$() see $(l:bigreactors:fluidizer/operational_mode)operational mode$(/l)$(br)$(l)Valid positions:$() any face (not on frame)$(br)$(l)Graphical interface:$() yes",
+      "new": "$(l)필수 여부:$() $(l:bigreactors:fluidizer/operational_mode)작동 방식$(/l) 참고$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)화면:$() 있음"
+    }
+  ],
+  "bigreactors/entries/intro/first.json": [
+    {
+      "old": "\"title2\": \"Control Rod\"",
+      "new": "\"title2\": \"제어봉\""
+    },
+    {
+      "old": "\"title1\": \"Fuel Rod\"",
+      "new": "\"title1\": \"연료봉\""
+    },
+    {
+      "old": "\"title2\": \"Access Port\"",
+      "new": "\"title2\": \"반입출 포트\""
+    }
+  ],
+  "bigreactors/entries/reactor/part-forgefluidport.json": [
+    {
+      "old": "\"title1\": \"Reinforced (Passive)\"",
+      "new": "\"title1\": \"강화 (수동형)\""
+    },
+    {
+      "old": "\"title2\": \"Reinforced (Active)\"",
+      "new": "\"title2\": \"강화 (능동형)\""
+    },
+    {
+      "old": "$(l)필수:$() 아니요$(br)$(l)설치 가능 위치: $() 모든 면(프레임에 없음)$(br)$(l)종류: $() 강화$(br)$(l)화면: $() 아니오$(br)$(l)렌치:$()$(l:bigreactors:misc/wrench)렌치$(/l)포트 모드를 전환하는 데 사용할 수 있습니다.",
+      "new": "$(l)필수 여부:$() 없음$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)종류:$() 강화$(br)$(l)화면:$() 없음$(br)$(l)렌치:$() $(l:bigreactors:misc/wrench)렌치$(/l)로 포트 모드를 전환할 수 있습니다."
+    }
+  ],
+  "bigreactors/entries/reactor/part-forgepowertap.json": [
+    {
+      "old": "\"title1\": \"Basic (Passive)\"",
+      "new": "\"title1\": \"기본 (수동형)\""
+    },
+    {
+      "old": "\"title2\": \"Reinforced (Passive)\"",
+      "new": "\"title2\": \"강화 (수동형)\""
+    },
+    {
+      "old": "\"title1\": \"Basic (Active)\"",
+      "new": "\"title1\": \"기본 (능동형)\""
+    },
+    {
+      "old": "\"title2\": \"Reinforced (Active)\"",
+      "new": "\"title2\": \"강화 (능동형)\""
+    },
+    {
+      "old": "$(l)필수:$() 아니요$(br)$(l)설치 가능 위치: $() 모든 면(프레임에 없음)$(br)$(l)종류:$() 모두$(br)$(l)화면: $() 아니오$(br)$(l)전원 시스템: $() 포지 에너지",
+      "new": "$(l)필수 여부:$() 없음$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)종류:$() 전체$(br)$(l)화면:$() 없음$(br)$(l)전력 체계:$() Forge Energy"
+    }
+  ],
+  "bigreactors/entries/reactor/part-mekanismfluidport.json": [
+    {
+      "old": "\"crafting.title1\": \"Reinforced (Passive)\"",
+      "new": "\"crafting.title1\": \"강화 (수동형)\""
+    },
+    {
+      "old": "$(l)Mandatory:$() no$(br)$(l)Valid positions:$() any face (not on frame)$(br)$(l)Variants:$() Reinforced$(br)$(l)Graphical interface:$() no",
+      "new": "$(l)필수 여부:$() 없음$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)종류:$() 강화$(br)$(l)화면:$() 없음"
+    },
+    {
+      "old": "원자로 속 유체에 Mekanism 회전식 조합법이 있으면 증기를 자동으로 기체로 바꾸며, 조합법에 정의된 변환 비율을 따릅니다.",
+      "new": "원자로 속 유체에 Mekanism 회전식 제작법이 있으면 증기를 자동으로 기체로 바꾸며, 제작법에 정의된 변환 비율을 따릅니다."
+    }
+  ],
+  "bigreactors/entries/reprocessor/part-fluidinjector.json": [
+    {
+      "old": "\"crafting.title1\": \"Fluid Injector\"",
+      "new": "\"crafting.title1\": \"유체 주입기\""
+    },
+    {
+      "old": "$(l)Mandatory:$() one, and only one, is required$(br)$(l)Valid positions:$() any vertical face (not on frame)$(br)$(l)Graphical interface:$() no",
+      "new": "$(l)필수 여부:$() 정확히 하나$(br)$(l)설치 가능 위치:$() 틀이 아닌 수직 면$(br)$(l)화면:$() 없음"
+    }
+  ],
+  "bigreactors/entries/reprocessor/part-outputport.json": [
+    {
+      "old": "\"crafting.title1\": \"Output Port\"",
+      "new": "\"crafting.title1\": \"출력 포트\""
+    },
+    {
+      "old": "$(l)Mandatory:$() one, and only one, is required$(br)$(l)Valid positions:$() any vertical face (not on frame)$(br)$(l)Graphical interface:$() yes",
+      "new": "$(l)필수 여부:$() 정확히 하나$(br)$(l)설치 가능 위치:$() 틀이 아닌 수직 면$(br)$(l)화면:$() 있음"
+    }
+  ],
+  "bigreactors/entries/reprocessor/part-powerport.json": [
+    {
+      "old": "\"crafting.title1\": \"Power Port\"",
+      "new": "\"crafting.title1\": \"전력 포트\""
+    },
+    {
+      "old": "$(l)Mandatory:$() one, and only one, is required$(br)$(l)Valid positions:$() any vertical face (not on frame)$(br)$(l)Graphical interface:$() no",
+      "new": "$(l)필수 여부:$() 정확히 하나$(br)$(l)설치 가능 위치:$() 틀이 아닌 수직 면$(br)$(l)화면:$() 없음"
+    }
+  ],
+  "bigreactors/entries/reprocessor/part-wasteinjector.json": [
+    {
+      "old": "\"crafting.title1\": \"Waste Injector\"",
+      "new": "\"crafting.title1\": \"폐기물 주입기\""
+    },
+    {
+      "old": "$(l)Mandatory:$() one, and only one, is required$(br)$(l)Valid positions:$() top face (not on frame)$(br)$(l)Graphical interface:$() yes",
+      "new": "$(l)필수 여부:$() 정확히 하나$(br)$(l)설치 가능 위치:$() 틀이 아닌 위쪽 면$(br)$(l)화면:$() 있음"
+    }
+  ],
+  "bigreactors/entries/energizer/part-casing.json": [
+    {
+      "old": "$(l)Mandatory:$() they are required to build the frame and the faces$(br)$(l)Valid positions:$() any$(br)$(l)Graphical interface:$() no",
+      "new": "$(l)필수 여부:$() 틀과 면에 필요$(br)$(l)설치 가능 위치:$() 어디든$(br)$(l)화면:$() 없음"
+    }
+  ],
+  "bigreactors/entries/fluidizer/part-casing.json": [
+    {
+      "old": "$(l)Mandatory:$() they are required to build the frame$(br)$(l)Valid positions:$() any$(br)$(l)Graphical interface:$() no",
+      "new": "$(l)필수 여부:$() 틀에 필요$(br)$(l)설치 가능 위치:$() 어디든$(br)$(l)화면:$() 없음"
+    }
+  ],
+  "bigreactors/entries/fluidizer/part-glass.json": [
+    {
+      "old": "$(l)Mandatory:$() no$(br)$(l)Valid positions:$() any face (not on frame)$(br)$(l)Graphical interface:$() no",
+      "new": "$(l)필수 여부:$() 없음$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)화면:$() 없음"
+    }
+  ],
+  "bigreactors/entries/reactor/part-computerport.json": [
+    {
+      "old": "$(l)필수:$() 아니요$(br)$(l)설치 가능 위치: $() 모든 면(프레임에 없음)$(br)$(l)종류: $() 강화$(br)$(l)화면: $() 아니오",
+      "new": "$(l)필수 여부:$() 없음$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)종류:$() 강화$(br)$(l)화면:$() 없음"
+    }
+  ],
+  "bigreactors/entries/reactor/part-controller.json": [
+    {
+      "old": "$(l)필수:$() 하나 이상이 필요합니다.$(br)$(l)설치 가능 위치: $() 모든 면(프레임에 없음)$(br)$(l)종류:$() 모두$(br)$(l)화면: $() 예",
+      "new": "$(l)필수 여부:$() 최소 하나$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)종류:$() 전체$(br)$(l)화면:$() 있음"
+    }
+  ],
+  "bigreactors/entries/reactor/part-forgechargingport.json": [
+    {
+      "old": "$(l)필수:$() 아니요$(br)$(l)설치 가능 위치: $() 모든 면(프레임에 없음)$(br)$(l)종류:$() 모두$(br)$(l)화면: $() 예",
+      "new": "$(l)필수 여부:$() 없음$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)종류:$() 전체$(br)$(l)화면:$() 있음"
+    },
+    {
+      "old": "\"name\": \"Forge 충전 포트\"",
+      "new": "\"name\": \"FE 충전 포트\""
+    },
+    {
+      "old": "\"title\": \"Forge 충전 포트\"",
+      "new": "\"title\": \"FE 충전 포트\""
+    },
+    {
+      "old": "Forge 충전 포트는 $(l:bigreactors/passive)",
+      "new": "FE 충전 포트는 $(l:bigreactors/passive)"
+    },
+    {
+      "old": "아이템의 에너지 버퍼가 가득 차면 수집할 수 있도록 자동으로 인터페이스 출력 슬롯으로 이동됩니다.$(br2)어떤 이유로든 충전 프로세스를 중지해야 하는 경우 꺼내기 버튼을 눌러 항목을 출력 슬롯으로 즉시 이동하세요.",
+      "new": "아이템의 에너지 버퍼가 가득 차면 출력 슬롯으로 자동 이동합니다.$(br2)충전을 중단하려면 배출 버튼을 눌러 아이템을 즉시 출력 슬롯으로 옮기세요."
+    }
+  ],
+  "bigreactors/entries/reactor/part-fuelrod.json": [
+    {
+      "old": "$(l)필수:$() 예$(br)$(l)설치 가능 위치: 원자로 내부 $()$(br)$(l)종류:$() 모두$(br)$(l)화면: $() 아니오",
+      "new": "$(l)필수 여부:$() 있음$(br)$(l)설치 가능 위치:$() 원자로 내부$(br)$(l)종류:$() 전체$(br)$(l)화면:$() 없음"
+    }
+  ],
+  "bigreactors/entries/reactor/part-glass.json": [
+    {
+      "old": "$(l)필수:$() 아니요$(br)$(l)설치 가능 위치: $() 모든 면(프레임에 없음)$(br)$(l)종류:$() 모두$(br)$(l)화면: $() 아니오",
+      "new": "$(l)필수 여부:$() 없음$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)종류:$() 전체$(br)$(l)화면:$() 없음"
+    },
+    {
+      "old": "유리 블록은 외장 블록 대신 사용하여 원자로 내부를 보여줄 수 있는 장식 요소입니다.",
+      "new": "유리는 외장 대신 사용해 원자로 내부를 보여 주는 장식 블록입니다."
+    }
+  ],
+  "bigreactors/entries/reactor/part-redstoneport.json": [
+    {
+      "old": "$(l)필수:$() 아니요$(br)$(l)설치 가능 위치: $() 모든 면(프레임에 없음)$(br)$(l)종류:$() 모두$(br)$(l)화면: $() 예",
+      "new": "$(l)필수 여부:$() 없음$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)종류:$() 전체$(br)$(l)화면:$() 있음"
+    }
+  ],
+  "bigreactors/entries/reprocessor/part-casing.json": [
+    {
+      "old": "$(l)Mandatory:$() they are required to build the frame$(br)$(l)Valid positions:$() any$(br)$(l)Graphical interface:$() no",
+      "new": "$(l)필수 여부:$() 틀에 필요$(br)$(l)설치 가능 위치:$() 어디든$(br)$(l)화면:$() 없음"
+    }
+  ],
+  "bigreactors/entries/reprocessor/part-collector.json": [
+    {
+      "old": "$(l)Mandatory:$() one, and only one, is required$(br)$(l)Valid positions:$() bottom face (not on frame)$(br)$(l)Graphical interface:$() no",
+      "new": "$(l)필수 여부:$() 정확히 하나$(br)$(l)설치 가능 위치:$() 틀이 아닌 아래쪽 면$(br)$(l)화면:$() 없음"
+    }
+  ],
+  "bigreactors/entries/reprocessor/part-glass.json": [
+    {
+      "old": "$(l)Mandatory:$() no$(br)$(l)Valid positions:$() any vertical face (not on frame)$(br)$(l)Graphical interface:$() no",
+      "new": "$(l)필수 여부:$() 없음$(br)$(l)설치 가능 위치:$() 틀이 아닌 수직 면$(br)$(l)화면:$() 없음"
+    }
+  ],
+  "bigreactors/entries/energizer/howtobuild.json": [
+    {
+      "old": "에너자이저는 에너지 셀로 완전히 채워진 외장 블록과 기타 장치 부품의 조합으로 제작된 3x3x3(최소 크기) 기계입니다.$(br2)각 부품을 배치할 수 있는 위치에 대한 제한 사항은 각 에너자이저 부품 페이지를 확인하세요.",
+      "new": "에너자이저는 외장과 여러 장치 부품으로 만드는 최소 3x3x3 크기의 기계이며, 내부는 에너지 셀로 가득 채워야 합니다.$(br2)부품별 설치 위치 제한은 각 에너자이저 부품 페이지에서 확인하세요."
+    }
+  ],
+  "bigreactors/entries/reactor/active.json": [
+    {
+      "old": "능동 냉각형 원자로는 내부 열을 방출하기 위해 외부 냉각재를 사용하는 원자로입니다.$(br2)냉각재는 공정에서 기화되며, 생성된 증기는 원자로에서 추출되어 하나 이상의 터빈 회전자를 구동할 수 있습니다.",
+      "new": "능동 냉각 원자로는 외부 냉각재로 내부 열을 식히는 원자로입니다.$(br2)냉각재는 이 과정에서 기화되며, 생성된 증기를 꺼내 터빈 하나 이상의 회전자를 돌릴 수 있습니다."
+    }
+  ],
+  "bigreactors/entries/intro/ores.json": [
+    {
+      "old": "The usual source of fuel that will power your Reactors is Yellorite.$(br2)Yellorite can be found in almost all biomes and can be smelted to produce Yellorium ingots.",
+      "new": "원자로의 연료로 가장 흔히 쓰는 광석은 옐로라이트입니다.$(br2)옐로라이트는 거의 모든 생물 군계에서 발견되며, 제련하면 옐로륨 주괴를 얻습니다."
+    },
+    {
+      "old": "Only found in the extreme recesses of hell, Benitoite crystals have some unusual properties that you still haven't found a use for.",
+      "new": "지옥의 가장 깊은 곳에서만 발견되는 베니토아이트 결정에는 아직 쓸모를 찾지 못한 특이한 성질이 있습니다."
+    },
+    {
+      "old": "You need to reach the end of your journey to find these elusive crystals, even if you still don't know how you could use them to your advantage.",
+      "new": "이 구하기 어려운 결정은 여정의 끝에 이르러야 찾을 수 있습니다. 아직 어떻게 활용할지는 모르더라도요."
+    }
+  ]
+}

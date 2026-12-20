@@ -16,7 +16,7 @@
       "type": "crafting-part_usage",
       "crafting.title1": "Collector",
       "crafting.recipe1": "bigreactors:reprocessor/collector",
-      "usage.text": "$(l)Mandatory:$() one, and only one, is required$(br)$(l)Valid positions:$() bottom face (not on frame)$(br)$(l)Graphical interface:$() no"
+      "usage.text": "$(l)필수 여부:$() 정확히 하나$(br)$(l)설치 가능 위치:$() 틀이 아닌 아래쪽 면$(br)$(l)화면:$() 없음"
     }
   ]
 }

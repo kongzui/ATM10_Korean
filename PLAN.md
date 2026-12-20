@@ -9,13 +9,22 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
+## 재검수 15순위 · 전력(Powah·Flux·Extreme Reactors·Ender IO) · 게임 적용 완료, 배포 대기
+
+- [x] 언어 1,540키 중 104키, 퀘스트 110키 중 18키, 가이드 121파일 중 40파일 80곳 수정.
+- [x] `소울라리움`·`생동`·`몬스터 생성기`·`압력판`·`옐로륨 원석`을 Productive Bees·압축 블록·다른 퀘스트까지 통일.
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 52파일 선택 적용.
+- [ ] 사용자가 게임 화면을 확인한 뒤 8.1-stable.21 제작 여부 결정.
+- [ ] 16순위 Modern Industrialization 계열부터 이어서 진행.
+
+[재검수 보고](versions/8.1/reports/quality_rereview_power.md).
+
 ## 재검수 14순위 · Productive Bees·Trees · 게임 적용 완료, 배포 대기
 
 - [x] 언어 5,326키 중 1,991키, 퀘스트 721키 중 247키, 가이드 112파일 중 63파일 수정.
 - [x] 번역이 빠져 있던 `productivelib` 업그레이드 이름·안내 27키 추가.
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 71파일 선택 적용.
 - [ ] 사용자가 게임 화면을 확인한 뒤 8.1-stable.21 제작 여부 결정.
-- [ ] 15순위 전력 계열부터 이어서 진행. 초안 상태는 재검수 계획의 `15순위 이후 초안`에 있어요.
 
 [재검수 보고](versions/8.1/reports/quality_rereview_productive.md).
 

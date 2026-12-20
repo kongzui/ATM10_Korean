@@ -26,14 +26,14 @@
       "type": "bigreactors:crafting1x",
       "title1": "Controller",
       "recipe1": "bigreactors:reactor/basic/controller_ingots_uranium",
-      "title2": "Control Rod",
+      "title2": "제어봉",
       "recipe2": "bigreactors:reactor/basic/controlrod"
     },
     {
       "type": "bigreactors:crafting1x",
-      "title1": "Fuel Rod",
+      "title1": "연료봉",
       "recipe1": "bigreactors:reactor/basic/fuelrod_ingots_uranium",
-      "title2": "Access Port",
+      "title2": "반입출 포트",
       "recipe2": "bigreactors:reactor/basic/solidaccessport"
     },
     {

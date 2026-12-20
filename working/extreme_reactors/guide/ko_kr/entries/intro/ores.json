@@ -7,19 +7,19 @@
     {
       "type": "bigreactors:spotlight-smelting",
       "spotlightItem": "bigreactors:yellorite_ore",
-      "spotlightText": "The usual source of fuel that will power your Reactors is Yellorite.$(br2)Yellorite can be found in almost all biomes and can be smelted to produce Yellorium ingots.",
+      "spotlightText": "원자로의 연료로 가장 흔히 쓰는 광석은 옐로라이트입니다.$(br2)옐로라이트는 거의 모든 생물 군계에서 발견되며, 제련하면 옐로륨 주괴를 얻습니다.",
       "recipe": "bigreactors:smelting/yellorium_from_ore"
     },
     {
       "type": "bigreactors:spotlight-item",
       "spotlightItem": "bigreactors:benitoite_ore",
-      "spotlightText": "Only found in the extreme recesses of hell, Benitoite crystals have some unusual properties that you still haven't found a use for.",
+      "spotlightText": "지옥의 가장 깊은 곳에서만 발견되는 베니토아이트 결정에는 아직 쓸모를 찾지 못한 특이한 성질이 있습니다.",
       "smallItem": "bigreactors:benitoite_crystal"
     },
     {
       "type": "bigreactors:spotlight-item",
       "spotlightItem": "bigreactors:anglesite_ore",
-      "spotlightText": "You need to reach the end of your journey to find these elusive crystals, even if you still don't know how you could use them to your advantage.",
+      "spotlightText": "이 구하기 어려운 결정은 여정의 끝에 이르러야 찾을 수 있습니다. 아직 어떻게 활용할지는 모르더라도요.",
       "smallItem": "bigreactors:anglesite_crystal"
     }
   ]

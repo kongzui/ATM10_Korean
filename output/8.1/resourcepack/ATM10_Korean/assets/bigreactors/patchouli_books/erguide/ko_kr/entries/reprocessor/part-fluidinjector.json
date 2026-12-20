@@ -14,9 +14,9 @@
     },
     {
       "type": "crafting-part_usage",
-      "crafting.title1": "Fluid Injector",
+      "crafting.title1": "유체 주입기",
       "crafting.recipe1": "bigreactors:reprocessor/fluidinjector",
-      "usage.text": "$(l)Mandatory:$() one, and only one, is required$(br)$(l)Valid positions:$() any vertical face (not on frame)$(br)$(l)Graphical interface:$() no"
+      "usage.text": "$(l)필수 여부:$() 정확히 하나$(br)$(l)설치 가능 위치:$() 틀이 아닌 수직 면$(br)$(l)화면:$() 없음"
     }
   ]
 }

@@ -1,0 +1,49 @@
+{
+  "family": "power",
+  "files": {
+    "chapters/powah.snbt": {
+      "english_keys": 40,
+      "translated_keys": 40,
+      "revised": 3,
+      "kept": 37,
+      "revised_keys": [
+        "quest.08245411AFDB63DB.quest_desc",
+        "quest.52E59FCB39D66BCF.quest_desc",
+        "quest.7E92ED270C67FDE5.quest_desc"
+      ]
+    },
+    "chapters/extreme_reactors.snbt": {
+      "english_keys": 70,
+      "translated_keys": 70,
+      "revised": 15,
+      "kept": 55,
+      "revised_keys": [
+        "quest.19DE6EBEA8219E8E.quest_desc",
+        "quest.2AF31F1769085641.quest_desc",
+        "quest.2D592669F4D41793.quest_desc",
+        "quest.354086C858E10154.quest_desc",
+        "quest.3F9D553C9FA64F2A.quest_desc",
+        "quest.4745152F6FF242B3.quest_desc",
+        "quest.476755275B948A5F.quest_desc",
+        "quest.4B9E9497E44D0096.quest_desc",
+        "quest.4ED36AA3766E842B.quest_desc",
+        "quest.501C6B7580453410.quest_desc",
+        "quest.5A615BB74A5CD332.quest_desc",
+        "quest.6ADDFD55AD0DF7D4.quest_desc",
+        "quest.7C4E4793DA887DE4.quest_desc",
+        "task.27D8027E1B88F02A.title",
+        "task.4851C74261B5FA25.title"
+      ]
+    }
+  },
+  "english_keys": 110,
+  "translated_keys": 110,
+  "revised": 18,
+  "kept": 92,
+  "remaining_style_signals": {
+    "chapters/extreme_reactors.snbt:quest.14E5349DD740D026.quest_desc": [
+      "것입니다"
+    ]
+  },
+  "errors": []
+}

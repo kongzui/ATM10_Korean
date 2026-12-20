@@ -1,0 +1,68 @@
+{
+  "bigreactors/entries/turbine/part-forgefluidport.json": [
+    {
+      "old": "\"title1\": \"Basic (Passive)\"",
+      "new": "\"title1\": \"기본 (수동형)\""
+    },
+    {
+      "old": "\"title2\": \"Reinforced (Passive)\"",
+      "new": "\"title2\": \"강화 (수동형)\""
+    },
+    {
+      "old": "\"title1\": \"Basic (Active)\"",
+      "new": "\"title1\": \"기본 (능동형)\""
+    },
+    {
+      "old": "\"title2\": \"Reinforced (Active)\"",
+      "new": "\"title2\": \"강화 (능동형)\""
+    }
+  ],
+  "bigreactors/entries/turbine/part-forgepowertap.json": [
+    {
+      "old": "\"title1\": \"Basic (Passive)\"",
+      "new": "\"title1\": \"기본 (수동형)\""
+    },
+    {
+      "old": "\"title2\": \"Reinforced (Passive)\"",
+      "new": "\"title2\": \"강화 (수동형)\""
+    },
+    {
+      "old": "\"title1\": \"Basic (Active)\"",
+      "new": "\"title1\": \"기본 (능동형)\""
+    },
+    {
+      "old": "\"title2\": \"Reinforced (Active)\"",
+      "new": "\"title2\": \"강화 (능동형)\""
+    }
+  ],
+  "bigreactors/entries/turbine/part-computerport.json": [
+    {
+      "old": "$(l)필수:$() 아니요$(br)$(l)설치 가능 위치: $() 모든 면(프레임에 없음)$(br)$(l)종류: $() 강화$(br)$(l)화면: $() 아니오",
+      "new": "$(l)필수 여부:$() 없음$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)종류:$() 강화$(br)$(l)화면:$() 없음"
+    }
+  ],
+  "bigreactors/entries/turbine/part-forgechargingport.json": [
+    {
+      "old": "$(l)필수:$() 아니요$(br)$(l)설치 가능 위치: $() 모든 면(프레임에 없음)$(br)$(l)종류:$() 모두$(br)$(l)화면: $() 예",
+      "new": "$(l)필수 여부:$() 없음$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)종류:$() 전체$(br)$(l)화면:$() 있음"
+    },
+    {
+      "old": "\"name\": \"Forge 충전 포트\"",
+      "new": "\"name\": \"FE 충전 포트\""
+    },
+    {
+      "old": "\"title\": \"Forge 충전 포트\"",
+      "new": "\"title\": \"FE 충전 포트\""
+    },
+    {
+      "old": "Forge 충전 포트는 터빈에",
+      "new": "FE 충전 포트는 터빈에"
+    }
+  ],
+  "bigreactors/entries/turbine/part-redstoneport.json": [
+    {
+      "old": "$(l)필수:$() 아니요$(br)$(l)설치 가능 위치: $() 모든 면(프레임에 없음)$(br)$(l)종류:$() 모두$(br)$(l)화면: $() 예",
+      "new": "$(l)필수 여부:$() 없음$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)종류:$() 전체$(br)$(l)화면:$() 있음"
+    }
+  ]
+}

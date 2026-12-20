@@ -14,9 +14,9 @@
     },
     {
       "type": "crafting-part_usage",
-      "crafting.title1": "Fluid Injector",
+      "crafting.title1": "유체 주입기",
       "crafting.recipe1": "bigreactors:fluidizer/fluidinjector",
-      "usage.text": "$(l)Mandatory:$() see $(l:bigreactors:fluidizer/operational_mode)operational mode$(/l)$(br)$(l)Valid positions:$() any face (not on frame)$(br)$(l)Graphical interface:$() no"
+      "usage.text": "$(l)필수 여부:$() $(l:bigreactors:fluidizer/operational_mode)작동 방식$(/l) 참고$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)화면:$() 없음"
     }
   ]
 }

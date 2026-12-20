@@ -14,9 +14,9 @@
     },
     {
       "type": "crafting-part_usage",
-      "crafting.title1": "Energy Cell",
+      "crafting.title1": "에너지 셀",
       "crafting.recipe1": "bigreactors:energizer/energizercell",
-      "usage.text": "$(l)Mandatory:$() yes$(br)$(l)Valid positions:$() inside the Energizer$(br)$(l)Graphical interface:$() no"
+      "usage.text": "$(l)필수 여부:$() 있음$(br)$(l)설치 가능 위치:$() 에너자이저 내부$(br)$(l)화면:$() 없음"
     }
   ]
 }

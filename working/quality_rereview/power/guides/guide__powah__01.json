@@ -1,0 +1,20 @@
+{
+  "powah/energy_blocks/energizing.md": [
+    {
+      "old": "처리 속도는 막대의 수와 등급",
+      "new": "주입 속도는 막대의 수와 등급"
+    }
+  ],
+  "powah/items/wrench.md": [
+    {
+      "old": "에너지 주입 오브와 막대처럼",
+      "new": "에너지 주입 오브와 에너지 주입 막대처럼"
+    }
+  ],
+  "powah/materials/uraninite.md": [
+    {
+      "old": "행운 마법부여의 영향",
+      "new": "행운 마법 부여의 영향"
+    }
+  ]
+}

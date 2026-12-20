@@ -14,9 +14,9 @@
     },
     {
       "type": "crafting-part_usage",
-      "crafting.title1": "Power Port",
+      "crafting.title1": "전력 포트",
       "crafting.recipe1": "bigreactors:fluidizer/powerport",
-      "usage.text": "$(l)Mandatory:$() at least one is required$(br)$(l)Valid positions:$() any face (not on frame)$(br)$(l)Graphical interface:$() no"
+      "usage.text": "$(l)필수 여부:$() 최소 하나$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)화면:$() 없음"
     }
   ]
 }

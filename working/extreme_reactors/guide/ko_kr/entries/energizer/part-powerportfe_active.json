@@ -14,9 +14,9 @@
     },
     {
       "type": "crafting-part_usage",
-      "crafting.title1": "Active FE Power Port",
+      "crafting.title1": "능동형 FE 전력 포트",
       "crafting.recipe1": "bigreactors:energizer/powerport_fe_active",
-      "usage.text": "$(l)Mandatory:$() no$(br)$(l)Valid positions:$() any face (not on frame)$(br)$(l)Graphical interface:$() yes"
+      "usage.text": "$(l)필수 여부:$() 없음$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)화면:$() 있음"
     }
   ]
 }

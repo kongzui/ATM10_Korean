@@ -14,9 +14,9 @@
     },
     {
       "type": "crafting-part_usage",
-      "crafting.title1": "Waste Injector",
+      "crafting.title1": "폐기물 주입기",
       "crafting.recipe1": "bigreactors:reprocessor/wasteinjector",
-      "usage.text": "$(l)Mandatory:$() one, and only one, is required$(br)$(l)Valid positions:$() top face (not on frame)$(br)$(l)Graphical interface:$() yes"
+      "usage.text": "$(l)필수 여부:$() 정확히 하나$(br)$(l)설치 가능 위치:$() 틀이 아닌 위쪽 면$(br)$(l)화면:$() 있음"
     }
   ]
 }

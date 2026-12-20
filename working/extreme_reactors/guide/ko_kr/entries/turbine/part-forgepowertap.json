@@ -18,16 +18,16 @@
     },
     {
       "type": "bigreactors:crafting1x",
-      "title1": "Basic (Passive)",
+      "title1": "기본 (수동형)",
       "recipe1": "bigreactors:turbine/basic/passivetap_fe",
-      "title2": "Reinforced (Passive)",
+      "title2": "강화 (수동형)",
       "recipe2": "bigreactors:turbine/reinforced/passivetap_fe"
     },
     {
       "type": "bigreactors:crafting1x",
-      "title1": "Basic (Active)",
+      "title1": "기본 (능동형)",
       "recipe1": "bigreactors:turbine/basic/activetap_fe",
-      "title2": "Reinforced (Active)",
+      "title2": "강화 (능동형)",
       "recipe2": "bigreactors:turbine/reinforced/activetap_fe"
     },
     {

@@ -14,14 +14,14 @@
     },
     {
       "type": "bigreactors:crafting1x",
-      "title1": "Reinforced (Passive)",
+      "title1": "강화 (수동형)",
       "recipe1": "bigreactors:reactor/reinforced/passivefluidport_forge",
-      "title2": "Reinforced (Active)",
+      "title2": "강화 (능동형)",
       "recipe2": "bigreactors:reactor/reinforced/activefluidport_forge"
     },
     {
       "type": "bigreactors:part_usage",
-      "text": "$(l)필수:$() 아니요$(br)$(l)설치 가능 위치: $() 모든 면(프레임에 없음)$(br)$(l)종류: $() 강화$(br)$(l)화면: $() 아니오$(br)$(l)렌치:$()$(l:bigreactors:misc/wrench)렌치$(/l)포트 모드를 전환하는 데 사용할 수 있습니다."
+      "text": "$(l)필수 여부:$() 없음$(br)$(l)설치 가능 위치:$() 틀이 아닌 모든 면$(br)$(l)종류:$() 강화$(br)$(l)화면:$() 없음$(br)$(l)렌치:$() $(l:bigreactors:misc/wrench)렌치$(/l)로 포트 모드를 전환할 수 있습니다."
     }
   ]
 }

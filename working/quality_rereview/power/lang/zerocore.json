@@ -1,0 +1,5 @@
+{
+  "zerocore:api.multiblock.validation.invalid_part_for_frame": "이 블록은 기계 프레임에 사용할 수 없습니다.",
+  "zerocore:api.multiblock.validation.invalid_part_for_sides": "이 블록은 기계 측면에 사용할 수 없습니다.",
+  "zerocore:api.multiblock.validation.invalid_foreign_part": "이 블록은 다른 기계에 속해 있습니다."
+}

@@ -1,0 +1,170 @@
+{
+  "family": "power",
+  "guide_files": 121,
+  "revised_files": 40,
+  "edits": 80,
+  "files": {
+    "bigreactors/entries/energizer/howtobuild.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "bigreactors/entries/energizer/part-casing.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "bigreactors/entries/energizer/part-cell.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "bigreactors/entries/energizer/part-computerport.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "bigreactors/entries/energizer/part-fechargingport.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "bigreactors/entries/energizer/part-powerportfe.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "bigreactors/entries/energizer/part-powerportfe_active.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "bigreactors/entries/fluidizer/part-casing.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "bigreactors/entries/fluidizer/part-fluidinjector.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "bigreactors/entries/fluidizer/part-glass.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "bigreactors/entries/fluidizer/part-outputport.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "bigreactors/entries/fluidizer/part-powerport.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "bigreactors/entries/fluidizer/part-solidinjector.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "bigreactors/entries/intro/first.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "bigreactors/entries/intro/ores.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "bigreactors/entries/reactor/active.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "bigreactors/entries/reactor/part-computerport.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "bigreactors/entries/reactor/part-controller.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "bigreactors/entries/reactor/part-forgechargingport.json": {
+      "edits": 5,
+      "style_signals": []
+    },
+    "bigreactors/entries/reactor/part-forgefluidport.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "bigreactors/entries/reactor/part-forgepowertap.json": {
+      "edits": 5,
+      "style_signals": []
+    },
+    "bigreactors/entries/reactor/part-fuelrod.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "bigreactors/entries/reactor/part-glass.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "bigreactors/entries/reactor/part-mekanismfluidport.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "bigreactors/entries/reactor/part-redstoneport.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "bigreactors/entries/reprocessor/part-casing.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "bigreactors/entries/reprocessor/part-collector.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "bigreactors/entries/reprocessor/part-fluidinjector.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "bigreactors/entries/reprocessor/part-glass.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "bigreactors/entries/reprocessor/part-outputport.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "bigreactors/entries/reprocessor/part-powerport.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "bigreactors/entries/reprocessor/part-wasteinjector.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "bigreactors/entries/turbine/part-computerport.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "bigreactors/entries/turbine/part-forgechargingport.json": {
+      "edits": 4,
+      "style_signals": []
+    },
+    "bigreactors/entries/turbine/part-forgefluidport.json": {
+      "edits": 4,
+      "style_signals": []
+    },
+    "bigreactors/entries/turbine/part-forgepowertap.json": {
+      "edits": 4,
+      "style_signals": []
+    },
+    "bigreactors/entries/turbine/part-redstoneport.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "powah/energy_blocks/energizing.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "powah/items/wrench.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "powah/materials/uraninite.md": {
+      "edits": 1,
+      "style_signals": []
+    }
+  },
+  "remaining_style_signals": {},
+  "errors": []
+}

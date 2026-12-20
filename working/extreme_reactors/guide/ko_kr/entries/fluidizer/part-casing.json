@@ -16,7 +16,7 @@
       "type": "crafting-part_usage",
       "crafting.title1": "Casing",
       "crafting.recipe1": "bigreactors:fluidizer/casing",
-      "usage.text": "$(l)Mandatory:$() they are required to build the frame$(br)$(l)Valid positions:$() any$(br)$(l)Graphical interface:$() no"
+      "usage.text": "$(l)필수 여부:$() 틀에 필요$(br)$(l)설치 가능 위치:$() 어디든$(br)$(l)화면:$() 없음"
     }
   ]
 }
