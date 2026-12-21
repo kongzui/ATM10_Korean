@@ -5,8 +5,8 @@
       "english_keys": 1118,
       "translated_keys": 1118,
       "keys_without_jar_english": 0,
-      "revised": 250,
-      "kept": 868,
+      "revised": 249,
+      "kept": 869,
       "revised_keys": [
         "advancements.husbandry.advanced_beehive.description",
         "advancements.husbandry.bee_cage.description",
@@ -134,7 +134,6 @@
         "entity.productivebees.gregstar_bee",
         "entity.productivebees.swift_alloy_bee",
         "entity.productivebees.topaz_bee",
-        "entity.productivebees.vibrant_alloy_bee",
         "entity.productivebees.wanna_bee",
         "entity.productivebees.warped_bee",
         "entity.productivebees.wasted_radioactive_bee",
@@ -1502,8 +1501,8 @@
     }
   },
   "translated_keys": 5458,
-  "revised": 1463,
-  "kept": 3995,
+  "revised": 1462,
+  "kept": 3996,
   "remaining_style_signals": {
     "productivebees:advancements.husbandry.dragon_egg_hive.title": [
       "을 위한"

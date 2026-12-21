@@ -15,12 +15,12 @@
 | 가이드 Powah·Extreme Reactors | 121파일 | 40파일 80곳 | 81파일 |
 
 이름이 바뀌면서 다른 계열 4곳도 맞췄어요: Productive Bees 벌 2종과 퀘스트 제목 2개, allthecompressed
-`생동 합금 블록` 9키, `achapter_2r_6the_atm_star` 퀘스트 1개, `apotheosis_2` 퀘스트 1개.
+`활기찬 합금 블록` 9키(용어 되돌림 뒤 원래 값), `achapter_2r_6the_atm_star` 퀘스트 1개, `apotheosis_2` 퀘스트 1개.
 KubeJS 표시 문구는 없어요. 수정본은 `working/quality_rereview/power/`에 있어요.
 
 ## 주요 수정 유형
 
-- 확정 용어: `솔라리움`→`소울라리움`, `활기찬`→`생동`, `스포너`→`몬스터 생성기`(Ender IO), `감압판`→`압력판`
+- 확정 용어: `솔라리움`→`소울라리움`, `스포너`→`몬스터 생성기`(Ender IO), `감압판`→`압력판`
   (바닐라 `경형·중형 무게 압력판`), `가공 전 옐로륨`→`옐로륨 원석`, `막대`→`막대기`(바닐라 `막대기`와 통일).
 - Extreme Reactors UI: 신호 동사를 `방출`로, `블레이드`→`날개`, `조합법`→`제작법`, `승수`→`배율`,
   멀티블록 오류 문장 `~에 유효하지 않습니다`→`~에 사용할 수 없습니다`.
@@ -29,6 +29,12 @@ KubeJS 표시 문구는 없어요. 수정본은 `working/quality_rereview/power/
 - 퀘스트: `Passive Power`를 `수동 발전`(손으로 하는 발전처럼 읽힘)에서 `패시브 발전`으로, `Task Screen`을
   `과제 화면`으로, 번역투 문장 정리. 책 이름 `The Extreme Book`은 게임에서 번역되지 않으므로 퀘스트도 영어 이름을 따랐어요.
 - 말투: 워커 초안이 발전 과제 농담 3개를 `~습니까?`로 바꿨지만, 해요체 지침에 맞게 원래 표현을 유지했어요.
+
+## Vibrant 표기 되돌림
+
+용어집에서 미리 정한 `생동`(`생동 축전기 뱅크` 등)이 낯설어 뜻이 전해지지 않는다는 사용자 판단에 따라
+`활기찬`으로 되돌렸어요. Ender IO 13키, allthecompressed 9키, Mystical Agriculture 작물 1키, Productive Bees 벌과
+퀘스트 제목이 대상이에요. Grains of Vibrancy는 원래 표기 `활력의 알갱이`예요.
 
 ## 검증과 적용
 

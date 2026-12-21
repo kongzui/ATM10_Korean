@@ -65,6 +65,6 @@ KubeJS 표시 문구는 없어요. 수정본은 `working/quality_rereview/produc
 - 실제 게임 화면은 미확인이에요. 업그레이드 이름이 한국어로 나오는지, JEI에서 `철 벌`로 검색되는지 봐 주세요.
 - `productivelib`은 재검수 범위 파일에 넣지 않았어요. 검증 도구가 JAR 안의 JAR을 읽지 못해, 모드 버전이 오르면
   영어 원문을 직접 다시 대조해야 해요.
-- `솔라리움 벌`·`활기찬 합금 벌`은 15순위에서 Ender IO와 함께 `소울라리움`·`생동 합금`으로 바꿔요.
+- `솔라리움 벌`은 15순위에서 Ender IO와 함께 `소울라리움 벌`로 바꿨어요. `활기찬 합금 벌`은 그대로 유지해요.
 - 다른 모드(Oh The Biomes We've Gone, Regions Unexplored 등)에 `감압판`이, Ars Elemental·Immersive Engineering과
   Ice and Fire 퀘스트에 `드래곤 브레스`가 남아 있어요. 해당 계열을 검수할 때 바꿔요.

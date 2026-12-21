@@ -5,8 +5,8 @@
       "english_keys": 745,
       "translated_keys": 745,
       "keys_without_jar_english": 0,
-      "revised": 59,
-      "kept": 686,
+      "revised": 58,
+      "kept": 687,
       "revised_keys": [
         "block.mysticalagriculture.enchanter",
         "block.mysticalagriculture.machine_frame",
@@ -26,7 +26,6 @@
         "jei.category.mysticalagriculture.enchanter",
         "crop.mysticalagriculture.signalum",
         "crop.mysticalagriculture.soularium",
-        "crop.mysticalagriculture.vibrant_alloy",
         "crop.mysticalagriculture.ironwood",
         "crop.mysticalagriculture.fiery_ingot",
         "crop.mysticalagriculture.quartz_enriched_iron",
@@ -81,8 +80,8 @@
     }
   },
   "translated_keys": 849,
-  "revised": 60,
-  "kept": 789,
+  "revised": 59,
+  "kept": 790,
   "remaining_style_signals": {},
   "errors": []
 }
