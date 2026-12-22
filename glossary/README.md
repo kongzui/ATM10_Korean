@@ -805,7 +805,7 @@
 | Personal Shrinking Device | 개인 축소 장치 | 아이템 이름 | Shrink | 확정 | |
 | Entangled Block / Entangled Binder | 얽힌 블록 / 얽힘 연결기 | 블록·아이템 이름 | Entangled | 확정 | |
 | ~ on a Stick | 휴대용 ~ | 이름 요소 | Crafting on a Stick | 확정 | 접미사 자리는 비워 둠 |
-| Shiny ~ | 반짝이는 ~ | 몹 이름 | Shiny Mobs | 확정 | |
+| Shiny ~ | 반짝이는 ~ | 몹 이름 | Shiny! | 확정 | |
 | Rail Ejector / Ray Receiver Controller | EM 레일 사출기 컨트롤러 / 광선 수신기 컨트롤러 | 기계명 | Dyson Cube Project | 확정 | |
 | Contingency / Subform / Anima | 조건부 발동 / 하위 형태 / 아니마 | 마법 용어 | Sauce(Ars Nouveau 연동) | 확정 | 주문 속성은 Ars Nouveau 표기를 따름 |
 | Chemical Conduit / Dense ME Conduit | 화학 물질 도관 / 조밀한 ME 도관 | 블록 이름 | Ender IO | 확정 | Mekanism `화학 물질`, AE2 `조밀한` 표기를 따름 |

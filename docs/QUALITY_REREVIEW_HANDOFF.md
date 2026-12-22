@@ -12,10 +12,10 @@
 ## 2. 지금 상태
 
 - 단계 B(7~17순위) 검수, 1~9순위 재점검, 단계 C의 18순위 Silent Gear, 19순위 Just Dire Things, 20순위 Ars Nouveau 계열, 21순위 Iron's Spells 계열, 22순위 The Twilight Forest, 23순위 Ice and Fire, 24순위 차원·보스 6종, 25순위 Occultism, 26순위 Immersive Engineering이 끝났고 모두 게임에 적용했어요.
-- 최신 배포판은 8.1-stable.22예요. 지금까지 고친 내용이 모두 들어 있어요. 다음 배포판(stable.23)은 사용자가 만들자고 할 때만 만들어요.
+- 최신 배포판은 8.1-stable.23이에요. 지금까지 고친 내용이 모두 들어 있어요. 다음 배포판(stable.24)은 사용자가 만들자고 할 때만 만들어요.
   지난 배포 뒤 바뀐 양과 이름은 `temp/rereview/rel_stats.py <지난 배포 커밋>`으로 셀 수 있어요.
 - 27순위부터는 시작하지 않았어요. 범위 파일도 만들지 않았어요.
-- stable.22 뒤에 [번역 누락 보충](../versions/8.1/reports/missing_translation.md)을 했어요. 게임에는 적용했고 배포판에는 아직 없어요.
+- stable.23은 [번역 누락 보충](../versions/8.1/reports/missing_translation.md)을 담은 배포예요.
   번역 원본은 `working/missing_translation/`, 도구는 `scripts/missing_languages.py`와 `scripts/missing_guides.py`예요.
   이 모드들의 값을 고칠 때는 산출물과 번역 원본을 함께 고쳐요. 안내서는 검증기가 둘이 같은지 봐요.
 - 사용자가 게임 화면에서 확인할 곳: 인벤토리 왼쪽 위 톱니바퀴(FTB Library), 탐험가의 나침반 구조물 이름, Mekanism Ponder 화면,

@@ -11,16 +11,16 @@
 
 1~26순위가 끝났어요. 재검수는 사용자 요청으로 잠시 멈췄고, 다시 시작하면 27순위 PneumaticCraft부터예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
 
-## 번역 누락 보충
+## 번역 누락 보충 · 8.1-stable.23
 
-- [x] 모드 JAR 전체를 산출물과 대조해 한국어가 없던 화면 문구 5,645키 번역, 기존 값 86키 교정.
+- [x] 모드 JAR 전체를 산출물과 대조해 번역 파일에 없던 화면 문구 5,645키 번역(4,911키는 화면에 영어로 나오던 것), 기존 값 86키 교정.
 - [x] 한국어 책이 없던 안내서 8묶음 1,071문장 번역(Ice and Fire 괴물 도감 포함).
 - [x] 투명 아이템 액자와 Apotheosis 정예 몹 이름, 관련 퀘스트 3키 통일.
 - [x] 누적 전체 검증, 게임 종료 상태에서 343파일 선택 적용.
 - [ ] 게임 화면 확인(괴물 도감 줄 넘침, 가이드 책 이름).
-- [ ] 다음 배포판(stable.23)에 포함. 사용자가 만들자고 할 때 진행.
+- [x] stable.23으로 배포. 누적 전체 검증, ZIP 두 개 생성, 게임에 버전 표시 적용.
 
-[작업 보고](versions/8.1/reports/missing_translation.md).
+[작업 보고](versions/8.1/reports/missing_translation.md), [배포 안내](docs/releases/8.1-stable.23.md).
 
 ## 마법·모험·차원 모드 묶음 배포 · 8.1-stable.22
 
@@ -29,7 +29,7 @@
 - [x] 누적 전체 검증, ZIP 두 개 생성, 게임에 버전 표시 적용.
 - [ ] 단계 C 27순위 PneumaticCraft 재검수.
 
-[배포 안내](docs/releases/8.1-stable.22.md).
+[배포 안내](docs/archive/releases/8.1-stable.22.md).
 
 ## 재검수 26순위 · Immersive Engineering
 

@@ -7,6 +7,6 @@
   "status": "compatibility_ready",
   "full_apply_allowed": true,
   "baseline_commit": "5011ad5",
-  "note": "8.1-stable.22: 마법·모험·차원 모드의 어색한 문장·오역·이름을 바로잡은 품질 개선판. Silent Gear, Just Dire Things, Ars Nouveau, Iron's Spells, The Twilight Forest, Ice and Fire, 차원·보스 모드 6종, Occultism, Immersive Engineering의 언어·퀘스트·안내서를 다시 다듬음. 품질 재검수 18~26순위와 사용자 의견(녹은 ~, 석류석) 반영. stable.21까지의 번역과 글자 셰이더, 보조 번역 실행 코드 제외 방침 유지. 파일 검증과 실제 게임 화면 검증은 구분하며 적용 결과는 별도 보고서에 기록한다.",
-  "release_id": "8.1-stable.22"
+  "note": "8.1-stable.23: 영어로 남아 있던 부분을 채운 번역 추가판. 번역 파일에 없던 화면·아이템 문구 5,645키(영어로 나오던 것 4,911키)와 Ice and Fire 괴물 도감, MFFS 위키 등 안내서 8종 1,071문장을 추가하고, 뒤바뀐 주방 모서리 색 이름과 MFFS 화면 문구를 고침. stable.22까지의 번역과 글자 셰이더, 보조 번역 실행 코드 제외 방침 유지. 파일 검증과 실제 게임 화면 검증은 구분하며 적용 결과는 별도 보고서에 기록한다.",
+  "release_id": "8.1-stable.23"
 }

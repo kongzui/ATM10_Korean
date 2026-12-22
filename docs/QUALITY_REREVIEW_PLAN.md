@@ -449,7 +449,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 - 9순위 퀘스트의 농담 말투도 다시 봤어요. 단계 B에서 더 볼 계열은 없고 단계 C를 진행하고 있어요.
 - 10~17순위와 아홉 재점검(1~9순위)은 8.1-stable.21로 묶어 배포했어요.
 - 18~26순위와 사용자 의견 반영 2는 8.1-stable.22로 묶어 배포했어요.
-- 재검수와 별개로 한국어가 없던 부분을 채웠어요. [번역 누락 보충 보고서](../versions/8.1/reports/missing_translation.md)를 봐요.
+- 재검수와 별개로 한국어가 없던 부분을 채워 8.1-stable.23으로 배포했어요. [번역 누락 보충 보고서](../versions/8.1/reports/missing_translation.md)를 봐요.
 
 계열 작업 자료는 `working/quality_rereview/<계열>/`에 두고, 퀘스트 수정본은
 `scripts/quality_rereview_quests.py <계열> --write-output`으로 산출물과 8.1 수동 검수 목록에
