@@ -36,8 +36,8 @@
 	quest.31CB278B4BA7B25E.quest_desc: ["&#B5E7F7액화 공기&r를 원심분리하면 &#A5CAD9산소&r, &#78ADC2질소&r와 &#DD91ED아르곤&r, 총 3가지 산출물이 나옵니다. 이 &#DD91ED아르곤&r은 곧 사용합니다."]
 	quest.31CB278B4BA7B25E.quest_subtitle: "그럴듯하네요"
 	quest.31CB278B4BA7B25E.title: "공기 원심분리"
-	quest.352A226915809E1B.quest_desc: ["이제 &#A57DE3포장기&r에서 &#7DD2E3스테인리스강&r, &#B37DE3텅스텐&r과 &#E37DDB티타늄 주괴&r를 합쳐 새로운 &#3946E3혼합 방폭 주괴&r를 만들 수 있습니다. "]
-	quest.35FDC436DE07635F.quest_desc: ["&#DB62DE내파 압축기&r는 폭발물의 힘으로 자원을 결합합니다. &#8762DE혼합 방폭 주괴&r를 더 효율적으로 만드는 등 여러 유용한 자원을 생산합니다."]
+	quest.352A226915809E1B.quest_desc: ["이제 &#A57DE3포장기&r에서 &#7DD2E3스테인리스강&r, &#B37DE3텅스텐&r과 &#E37DDB티타늄 주괴&r를 합쳐 새로운 &#3946E3폭발내성 혼합 주괴&r를 만들 수 있습니다. "]
+	quest.35FDC436DE07635F.quest_desc: ["&#DB62DE내파 압축기&r는 폭발물의 힘으로 자원을 결합합니다. &#8762DE폭발내성 혼합 주괴&r를 더 효율적으로 만드는 등 여러 유용한 자원을 생산합니다."]
 	quest.3601DD545E1D11B4.quest_desc: [
 			"&#DD91ED아르곤&r을 &#83729E실리콘 가루&r 및 &#AAA0BA작은 이리듐 가루&r와 반응시키면 &#919191단결정 실리콘&r이 됩니다."
 			""
@@ -58,7 +58,7 @@
 	quest.3A0C8BCE197A448B.quest_desc: ["&#827AFF스티렌-부타디엔&r에 &#9683F7작은 납 가루&r 또는 &#FEA8FF작은 크롬 가루&r를 혼합하면 &#A1A1A1스티렌-부타디엔 고무&r가 됩니다."]
 	quest.3ACC27B786CDCF22.quest_desc: ["&#3ABEC7전기 압축기를 사용하면 &#CE5ADB작은 텅스텐 가루&r를 &#AF22BF텅스텐 조각&r으로 만들 수 있습니다."]
 	quest.3B1CDC2DD05CAE80.quest_desc: ["&#F36EF5폴리염화비닐&r, &#6EBAF5백금 판, &#C4C362카드뮴 배터리&r, &#F7BB57열처리 구리 케이블&r과 &#57BFF7디지털 회로 기판&r을 조합하면 &#EBE56E처리 유닛 기판&r이 됩니다."]
-	quest.3CB05026BC4C5577.quest_desc: ["현재는 &#3946E3혼합 방폭 주괴&r를 &#6F93C7전기 압축기&r에서 처리하여 &#986FC7방폭 합금 판&r을 매우 비효율적으로 만들 수 있습니다."]
+	quest.3CB05026BC4C5577.quest_desc: ["현재는 &#3946E3폭발내성 혼합 주괴&r를 &#6F93C7전기 압축기&r에서 처리하여 &#986FC7폭발내성 합금 판&r을 매우 비효율적으로 만들 수 있습니다."]
 	quest.3FE2A649F07DF28D.quest_subtitle: "Extreme Reactors 블루토늄을 분쇄해 플루토늄 가루를 얻을 수 있습니다"
 	quest.3FE489E6B1FAC24B.quest_subtitle: "열화 연료봉 재활용"
 	quest.3FE489E6B1FAC24B.title: "플루토늄 얻기"

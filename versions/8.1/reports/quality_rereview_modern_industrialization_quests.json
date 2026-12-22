@@ -33,12 +33,13 @@
     "chapters/mi_digital.snbt": {
       "english_keys": 60,
       "translated_keys": 60,
-      "revised": 12,
-      "kept": 48,
+      "revised": 13,
+      "kept": 47,
       "revised_keys": [
         "quest.09BE81548CD81068.quest_desc",
         "quest.267A357B28228694.quest_desc",
         "quest.3003598CE8B1FAAA.title",
+        "quest.352A226915809E1B.quest_desc",
         "quest.35FDC436DE07635F.quest_desc",
         "quest.3B1CDC2DD05CAE80.quest_desc",
         "quest.3CB05026BC4C5577.quest_desc",
@@ -63,8 +64,8 @@
   },
   "english_keys": 183,
   "translated_keys": 183,
-  "revised": 27,
-  "kept": 156,
+  "revised": 28,
+  "kept": 155,
   "remaining_style_signals": {},
   "errors": []
 }

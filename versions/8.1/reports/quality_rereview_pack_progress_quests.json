@@ -160,8 +160,8 @@
     "chapters/chapter_2_the_star.snbt": {
       "english_keys": 246,
       "translated_keys": 245,
-      "revised": 102,
-      "kept": 143,
+      "revised": 97,
+      "kept": 148,
       "revised_keys": [
         "quest.00AC7CC291A3E590.quest_desc",
         "quest.022C38096F79EF07.quest_desc",
@@ -171,7 +171,6 @@
         "quest.0573B6F1BE5110FD.title",
         "quest.05850541675B2493.quest_desc",
         "quest.05850541675B2493.quest_subtitle",
-        "quest.0923C941A9696122.quest_desc",
         "quest.09D76E9B8CABC31E.title",
         "quest.0AE28C998A3BF136.quest_subtitle",
         "quest.0C7D96DB3573EF9C.quest_subtitle",
@@ -214,14 +213,10 @@
         "quest.3C7C9EE57AD00A76.title",
         "quest.3CFD27F273B97FDD.title",
         "quest.3F8AEBB994716318.quest_desc",
-        "quest.42AF4EBDA5D6CC36.quest_desc",
-        "quest.42AF4EBDA5D6CC36.title",
         "quest.4485C4ABD57874EB.quest_desc",
         "quest.4485C4ABD57874EB.title",
         "quest.45D10F53CA18B8EE.quest_desc",
         "quest.486B5A605D79EA10.quest_desc",
-        "quest.49FDD8666356A3E7.quest_desc",
-        "quest.49FDD8666356A3E7.title",
         "quest.4B12425E74C5E511.title",
         "quest.4B7D387CEFF9667E.quest_desc",
         "quest.4D7D4C718837BCA5.quest_desc",
@@ -752,8 +747,8 @@
   },
   "english_keys": 2029,
   "translated_keys": 2023,
-  "revised": 596,
-  "kept": 1427,
+  "revised": 591,
+  "kept": 1432,
   "remaining_style_signals": {
     "chapters/mainquestline_part_1.snbt:quest.3B6F1BD64C0C570F.quest_desc": [
       "것입니다"

@@ -405,7 +405,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 13 | Create 계열 | 언어 7개 4,987키, 퀘스트 189키 | 언어 713, 퀘스트 28 | 언어 4,274, 퀘스트 161 | 대기 | [보고](../versions/8.1/reports/quality_rereview_create.md) |
 | 14 | Productive Bees·Trees | 언어 3개 5,326키, 퀘스트 721키, 가이드 112파일 | 언어 1,991(+새 번역 27), 퀘스트 247, 가이드 63파일 94곳 | 언어 3,335, 퀘스트 474, 가이드 49파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_productive.md) |
 | 15 | 전력 | 언어 6개 1,540키, 퀘스트 110키, 가이드 121파일 | 언어 104, 퀘스트 18, 가이드 40파일 80곳 | 언어 1,436, 퀘스트 92, 가이드 81파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_power.md) |
-| 16 | Modern Industrialization 계열 | 언어 3개 2,230키, 퀘스트 183키, 가이드 39파일 | 언어 246, 퀘스트 27, 가이드 34파일 139곳 | 언어 1,984, 퀘스트 156, 가이드 5파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_modern_industrialization.md) |
+| 16 | Modern Industrialization 계열 | 언어 3개 2,230키, 퀘스트 183키, 가이드 39파일 | 언어 238, 퀘스트 28, 가이드 34파일 138곳 | 언어 1,992, 퀘스트 155, 가이드 5파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_modern_industrialization.md) |
 
 ### 16순위 이후 초안
 

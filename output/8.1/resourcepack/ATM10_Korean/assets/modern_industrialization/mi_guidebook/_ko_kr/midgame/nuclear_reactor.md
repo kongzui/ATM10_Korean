@@ -36,7 +36,7 @@ item_ids:
 
 실험에 어떠한 부담감도 갖지 말고, 원자력 공학자가 되세요!
 
-주요 구성 블록은 핵 합금으로 만들 수 있는 핵 합금 케이싱입니다. 카드뮴과 베릴륨, 방폭 합금으로 만드는 합금입니다.
+주요 구성 블록은 핵 합금으로 만들 수 있는 핵 합금 케이싱입니다. 카드뮴과 베릴륨, 폭발내성 합금으로 만드는 합금입니다.
 
 <Recipe id="modern_industrialization:electric_age/casing/nuclear_casing_asbl" />
 

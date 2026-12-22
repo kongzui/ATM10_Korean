@@ -3,7 +3,7 @@
     "&#4DB85E램&r은 &#5EC7E6화학 반응기&r에서 &#A1A1A1스티렌-부타디엔 고무&r, &#D15EE6아르곤&r, &7안티모니 가루&r, &#5ED2E6알루미늄 가루&r와 &#5D76C2실리콘 웨이퍼&r로 만듭니다."
   ],
   "quest.35FDC436DE07635F.quest_desc": [
-    "&#DB62DE내파 압축기&r는 폭발물의 힘으로 자원을 결합합니다. &#8762DE혼합 방폭 주괴&r를 더 효율적으로 만드는 등 여러 유용한 자원을 생산합니다."
+    "&#DB62DE내파 압축기&r는 폭발물의 힘으로 자원을 결합합니다. &#8762DE폭발내성 혼합 주괴&r를 더 효율적으로 만드는 등 여러 유용한 자원을 생산합니다."
   ],
   "quest.3B1CDC2DD05CAE80.quest_desc": [
     "&#F36EF5폴리염화비닐&r, &#6EBAF5백금 판, &#C4C362카드뮴 배터리&r, &#F7BB57열처리 구리 케이블&r과 &#57BFF7디지털 회로 기판&r을 조합하면 &#EBE56E처리 유닛 기판&r이 됩니다."
@@ -18,7 +18,7 @@
   ],
   "quest.3003598CE8B1FAAA.title": "더욱 발전한 부품",
   "quest.3CB05026BC4C5577.quest_desc": [
-    "현재는 &#3946E3혼합 방폭 주괴&r를 &#6F93C7전기 압축기&r에서 처리하여 &#986FC7방폭 합금 판&r을 매우 비효율적으로 만들 수 있습니다."
+    "현재는 &#3946E3폭발내성 혼합 주괴&r를 &#6F93C7전기 압축기&r에서 처리하여 &#986FC7폭발내성 합금 판&r을 매우 비효율적으로 만들 수 있습니다."
   ],
   "quest.3FE489E6B1FAC24B.quest_subtitle": "열화 연료봉 재활용",
   "quest.50F97171D25CD2EE.quest_desc": [
@@ -41,5 +41,8 @@
     "",
     "{image:atm:textures/questpics/modernindustrialization/largest_reactor.png width:100 height:100 align:center}"
   ],
-  "quest.6F3974CAAA555FD0.quest_subtitle": "램 관리하기"
+  "quest.6F3974CAAA555FD0.quest_subtitle": "램 관리하기",
+  "quest.352A226915809E1B.quest_desc": [
+    "이제 &#A57DE3포장기&r에서 &#7DD2E3스테인리스강&r, &#B37DE3텅스텐&r과 &#E37DDB티타늄 주괴&r를 합쳐 새로운 &#3946E3폭발내성 혼합 주괴&r를 만들 수 있습니다. "
+  ]
 }

@@ -258,7 +258,7 @@
 | Mark as Read | 읽은 것으로 표시 | 가이드 UI 용어 | Patchouli 및 Modonomicon 기반 가이드 | 확정 | `읽음으로 표시`와 섞지 않음 |
 | Millibucket | mB | 유체 부피 단위 | 전체 프로젝트 | 확정 | 대소문자를 구분하여 `mb`로 쓰지 않음 |
 | Akashic Tome | Akashic Tome | 공식 모드명 | 전체 프로젝트 | 확정 | `어카쉭 톰`처럼 음역하거나 뜻으로 번역하지 않음 |
-| Whitelist / Blacklist | 허용 목록 / 차단 목록 | 필터·설정 용어 | 필터 모드와 설정 | 확정 | 서버 접속 명단은 바닐라 명령어와 같은 `화이트리스트` |
+| Whitelist / Blacklist | 허용 목록 / 차단 목록 | 필터·설정 용어 | 필터 모드와 설정 | 확정 | 목록의 아이템만 옮기거나 빼는 필터 동작이 이름에서 드러남(2026-12-22 사용자와 재확인). 서버 접속 명단은 바닐라 명령어와 같은 `화이트리스트` |
 | FTB Ultimine | FTB Ultimine | 공식 모드명 | 전체 프로젝트 | 확정 | `Ultimine` 기능명도 영문 표기를 유지하며 다른 광맥 채굴 기능과 구분 |
 | Corail Tombstone | Corail Tombstone | 공식 모드명 | 전체 프로젝트 | 확정 | `Tombstone`만 쓰거나 모드명을 뜻으로 번역하지 않음 |
 | Decorative Grave | 장식 무덤 | 블록·기능명 | Corail Tombstone 및 관련 퀘스트 | 확정 | `장식용 무덤`, `장식된 무덤`, `장식 묘비`와 섞지 않음 |
@@ -546,7 +546,7 @@
 |---|---|---|---|---|---|
 | Chemical Reactor | 화학 반응기 | 기계명 | Modern Industrialization | 확정 | 블록·제작법 범주·퀘스트 통일. 원자로와 헷갈리는 `반응로` X |
 | Implosion Compressor | 내파 압축기 | 기계명 | Modern Industrialization | 확정 | 안쪽으로 터지는 내파. `폭발 압축기`, `내폭발 압축기` X |
-| Blastproof | 방폭 | 이름 요소 | Modern Industrialization | 확정 | `폭발내성` X |
+| Blastproof | 폭발내성 | 이름 요소 | Modern Industrialization과 퀘스트 | 확정 | 모드 내장 한국어 이름(이름 짓기 순서 2단계). `방폭`으로 바꿨다가 2026-12-22 사용자 판단으로 되돌림. 혼합 주괴는 `폭발내성 혼합 주괴`. 다른 모드의 `방폭 업그레이드`(Modular Routers) 등은 그대로 둠 |
 | Distillery / Distillation Tower | 증류기 / 증류탑 | 기계명 | Modern Industrialization | 확정 | Distillery는 기계 한 대라 `증류소` X |
 | Chainsaw | 체인톱 | 도구명 | 전체 프로젝트 | 확정 | `전기 전기톱`, `증기 전기톱` 같은 겹침을 피함. 영화 제목 `텍사스 전기톱 연쇄살인사건`은 예외 |
 | Annealed Copper / Superconductor (재료) | 열처리 구리 / 초전도 ~ | 재료명 | Modern Industrialization 계열 | 확정 | `어닐링 구리` X. 부품은 `초전도 주괴`, 전압·등급 이름은 `초전도체` |
