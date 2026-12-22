@@ -9,7 +9,21 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
-1~26순위가 끝났어요. 재검수는 사용자 요청으로 잠시 멈췄고, 다시 시작하면 27순위 PneumaticCraft부터예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+1~30순위가 끝났어요. 단계 C까지 마쳤고, 다음은 단계 D의 31순위 소형 자동화예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+
+## 재검수 27~30순위 · PneumaticCraft, Industrial Foregoing, Oritech, Integrated Dynamics
+
+- [x] 27순위 PneumaticCraft: 언어 1,337키, 퀘스트 177키, 안내서 210파일 수정.
+- [x] 28순위 Industrial Foregoing: 언어 181키, 퀘스트 37키, 안내서 46파일 수정.
+- [x] 29순위 Oritech: 언어 549키, 퀘스트 25키 수정. 안내서 문서 165개는 원문에서 다시 쓰고 목차 20개의 기계 번역 교체.
+- [x] 30순위 Integrated Dynamics 계열: 언어 7개 모드 1,177키, 퀘스트 18키 수정.
+- [x] 바뀐 이름을 BiblioWoods, Productive Bees, Railcraft, Apotheosis, 다른 퀘스트 챕터에도 맞춤.
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 464파일 선택 적용.
+- [ ] 게임 화면 확인(Oritech 안내서 목차, PneumaticCraft 프로그래머 화면, 멘릴나무 가구 이름).
+- [ ] 다음 배포판에 포함.
+
+재검수 보고: [PneumaticCraft](versions/8.1/reports/quality_rereview_pneumaticcraft.md), [Industrial Foregoing](versions/8.1/reports/quality_rereview_industrial_foregoing.md),
+[Oritech](versions/8.1/reports/quality_rereview_oritech.md), [Integrated Dynamics](versions/8.1/reports/quality_rereview_integrated_dynamics.md).
 
 ## 번역 누락 보충 · 8.1-stable.23
 
@@ -27,7 +41,7 @@
 - [x] 18~26순위 재검수와 사용자 의견 반영 2를 stable.22로 묶음. 언어 44개 모드 9,051키, 퀘스트 20개 파일 1,112키, 안내서 문장과 KubeJS 문구 수정.
 - [x] 배포 안내는 내부 순위 대신 "마법·모험·차원 모드의 어색한 문장·이름 정상화"로 설명.
 - [x] 누적 전체 검증, ZIP 두 개 생성, 게임에 버전 표시 적용.
-- [ ] 단계 C 27순위 PneumaticCraft 재검수.
+- [x] 단계 C 27순위 PneumaticCraft 재검수(위).
 
 [배포 안내](docs/archive/releases/8.1-stable.22.md).
 

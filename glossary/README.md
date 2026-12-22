@@ -793,6 +793,36 @@
 | Machinist / Structural Engineer / Outfitter | 기계공 / 구조 공학자 / 의상 제작자 | 주민 직업 | Immersive Engineering과 퀘스트 | 확정 | |
 | Commando / Fusilier / Bulwark | 코만도 / 퓨질리어 / 불워크 | 몹 이름 | Immersive Engineering과 퀘스트 | 확정 | |
 
+### 품질 재검수 27~30순위 · PneumaticCraft, Industrial Foregoing, Oritech, Integrated Dynamics
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Etching Acid | 에칭액 | 유체명 | PneumaticCraft와 퀘스트 | 확정 | `에칭 산` X |
+| Air Canister / Air Canister Array | 공기통 / 공기통 묶음 | 아이템 이름 | PneumaticCraft | 확정 | `공기 용기` X |
+| Memory Essence | 기억의 정수 | 유체명 | PneumaticCraft | 확정 | Essence는 `정수` |
+| Spawner Agitator / Extractor / Core | 몬스터 생성기 자극기 / 추출기 / 코어 | 블록·아이템 이름 | PneumaticCraft와 Apotheosis 퀘스트 | 확정 | `생성기 ~`로 줄이지 않음 |
+| Thermopneumatic Processing Plant | 열공압 처리기 | 기계명 | PneumaticCraft와 퀘스트 | 확정 | `처리 공장` X |
+| Pneumatic Dynamo | 공압 다이너모 | 기계명 | PneumaticCraft | 확정 | `다이나모` X |
+| Widget / Puzzle Piece (드론 프로그램) | 위젯 / 퍼즐 조각 | UI 용어 | PneumaticCraft | 확정 | 분류와 아이템은 `퍼즐 조각`, 개별 항목 제목은 `~ 위젯` |
+| Jump / Label / Standby / Wait | 이동 / 라벨 / 대기 모드 / 대기 | 퍼즐 조각 이름 | PneumaticCraft | 확정 | `도약`, `레이블` X |
+| Push / Pull (면 설정) | 내보내기 / 가져오기 | UI 용어 | PneumaticCraft 스마트 상자 | 확정 | |
+| Pressure Mechanic | 압력 정비공 | 주민 직업 | PneumaticCraft | 확정 | `기계공`(Machinist)과 구분 |
+| Addon | 애드온 | 이름 요소 | Industrial Foregoing, Oritech와 퀘스트 | 확정 | Upgrade의 `업그레이드`와 구분 |
+| Resourceful Furnace | 알뜰한 화로 | 기계명 | Industrial Foregoing과 퀘스트 | 확정 | `능숙한 화로` X |
+| Infinity Backpack / Hammer / Nuke | 인피니티 배낭 / 망치 / 핵폭탄 | 도구 이름 | Industrial Foregoing과 퀘스트 | 확정 | |
+| Poor / Epic (인피니티 도구 등급) | 조악 / 영웅 | 등급 이름 | Industrial Foregoing과 퀘스트 | 확정 | Pity 기계 이름은 `조악한 ~` |
+| Bioreactor / Mycelial Reactor | 생물 반응기 / 균사 반응기 | 기계명 | Industrial Foregoing과 퀘스트 | 확정 | 발전용 Reactor의 `원자로`, `반응로`와 구분 |
+| Machine Core | 기계 코어 | 블록 이름 | Oritech와 퀘스트 | 확정 | 초급·기본·개량·고급·엘리트·초고급·궁극. `기계 핵` X |
+| Augment (Oritech) | 증강 | 기능 이름 | Oritech | 확정 | Ars Nouveau의 `보강`과 다름 |
+| Foundry (Oritech) | 주조기 | 기계명 | Oritech | 확정 | Productive Metalworks의 멀티블록은 `주조소` |
+| Raw Silicon / Raw Biopolymer | 실리콘 원료 / 바이오폴리머 원료 | 아이템 이름 | Oritech와 퀘스트 | 확정 | 광석이 아니라서 `원석`을 쓰지 않음 |
+| Dubious Container | 수상한 용기 | 블록 이름 | Oritech와 퀘스트 | 확정 | `두비오스 용기` X |
+| Hyper Enchanting | 초월 마법 부여 | 기능 이름 | Oritech | 확정 | `하이퍼` X |
+| Menril (나무) | 멘릴나무 ~ | 나무 이름 | Integrated Dynamics, BiblioWoods | 확정 | 나무 블록과 가구만. 수지·횃불·열매는 `멘릴 ~` |
+| Reader / Writer | 판독기 / 작성기 | 부품 이름 | Integrated Dynamics 계열 | 확정 | |
+| Expose (값·제작법) | 제공 | 기술 용어 | Integrated Dynamics 계열 | 확정 | `노출` X |
+| Modulus / Predicate | 나머지 / 술어 | 연산자 용어 | Integrated Dynamics 계열 | 확정 | |
+
 ### 번역 누락 보충 · 2026-12-22
 
 한국어가 없던 모드에 새로 정한 이름이다.

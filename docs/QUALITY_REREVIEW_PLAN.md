@@ -390,7 +390,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 후속 | 1·2순위 용어 교체 | 완료(stable.10). `솔라리움`만 Ender IO 계열 때 교체 |
 | 제보 | 사용자 제보 수정 | 완료(stable.19). 계열 순서와 별개 |
 | B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~17 완료(stable.21). AE2·Mekanism·Mystical Agriculture 퀘스트 재점검 완료(stable.21) |
-| C | 18~30 | 18~26 완료(stable.22), 27~30 미착수 |
+| C | 18~30 | 18~26 완료(stable.22), 27~30 완료(게임 적용, 배포 전) |
 | D | 31~39 | 미착수 |
 | E | 40~41 | 미착수 |
 
@@ -437,6 +437,10 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 24 | 차원·보스 6종 | 언어 6개 6,621키, 퀘스트 1,119키 | 언어 1,343(+연동 160), 퀘스트 393(+이름 맞춤 10) | 언어 5,278, 퀘스트 726 | 8.1-stable.22 | [보고](../versions/8.1/reports/quality_rereview_dimensions.md) |
 | 25 | Occultism | 언어 3,588키, 퀘스트 164키, 연동 158키·가이드 2파일 | 언어 2,769, 퀘스트 125, 연동 158, 가이드 2 | 언어 819, 퀘스트 39 | 8.1-stable.22 | [보고](../versions/8.1/reports/quality_rereview_occultism.md) |
 | 26 | Immersive Engineering | 언어 1,952키, 퀘스트 245키, 설명서 114쪽 | 언어 351, 퀘스트 140, 설명서 110쪽 | 언어 1,601, 퀘스트 105, 설명서 4쪽 | 8.1-stable.22 | [보고](../versions/8.1/reports/quality_rereview_immersive_engineering.md) |
+| 27 | PneumaticCraft: Repressurized | 언어 2,271키, 퀘스트 279키, 안내서 236파일 | 언어 1,337, 퀘스트 177, 안내서 210파일 | 언어 934, 퀘스트 102, 안내서 26파일 | 게임 적용, 배포 전 | [보고](../versions/8.1/reports/quality_rereview_pneumaticcraft.md) |
+| 28 | Industrial Foregoing | 언어 689키, 퀘스트 106키, 안내서 80파일 | 언어 181, 퀘스트 37, 안내서 46파일 | 언어 508, 퀘스트 69, 안내서 34파일 | 게임 적용, 배포 전 | [보고](../versions/8.1/reports/quality_rereview_industrial_foregoing.md) |
+| 29 | Oritech | 언어 1,256키, 퀘스트 85키, 안내서 185파일 | 언어 549, 퀘스트 25, 안내서 184파일 | 언어 707, 퀘스트 60, 안내서 1파일 | 게임 적용, 배포 전 | [보고](../versions/8.1/reports/quality_rereview_oritech.md) |
+| 30 | Integrated Dynamics 계열 | 언어 7개 모드 2,960키, 퀘스트 54키 | 언어 1,177, 퀘스트 18 | 언어 1,783, 퀘스트 36 | 게임 적용, 배포 전 | [보고](../versions/8.1/reports/quality_rereview_integrated_dynamics.md) |
 | 의견 2 | 사용자 의견: 녹은 ~, 석류석, 나뭇잎 문장 | 언어 16개, 퀘스트 2개, 안내서 2파일 | 언어 352, 퀘스트 18(+숨김 라이선스 1), 안내서 2파일 | - | 8.1-stable.22 | [보고](../versions/8.1/reports/quality_rereview_user_feedback_2.md) |
 
 ### 단계 B에 남은 일
@@ -449,6 +453,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 - 9순위 퀘스트의 농담 말투도 다시 봤어요. 단계 B에서 더 볼 계열은 없고 단계 C를 진행하고 있어요.
 - 10~17순위와 아홉 재점검(1~9순위)은 8.1-stable.21로 묶어 배포했어요.
 - 18~26순위와 사용자 의견 반영 2는 8.1-stable.22로 묶어 배포했어요.
+- 27~30순위는 사용자 요청으로 네 계열을 한 번에 검수해 게임에 적용했어요. 배포판에는 아직 넣지 않았어요.
 - 재검수와 별개로 한국어가 없던 부분을 채워 8.1-stable.23으로 배포했어요. [번역 누락 보충 보고서](../versions/8.1/reports/missing_translation.md)를 봐요.
 
 계열 작업 자료는 `working/quality_rereview/<계열>/`에 두고, 퀘스트 수정본은
