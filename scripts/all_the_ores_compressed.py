@@ -306,7 +306,7 @@ def translate_alltheores(key: str, source: str) -> str:
     if prefix == "block":
         if stem.startswith("molten_"):
             material = stem.removeprefix("molten_")
-            return f"용융 {MATERIALS[material]}"
+            return f"녹은 {MATERIALS[material]}"
         ore = re.fullmatch(r"(?:(deepslate|end|nether|other)_)?(.+)_ore", stem)
         if ore:
             location, material = ore.groups()
@@ -332,11 +332,11 @@ def translate_alltheores(key: str, source: str) -> str:
     elif prefix == "fluid_type":
         match = re.fullmatch(r"molten_(.+)_type", stem)
         if match:
-            return f"용융 {MATERIALS[match.group(1)]}"
+            return f"녹은 {MATERIALS[match.group(1)]}"
     elif prefix == "item":
         match = re.fullmatch(r"molten_(.+)_bucket", stem)
         if match:
-            return f"용융 {MATERIALS[match.group(1)]} 양동이"
+            return f"녹은 {MATERIALS[match.group(1)]} 양동이"
         match = re.fullmatch(r"dirty_(.+)_dust", stem)
         if match:
             return f"불순물이 섞인 {MATERIALS[match.group(1)]} 가루"

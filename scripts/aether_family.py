@@ -793,7 +793,7 @@ GUI_VALUES = {
     "Green Moa": "초록 모아",
     "Halcian Pink": "Halcian 분홍",
     "Medical Bot": "의료 로봇",
-    "Molten Moa": "용융 모아",
+    "Molten Moa": "용암 모아",
     "Mossy Statue Moa": "이끼 낀 조각상 모아",
     "Orange Moa": "주황 모아",
     "Peacock Moa": "공작 모아",

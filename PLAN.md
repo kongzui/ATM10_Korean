@@ -11,6 +11,14 @@
 
 1~21순위가 끝났어요. 다음 작업은 22순위 The Twilight Forest예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
 
+## 사용자 의견 반영 2 · 녹은 ~, 석류석
+
+- [x] 액체 이름 `용융 ~`을 `녹은 ~`, `가넷`을 `석류석`으로 통일하고 Just Dire Things 나뭇잎 농담을 다시 씀.
+- [x] 누적 전체 검증, 게임 종료 상태에서 20파일 선택 적용.
+- [ ] 다음 배포판(stable.22)에 포함.
+
+[수정 보고](versions/8.1/reports/quality_rereview_user_feedback_2.md).
+
 ## 재검수 21순위 · Iron's Spells 계열
 
 - [x] 언어 4개 1,649키 가운데 559키, 퀘스트 213키 가운데 114키(+다른 퀘스트 2키, Productive Bees 1키) 수정.

@@ -257,7 +257,7 @@ def verify_guides(scope: dict, record) -> int:
         path = OUTPUT / relative
         text = path.read_text(encoding="utf-8")
         baseline = git_text(scope["baseline_commit"], relative)
-        if relative.endswith(".md"):
+        if relative.endswith((".md", ".txt")):
             errors = markdown_guide_errors(
                 text, baseline, relative, expected_guide_numbers(scope, relative)
             )

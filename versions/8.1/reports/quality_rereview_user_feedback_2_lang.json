@@ -1,0 +1,695 @@
+{
+  "family": "user_feedback_2",
+  "files": {
+    "aether": {
+      "english_keys": 1238,
+      "translated_keys": 1238,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 1,
+      "kept": 1237,
+      "revised_keys": [
+        "gui.aether.moa_skins.skin.molten_moa"
+      ]
+    },
+    "allthemodium": {
+      "english_keys": 306,
+      "translated_keys": 306,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 9,
+      "kept": 297,
+      "revised_keys": [
+        "block.allthemodium.molten_allthemodium",
+        "block.allthemodium.molten_vibranium",
+        "block.allthemodium.molten_unobtainium",
+        "fluid.allthemodium.molten_allthemodium",
+        "fluid.allthemodium.molten_vibranium",
+        "fluid.allthemodium.molten_unobtainium",
+        "item.allthemodium.molten_allthemodium_bucket",
+        "item.allthemodium.molten_vibranium_bucket",
+        "item.allthemodium.molten_unobtainium_bucket"
+      ]
+    },
+    "alltheores": {
+      "english_keys": 516,
+      "translated_keys": 516,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 69,
+      "kept": 447,
+      "revised_keys": [
+        "block.alltheores.molten_aluminum",
+        "block.alltheores.molten_brass",
+        "block.alltheores.molten_bronze",
+        "block.alltheores.molten_constantan",
+        "block.alltheores.molten_copper",
+        "block.alltheores.molten_electrum",
+        "block.alltheores.molten_enderium",
+        "block.alltheores.molten_gold",
+        "block.alltheores.molten_invar",
+        "block.alltheores.molten_iridium",
+        "block.alltheores.molten_iron",
+        "block.alltheores.molten_lead",
+        "block.alltheores.molten_lumium",
+        "block.alltheores.molten_netherite",
+        "block.alltheores.molten_nickel",
+        "block.alltheores.molten_osmium",
+        "block.alltheores.molten_platinum",
+        "block.alltheores.molten_signalum",
+        "block.alltheores.molten_silver",
+        "block.alltheores.molten_steel",
+        "block.alltheores.molten_tin",
+        "block.alltheores.molten_uranium",
+        "block.alltheores.molten_zinc",
+        "fluid_type.alltheores.molten_aluminum_type",
+        "fluid_type.alltheores.molten_brass_type",
+        "fluid_type.alltheores.molten_bronze_type",
+        "fluid_type.alltheores.molten_constantan_type",
+        "fluid_type.alltheores.molten_copper_type",
+        "fluid_type.alltheores.molten_electrum_type",
+        "fluid_type.alltheores.molten_enderium_type",
+        "fluid_type.alltheores.molten_gold_type",
+        "fluid_type.alltheores.molten_invar_type",
+        "fluid_type.alltheores.molten_iridium_type",
+        "fluid_type.alltheores.molten_iron_type",
+        "fluid_type.alltheores.molten_lead_type",
+        "fluid_type.alltheores.molten_lumium_type",
+        "fluid_type.alltheores.molten_netherite_type",
+        "fluid_type.alltheores.molten_nickel_type",
+        "fluid_type.alltheores.molten_osmium_type",
+        "fluid_type.alltheores.molten_platinum_type",
+        "fluid_type.alltheores.molten_signalum_type",
+        "fluid_type.alltheores.molten_silver_type",
+        "fluid_type.alltheores.molten_steel_type",
+        "fluid_type.alltheores.molten_tin_type",
+        "fluid_type.alltheores.molten_uranium_type",
+        "fluid_type.alltheores.molten_zinc_type",
+        "item.alltheores.molten_aluminum_bucket",
+        "item.alltheores.molten_brass_bucket",
+        "item.alltheores.molten_bronze_bucket",
+        "item.alltheores.molten_constantan_bucket",
+        "item.alltheores.molten_copper_bucket",
+        "item.alltheores.molten_electrum_bucket",
+        "item.alltheores.molten_enderium_bucket",
+        "item.alltheores.molten_gold_bucket",
+        "item.alltheores.molten_invar_bucket",
+        "item.alltheores.molten_iridium_bucket",
+        "item.alltheores.molten_iron_bucket",
+        "item.alltheores.molten_lead_bucket",
+        "item.alltheores.molten_lumium_bucket",
+        "item.alltheores.molten_netherite_bucket",
+        "item.alltheores.molten_nickel_bucket",
+        "item.alltheores.molten_osmium_bucket",
+        "item.alltheores.molten_platinum_bucket",
+        "item.alltheores.molten_signalum_bucket",
+        "item.alltheores.molten_silver_bucket",
+        "item.alltheores.molten_steel_bucket",
+        "item.alltheores.molten_tin_bucket",
+        "item.alltheores.molten_uranium_bucket",
+        "item.alltheores.molten_zinc_bucket"
+      ]
+    },
+    "eternal_starlight": {
+      "english_keys": 1810,
+      "translated_keys": 1810,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 4,
+      "kept": 1806,
+      "revised_keys": [
+        "block.eternal_starlight.molten_stellagmite",
+        "block.eternal_starlight.molten_stellagmite_slab",
+        "block.eternal_starlight.molten_stellagmite_stairs",
+        "block.eternal_starlight.molten_stellagmite_wall"
+      ]
+    },
+    "immersiveengineering": {
+      "english_keys": 1952,
+      "translated_keys": 1952,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 4,
+      "kept": 1948,
+      "revised_keys": [
+        "block.immersiveengineering.molten_constantan",
+        "block.immersiveengineering.molten_uranium",
+        "fluid.constantan",
+        "fluid.uranium"
+      ]
+    },
+    "irons_jewelry": {
+      "english_keys": 262,
+      "translated_keys": 262,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 2,
+      "kept": 260,
+      "revised_keys": [
+        "item.irons_jewelry.garnet",
+        "material.irons_jewelry.garnet"
+      ]
+    },
+    "justdirethings": {
+      "english_keys": 488,
+      "translated_keys": 488,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 1,
+      "kept": 487,
+      "revised_keys": [
+        "justdirethings.leafbreaker.flavortext"
+      ]
+    },
+    "modern_industrialization": {
+      "english_keys": 1843,
+      "translated_keys": 1867,
+      "keys_without_jar_english": 24,
+      "added": 0,
+      "revised": 3,
+      "kept": 1864,
+      "revised_keys": [
+        "block.modern_industrialization.molten_redstone",
+        "item.modern_industrialization.molten_redstone_bucket",
+        "tag.fluid.c.molten_redstone"
+      ]
+    },
+    "mysticalagradditions": {
+      "english_keys": 104,
+      "translated_keys": 104,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 18,
+      "kept": 86,
+      "revised_keys": [
+        "item.mysticalagradditions.molten_inferium_bucket",
+        "item.mysticalagradditions.molten_prudentium_bucket",
+        "item.mysticalagradditions.molten_tertium_bucket",
+        "item.mysticalagradditions.molten_imperium_bucket",
+        "item.mysticalagradditions.molten_supremium_bucket",
+        "item.mysticalagradditions.molten_soulium_bucket",
+        "fluid.mysticalagradditions.molten_inferium",
+        "fluid.mysticalagradditions.molten_prudentium",
+        "fluid.mysticalagradditions.molten_tertium",
+        "fluid.mysticalagradditions.molten_imperium",
+        "fluid.mysticalagradditions.molten_supremium",
+        "fluid.mysticalagradditions.molten_soulium",
+        "fluid_type.mysticalagradditions.molten_inferium",
+        "fluid_type.mysticalagradditions.molten_prudentium",
+        "fluid_type.mysticalagradditions.molten_tertium",
+        "fluid_type.mysticalagradditions.molten_imperium",
+        "fluid_type.mysticalagradditions.molten_supremium",
+        "fluid_type.mysticalagradditions.molten_soulium"
+      ]
+    },
+    "oritech": {
+      "english_keys": 1256,
+      "translated_keys": 1256,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 16,
+      "kept": 1240,
+      "revised_keys": [
+        "block.oritech.still_molten_adamant_block",
+        "block.oritech.still_molten_biosteel_block",
+        "block.oritech.still_molten_duratium_block",
+        "block.oritech.still_molten_energite_block",
+        "block.oritech.still_molten_fluxite",
+        "block.oritech.still_molten_fluxite_block",
+        "item.oritech.still_molten_adamant_bucket",
+        "item.oritech.still_molten_biosteel_bucket",
+        "item.oritech.still_molten_duratium_bucket",
+        "item.oritech.still_molten_energite_bucket",
+        "item.oritech.still_molten_fluxite_bucket",
+        "fluid.oritech.still_molten_adamant",
+        "fluid.oritech.still_molten_biosteel",
+        "fluid.oritech.still_molten_duratium",
+        "fluid.oritech.still_molten_energite",
+        "fluid.oritech.still_molten_fluxite"
+      ]
+    },
+    "pneumaticcraft": {
+      "english_keys": 2271,
+      "translated_keys": 2271,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 5,
+      "kept": 2266,
+      "revised_keys": [
+        "block.pneumaticcraft.plastic",
+        "fluid_type.pneumaticcraft.plastic",
+        "gui.tooltip.block.pneumaticcraft.thermopneumatic_processing_plant",
+        "item.pneumaticcraft.plastic_bucket",
+        "pneumaticcraft.advancement.plastic.desc"
+      ]
+    },
+    "productivebees": {
+      "english_keys": 1118,
+      "translated_keys": 1118,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 1,
+      "kept": 1117,
+      "revised_keys": [
+        "entity.productivebees.garnet_bee"
+      ]
+    },
+    "productivemetalworks": {
+      "english_keys": 376,
+      "translated_keys": 376,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 132,
+      "kept": 244,
+      "revised_keys": [
+        "block.productivemetalworks.molten_aluminum",
+        "block.productivemetalworks.molten_amethyst",
+        "block.productivemetalworks.molten_ancient_debris",
+        "block.productivemetalworks.molten_blaze",
+        "block.productivemetalworks.molten_brass",
+        "block.productivemetalworks.molten_bronze",
+        "block.productivemetalworks.molten_carbon",
+        "block.productivemetalworks.molten_constantan",
+        "block.productivemetalworks.molten_copper",
+        "block.productivemetalworks.molten_diamond",
+        "block.productivemetalworks.molten_electrum",
+        "block.productivemetalworks.molten_emerald",
+        "block.productivemetalworks.molten_ender",
+        "block.productivemetalworks.molten_enderium",
+        "block.productivemetalworks.molten_glass",
+        "block.productivemetalworks.molten_glowstone",
+        "block.productivemetalworks.molten_gold",
+        "block.productivemetalworks.molten_heavy_core",
+        "block.productivemetalworks.molten_invar",
+        "block.productivemetalworks.molten_iridium",
+        "block.productivemetalworks.molten_iron",
+        "block.productivemetalworks.molten_lapis",
+        "block.productivemetalworks.molten_lead",
+        "block.productivemetalworks.molten_lumium",
+        "block.productivemetalworks.molten_magma_cream",
+        "block.productivemetalworks.molten_netherite",
+        "block.productivemetalworks.molten_nickel",
+        "block.productivemetalworks.molten_obsidian",
+        "block.productivemetalworks.molten_osmium",
+        "block.productivemetalworks.molten_platinum",
+        "block.productivemetalworks.molten_quartz",
+        "block.productivemetalworks.molten_redstone",
+        "block.productivemetalworks.molten_refined_glowstone",
+        "block.productivemetalworks.molten_refined_obsidian",
+        "block.productivemetalworks.molten_shulker_shell",
+        "block.productivemetalworks.molten_signalum",
+        "block.productivemetalworks.molten_silver",
+        "block.productivemetalworks.molten_slime",
+        "block.productivemetalworks.molten_steel",
+        "block.productivemetalworks.molten_tin",
+        "block.productivemetalworks.molten_uranium",
+        "block.productivemetalworks.molten_wax",
+        "block.productivemetalworks.molten_zinc",
+        "book.productivemetalworks.sgear_page.parts",
+        "death.attack.productivemetalworks.foundry_damage.3",
+        "death.attack.productivemetalworks.foundry_damage.player.3",
+        "fluid_type.productivemetalworks.molten_aluminum",
+        "fluid_type.productivemetalworks.molten_amethyst",
+        "fluid_type.productivemetalworks.molten_ancient_debris",
+        "fluid_type.productivemetalworks.molten_blaze",
+        "fluid_type.productivemetalworks.molten_brass",
+        "fluid_type.productivemetalworks.molten_bronze",
+        "fluid_type.productivemetalworks.molten_carbon",
+        "fluid_type.productivemetalworks.molten_constantan",
+        "fluid_type.productivemetalworks.molten_copper",
+        "fluid_type.productivemetalworks.molten_diamond",
+        "fluid_type.productivemetalworks.molten_electrum",
+        "fluid_type.productivemetalworks.molten_emerald",
+        "fluid_type.productivemetalworks.molten_ender",
+        "fluid_type.productivemetalworks.molten_enderium",
+        "fluid_type.productivemetalworks.molten_glass",
+        "fluid_type.productivemetalworks.molten_glowstone",
+        "fluid_type.productivemetalworks.molten_gold",
+        "fluid_type.productivemetalworks.molten_heavy_core",
+        "fluid_type.productivemetalworks.molten_invar",
+        "fluid_type.productivemetalworks.molten_iridium",
+        "fluid_type.productivemetalworks.molten_iron",
+        "fluid_type.productivemetalworks.molten_lapis",
+        "fluid_type.productivemetalworks.molten_lead",
+        "fluid_type.productivemetalworks.molten_lumium",
+        "fluid_type.productivemetalworks.molten_magma_cream",
+        "fluid_type.productivemetalworks.molten_netherite",
+        "fluid_type.productivemetalworks.molten_nickel",
+        "fluid_type.productivemetalworks.molten_obsidian",
+        "fluid_type.productivemetalworks.molten_osmium",
+        "fluid_type.productivemetalworks.molten_platinum",
+        "fluid_type.productivemetalworks.molten_quartz",
+        "fluid_type.productivemetalworks.molten_redstone",
+        "fluid_type.productivemetalworks.molten_refined_glowstone",
+        "fluid_type.productivemetalworks.molten_refined_obsidian",
+        "fluid_type.productivemetalworks.molten_shulker_shell",
+        "fluid_type.productivemetalworks.molten_signalum",
+        "fluid_type.productivemetalworks.molten_silver",
+        "fluid_type.productivemetalworks.molten_slime",
+        "fluid_type.productivemetalworks.molten_steel",
+        "fluid_type.productivemetalworks.molten_tin",
+        "fluid_type.productivemetalworks.molten_uranium",
+        "fluid_type.productivemetalworks.molten_wax",
+        "fluid_type.productivemetalworks.molten_zinc",
+        "item.productivemetalworks.molten_aluminum_bucket",
+        "item.productivemetalworks.molten_amethyst_bucket",
+        "item.productivemetalworks.molten_ancient_debris_bucket",
+        "item.productivemetalworks.molten_blaze_bucket",
+        "item.productivemetalworks.molten_brass_bucket",
+        "item.productivemetalworks.molten_bronze_bucket",
+        "item.productivemetalworks.molten_carbon_bucket",
+        "item.productivemetalworks.molten_constantan_bucket",
+        "item.productivemetalworks.molten_copper_bucket",
+        "item.productivemetalworks.molten_diamond_bucket",
+        "item.productivemetalworks.molten_electrum_bucket",
+        "item.productivemetalworks.molten_emerald_bucket",
+        "item.productivemetalworks.molten_ender_bucket",
+        "item.productivemetalworks.molten_enderium_bucket",
+        "item.productivemetalworks.molten_glass_bucket",
+        "item.productivemetalworks.molten_glowstone_bucket",
+        "item.productivemetalworks.molten_gold_bucket",
+        "item.productivemetalworks.molten_heavy_core_bucket",
+        "item.productivemetalworks.molten_invar_bucket",
+        "item.productivemetalworks.molten_iridium_bucket",
+        "item.productivemetalworks.molten_iron_bucket",
+        "item.productivemetalworks.molten_lapis_bucket",
+        "item.productivemetalworks.molten_lead_bucket",
+        "item.productivemetalworks.molten_lumium_bucket",
+        "item.productivemetalworks.molten_magma_cream_bucket",
+        "item.productivemetalworks.molten_netherite_bucket",
+        "item.productivemetalworks.molten_nickel_bucket",
+        "item.productivemetalworks.molten_obsidian_bucket",
+        "item.productivemetalworks.molten_osmium_bucket",
+        "item.productivemetalworks.molten_platinum_bucket",
+        "item.productivemetalworks.molten_quartz_bucket",
+        "item.productivemetalworks.molten_redstone_bucket",
+        "item.productivemetalworks.molten_refined_glowstone_bucket",
+        "item.productivemetalworks.molten_refined_obsidian_bucket",
+        "item.productivemetalworks.molten_shulker_shell_bucket",
+        "item.productivemetalworks.molten_signalum_bucket",
+        "item.productivemetalworks.molten_silver_bucket",
+        "item.productivemetalworks.molten_slime_bucket",
+        "item.productivemetalworks.molten_steel_bucket",
+        "item.productivemetalworks.molten_tin_bucket",
+        "item.productivemetalworks.molten_uranium_bucket",
+        "item.productivemetalworks.molten_wax_bucket",
+        "item.productivemetalworks.molten_zinc_bucket"
+      ]
+    },
+    "reliquary": {
+      "english_keys": 551,
+      "translated_keys": 551,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 2,
+      "kept": 549,
+      "revised_keys": [
+        "item.reliquary.molten_core",
+        "jei.reliquary.description.molten_core"
+      ]
+    },
+    "sgearmetalworks": {
+      "english_keys": 132,
+      "translated_keys": 132,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 84,
+      "kept": 48,
+      "revised_keys": [
+        "block.sgearmetalworks.molten_alexandrite",
+        "block.sgearmetalworks.molten_ammolite",
+        "block.sgearmetalworks.molten_aquamarine",
+        "block.sgearmetalworks.molten_azure_electrum",
+        "block.sgearmetalworks.molten_azure_silver",
+        "block.sgearmetalworks.molten_black_diamond",
+        "block.sgearmetalworks.molten_blaze_gold",
+        "block.sgearmetalworks.molten_carnelian",
+        "block.sgearmetalworks.molten_citrine",
+        "block.sgearmetalworks.molten_crimson_iron",
+        "block.sgearmetalworks.molten_crimson_steel",
+        "block.sgearmetalworks.molten_garnet",
+        "block.sgearmetalworks.molten_heliodor",
+        "block.sgearmetalworks.molten_iolite",
+        "block.sgearmetalworks.molten_kyanite",
+        "block.sgearmetalworks.molten_moldavite",
+        "block.sgearmetalworks.molten_opal",
+        "block.sgearmetalworks.molten_pearl",
+        "block.sgearmetalworks.molten_peridot",
+        "block.sgearmetalworks.molten_rose_quartz",
+        "block.sgearmetalworks.molten_ruby",
+        "block.sgearmetalworks.molten_sapphire",
+        "block.sgearmetalworks.molten_tanzanite",
+        "block.sgearmetalworks.molten_topaz",
+        "block.sgearmetalworks.molten_turquoise",
+        "block.sgearmetalworks.molten_tyrian_steel",
+        "block.sgearmetalworks.molten_uru_metal",
+        "block.sgearmetalworks.molten_white_diamond",
+        "fluid_type.sgearmetalworks.molten_alexandrite",
+        "fluid_type.sgearmetalworks.molten_ammolite",
+        "fluid_type.sgearmetalworks.molten_aquamarine",
+        "fluid_type.sgearmetalworks.molten_azure_electrum",
+        "fluid_type.sgearmetalworks.molten_azure_silver",
+        "fluid_type.sgearmetalworks.molten_black_diamond",
+        "fluid_type.sgearmetalworks.molten_blaze_gold",
+        "fluid_type.sgearmetalworks.molten_carnelian",
+        "fluid_type.sgearmetalworks.molten_citrine",
+        "fluid_type.sgearmetalworks.molten_crimson_iron",
+        "fluid_type.sgearmetalworks.molten_crimson_steel",
+        "fluid_type.sgearmetalworks.molten_garnet",
+        "fluid_type.sgearmetalworks.molten_heliodor",
+        "fluid_type.sgearmetalworks.molten_iolite",
+        "fluid_type.sgearmetalworks.molten_kyanite",
+        "fluid_type.sgearmetalworks.molten_moldavite",
+        "fluid_type.sgearmetalworks.molten_opal",
+        "fluid_type.sgearmetalworks.molten_pearl",
+        "fluid_type.sgearmetalworks.molten_peridot",
+        "fluid_type.sgearmetalworks.molten_rose_quartz",
+        "fluid_type.sgearmetalworks.molten_ruby",
+        "fluid_type.sgearmetalworks.molten_sapphire",
+        "fluid_type.sgearmetalworks.molten_tanzanite",
+        "fluid_type.sgearmetalworks.molten_topaz",
+        "fluid_type.sgearmetalworks.molten_turquoise",
+        "fluid_type.sgearmetalworks.molten_tyrian_steel",
+        "fluid_type.sgearmetalworks.molten_uru_metal",
+        "fluid_type.sgearmetalworks.molten_white_diamond",
+        "item.sgearmetalworks.molten_alexandrite_bucket",
+        "item.sgearmetalworks.molten_ammolite_bucket",
+        "item.sgearmetalworks.molten_aquamarine_bucket",
+        "item.sgearmetalworks.molten_azure_electrum_bucket",
+        "item.sgearmetalworks.molten_azure_silver_bucket",
+        "item.sgearmetalworks.molten_black_diamond_bucket",
+        "item.sgearmetalworks.molten_blaze_gold_bucket",
+        "item.sgearmetalworks.molten_carnelian_bucket",
+        "item.sgearmetalworks.molten_citrine_bucket",
+        "item.sgearmetalworks.molten_crimson_iron_bucket",
+        "item.sgearmetalworks.molten_crimson_steel_bucket",
+        "item.sgearmetalworks.molten_garnet_bucket",
+        "item.sgearmetalworks.molten_heliodor_bucket",
+        "item.sgearmetalworks.molten_iolite_bucket",
+        "item.sgearmetalworks.molten_kyanite_bucket",
+        "item.sgearmetalworks.molten_moldavite_bucket",
+        "item.sgearmetalworks.molten_opal_bucket",
+        "item.sgearmetalworks.molten_pearl_bucket",
+        "item.sgearmetalworks.molten_peridot_bucket",
+        "item.sgearmetalworks.molten_rose_quartz_bucket",
+        "item.sgearmetalworks.molten_ruby_bucket",
+        "item.sgearmetalworks.molten_sapphire_bucket",
+        "item.sgearmetalworks.molten_tanzanite_bucket",
+        "item.sgearmetalworks.molten_topaz_bucket",
+        "item.sgearmetalworks.molten_turquoise_bucket",
+        "item.sgearmetalworks.molten_tyrian_steel_bucket",
+        "item.sgearmetalworks.molten_uru_metal_bucket",
+        "item.sgearmetalworks.molten_white_diamond_bucket"
+      ]
+    },
+    "silentgems": {
+      "english_keys": 118,
+      "translated_keys": 120,
+      "keys_without_jar_english": 2,
+      "added": 0,
+      "revised": 1,
+      "kept": 119,
+      "revised_keys": [
+        "gem.silentgems.garnet"
+      ]
+    }
+  },
+  "translated_keys": 14367,
+  "added": 0,
+  "revised": 352,
+  "kept": 14015,
+  "remaining_style_signals": {
+    "aether:gui.aether.player.dialog.challenge": [
+      "당신"
+    ],
+    "aether:gui.aether.queen.dialog.defeated": [
+      "당신"
+    ],
+    "aether:gui.aether.queen.dialog.fight": [
+      "당신"
+    ],
+    "eternal_starlight:message.eternal_starlight.gatekeeper_leave_confirm": [
+      "그것이"
+    ],
+    "eternal_starlight:message.eternal_starlight.dream_catcher_0": [
+      "당신"
+    ],
+    "eternal_starlight:message.eternal_starlight.dream_catcher_2": [
+      "당신"
+    ],
+    "immersiveengineering:advancement.immersiveengineering.multiblocks_root.desc": [
+      "을 위한"
+    ],
+    "immersiveengineering:advancement.immersiveengineering.place_windmill": [
+      "을 위한"
+    ],
+    "modern_industrialization:advancements.modern_industrialization.steel_packer": [
+      "그것이"
+    ],
+    "modern_industrialization:text.modern_industrialization.BookSubtitle": [
+      "를 위한"
+    ],
+    "oritech:tooltip.oritech.unstable_container.2": [
+      "것입니다"
+    ],
+    "oritech:tooltip.oritech.capture_item_desc_3": [
+      "당신"
+    ],
+    "pneumaticcraft:gui.tooltip.block.pneumaticcraft.assembly_platform": [
+      "을 위한"
+    ],
+    "pneumaticcraft:gui.tooltip.block.pneumaticcraft.empty_spawner": [
+      "에 의해"
+    ],
+    "pneumaticcraft:gui.tooltip.block.pneumaticcraft.omnidirectional_hopper": [
+      "당신",
+      "것입니다",
+      "을 위한"
+    ],
+    "pneumaticcraft:gui.tooltip.block.pneumaticcraft.pressure_chamber_interface": [
+      "것입니다"
+    ],
+    "pneumaticcraft:gui.tooltip.block.pneumaticcraft.pressure_chamber_valve": [
+      "것입니다"
+    ],
+    "pneumaticcraft:gui.tooltip.item.pneumaticcraft.diagnostic_subroutine": [
+      "것입니다"
+    ],
+    "pneumaticcraft:gui.tooltip.item.pneumaticcraft.drone": [
+      "당신"
+    ],
+    "pneumaticcraft:gui.tooltip.item.pneumaticcraft.gun_ammo_ap": [
+      "그것은"
+    ],
+    "pneumaticcraft:gui.tooltip.item.pneumaticcraft.network_registry": [
+      "것입니다"
+    ],
+    "pneumaticcraft:gui.tooltip.item.pneumaticcraft.upgrade_matrix": [
+      "를 위한"
+    ],
+    "pneumaticcraft:gui.tooltip.item.pneumaticcraft.vacuum_module": [
+      "하십시오"
+    ],
+    "pneumaticcraft:pneumaticcraft.advancement.pcb_blueprint.desc": [
+      "당신"
+    ],
+    "pneumaticcraft:pneumaticcraft.advancement.program_drone.desc": [
+      "당신"
+    ],
+    "pneumaticcraft:pneumaticcraft.armor.message.targetWarning": [
+      "당신"
+    ],
+    "pneumaticcraft:pneumaticcraft.armor.search.configure": [
+      "하십시오"
+    ],
+    "pneumaticcraft:death.attack.pnc_minigun": [
+      "에 의해"
+    ],
+    "pneumaticcraft:pneumaticcraft.gui.amadron.button.order.tooltip": [
+      "것입니다"
+    ],
+    "pneumaticcraft:pneumaticcraft.config.common.general.min_fluid_fuel_temperature": [
+      "을 위한"
+    ],
+    "pneumaticcraft:pneumaticcraft.gui.logistics_frame.min_items.tooltip": [
+      "하십시오"
+    ],
+    "pneumaticcraft:pneumaticcraft.gui.progWidget.itemFilter.error.noFilter": [
+      "하십시오"
+    ],
+    "pneumaticcraft:pneumaticcraft.gui.remote.variable.tooltip": [
+      "에 의해"
+    ],
+    "pneumaticcraft:pneumaticcraft.gui.securityStation.stopWorm.none": [
+      "당신"
+    ],
+    "pneumaticcraft:pneumaticcraft.gui.tab.info.item.armor.head.coordinate_trackerUpgrade": [
+      "것입니다",
+      "을 위한"
+    ],
+    "pneumaticcraft:pneumaticcraft.gui.tab.info.item.armor.head.ender_visorUpgrade": [
+      "당신",
+      "것입니다",
+      "하십시오"
+    ],
+    "pneumaticcraft:pneumaticcraft.gui.tab.info.security_station.nukeVirus": [
+      "하십시오",
+      "에 의해"
+    ],
+    "pneumaticcraft:pneumaticcraft.gui.tab.problems.amadron.notEnoughFluid": [
+      "하십시오"
+    ],
+    "pneumaticcraft:pneumaticcraft.gui.tab.problems.amadron.notEnoughFluidSpace": [
+      "하십시오"
+    ],
+    "pneumaticcraft:pneumaticcraft.gui.tab.problems.gasLift.noTubeSpace": [
+      "를 위한"
+    ],
+    "pneumaticcraft:pneumaticcraft.gui.tab.problems.outputBlocked": [
+      "하십시오"
+    ],
+    "pneumaticcraft:pneumaticcraft.gui.tab.problems.tooMuchHeat": [
+      "하십시오"
+    ],
+    "pneumaticcraft:pneumaticcraft.gui.tab.problems.provideRedstone": [
+      "하십시오"
+    ],
+    "pneumaticcraft:pneumaticcraft.gui.tab.problems.refinery.outputBlocked": [
+      "하십시오"
+    ],
+    "pneumaticcraft:pneumaticcraft.gui.tab.problems.vacuum_trap.core_full": [
+      "을 위한"
+    ],
+    "pneumaticcraft:pneumaticcraft.gui.universalSensor.status.no_sensor": [
+      "하십시오"
+    ],
+    "pneumaticcraft:pneumaticcraft.message.securityStation.accessPrevented": [
+      "에 의해"
+    ],
+    "pneumaticcraft:pneumaticcraft.message.securityStation.alreadyHacked": [
+      "당신"
+    ],
+    "productivebees:advancements.husbandry.dragon_egg_hive.title": [
+      "을 위한"
+    ],
+    "productivebees:productivebees.ingredient.description.dragon_egg_hive": [
+      "을 위한"
+    ],
+    "reliquary:effect.reliquary.cure.description": [
+      "에 의해"
+    ],
+    "reliquary:jei.reliquary.description.bullets.seeker_bullet": [
+      "당신"
+    ],
+    "reliquary:jei.reliquary.description.glowing_water": [
+      "을 가지고 있"
+    ],
+    "reliquary:jei.reliquary.description.phoenix_down": [
+      "당신"
+    ],
+    "reliquary:jei.reliquary.description.pedestal": [
+      "하십시오"
+    ]
+  },
+  "errors": []
+}

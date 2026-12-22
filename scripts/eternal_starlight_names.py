@@ -236,7 +236,7 @@ PHRASES = {
     "Reinforced": "보강된",
     "Suspicious": "수상한",
     "Glistering": "반짝이는",
-    "Molten": "용융",
+    "Molten": "녹은",
     "Raw": "원석",
     "Cooked": "익힌",
     "Wilted": "시든",

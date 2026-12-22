@@ -163,13 +163,13 @@ EXACT = {
     "book.productivemetalworks.sgear_category.title": "Silent Gear 금속 가공",
     "book.productivemetalworks.sgear_page.casts": "주조가 필요한 장비 종류마다 전용 주형이 있으며, 팁과 도구 막대도 포함됩니다. 도구 막대 주형은 일반 막대기 주형과 다르니 주의하세요.",
     "book.productivemetalworks.sgear_page.grading": "이 모드는 Silent Gear의 다른 부분도 몇 가지 바꿉니다. 앞서 설명한 주조 외에도 도구의 등급을 매기거나 별빛을 충전하려면 개별 재료가 아니라 완성된 장비 부품에 작업해야 합니다. 장비 부품에 들어간 각 재료를 한 번에 하나씩 처리하므로 등급 부여와 별빛 충전을 여러 번 해야 합니다.",
-    "book.productivemetalworks.sgear_page.parts": "용융 형태가 있는 재료를 사용하는 장비 부품은 주조소에서 만들어야 합니다. 곡괭이, 삽, 팁 등 장비 종류마다 주형이 필요합니다. 주형을 만들려면 돌, 나무, 부싯돌, 뼈처럼 단순한 재료로 장비 부품을 만든 다음 그 부품을 사용하세요.",
+    "book.productivemetalworks.sgear_page.parts": "녹은 형태가 있는 재료를 사용하는 장비 부품은 주조소에서 만들어야 합니다. 곡괭이, 삽, 팁 등 장비 종류마다 주형이 필요합니다. 주형을 만들려면 돌, 나무, 부싯돌, 뼈처럼 단순한 재료로 장비 부품을 만든 다음 그 부품을 사용하세요.",
     "book.productivemetalworks.sgear_page.title": "장비 부품 주조",
     "config.jade.plugin_productivemetalworks.casting": "Productive Metalworks",
     "death.attack.productivemetalworks.foundry_damage": "%1$s이(가) 녹아 버렸습니다",
     "death.attack.productivemetalworks.foundry_damage.1": "%1$s이(가) 녹아 버렸습니다",
     "death.attack.productivemetalworks.foundry_damage.2": "%1$s이(가) 수상할 정도로 뜨거운 온천을 발견했습니다",
-    "death.attack.productivemetalworks.foundry_damage.3": "%1$s이(가) 맛있는 용융 간식이 되었습니다",
+    "death.attack.productivemetalworks.foundry_damage.3": "%1$s이(가) 맛있게 녹은 간식이 되었습니다",
     "death.attack.productivemetalworks.foundry_damage.4": "%1$s이(가) 너무 익어 버렸습니다",
     "death.attack.productivemetalworks.foundry_damage.5": "%1$s이(가) 너무 오래 구워졌습니다",
     "death.attack.productivemetalworks.foundry_damage.6": "%1$s이(가) 주조소에서 볶아졌습니다",
@@ -177,7 +177,7 @@ EXACT = {
     "death.attack.productivemetalworks.foundry_damage.8": '그레이비가 %1$s에게 뭐라고 했을까요? "넌 내 고기를 완성해"',
     "death.attack.productivemetalworks.foundry_damage.player.1": "%1$s이(가) %2$s와 숨바꼭구이를 하다가 녹아 버렸습니다",
     "death.attack.productivemetalworks.foundry_damage.player.2": "%1$s이(가) %2$s와 뛰놀다가 수상할 정도로 뜨거운 온천을 발견했습니다",
-    "death.attack.productivemetalworks.foundry_damage.player.3": "%1$s이(가) %2$s와 소풍을 즐기다가 맛있는 용융 간식이 되었습니다",
+    "death.attack.productivemetalworks.foundry_damage.player.3": "%1$s이(가) %2$s와 소풍을 즐기다가 맛있게 녹은 간식이 되었습니다",
     "death.attack.productivemetalworks.foundry_damage.player.4": "%1$s이(가) %2$s와 야영하다가 너무 익어 버렸습니다",
     "death.attack.productivemetalworks.foundry_damage.player.5": "%1$s이(가) %2$s에게 구워졌습니다",
     "death.attack.productivemetalworks.foundry_damage.player.6": "%2$s은(는) %1$s이(가) 주조소에서 볶아지는 모습을 지켜봤습니다",
@@ -287,10 +287,10 @@ def translate(key: str, source: str) -> str:
         r"(?:block|fluid_type)\.productivemetalworks\.molten_(.+)", key
     )
     if molten:
-        return f"용융 {MATERIALS[molten.group(1)]}"
+        return f"녹은 {MATERIALS[molten.group(1)]}"
     bucket = re.fullmatch(r"item\.productivemetalworks\.molten_(.+)_bucket", key)
     if bucket:
-        return f"용융 {MATERIALS[bucket.group(1)]} 양동이"
+        return f"녹은 {MATERIALS[bucket.group(1)]} 양동이"
     if key.startswith("productivebees.ingredient.description."):
         return "이 벌을 얻으려면 생성 알의 조합법을 확인하세요."
     unit = re.fullmatch(

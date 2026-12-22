@@ -131,7 +131,7 @@ VALUE_OVERRIDES = {
     "Lubricant": "윤활유",
     "Crude Oil": "원유",
     "Vegetable Oil": "식물성 기름",
-    "Molten Plastic": "용융 플라스틱",
+    "Molten Plastic": "녹은 플라스틱",
     "Reinforced Stone": "강화석",
     "Reinforced Stone Slab": "강화석 반 블록",
     "Compressed Stone": "압축 돌",
@@ -198,7 +198,7 @@ VALUE_OVERRIDES = {
     "Nuke Virus": "Nuke 바이러스",
     "Crude Oil Bucket": "원유 양동이",
     "PCB Blueprint": "PCB 설계도",
-    "Bucket of Molten Plastic": "용융 플라스틱 양동이",
+    "Bucket of Molten Plastic": "녹은 플라스틱 양동이",
     "Finished PCB": "완성 PCB",
     "Raw Salmon Tempura": "생연어 튀김",
     "Regulator Tube Module": "조절기 튜브 모듈",
@@ -437,7 +437,7 @@ KEY_OVERRIDES = {
         "면은 온도가 같아지려고 하므로 충분한 온도 차이를 계속 유지해야 합니다."
     ),
     "gui.tooltip.block.pneumaticcraft.thermopneumatic_processing_plant": (
-        "열공압 처리 공장은 유체를 다른 유체로 가공합니다. LPG와 석탄으로 용융 "
+        "열공압 처리 공장은 유체를 다른 유체로 가공합니다. LPG와 석탄으로 녹은 "
         "플라스틱을 만들 수 있으며, 무거운 연료를 가벼운 연료로 분해할 수도 있습니다. "
         "디젤은 등유로, 등유는 휘발유로, 휘발유는 LPG로 바꿀 수 있습니다."
     ),
@@ -906,7 +906,7 @@ TERM_REPLACEMENTS = (
     ("센트리 건", "감시 포탑"),
     ("공압식 도어 베이스", "공압 문 기반"),
     ("공압식 도어", "공압 문"),
-    ("액체 플라스틱", "용융 플라스틱"),
+    ("액체 플라스틱", "녹은 플라스틱"),
     ("공기 사용량", "공기 소모량"),
     ("공기 비용", "공기 소모량"),
     ("공기료", "공기 소모량"),

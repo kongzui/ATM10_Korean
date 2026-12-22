@@ -1938,7 +1938,7 @@ LOCATION_OVERRIDES = {
     ),
     ("entries/components/plastic.json", 1): (
         "$(item)플라스틱/$은 $(pncr)의 중요한 제작 재료입니다.$(p)"
-        "$(item)용융 플라스틱/$은 $(l:manufacturing/thermopneumatic_processing_plant)열공압 "
+        "$(item)녹은 플라스틱/$은 $(l:manufacturing/thermopneumatic_processing_plant)열공압 "
         "처리 공장/$에서 $(l:manufacturing/refinery)LPG/$와 $(item)석탄/$, 또는 "
         "$(l:renewables/biodiesel)바이오디젤/$과 $(item)숯/$으로 만듭니다."
     ),

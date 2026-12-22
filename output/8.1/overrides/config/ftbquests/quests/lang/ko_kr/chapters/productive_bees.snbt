@@ -20,7 +20,7 @@
 	quest.027FD9135DEC4949.quest_subtitle: "네더에 설치하고 가스트 눈물을 주면 유령 벌을 유인합니다."
 	quest.029AA03790F055E8.quest_subtitle: "결정질 + 석공"
 	quest.029AA03790F055E8.title: "금(Gold) 벌"
-	quest.02F3133A9006BC1E.quest_subtitle: "철/석탄 벌 생성 알 위에 용융 강철을 부으세요"
+	quest.02F3133A9006BC1E.quest_subtitle: "철/석탄 벌 생성 알 위에 녹은 강철을 부으세요"
 	quest.02F3133A9006BC1E.title: "강철(Steel) 벌"
 	quest.035495984F84FB44.quest_subtitle: "합금 제련기에서 제작"
 	quest.035495984F84FB44.title: "맥동 합금(Pulsating Alloy) 벌"
@@ -77,7 +77,7 @@
 	quest.0D5D76B3551CD5A7.quest_desc: ["네, 이름이 Aluminium Bee예요."]
 	quest.0D5D76B3551CD5A7.quest_subtitle: "결정질 + 잿빛 채굴"
 	quest.0D5D76B3551CD5A7.title: "알루미늄(Aluminium) 벌"
-	quest.0D97CDE92F3B1A83.quest_subtitle: "납/다이아몬드/백금 벌 생성 알 위에 용융 엔더리움을 부으세요"
+	quest.0D97CDE92F3B1A83.quest_subtitle: "납/다이아몬드/백금 벌 생성 알 위에 녹은 엔더리움을 부으세요"
 	quest.0D97CDE92F3B1A83.title: "엔더리움(Enderium) 벌"
 	quest.0E345B5B625E6235.quest_subtitle: "마법 부여 장치로 제작"
 	quest.0E345B5B625E6235.title: "대지 정수(Earth Essence) 벌"
@@ -131,7 +131,7 @@
 	quest.1404BB8956D5F8C7.title: "&9&l날씨 내성"
 	quest.14623D25561BA61B.quest_desc: ["주로 포획기에 사용합니다."]
 	quest.14623D25561BA61B.quest_subtitle: "기계의 작동 범위를 넓힙니다"
-	quest.150FB369BEFFCBBF.quest_subtitle: "은/주석 벌 생성 알 위에 용융 루미움을 부으세요"
+	quest.150FB369BEFFCBBF.quest_subtitle: "은/주석 벌 생성 알 위에 녹은 루미움을 부으세요"
 	quest.150FB369BEFFCBBF.title: "루미움(Lumium) 벌"
 	quest.15288215A4BA2596.quest_subtitle: "다이아몬드 벌에게 장밋빛 석영 블록을 먹이세요"
 	quest.15288215A4BA2596.title: "장밋빛 석영(Rose Quartz) 벌"
@@ -248,7 +248,7 @@
 	quest.2AEC294578952BFD.title: "염료 벌"
 	quest.2AEEDCC6826CF4AB.quest_subtitle: "수상한 물고기 벌 장사"
 	quest.2AEEDCC6826CF4AB.title: "기름(Oily) 벌"
-	quest.2BE538246C672689.quest_desc: ["주조소에서 &#F2EB2EVibranium 벌 생성 알&r 위에 &#9332D9용융 Unobtainium&r을 부으세요."]
+	quest.2BE538246C672689.quest_desc: ["주조소에서 &#F2EB2EVibranium 벌 생성 알&r 위에 &#9332D9녹은 Unobtainium&r을 부으세요."]
 	quest.2BE538246C672689.title: "Unobtainium 벌"
 	quest.2C29683DA28A8D47.quest_subtitle: "재처리기에서 제작"
 	quest.2C29683DA28A8D47.title: "인사나이트(Insanite) 벌"
@@ -266,7 +266,7 @@
 	quest.2F2597122C6202EF.title: "프로메테움(Prometheum) 벌"
 	quest.2FE088899C1AF39B.quest_subtitle: "합금 제련기에서 제작"
 	quest.2FE088899C1AF39B.title: "다크 스틸(Dark Steel) 벌"
-	quest.3054D016D2EF25FF.quest_subtitle: "금/은 벌 생성 알 위에 용융 일렉트럼을 부으세요"
+	quest.3054D016D2EF25FF.quest_subtitle: "금/은 벌 생성 알 위에 녹은 일렉트럼을 부으세요"
 	quest.3054D016D2EF25FF.title: "일렉트럼(Electrum) 벌"
 	quest.309059DEDEE7AECD.quest_desc: ["땅에 떨어진 아이템을 수집하여 둥지로 가져갑니다."]
 	quest.309059DEDEE7AECD.quest_subtitle: "수집 벌에게 셜커 껍데기를 먹이세요"
@@ -397,7 +397,7 @@
 	quest.50ED69AEEE808B24.title: "리튬(Lithium) 벌"
 	quest.516289A040EE9FDC.quest_subtitle: "결정질 + 네온 뻐꾸기"
 	quest.516289A040EE9FDC.title: "멘릴(Menril) 벌"
-	quest.52B22C07818981D0.quest_subtitle: "니켈/구리 벌 생성 알 위에 용융 콘스탄탄을 부으세요"
+	quest.52B22C07818981D0.quest_subtitle: "니켈/구리 벌 생성 알 위에 녹은 콘스탄탄을 부으세요"
 	quest.52B22C07818981D0.title: "콘스탄탄(Constantan) 벌"
 	quest.532F3E6868A29037.quest_desc: ["앞에서 본 속도 업그레이드보다 더 빠른 버전입니다!\\n\\n이 업그레이드를 기계에 설치하면 작동 속도가 40% 빨라집니다.\\n네, 효과는 중첩됩니다.\\n\\n벌통에는 설치할 수 없습니다. 벌의 생산량에는 생산성 업그레이드를 사용하세요!"]
 	quest.532F3E6868A29037.quest_subtitle: "벌 빼고 모두 초고속"
@@ -438,7 +438,7 @@
 	quest.5CF2A069A3CC4EF6.title: "비단결(Silky) 벌"
 	quest.5D71589555637DB0.quest_subtitle: "드라코닉 벌에게 앵글사이트 광석을 먹이세요"
 	quest.5D71589555637DB0.title: "앵글사이트(Anglesite) 벌"
-	quest.5DF26D712B643655.quest_subtitle: "아연/구리 벌 생성 알 위에 용융 황동을 부으세요"
+	quest.5DF26D712B643655.quest_subtitle: "아연/구리 벌 생성 알 위에 녹은 황동을 부으세요"
 	quest.5DF26D712B643655.title: "황동(Brass) 벌"
 	quest.5F080CFA1DC7F435.quest_subtitle: "네더의 영혼 모래 둥지에서 스폰"
 	quest.5F080CFA1DC7F435.title: "유령 벌"
@@ -491,13 +491,13 @@
 	quest.6DF215923418F56F.quest_subtitle: "경험치 벌에게 슈퍼 마법 부여 형판을 먹이세요"
 	quest.6DF215923418F56F.title: "슈퍼 경험치(Super Experience) 벌"
 	quest.6E093D16B12E12B3.quest_subtitle: "초콜릿 채굴 + 땅파기"
-	quest.6E4C3B87FABE9EFA.quest_subtitle: "구리/주석 벌 생성 알 위에 용융 청동을 부으세요"
+	quest.6E4C3B87FABE9EFA.quest_subtitle: "구리/주석 벌 생성 알 위에 녹은 청동을 부으세요"
 	quest.6E4C3B87FABE9EFA.title: "청동(Bronze) 벌"
-	quest.6E819CCD57B15D54.quest_desc: ["주조소에서 &#F2EB2EAllthemodium 벌 생성 알&r 위에 &#4CE688용융 Vibranium&r을 부으세요."]
+	quest.6E819CCD57B15D54.quest_desc: ["주조소에서 &#F2EB2EAllthemodium 벌 생성 알&r 위에 &#4CE688녹은 Vibranium&r을 부으세요."]
 	quest.6E819CCD57B15D54.title: "Vibranium 벌"
-	quest.6EFFF0DC80C1C8A3.quest_desc: ["주조소에서 &#944A12고대 벌 생성 알&r 위에 &#F2EB2E용융 Allthemodium&r을 부으세요."]
+	quest.6EFFF0DC80C1C8A3.quest_desc: ["주조소에서 &#944A12고대 벌 생성 알&r 위에 &#F2EB2E녹은 Allthemodium&r을 부으세요."]
 	quest.6EFFF0DC80C1C8A3.title: "Allthemodium 벌"
-	quest.6F7AC41B703028CC.quest_subtitle: "구리/은 벌 생성 알 위에 용융 시그널륨을 부으세요"
+	quest.6F7AC41B703028CC.quest_subtitle: "구리/은 벌 생성 알 위에 녹은 시그널륨을 부으세요"
 	quest.6F7AC41B703028CC.title: "시그널륨(Signalum) 벌"
 	quest.6F978C4D561F35EC.quest_desc: [
 			"보틀러는 두 가지 일을 합니다. 꿀을 병에 담고, 벌을 짓눌러 유전자를 얻습니다.\\n\\n벌에게서 유전자를 얻으려면 보틀러 위에 한 블록을 비우고 피스톤을 설치하세요.\\n\\n벌을 보틀러 위에 두고 피스톤을 작동시키면 벌이 짓눌려 유전자가 나옵니다. 이렇게 나온 병을 원심분리기에 넣으세요.\\n\\n참고: 보틀러에 빈 병을 꼭 넣어 두세요."
@@ -517,7 +517,7 @@
 	quest.7277D695C4CB7840.title: "나이오틱 수정(Niotic Crystal) 벌"
 	quest.728189EE56E5CAF7.quest_subtitle: "합금 제련기에서 제작"
 	quest.728189EE56E5CAF7.title: "레드스톤 합금(Redstone Alloy) 벌"
-	quest.734A72A4C898BDFB.quest_subtitle: "주석/철 벌 생성 알 위에 용융 인바를 부으세요"
+	quest.734A72A4C898BDFB.quest_subtitle: "주석/철 벌 생성 알 위에 녹은 인바를 부으세요"
 	quest.734A72A4C898BDFB.title: "인바(Invar) 벌"
 	quest.734F61A03FFA13ED.quest_subtitle: "CreeBee + 철"
 	quest.734F61A03FFA13ED.title: "방사성(Radioactive) 벌"

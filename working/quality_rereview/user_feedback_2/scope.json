@@ -1,0 +1,83 @@
+{
+  "family": "사용자 의견 반영 2(녹은·석류석·나뭇잎)",
+  "rank": null,
+  "status": "completed",
+  "baseline_commit": "60eced91",
+  "quest_files": [
+    "chapters/pneumaticcraft.snbt",
+    "chapters/productive_bees.snbt"
+  ],
+  "language_namespaces": [
+    "aether",
+    "allthemodium",
+    "alltheores",
+    "eternal_starlight",
+    "immersiveengineering",
+    "irons_jewelry",
+    "justdirethings",
+    "modern_industrialization",
+    "mysticalagradditions",
+    "oritech",
+    "pneumaticcraft",
+    "productivebees",
+    "productivemetalworks",
+    "reliquary",
+    "sgearmetalworks",
+    "silentgems"
+  ],
+  "language_sources": {
+    "aether": [
+      "working/aether/aether/ko_kr.json"
+    ],
+    "allthemodium": [
+      "working/atmgear/allthemodium/ko_kr.json"
+    ],
+    "alltheores": [
+      "working/all_the_ores_compressed/alltheores/ko_kr.json"
+    ],
+    "eternal_starlight": [
+      "working/eternal_starlight/eternal_starlight/ko_kr.json"
+    ],
+    "immersiveengineering": [
+      "working/immersive_engineering/immersiveengineering/ko_kr.json"
+    ],
+    "irons_jewelry": [
+      "working/irons_spells/irons_jewelry/ko_kr.json"
+    ],
+    "justdirethings": [
+      "working/just_dire_things/justdirethings/ko_kr.json"
+    ],
+    "modern_industrialization": [
+      "working/modern_industrialization/modern_industrialization/ko_kr.json"
+    ],
+    "mysticalagradditions": [
+      "working/mystical/mysticalagradditions/ko_kr.json"
+    ],
+    "oritech": [
+      "working/oritech/oritech/ko_kr.json"
+    ],
+    "pneumaticcraft": [
+      "working/pneumaticcraft/pneumaticcraft/ko_kr.json"
+    ],
+    "productivebees": [
+      "working/productivebees/productivebees/ko_kr.json"
+    ],
+    "productivemetalworks": [
+      "working/productive_metalworks/productivemetalworks/ko_kr.json"
+    ],
+    "reliquary": [
+      "working/reliquary/reliquary/ko_kr.json"
+    ],
+    "sgearmetalworks": [
+      "working/silentgear/sgearmetalworks/ko_kr.json"
+    ],
+    "silentgems": [
+      "working/silentgear/silentgems/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [],
+  "guide_files": [
+    "resourcepack/ATM10_Korean/assets/pneumaticcraft/patchouli_books/book/ko_kr/entries/components/plastic.json",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/arc_furnace.txt"
+  ]
+}

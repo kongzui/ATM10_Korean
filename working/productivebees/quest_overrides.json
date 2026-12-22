@@ -24,7 +24,7 @@
   "quest.027FD9135DEC4949.quest_subtitle": "네더에 설치하고 가스트 눈물을 주면 유령 벌을 유인합니다.",
   "quest.029AA03790F055E8.quest_subtitle": "결정질 + 석공",
   "quest.029AA03790F055E8.title": "금 벌",
-  "quest.02F3133A9006BC1E.quest_subtitle": "철/석탄 벌 생성 알 위에 용융 강철 붓기",
+  "quest.02F3133A9006BC1E.quest_subtitle": "철/석탄 벌 생성 알 위에 녹은 강철 붓기",
   "quest.02F3133A9006BC1E.title": "강철 벌",
   "quest.035495984F84FB44.quest_subtitle": "합금 제련기에서 제작",
   "quest.035495984F84FB44.title": "맥동 합금 벌",
@@ -91,7 +91,7 @@
   ],
   "quest.0D5D76B3551CD5A7.quest_subtitle": "결정질 + 잿빛 채굴",
   "quest.0D5D76B3551CD5A7.title": "알루미늄 벌",
-  "quest.0D97CDE92F3B1A83.quest_subtitle": "납/다이아몬드/백금 벌 생성 알 위에 용융 엔데리움 붓기",
+  "quest.0D97CDE92F3B1A83.quest_subtitle": "납/다이아몬드/백금 벌 생성 알 위에 녹은 엔데리움 붓기",
   "quest.0D97CDE92F3B1A83.title": "엔데리움 벌",
   "quest.0E345B5B625E6235.quest_subtitle": "마법 부여 장치로 제작",
   "quest.0E345B5B625E6235.title": "대지의 정수 벌",
@@ -159,7 +159,7 @@
     "주로 포획기를 위해 사용됩니다."
   ],
   "quest.14623D25561BA61B.quest_subtitle": "기계의 범위를 늘립니다",
-  "quest.150FB369BEFFCBBF.quest_subtitle": "은/주석 벌 생성 알 위에 용융 루미움 붓기",
+  "quest.150FB369BEFFCBBF.quest_subtitle": "은/주석 벌 생성 알 위에 녹은 루미움 붓기",
   "quest.150FB369BEFFCBBF.title": "루미움 벌",
   "quest.15288215A4BA2596.quest_subtitle": "다이아몬드 벌에게 장미 석영 블록을 먹이세요",
   "quest.15288215A4BA2596.title": "장미 석영 벌",
@@ -303,7 +303,7 @@
   "quest.2AEEDCC6826CF4AB.quest_subtitle": "수상한 물고기 벌 장사",
   "quest.2AEEDCC6826CF4AB.title": "기름 벌",
   "quest.2BE538246C672689.quest_desc": [
-    "주조소를 사용하여 &#F2EB2EVibranium 벌 생성 알&r 위에 &#9332D9용융 Unobtainium&r을 붓습니다."
+    "주조소를 사용하여 &#F2EB2EVibranium 벌 생성 알&r 위에 &#9332D9녹은 Unobtainium&r을 붓습니다."
   ],
   "quest.2BE538246C672689.title": "Unobtainium 벌",
   "quest.2C29683DA28A8D47.quest_subtitle": "재처리기에서 제작됨",
@@ -326,7 +326,7 @@
   "quest.2F2597122C6202EF.title": "프로메테움 벌",
   "quest.2FE088899C1AF39B.quest_subtitle": "합금 제련기에서 제작",
   "quest.2FE088899C1AF39B.title": "다크 스틸 벌",
-  "quest.3054D016D2EF25FF.quest_subtitle": "금/은 벌 생성 알 위에 용융 일렉트럼 붓기",
+  "quest.3054D016D2EF25FF.quest_subtitle": "금/은 벌 생성 알 위에 녹은 일렉트럼 붓기",
   "quest.3054D016D2EF25FF.title": "일렉트럼 벌",
   "quest.309059DEDEE7AECD.quest_desc": [
     "땅에 떨어진 아이템을 수집하여 둥지로 가져갑니다."
@@ -477,7 +477,7 @@
   ],
   "quest.4C47EB9D2CE26BC6.quest_subtitle": "네더의 석영 둥지에서 생성됩니다",
   "quest.4C47EB9D2CE26BC6.title": "결정질 벌",
-  "quest.4ED01E04D55999D9.quest_subtitle": "BeeBee 생성 알 위에 용융 우루 붓기",
+  "quest.4ED01E04D55999D9.quest_subtitle": "BeeBee 생성 알 위에 녹은 우루 붓기",
   "quest.4ED01E04D55999D9.title": "우루 금속 벌",
   "quest.4F4C1A349F953013.quest_subtitle": "The Undergarden에서 발견",
   "quest.4F4C1A349F953013.title": "잊힌 벌",
@@ -542,7 +542,7 @@
   "quest.5CF2A069A3CC4EF6.title": "비단결 벌",
   "quest.5D71589555637DB0.quest_subtitle": "드라코닉 벌에게 앵글사이트 광석 먹이기",
   "quest.5D71589555637DB0.title": "앵글사이트 벌",
-  "quest.5DF26D712B643655.quest_subtitle": "아연/구리 벌 생성 알 위에 용융 황동 붓기",
+  "quest.5DF26D712B643655.quest_subtitle": "아연/구리 벌 생성 알 위에 녹은 황동 붓기",
   "quest.5DF26D712B643655.title": "놋쇠 벌",
   "quest.5F080CFA1DC7F435.quest_subtitle": "네더의 영혼 모래 둥지에서 생성",
   "quest.5F080CFA1DC7F435.title": "유령 벌",
@@ -603,17 +603,17 @@
   "quest.6DF215923418F56F.quest_subtitle": "경험 벌에게 슈퍼 마법 부여 템플릿을 먹이세요",
   "quest.6DF215923418F56F.title": "슈퍼 경험 벌",
   "quest.6E093D16B12E12B3.quest_subtitle": "초콜릿 채굴 + 땅파기",
-  "quest.6E4C3B87FABE9EFA.quest_subtitle": "구리/주석 벌 생성 알 위에 용융 청동 붓기",
+  "quest.6E4C3B87FABE9EFA.quest_subtitle": "구리/주석 벌 생성 알 위에 녹은 청동 붓기",
   "quest.6E4C3B87FABE9EFA.title": "청동 벌",
   "quest.6E819CCD57B15D54.quest_desc": [
-    "주조소를 사용하여 &#4CE688용융 Vibranium&r을 &#F2EB2EAllthemodium 벌 생성 알&r 위에 붓습니다."
+    "주조소를 사용하여 &#4CE688녹은 Vibranium&r을 &#F2EB2EAllthemodium 벌 생성 알&r 위에 붓습니다."
   ],
   "quest.6E819CCD57B15D54.title": "Vibranium 벌",
   "quest.6EFFF0DC80C1C8A3.quest_desc": [
-    "주조소를 사용하여 &#944A12고대 벌 생성 알&r 위에 &#F2EB2E용융 Allthemodium&r을 붓습니다."
+    "주조소를 사용하여 &#944A12고대 벌 생성 알&r 위에 &#F2EB2E녹은 Allthemodium&r을 붓습니다."
   ],
   "quest.6EFFF0DC80C1C8A3.title": "Allthemodium 벌",
-  "quest.6F7AC41B703028CC.quest_subtitle": "구리/은 벌 생성 알 위에 용융 시그날룸 붓기",
+  "quest.6F7AC41B703028CC.quest_subtitle": "구리/은 벌 생성 알 위에 녹은 시그날룸 붓기",
   "quest.6F7AC41B703028CC.title": "시그날룸 벌",
   "quest.6F978C4D561F35EC.quest_desc": [
     "병 주입기는 두 가지 용도로 사용됩니다. 꿀을 병에 담거나 벌을 짓눌러 유전자를 얻는 데 사용됩니다.\\n\\n벌로부터 유전자를 얻으려면 병 주입기 위에 피스톤을 놓고 그 사이에 블록 하나만큼의 공간을 두세요.\\n\\n벌을 병 주입기 위에 놓고 피스톤을 작동시켜 벌을 짓눌러 유전자를 얻으세요. 짓눌린 병은 원심분리기에 넣을 수 있습니다.\\n\\n참고: 병 주입기에 병이 있는지 확인하세요.",
@@ -635,7 +635,7 @@
   "quest.7277D695C4CB7840.title": "나이오틱 수정 벌",
   "quest.728189EE56E5CAF7.quest_subtitle": "합금 제련기에서 제작",
   "quest.728189EE56E5CAF7.title": "레드스톤 합금 벌",
-  "quest.734A72A4C898BDFB.quest_subtitle": "주석/철 벌 생성 알 위에 용융 인바 붓기",
+  "quest.734A72A4C898BDFB.quest_subtitle": "주석/철 벌 생성 알 위에 녹은 인바 붓기",
   "quest.734A72A4C898BDFB.title": "인바 벌",
   "quest.734F61A03FFA13ED.quest_subtitle": "CreeBee + 철",
   "quest.734F61A03FFA13ED.title": "방사성 벌",

@@ -1,0 +1,94 @@
+{
+  "family": "user_feedback_2",
+  "files": {
+    "chapters/pneumaticcraft.snbt": {
+      "english_keys": 279,
+      "translated_keys": 279,
+      "revised": 7,
+      "kept": 272,
+      "revised_keys": [
+        "quest.04BE9F63E6003475.quest_desc",
+        "quest.325483DEB0C602F8.quest_desc",
+        "quest.39F142224D5210A9.quest_desc",
+        "quest.43EF5513A1C52A37.quest_desc",
+        "quest.52D3697F1F5625C7.quest_desc",
+        "quest.54169B69725C49DF.quest_desc",
+        "quest.657DB994B029F61C.quest_desc"
+      ]
+    },
+    "chapters/productive_bees.snbt": {
+      "english_keys": 564,
+      "translated_keys": 536,
+      "revised": 12,
+      "kept": 524,
+      "revised_keys": [
+        "quest.02F3133A9006BC1E.quest_subtitle",
+        "quest.0D97CDE92F3B1A83.quest_subtitle",
+        "quest.150FB369BEFFCBBF.quest_subtitle",
+        "quest.2BE538246C672689.quest_desc",
+        "quest.3054D016D2EF25FF.quest_subtitle",
+        "quest.52B22C07818981D0.quest_subtitle",
+        "quest.5DF26D712B643655.quest_subtitle",
+        "quest.6E4C3B87FABE9EFA.quest_subtitle",
+        "quest.6E819CCD57B15D54.quest_desc",
+        "quest.6EFFF0DC80C1C8A3.quest_desc",
+        "quest.6F7AC41B703028CC.quest_subtitle",
+        "quest.734A72A4C898BDFB.quest_subtitle"
+      ]
+    }
+  },
+  "english_keys": 843,
+  "translated_keys": 815,
+  "revised": 19,
+  "kept": 796,
+  "remaining_style_signals": {
+    "chapters/pneumaticcraft.snbt:quest.00075A5F9AC120ED.quest_desc": [
+      "당신",
+      "것입니다"
+    ],
+    "chapters/pneumaticcraft.snbt:quest.00D7BCC68D971A53.quest_desc": [
+      "당신"
+    ],
+    "chapters/pneumaticcraft.snbt:quest.09BA45CBBFB4AE26.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/pneumaticcraft.snbt:quest.0D2F5CC96269F9E3.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/pneumaticcraft.snbt:quest.0D31CD79BE6CC8D2.quest_subtitle": [
+      "당신"
+    ],
+    "chapters/pneumaticcraft.snbt:quest.0D50BDEFA0319EA1.quest_desc": [
+      "당신",
+      "것입니다"
+    ],
+    "chapters/pneumaticcraft.snbt:quest.230463E830D6FFEB.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/pneumaticcraft.snbt:quest.2DE7CC686B56881F.quest_desc": [
+      "당신"
+    ],
+    "chapters/pneumaticcraft.snbt:quest.371A34B297C8A8EF.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/pneumaticcraft.snbt:quest.46BE62C20C720D10.quest_desc": [
+      "당신"
+    ],
+    "chapters/pneumaticcraft.snbt:quest.4B4F5341D6DBDD19.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/pneumaticcraft.snbt:quest.63F6F4EBCEB914B0.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/pneumaticcraft.snbt:quest.6EB53CDCB80D4B66.quest_desc": [
+      "당신"
+    ],
+    "chapters/pneumaticcraft.snbt:quest.715B86DC82EA636B.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/pneumaticcraft.snbt:quest.7395B41685F4BC1A.quest_desc": [
+      "것입니다"
+    ]
+  },
+  "errors": []
+}

@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(item)플라스틱/$은 $(pncr)의 중요한 제작 재료입니다.$(p)$(item)용융 플라스틱/$은 $(l:manufacturing/thermopneumatic_processing_plant)열공압 처리 공장/$에서 $(l:manufacturing/refinery)LPG/$와 $(item)석탄/$, 또는 $(l:renewables/biodiesel)바이오디젤/$과 $(item)숯/$으로 만듭니다."
+      "text": "$(item)플라스틱/$은 $(pncr)의 중요한 제작 재료입니다.$(p)$(item)녹은 플라스틱/$은 $(l:manufacturing/thermopneumatic_processing_plant)열공압 처리 공장/$에서 $(l:manufacturing/refinery)LPG/$와 $(item)석탄/$, 또는 $(l:renewables/biodiesel)바이오디젤/$과 $(item)숯/$으로 만듭니다."
     },
     {
       "type": "pneumaticcraft:thermo_plant",
@@ -21,7 +21,7 @@
       "title": "플라스틱 시트",
       "item": "pneumaticcraft:plastic",
       "flag": "pneumaticcraft:inWorldPlasticSolidification",
-      "text": "$(item)용융 플라스틱/$는 월드에 붓는 것만으로 응고됩니다. 약 0.5 초 이내에 $(item)플라스틱 시트/$로 바뀝니다. 이것은 $(l:machines/liquid_hopper)유체 호퍼/$ 및 $(l:base_concepts/upgrades#dispenser)발사기 업그레이드/$ 및 $(l:machines/omnidirectional_hopper)전방향 호퍼/$를 사용하여 매우 쉽게 자동화할 수 있습니다."
+      "text": "$(item)녹은 플라스틱/$는 월드에 붓는 것만으로 응고됩니다. 약 0.5 초 이내에 $(item)플라스틱 시트/$로 바뀝니다. 이것은 $(l:machines/liquid_hopper)유체 호퍼/$ 및 $(l:base_concepts/upgrades#dispenser)발사기 업그레이드/$ 및 $(l:machines/omnidirectional_hopper)전방향 호퍼/$를 사용하여 매우 쉽게 자동화할 수 있습니다."
     },
     {
       "type": "spotlight",
@@ -39,7 +39,7 @@
     {
       "type": "text",
       "title": "탱크에 관한 메모",
-      "text": "$(pncr)의 유체 탱크에는 인벤토리 슬롯이 있으며 $(thing)히트 프레임/$를 배치 할 수 있지만 용융 플라스틱으로 채워진 탱크에 히트 프레임을 연결하는 것만으로는 작동하지 않습니다. 유체 탱크는 히트 프레임이 연결된 상태로 인벤토리(체스트 등) 내의 아이템 형식이어야 합니다."
+      "text": "$(pncr)의 유체 탱크에는 인벤토리 슬롯이 있으며 $(thing)히트 프레임/$를 배치 할 수 있지만 녹은 플라스틱으로 채워진 탱크에 히트 프레임을 연결하는 것만으로는 작동하지 않습니다. 유체 탱크는 히트 프레임이 연결된 상태로 인벤토리(체스트 등) 내의 아이템 형식이어야 합니다."
     },
     {
       "type": "spotlight",

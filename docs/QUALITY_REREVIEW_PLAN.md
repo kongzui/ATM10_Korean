@@ -432,6 +432,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 19 | Just Dire Things | 언어 1개 488키, 퀘스트 165키, 안내서 165파일 | 언어 74, 퀘스트 57(+이름 맞춤 5), 안내서 121파일 171곳 | 언어 414, 퀘스트 108, 안내서 44파일 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_justdirethings.md) |
 | 20 | Ars Nouveau 계열 | 언어 11개 4,274키, 퀘스트 75키, 안내서 4파일 | 언어 1,576, 퀘스트 28(+이름 맞춤 5), 안내서 3파일 | 언어 2,698, 퀘스트 47, 안내서 1파일 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_ars_nouveau.md) |
 | 21 | Iron's Spells 계열 | 언어 4개 1,649키, 퀘스트 213키 | 언어 559, 퀘스트 114(+이름 맞춤 3) | 언어 1,090, 퀘스트 99 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_irons_spells.md) |
+| 의견 2 | 사용자 의견: 녹은 ~, 석류석, 나뭇잎 문장 | 언어 16개, 퀘스트 2개, 안내서 2파일 | 언어 352, 퀘스트 18(+숨김 라이선스 1), 안내서 2파일 | - | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_user_feedback_2.md) |
 
 ### 단계 B에 남은 일
 

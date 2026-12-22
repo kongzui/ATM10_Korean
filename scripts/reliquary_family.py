@@ -48,7 +48,7 @@ EXACT_BY_KEY = {
     "item.reliquary.bullets.storm_bullet": "폭풍 탄환",
     "item.reliquary.chelicerae": "거미 협각",
     "item.reliquary.infernal_claw": "지옥의 발톱 조각",
-    "item.reliquary.molten_core": "용융 핵",
+    "item.reliquary.molten_core": "녹은 핵",
     "item.reliquary.glowing_water": "성수",
     "item.reliquary.glowing_bread": "성스러운 빵",
     "item.reliquary.ender_staff": "엔더 지팡이",

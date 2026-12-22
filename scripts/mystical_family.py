@@ -945,9 +945,9 @@ def build_language(instance: Path) -> tuple[list[dict[str, object]], set[str]]:
                     if source == f"{tier_en} Apple":
                         data[key] = f"{tier_ko} 사과"
                     elif source == f"Molten {tier_en} Bucket":
-                        data[key] = f"용융 {tier_ko} 양동이"
+                        data[key] = f"녹은 {tier_ko} 양동이"
                     elif source == f"Molten {tier_en}":
-                        data[key] = f"용융 {tier_ko}"
+                        data[key] = f"녹은 {tier_ko}"
                     elif source == tier_en:
                         data[key] = tier_ko
         for key, source in english.items():

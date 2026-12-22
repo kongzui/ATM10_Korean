@@ -266,8 +266,8 @@ def translate_name(key: str, source: str) -> str:
     if source.startswith("Molten "):
         body = source.removeprefix("Molten ")
         if body.endswith(" Bucket"):
-            return f"용융 {core_name(body.removesuffix(' Bucket'))} 양동이"
-        return f"용융 {core_name(body)}"
+            return f"녹은 {core_name(body.removesuffix(' Bucket'))} 양동이"
+        return f"녹은 {core_name(body)}"
     if source.endswith(" Vapor Bucket"):
         return f"{core_name(source.removesuffix(' Vapor Bucket'))} 증기 양동이"
     if source.endswith(" Vapor"):

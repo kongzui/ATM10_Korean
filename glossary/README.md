@@ -639,8 +639,8 @@
 | 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
 |---|---|---|---|---|---|
 | Electrum / Signalum | 일렉트럼 / 시그널륨 | 재료명 | 전체 프로젝트 | 확정 | 프로젝트 다수 표기. Azure Electrum은 `하늘빛 일렉트럼`. `호박금`, `시그날륨` X |
-| Molten ~ | 용융 ~ | 유체명 | 전체 프로젝트 | 확정 | All The Ores·Productive Metalworks와 같은 표기. `녹은 ~` X |
-| Garnet / Rose Quartz | 가넷 / 장밋빛 석영 | 보석명 | Silent's Gems, 주조 연동, Create, Productive Bees | 확정 | `석류석`, `장미 석영` X |
+| Molten ~ | 녹은 ~ | 유체·블록명 | 전체 프로젝트 | 사용자 확정 | `녹은 철`, `녹은 루비 양동이`. `용융 ~` X. 원자로 사고 Meltdown은 `노심 용융` 유지, Aether 외형 Molten Moa는 `용암 모아` |
+| Garnet / Rose Quartz | 석류석 / 장밋빛 석영 | 보석명 | Silent's Gems, 주조 연동, Iron's Jewelry, Create, Productive Bees | 사용자 확정(Garnet) | `가넷`, `장미 석영` X |
 | Azure Silver / Crimson Iron / Crimson Steel | 하늘빛 은 / 진홍빛 철 / 진홍빛 강철 | 재료명 | Silent Gear와 연동 콘텐츠 | 확정 | 모드 내장 한국어. `아주르 실버`, `크림슨 아이언` X |
 | Grader / Starlight Charger Catalyst, Tier | 등급기 촉매 / 별빛 충전기 촉매, 단계 | 기술 용어 | Silent Gear와 퀘스트 | 확정 | 재료 Grade가 `등급`이라 Tier는 `단계`. `촉매제` X |
 | Crude / Super / Paint Mixer | 조잡한 / 슈퍼 / 페인트 혼합기 | 블록명 | Silent Gear | 확정 | `믹서` X |

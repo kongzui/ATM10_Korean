@@ -252,7 +252,7 @@ NAME_TERMS = {
     "Coagulated Lava": "응고된 용암",
     "Coagulated Water": "응고된 물",
     "Cooled Magma": "식은 마그마",
-    "Molten Rock": "용융 암석",
+    "Molten Rock": "녹은 암석",
     "Brittle Rock": "부서지기 쉬운 암석",
     "Saddened Obsidian": "우울한 흑요석",
     "Hardened Red Sand": "굳은 붉은 모래",

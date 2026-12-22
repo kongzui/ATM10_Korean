@@ -9,7 +9,7 @@
 	quest.00D7BCC68D971A53.quest_desc: ["가까이 있는 살아있는 생물은 벽을 뚫고도 자동으로 추적됩니다. 공격적인 몹일 경우, 몹이 당신을 공격 대상으로 삼을 때 경고를 받게 됩니다."]
 	quest.00D7BCC68D971A53.quest_subtitle: "최대: 1"
 	quest.02643BAD1AE747C6.quest_desc: ["&3고급 액체 압축기&r는 액체 압축기와 동일하게 작동하지만 훨씬 더 좋습니다!"]
-	quest.04BE9F63E6003475.quest_desc: ["&3LPG&r는 용융 플라스틱을 만드는 데 사용할 수 있습니다."]
+	quest.04BE9F63E6003475.quest_desc: ["&3LPG&r는 녹은 플라스틱을 만드는 데 사용할 수 있습니다."]
 	quest.04BE9F63E6003475.quest_subtitle: "우리에게 필요한 것"
 	quest.04BE9F63E6003475.title: "LPG"
 	quest.0672462DA3599484.quest_subtitle: "512,000MB"
@@ -119,7 +119,7 @@
 	quest.31BCE63F5E016323.quest_desc: ["&3태양열 압축기&r는 햇빛을 사용하여 압력을 생성하며, 온도가 높을수록 더 많은 압력을 생성합니다.\\n\\n하지만 너무 뜨거워지면 오작동이 발생하여 수리해야 하므로 주의하세요."]
 	quest.31BCE63F5E016323.quest_subtitle: "내 hand...손바닥 안에"
 	quest.31BCE63F5E016323.title: "태양으로부터의 압력"
-	quest.325483DEB0C602F8.quest_desc: ["이 퀘스트는 &6AllTheMods Staff&r 또는 AllTheMods 모드팩에서 사용하기 위해 &2커뮤니티 기여자&r가 제작했습니다. \\n\\n모든 &6AllTheMods&r 팩은 &eAll Rights Reserved&r에 따라 라이선스가 부여되므로, 이 퀘스트는 &6AllTheMods Team&r에서 명시적인 허가 없이 출시하지 않은 공개 팩에서는 사용할 수 없습니다.\\n\\n이 퀘스트는 의도적으로 숨겨져 있으며, 이 메시지가 보인다면 편집 모드에 있는 것입니다."]
+	quest.325483DEB0C602F8.quest_desc: ["이 퀘스트는 AllTheMods 모드팩에 쓰기 위해 &6AllTheMods 스태프&r 또는 &2커뮤니티 기여자&r가 작성했습니다.\\n\\n모든 &6AllTheMods&r 모드팩은 &eAll Rights Reserved&r 라이선스를 따르므로, &6AllTheMods 팀&r이 배포하지 않은 공개 모드팩에서는 명시적인 허가 없이 이 퀘스트를 사용할 수 없습니다.\\n\\n이 퀘스트는 일부러 숨겨 두었습니다. 이 메시지가 보인다면 편집 모드인 상태입니다."]
 	quest.32C3E14578D48E6C.quest_desc: ["일반 &3압력 튜브&r와 같지만, 이 튜브는 10 기압의 압력을 담을 수 있습니다."]
 	quest.32C3E14578D48E6C.quest_subtitle: "개선된 압력 튜브"
 	quest.3334D15766A47A46.quest_desc: ["레이저 조립 프로그램을 사용하면 &3조립되지 않은 PCB&r의 생산 속도를 높일 수 있습니다. 입력 상자에 빈 PCB를 넣고 압력을 가한 다음 기다리세요."]
@@ -129,7 +129,7 @@
 	quest.371A34B297C8A8EF.quest_desc: ["PneumaticCraft는 기압에 관한 모든 것입니다! 이 퀘스트가 모드의 모든 것을 다루지는 않겠지만, 많은 것을 다룰 것입니다! JEI를 확인하고, 툴팁을 읽고, PCB:R을 읽는 것을 잊지 마세요. 모두 매우 유용합니다.\\n\\n시작하려면 &3압축 철 주괴&r를 제작해야 합니다! 가장 쉬운 방법은 땅에 구멍을 내고 철 주괴(또는 블록)를 던져 넣은 다음 TNT로 폭파시키는 것입니다!\\n\\n폭발로 인해 일부가 손실될 수 있지만, 감수해야 할 위험입니다!"]
 	quest.371A34B297C8A8EF.quest_subtitle: "공기의 힘"
 	quest.371A34B297C8A8EF.title: "PneumaticCraft: 재가압"
-	quest.39F142224D5210A9.quest_desc: ["&3바이오디젤&r은 &3윤활유&r와 &3용융 플라스틱&r을 만드는 데 사용할 수 있습니다."]
+	quest.39F142224D5210A9.quest_desc: ["&3바이오디젤&r은 &3윤활유&r와 &3녹은 플라스틱&r을 만드는 데 사용할 수 있습니다."]
 	quest.39F142224D5210A9.quest_subtitle: "바이오/디젤"
 	quest.39F142224D5210A9.title: "바이오디젤"
 	quest.3A9AC6AB4407DC32.quest_desc: ["모든 제작법이 동일한 부품을 필요로 하는 것은 아니지만, 설치된 모든 것을 사용하여 &3조립 라인&r을 설정할 수 있습니다. 모든 것에 사용할 수 있는 간단한 &3조립 라인&r 설정이 아래 이미지에 표시되어 있습니다. 각 부품에 대한 중요한 정보는 퀘스트를 읽어보세요.\\n\\n속도 업그레이드은 이 과정을 훨씬 더 빠르게 만듭니다!"]
@@ -160,7 +160,7 @@
 	quest.42951D14ADCD9332.quest_subtitle: "물고기 튀김과 감자 튀김 좀 드실래요?"
 	quest.42951D14ADCD9332.title: "피시 앤 칩스!"
 	quest.43CDC28DC56BB3E2.quest_subtitle: "128,000mb"
-	quest.43EF5513A1C52A37.quest_desc: ["&3열공압 처리 공장&r은 용융 플라스틱을 만드는 데 사용되며, LPG, 석탄 및 약간의 열을 펌프로 주입하기만 하면 됩니다."]
+	quest.43EF5513A1C52A37.quest_desc: ["&3열공압 처리 공장&r은 녹은 플라스틱을 만드는 데 사용되며, LPG, 석탄 및 약간의 열을 펌프로 주입하기만 하면 됩니다."]
 	quest.43EF5513A1C52A37.quest_subtitle: "이름이 길수록 좋습니다."
 	quest.43EF5513A1C52A37.title: "열공압 처리"
 	quest.440B1E1D4951F808.quest_desc: [
@@ -209,13 +209,13 @@
 	quest.520EFA7F446AFBF2.title: "윤활유"
 	quest.521656D425E2FDBA.quest_desc: ["I단계I보다 훨씬 더 빠릅니다."]
 	quest.521656D425E2FDBA.quest_subtitle: "최대: 1"
-	quest.52D3697F1F5625C7.quest_desc: ["&3에칭 산&r은 압력 챔버에서 용융 플라스틱과 몇 가지 재료로 만들며, 에칭 탱크에서 사용합니다."]
+	quest.52D3697F1F5625C7.quest_desc: ["&3에칭 산&r은 압력 챔버에서 녹은 플라스틱과 몇 가지 재료로 만들며, 에칭 탱크에서 사용합니다."]
 	quest.52D3697F1F5625C7.quest_subtitle: "Ask... 하지 마세요."
 	quest.5303509A1C2B1CCD.quest_desc: ["&3공압식 착암기&r는 압력을 사용하여 광물을 캡니다. 업그레이드하여 더욱 강력하게 만들 수 있습니다!"]
 	quest.5303509A1C2B1CCD.quest_subtitle: "미안해, 잭!"
 	quest.53518D4ED99A242F.quest_desc: ["&3위장 도포기&r는 다른 블록 내부에 PneumaticCraft 기계를 숨기는 데 사용할 수 있습니다."]
 	quest.53518D4ED99A242F.quest_subtitle: "장치를 멋지게 꾸미고 싶나요?"
-	quest.54169B69725C49DF.quest_desc: ["용융 플라스틱을 바닥에 놓거나 열 프레임이 부착된 상자에 보관하면 &3플라스틱 시트&r가 만들어집니다!"]
+	quest.54169B69725C49DF.quest_desc: ["녹은 플라스틱을 바닥에 놓거나 열 프레임이 부착된 상자에 보관하면 &3플라스틱 시트&r가 만들어집니다!"]
 	quest.54169B69725C49DF.quest_subtitle: "드디어!"
 	quest.54169B69725C49DF.title: "&f플라스틱"
 	quest.5A0860631323B5E3.quest_desc: ["&3밀가루&r로 만들었습니다. 연어 튀김과 사워도우 빵을 만드는 데 사용할 수 있습니다."]
@@ -263,7 +263,7 @@
 	quest.657DB994B029F61C.quest_desc: [
 			"&3열 프레임&r이 특정 유체가 들어 있는 컨테이너 위에 설치되고 충분히 차가워지면 해당 유체가 아이템으로 바뀝니다."
 			""
-			"용융 플라스틱을 플라스틱으로 변환합니다."
+			"녹은 플라스틱을 플라스틱으로 변환합니다."
 			"물을 얼음으로 바꿉니다."
 			"용암을 흑요석으로 바꿉니다."
 		]
