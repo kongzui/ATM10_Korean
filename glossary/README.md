@@ -694,6 +694,24 @@
 | Class (주문) / Focus Material | 학파 / 집중 재료 | 기술 용어 | Iron's Spells 퀘스트 | 확정 | `클래스` X |
 | Pocket Dimension / Portal Frame | 주머니 차원 / 차원문 틀 | 이름 | Iron's Spells 계열 | 확정 | |
 
+### 품질 재검수 22순위 · The Twilight Forest
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Ur-Ghast / Questing Ram | 우르 가스트 / 퀘스트 숫양 | 몹 이름 | The Twilight Forest와 퀘스트 | 확정 | `유어 가스트`, `퀘스팅 램` X |
+| Fiery ~ | 불타는 ~ | 이름 요소 | The Twilight Forest와 연동 | 확정 | `파이어리` X. `basic_armor` 챕터는 `불타는 갑옷` |
+| Scepter | 지팡이 | 이름 요소 | The Twilight Forest | 확정 | `황혼의 지팡이`, `좀비의 지팡이`. `홀` X |
+| Phantom Helmet / Chestplate | 유령 투구 / 유령 흉갑 | 장비 이름 | The Twilight Forest | 확정 | Knight Phantom `기사 유령`의 장비. 바닐라 몹 `팬텀`과 무관 |
+| Moonworm / Fire·Slime·Pinch Beetle | 달벌레 / 화염·슬라임·집게 딱정벌레 | 몹 이름 | The Twilight Forest | 확정 | `월충`, `집게벌레` X |
+| Minotaur / Labyrinth | 미노타우로스 / 미궁 | 이름 | The Twilight Forest | 확정 | `미노타우르스` X |
+| Dark Forest / Fire Swamp / Thornlands | 어둠의 숲 / 불타는 늪지 / 가시 지대 | 생물 군계 | The Twilight Forest와 퀘스트 | 확정 | 바닐라 `어두운 숲`과 구분 |
+| Hedge | 생울타리 | 이름 요소 | The Twilight Forest | 확정 | Fence `울타리`와 구분 |
+| Castle Brick / Mazestone / Underbrick | 성 벽돌 / 미로석 / 지하 벽돌 | 블록명 | The Twilight Forest | 확정 | `석재 벽돌`을 붙이지 않음 |
+| Deadrock / Mushgloom | 데드록 / 머시글룸 | 블록명 | The Twilight Forest | 확정 | `데드락`, `머시그룸` X |
+| Vanishing / Reappearing Block | 사라지는 블록 / 다시 나타나는 블록 | 블록명 | The Twilight Forest와 퀘스트 | 확정 | `점멸`, `재등장` X |
+| Lamp of Cinders / Moon Dial / Map Focus | 잿불의 램프 / 달시계 / 지도 포커스 | 아이템명 | The Twilight Forest와 퀘스트 | 확정 | `지도 초점` X |
+| Darkwood / Sortingwood / Timewood / Transwood | 어둠나무 / 분류나무 / 시간나무 / 변화나무 | 나무 이름 | The Twilight Forest와 연동 모드 | 확정 | `다크우드`, `소팅우드` X |
+
 ### 보류 해소 · 2026-09-29
 
 바닐라 한국어 파일, 모드 JAR 내장 한국어, 한국어 Minecraft 위키·나무위키와 모드 설명을 확인해 정했다.

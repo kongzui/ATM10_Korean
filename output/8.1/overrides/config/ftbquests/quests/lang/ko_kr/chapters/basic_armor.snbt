@@ -122,9 +122,9 @@
 	quest.2FA0F5B348322095.quest_desc: ["&7클로그룸&r은 &2&lThe Undergarden&r의 철광석 격으로, 곳곳에 생성됩니다."]
 	quest.2FA0F5B348322095.quest_subtitle: "14"
 	quest.2FA0F5B348322095.title: "&7클로그룸 갑옷"
-	quest.3061B67330367CE2.quest_desc: ["히드라나 유어 가스트를 처치했다면 &4파이어리 눈물/피&r를 얻을 수 있습니다. 둘 중 어느 것이든 쓸 수 있습니다! \\n\\n&4파이어리 약병&r 중 하나로 철 갑옷을 업그레이드하면 &4파이어리 갑옷&r을 만들 수 있습니다. \\n\\n이 갑옷은 &c네더라이트&r보다 강하고, 착용자를 공격한 적에게 불을 붙입니다!"]
+	quest.3061B67330367CE2.quest_desc: ["히드라나 우르 가스트를 처치했다면 &4불타는 눈물/피&r를 얻을 수 있습니다. 둘 중 어느 것이든 쓸 수 있습니다! \\n\\n&4불타는 약병&r 중 하나로 철 갑옷을 업그레이드하면 &4불타는 갑옷&r을 만들 수 있습니다. \\n\\n이 갑옷은 &c네더라이트&r보다 강하고, 착용자를 공격한 적에게 불을 붙입니다!"]
 	quest.3061B67330367CE2.quest_subtitle: "24"
-	quest.3061B67330367CE2.title: "&4파이어리 갑옷"
+	quest.3061B67330367CE2.title: "&4불타는 갑옷"
 	quest.30A61E1A1EFA81E6.quest_desc: ["&2강철잎&r은 엄밀히 말하면 주괴이며, &9&lThe Twilight Forest&r의 상자에서 발견할 수 있습니다. \\n방어구 부위마다 서로 다른 마법 부여가 적용됩니다!"]
 	quest.30A61E1A1EFA81E6.quest_subtitle: "20"
 	quest.30A61E1A1EFA81E6.title: "&2강철잎 갑옷"
@@ -338,7 +338,7 @@
 	quest.7F11ABFB2E21B7E4.quest_desc: ["갑옷은 &l&2Minecraft&r에서 피해로부터 플레이어를 보호하는 매우 중요한 장비입니다.\\n\\n갑옷 부위마다 제공하는 방어력이 다르며, 이 수치가 높을수록 더 많은 피해를 막아 줍니다!\\n\\n대부분의 갑옷은 갑옷 장식과 색상 재료를 대장장이 작업대에서 조합하여 외형을 꾸밀 수 있습니다!"]
 	quest.7F11ABFB2E21B7E4.title: "&l&b기본 갑옷&r"
 	quest.7F8B6D5F360D985A.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_fiery.png width:100 height:150 align:center}"]
-	quest.7F8B6D5F360D985A.title: "&e파이어리"
+	quest.7F8B6D5F360D985A.title: "&e불타는 금속"
 	quest.7FABB77A60E7962C.quest_desc: ["흑요석에 &b다이아몬드&r를 주입하면 정제된 흑요석 가루를 얻을 수 있습니다! \\n\\n여기에 &7오스뮴&r을 압축해 넣으면 주괴가 됩니다. \\n\\n이 주괴로 &6Allthemodium 방어구&r보다도 능력치가 좋은 방어구를 만들 수 있습니다!"]
 	quest.7FABB77A60E7962C.quest_subtitle: "31"
 	quest.7FABB77A60E7962C.title: "&5정제된 흑요석 갑옷"

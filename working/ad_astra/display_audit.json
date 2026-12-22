@@ -431,7 +431,7 @@
     "config/ftbquests/quests/lang/ko_kr/chapters/ars_nouveau.snbt_merged": "91d2c70ebae8e33a8bdea346172e6c6d4474dd16141c445a94469e018f783a1b",
     "config/ftbquests/quests/lang/ko_kr/chapters/artifacts.snbt_merged": "b78a2dbe7f109dd6aa48c25d645a38c3a1f193ecebacd0ee4fde8226adebe490",
     "config/ftbquests/quests/lang/ko_kr/chapters/auroral.snbt_merged": "90538eafa5b8dd3f5ad987e6d6b85b671a9ebb6d5b6191d35e3c3192ccbaee20",
-    "config/ftbquests/quests/lang/ko_kr/chapters/basic_armor.snbt": "a27fbfc0a5e1478ec1d286bb41e4a2c163778b95920739a2e3049764be5797c9",
+    "config/ftbquests/quests/lang/ko_kr/chapters/basic_armor.snbt": "230d7cde1eb7c1f52cc927669665ccc0aa2c3319dbcba981851417f9a49e5710",
     "config/ftbquests/quests/lang/ko_kr/chapters/basic_armor.snbt_merged": "b0792c5ea31e700a52868ee63ea0ae4497acfee46a1851b0731e2884dc4228c2",
     "config/ftbquests/quests/lang/ko_kr/chapters/basic_logistics.snbt_merged": "797f2886dab550463f3f7e9f1c76de71de087042326d79a9de02f3459514a8cd",
     "config/ftbquests/quests/lang/ko_kr/chapters/basic_power.snbt_merged": "fbe832ec1f833d9765deb8cbcd29adf500dfeee0b6ee5cb91180d19aaa0cd97c",
@@ -510,6 +510,7 @@
     "config/ftbquests/quests/lang/ko_kr/chapters/theurgy.snbt": "4750f47e02c0420ba136c5ced3895dbd3daaab5c6ef3061ea708ddb19e83eebe",
     "config/ftbquests/quests/lang/ko_kr/chapters/theurgy.snbt_merged": "4750f47e02c0420ba136c5ced3895dbd3daaab5c6ef3061ea708ddb19e83eebe",
     "config/ftbquests/quests/lang/ko_kr/chapters/tips_and_tricks.snbt_merged": "95880e1d875feb4c3433773672d751d667aa67f92432ae281a36c22242af29a2",
+    "config/ftbquests/quests/lang/ko_kr/chapters/twilight_forest.snbt": "14f20cd34e018fbc84ec1568f9cd682a7f160326a8c29828ff38e06fcc1aea46",
     "config/ftbquests/quests/lang/ko_kr/chapters/twilight_forest.snbt_merged": "f8877cd00e8fde6aca6313b0683d1fdccd376b98d5fa93366bde07b1168b792c",
     "config/ftbquests/quests/lang/ko_kr/chapters/undergarden.snbt": "eee6b094241cc000f93be014737d2111c78437a0fef0bb2d3d352e939edce39f",
     "config/ftbquests/quests/lang/ko_kr/chapters/undergarden.snbt_merged": "eee6b094241cc000f93be014737d2111c78437a0fef0bb2d3d352e939edce39f",
@@ -1894,7 +1895,7 @@
     }
   ],
   "counts": {
-    "quest_files": 962,
+    "quest_files": 963,
     "kubejs_files": 873,
     "quest_chapters": 66
   },

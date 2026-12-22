@@ -1,0 +1,40 @@
+{
+  "family": "The Twilight Forest",
+  "rank": 22,
+  "status": "completed",
+  "baseline_commit": "d3f2e8b3",
+  "quest_files": [
+    "chapters/twilight_forest.snbt",
+    "chapters/basic_armor.snbt"
+  ],
+  "language_namespaces": [
+    "twilightforest",
+    "supplementaries",
+    "theurgy",
+    "mysticalagriculture",
+    "hostilenetworks",
+    "apotheosis"
+  ],
+  "language_sources": {
+    "twilightforest": [
+      "working/twilight_forest/twilightforest/ko_kr.json"
+    ],
+    "mysticalagriculture": [
+      "working/mystical/mysticalagriculture/ko_kr.json"
+    ],
+    "apotheosis": [
+      "working/apotheosis/apotheosis/ko_kr.json"
+    ],
+    "theurgy": [
+      "working/theurgy/theurgy/ko_kr.json"
+    ],
+    "hostilenetworks": [
+      "working/hostile_neural_networks/hostilenetworks/ko_kr.json"
+    ],
+    "supplementaries": [
+      "working/supplementaries_amendments/supplementaries/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [],
+  "guide_files": []
+}

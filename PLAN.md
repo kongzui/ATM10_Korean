@@ -9,7 +9,16 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
-1~21순위가 끝났어요. 다음 작업은 22순위 The Twilight Forest예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+1~22순위가 끝났어요. 다음 작업은 23순위 Ice and Fire예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+
+## 재검수 22순위 · The Twilight Forest
+
+- [x] 언어 2,061키 가운데 589키, 퀘스트 123키 가운데 67키(+다른 퀘스트 3키, 다른 모드 5개 14키) 수정.
+- [x] 섞여 있던 몹·장소·블록 이름을 하나로 맞추고 원문과 다른 도움말, 사망 메시지, 설정 설명을 다시 씀.
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 8파일 선택 적용.
+- [ ] 다음 배포판(stable.22)에 포함.
+
+[재검수 보고](versions/8.1/reports/quality_rereview_twilight.md).
 
 ## 사용자 의견 반영 2 · 녹은 ~, 석류석
 
@@ -64,6 +73,7 @@
 - [x] 단계 C 19순위 Just Dire Things 재검수(아래).
 - [x] 단계 C 20순위 Ars Nouveau 계열 재검수(아래).
 - [x] 단계 C 21순위 Iron's Spells 계열 재검수(아래).
+- [x] 단계 C 22순위 The Twilight Forest 재검수(아래).
 
 [배포 안내](docs/releases/8.1-stable.21.md).
 

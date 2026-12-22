@@ -1,0 +1,967 @@
+{
+  "family": "twilight",
+  "files": {
+    "twilightforest": {
+      "english_keys": 2061,
+      "translated_keys": 2061,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 589,
+      "kept": 1472,
+      "revised_keys": [
+        "advancement.twilightforest.arborist",
+        "advancement.twilightforest.arborist.desc",
+        "advancement.twilightforest.arctic_dyed.desc",
+        "advancement.twilightforest.beanstalk.desc",
+        "advancement.twilightforest.experiment_115_3",
+        "advancement.twilightforest.experiment_115_3.desc",
+        "advancement.twilightforest.fiery_set.desc",
+        "advancement.twilightforest.full_mettle_alchemist.desc",
+        "advancement.twilightforest.ghast_trap.desc",
+        "advancement.twilightforest.giants.desc",
+        "advancement.twilightforest.glass_sword.desc",
+        "advancement.twilightforest.hedge",
+        "advancement.twilightforest.hedge.desc",
+        "advancement.twilightforest.hill1",
+        "advancement.twilightforest.hill2.desc",
+        "advancement.twilightforest.hill3.desc",
+        "advancement.twilightforest.hydra_chop.desc",
+        "advancement.twilightforest.kill_cicada.desc",
+        "advancement.twilightforest.kill_hydra.desc",
+        "advancement.twilightforest.kill_lich.desc",
+        "advancement.twilightforest.kill_naga.desc",
+        "advancement.twilightforest.lich_scepters.desc",
+        "advancement.twilightforest.magic_map",
+        "advancement.twilightforest.magic_map.desc",
+        "advancement.twilightforest.magic_map_focus.desc",
+        "advancement.twilightforest.maze_map",
+        "advancement.twilightforest.maze_map.desc",
+        "advancement.twilightforest.mazebreaker.desc",
+        "advancement.twilightforest.naga_armors",
+        "advancement.twilightforest.naga_armors.desc",
+        "advancement.twilightforest.ore_map",
+        "advancement.twilightforest.ore_map.desc",
+        "advancement.twilightforest.progress_glacier.desc",
+        "advancement.twilightforest.progress_knights.desc",
+        "advancement.twilightforest.progress_labyrinth.desc",
+        "advancement.twilightforest.progress_merge.desc",
+        "advancement.twilightforest.progress_troll.desc",
+        "advancement.twilightforest.progress_trophy_pedestal.desc",
+        "advancement.twilightforest.progress_ur_ghast.desc",
+        "advancement.twilightforest.progress_yeti.desc",
+        "advancement.twilightforest.progression_end.desc",
+        "advancement.twilightforest.quest_ram",
+        "advancement.twilightforest.root.desc",
+        "advancement.twilightforest.troll",
+        "advancement.twilightforest.troll.desc",
+        "advancement.twilightforest.twilight_dining.desc",
+        "advancement.twilightforest.uncraft_uncrafting_table",
+        "biome.twilightforest.spooky_forest",
+        "block.minecraft.banner.twilightforest.quest_ram.black",
+        "block.minecraft.banner.twilightforest.quest_ram.blue",
+        "block.minecraft.banner.twilightforest.quest_ram.brown",
+        "block.minecraft.banner.twilightforest.quest_ram.cyan",
+        "block.minecraft.banner.twilightforest.quest_ram.gray",
+        "block.minecraft.banner.twilightforest.quest_ram.green",
+        "block.minecraft.banner.twilightforest.quest_ram.light_blue",
+        "block.minecraft.banner.twilightforest.quest_ram.light_gray",
+        "block.minecraft.banner.twilightforest.quest_ram.lime",
+        "block.minecraft.banner.twilightforest.quest_ram.magenta",
+        "block.minecraft.banner.twilightforest.quest_ram.orange",
+        "block.minecraft.banner.twilightforest.quest_ram.pink",
+        "block.minecraft.banner.twilightforest.quest_ram.purple",
+        "block.minecraft.banner.twilightforest.quest_ram.red",
+        "block.minecraft.banner.twilightforest.quest_ram.white",
+        "block.minecraft.banner.twilightforest.quest_ram.yellow",
+        "block.minecraft.banner.twilightforest.snow_queen.white",
+        "block.twilightforest.antibuilder",
+        "block.twilightforest.arctic_fur_block.desc",
+        "block.twilightforest.banister.cycle",
+        "block.twilightforest.blue_castle_rune_brick",
+        "block.twilightforest.bold_castle_brick_pillar",
+        "block.twilightforest.bold_castle_brick_stairs",
+        "block.twilightforest.bold_castle_brick_tile",
+        "block.twilightforest.brazier",
+        "block.twilightforest.canopy_hanging_sign",
+        "block.twilightforest.canopy_wall_hanging_sign",
+        "block.twilightforest.canopy_wall_sign",
+        "block.twilightforest.castle_brick",
+        "block.twilightforest.castle_brick_stairs",
+        "block.twilightforest.clover_patch",
+        "block.twilightforest.coronation_carpet",
+        "block.twilightforest.cracked_castle_brick",
+        "block.twilightforest.cracked_castle_brick_stairs",
+        "block.twilightforest.cracked_deadrock",
+        "block.twilightforest.cracked_etched_nagastone",
+        "block.twilightforest.cracked_mazestone",
+        "block.twilightforest.cracked_nagastone_stairs_left",
+        "block.twilightforest.cracked_nagastone_stairs_right",
+        "block.twilightforest.cracked_underbrick",
+        "block.twilightforest.creeper_wall_skull_candle",
+        "block.twilightforest.cut_mazestone",
+        "block.twilightforest.dark_hanging_sign",
+        "block.twilightforest.dark_wall_hanging_sign",
+        "block.twilightforest.deadrock",
+        "block.twilightforest.decorative_mazestone",
+        "block.twilightforest.encased_castle_brick_pillar",
+        "block.twilightforest.encased_castle_brick_stairs",
+        "block.twilightforest.encased_castle_brick_tile",
+        "block.twilightforest.encased_fire_jet",
+        "block.twilightforest.encased_smoker",
+        "block.twilightforest.encased_towerwood",
+        "block.twilightforest.etched_nagastone",
+        "block.twilightforest.fiery_block",
+        "block.twilightforest.final_boss_boss_spawner",
+        "block.twilightforest.green_thorns",
+        "block.twilightforest.huge_lily_pad",
+        "block.twilightforest.huge_mushgloom",
+        "block.twilightforest.huge_mushgloom_stem",
+        "block.twilightforest.infested_towerwood",
+        "block.twilightforest.lich_trophy",
+        "block.twilightforest.locked_vanishing_block",
+        "block.twilightforest.mangrove_hanging_sign",
+        "block.twilightforest.mangrove_wall_hanging_sign",
+        "block.twilightforest.mazestone_brick",
+        "block.twilightforest.mining_hanging_sign",
+        "block.twilightforest.mining_wall_hanging_sign",
+        "block.twilightforest.moonworm",
+        "block.twilightforest.moss_patch",
+        "block.twilightforest.mossy_castle_brick",
+        "block.twilightforest.mossy_castle_brick_stairs",
+        "block.twilightforest.mossy_etched_nagastone",
+        "block.twilightforest.mossy_mazestone",
+        "block.twilightforest.mossy_nagastone_stairs_left",
+        "block.twilightforest.mossy_nagastone_stairs_right",
+        "block.twilightforest.mossy_underbrick",
+        "block.twilightforest.mushgloom",
+        "block.twilightforest.nagastone_stairs_left",
+        "block.twilightforest.nagastone_stairs_right",
+        "block.twilightforest.ominous_pink_candle",
+        "block.twilightforest.ominous_purple_candle",
+        "block.twilightforest.ominous_red_candle",
+        "block.twilightforest.ominous_white_candle",
+        "block.twilightforest.ominous_yellow_candle",
+        "block.twilightforest.piglin_wall_skull_candle",
+        "block.twilightforest.pink_castle_rune_brick",
+        "block.twilightforest.player_skull_candle.named",
+        "block.twilightforest.player_wall_skull_candle",
+        "block.twilightforest.potted_green_thorn",
+        "block.twilightforest.potted_mushgloom",
+        "block.twilightforest.quest_ram_trophy",
+        "block.twilightforest.reactor_debris",
+        "block.twilightforest.reappearing_block",
+        "block.twilightforest.root_strand",
+        "block.twilightforest.sinister_spawner",
+        "block.twilightforest.skeleton_wall_skull_candle",
+        "block.twilightforest.smoker",
+        "block.twilightforest.sorting_hanging_sign",
+        "block.twilightforest.sorting_wall_hanging_sign",
+        "block.twilightforest.stronghold_shield",
+        "block.twilightforest.terrorcotta_arcs",
+        "block.twilightforest.thick_castle_brick",
+        "block.twilightforest.thorn_leaves",
+        "block.twilightforest.time_hanging_sign",
+        "block.twilightforest.time_wall_hanging_sign",
+        "block.twilightforest.transformation_hanging_sign",
+        "block.twilightforest.transformation_wall_hanging_sign",
+        "block.twilightforest.twilight_oak_hanging_sign",
+        "block.twilightforest.twilight_oak_wall_hanging_sign",
+        "block.twilightforest.twilight_portal_miniature_structure",
+        "block.twilightforest.unbreakable_vanishing_block",
+        "block.twilightforest.uncrafting_table.disabled",
+        "block.twilightforest.underbrick",
+        "block.twilightforest.underbrick_floor",
+        "block.twilightforest.unripe_trollber",
+        "block.twilightforest.ur_ghast_boss_spawner",
+        "block.twilightforest.ur_ghast_trophy",
+        "block.twilightforest.vanishing_block",
+        "block.twilightforest.violet_castle_rune_brick",
+        "block.twilightforest.weathered_deadrock",
+        "block.twilightforest.worn_castle_brick",
+        "block.twilightforest.worn_castle_brick_stairs",
+        "block.twilightforest.wrought_iron_fence.cap",
+        "block.twilightforest.yellow_castle_rune_brick",
+        "block.twilightforest.zombie_wall_skull_candle",
+        "commands.tffeature.structure.required",
+        "commands.tffeature.teleport.dimension_missing",
+        "commands.tffeature.teleport.success",
+        "config.jade.plugin_twilightforest.chiseled_bookshelf_spawner",
+        "config.jade.plugin_twilightforest.quest_ram_wool",
+        "config.twilightforest.animate_trophies",
+        "config.twilightforest.animate_trophies.tooltip",
+        "config.twilightforest.boss_drop_chests.tooltip",
+        "config.twilightforest.casket_uuid_locking.tooltip",
+        "config.twilightforest.check_portal_placement.tooltip",
+        "config.twilightforest.default_item_enchantments.tooltip",
+        "config.twilightforest.destructive_portal_lighting.tooltip",
+        "config.twilightforest.disable_portal.tooltip",
+        "config.twilightforest.disable_skull_candles.tooltip",
+        "config.twilightforest.disable_uncrafting.tooltip",
+        "config.twilightforest.disable_uncrafting_table.tooltip",
+        "config.twilightforest.giant_skin_uuid_list.tooltip",
+        "config.twilightforest.ingredient_switching.tooltip",
+        "config.twilightforest.locked_toasts.tooltip",
+        "config.twilightforest.manual_travellers_wings_gradual_glide",
+        "config.twilightforest.manual_travellers_wings_gradual_glide.tooltip",
+        "config.twilightforest.max_portal_size.tooltip",
+        "config.twilightforest.mining_range.tooltip",
+        "config.twilightforest.multiplayer_fight_adjuster.more_loot_and_health",
+        "config.twilightforest.multiplayer_fight_adjuster.tooltip",
+        "config.twilightforest.parry_non_twilight",
+        "config.twilightforest.parry_non_twilight.tooltip",
+        "config.twilightforest.portal_for_new_player.tooltip",
+        "config.twilightforest.portal_return.tooltip",
+        "config.twilightforest.portal_settings.tooltip",
+        "config.twilightforest.portal_unlocked_by_advancement.tooltip",
+        "config.twilightforest.portals_in_other_dimensions.tooltip",
+        "config.twilightforest.ram_indicator",
+        "config.twilightforest.ram_indicator.tooltip",
+        "config.twilightforest.repairing_xp_cost.tooltip",
+        "config.twilightforest.shapeless_uncrafting",
+        "config.twilightforest.shapeless_uncrafting.tooltip",
+        "config.twilightforest.shield.tooltip",
+        "config.twilightforest.silent_cicadas_on_head",
+        "config.twilightforest.silent_cicadas_on_head.tooltip",
+        "config.twilightforest.sorting_range.tooltip",
+        "config.twilightforest.spawn_in_tf",
+        "config.twilightforest.spawn_in_tf.tooltip",
+        "config.twilightforest.time_range.tooltip",
+        "config.twilightforest.transformation_range.tooltip",
+        "config.twilightforest.uncrafting.tooltip",
+        "config.twilightforest.uncrafting_mod_id_flip",
+        "config.twilightforest.uncrafting_mod_id_flip.tooltip",
+        "config.twilightforest.uncrafting_recipes",
+        "config.twilightforest.uncrafting_recipes.tooltip",
+        "config.twilightforest.uncrafting_recipes_flip",
+        "config.twilightforest.uncrafting_recipes_flip.tooltip",
+        "config.twilightforest.uncrafting_xp_cost.tooltip",
+        "container.twilightforest.uncrafting_table.uncrafting_disabled",
+        "death.attack.twilightforest.acid_rain",
+        "death.attack.twilightforest.ant",
+        "death.attack.twilightforest.ant.item",
+        "death.attack.twilightforest.axing",
+        "death.attack.twilightforest.axing.item",
+        "death.attack.twilightforest.chillingBreath",
+        "death.attack.twilightforest.chillingBreath.player",
+        "death.attack.twilightforest.clamped",
+        "death.attack.twilightforest.clamped.item",
+        "death.attack.twilightforest.expired",
+        "death.attack.twilightforest.expired.player",
+        "death.attack.twilightforest.fiery",
+        "death.attack.twilightforest.fiery.player",
+        "death.attack.twilightforest.fireJet",
+        "death.attack.twilightforest.fireJet.player",
+        "death.attack.twilightforest.frozen",
+        "death.attack.twilightforest.frozen.item",
+        "death.attack.twilightforest.ghastTear",
+        "death.attack.twilightforest.ghastTear.player",
+        "death.attack.twilightforest.haunt",
+        "death.attack.twilightforest.haunt.item",
+        "death.attack.twilightforest.hydraBite",
+        "death.attack.twilightforest.hydraBite.player",
+        "death.attack.twilightforest.hydraFire",
+        "death.attack.twilightforest.hydraFire.player",
+        "death.attack.twilightforest.knightmetal",
+        "death.attack.twilightforest.knightmetal.player",
+        "death.attack.twilightforest.leafBrain",
+        "death.attack.twilightforest.leafBrain.item",
+        "death.attack.twilightforest.lichBolt",
+        "death.attack.twilightforest.lichBolt.player",
+        "death.attack.twilightforest.lichBomb",
+        "death.attack.twilightforest.lichBomb.player",
+        "death.attack.twilightforest.lifedrain",
+        "death.attack.twilightforest.lifedrain.item",
+        "death.attack.twilightforest.lostWords",
+        "death.attack.twilightforest.lostWords.item",
+        "death.attack.twilightforest.moonworm",
+        "death.attack.twilightforest.ominous",
+        "death.attack.twilightforest.ominousFire.zombified_player",
+        "death.attack.twilightforest.ominousFire.zombified_player.self",
+        "death.attack.twilightforest.reactor",
+        "death.attack.twilightforest.reactor.player",
+        "death.attack.twilightforest.schooled",
+        "death.attack.twilightforest.schooled.item",
+        "death.attack.twilightforest.scorched",
+        "death.attack.twilightforest.scorched.item",
+        "death.attack.twilightforest.slider",
+        "death.attack.twilightforest.slider.player",
+        "death.attack.twilightforest.snowballFight",
+        "death.attack.twilightforest.snowballFight.item",
+        "death.attack.twilightforest.spiked",
+        "death.attack.twilightforest.spiked.item",
+        "death.attack.twilightforest.squish",
+        "death.attack.twilightforest.squish.player",
+        "death.attack.twilightforest.thorns",
+        "death.attack.twilightforest.thorns.player",
+        "death.attack.twilightforest.thrownAxe",
+        "death.attack.twilightforest.thrownAxe.player",
+        "death.attack.twilightforest.thrownBlock",
+        "death.attack.twilightforest.thrownBlock.player",
+        "death.attack.twilightforest.thrownPickaxe",
+        "death.attack.twilightforest.thrownPickaxe.player",
+        "death.attack.twilightforest.yeeted",
+        "death.attack.twilightforest.yeeted.entity",
+        "death.attack.twilightforest.yeeted.item",
+        "enchantment.twilightforest.chill_aura.desc",
+        "enchantment.twilightforest.destruction.desc",
+        "enchantment.twilightforest.fire_react",
+        "enchantment.twilightforest.fire_react.desc",
+        "enchantment.twilightforest.renewal",
+        "enchantment.twilightforest.renewal.desc",
+        "entity.twilightforest.carminite_ghastguard",
+        "entity.twilightforest.cube_of_annihilation",
+        "entity.twilightforest.fire_beetle",
+        "entity.twilightforest.hedge_spider",
+        "entity.twilightforest.minotaur",
+        "entity.twilightforest.moonworm_shot",
+        "entity.twilightforest.pinch_beetle",
+        "entity.twilightforest.quest_ram",
+        "entity.twilightforest.roving_cube",
+        "entity.twilightforest.slime_beetle",
+        "entity.twilightforest.ur_ghast",
+        "entity.twilightforest.wand_bolt",
+        "gamerule.playersTfPortalCreativeDelay",
+        "gamerule.playersTfPortalCreativeDelay.description",
+        "gamerule.playersTfPortalDefaultDelay",
+        "gamerule.playersTfPortalDefaultDelay.description",
+        "gamerule.tfEnforcedProgression.description",
+        "gui.twilightforest.drying_time",
+        "gui.twilightforest.moonworm_queen_jei",
+        "gui.twilightforest.optifine.message",
+        "gui.twilightforest.optifine.suggestions",
+        "gui.twilightforest.progression_end.message",
+        "item.twilightforest.arctic_armor.desc",
+        "item.twilightforest.arctic_helmet",
+        "item.twilightforest.armored_giant_spawn_egg",
+        "item.twilightforest.boarkchop",
+        "item.twilightforest.canopy_chest_boat",
+        "item.twilightforest.carminite_ghastguard_spawn_egg",
+        "item.twilightforest.cube_of_annihilation",
+        "item.twilightforest.cube_talisman",
+        "item.twilightforest.dark_chest_boat",
+        "item.twilightforest.dwarf_rabbit_spawn_egg",
+        "item.twilightforest.fiery_armor.desc",
+        "item.twilightforest.fiery_blood",
+        "item.twilightforest.fiery_boots",
+        "item.twilightforest.fiery_chestplate",
+        "item.twilightforest.fiery_helmet",
+        "item.twilightforest.fiery_ingot",
+        "item.twilightforest.fiery_leggings",
+        "item.twilightforest.fiery_pickaxe",
+        "item.twilightforest.fiery_sword",
+        "item.twilightforest.fiery_tears",
+        "item.twilightforest.filled_ore_map",
+        "item.twilightforest.fire_beetle_spawn_egg",
+        "item.twilightforest.flask.no_refill",
+        "item.twilightforest.fortification_scepter",
+        "item.twilightforest.hedge_spider_spawn_egg",
+        "item.twilightforest.knightmetal_axe.desc",
+        "item.twilightforest.knightmetal_pickaxe.desc",
+        "item.twilightforest.knightmetal_sword.desc",
+        "item.twilightforest.lamp_of_cinders",
+        "item.twilightforest.lich_spawn_egg",
+        "item.twilightforest.lifedrain_scepter",
+        "item.twilightforest.magic_map_focus",
+        "item.twilightforest.mangrove_chest_boat",
+        "item.twilightforest.maze_map.y_level",
+        "item.twilightforest.maze_map_focus",
+        "item.twilightforest.mining_chest_boat",
+        "item.twilightforest.minotaur_axe.desc",
+        "item.twilightforest.minotaur_spawn_egg",
+        "item.twilightforest.moon_dial",
+        "item.twilightforest.moon_dial.phase_unknown",
+        "item.twilightforest.moonworm_queen",
+        "item.twilightforest.moonworm_queen.jei_info_message",
+        "item.twilightforest.ore_map",
+        "item.twilightforest.phantom_chestplate",
+        "item.twilightforest.phantom_helmet",
+        "item.twilightforest.pinch_beetle_spawn_egg",
+        "item.twilightforest.pocket_watch.desc",
+        "item.twilightforest.quest_ram_banner_pattern.desc",
+        "item.twilightforest.quest_ram_spawn_egg",
+        "item.twilightforest.raw_meef",
+        "item.twilightforest.skull_candle.desc",
+        "item.twilightforest.skull_candle.desc.multiple",
+        "item.twilightforest.slime_beetle_spawn_egg",
+        "item.twilightforest.sorting_chest_boat",
+        "item.twilightforest.time_chest_boat",
+        "item.twilightforest.transformation_chest_boat",
+        "item.twilightforest.travellers_boots",
+        "item.twilightforest.travellers_gloves.desc",
+        "item.twilightforest.twilight_oak_chest_boat",
+        "item.twilightforest.twilight_scepter",
+        "item.twilightforest.ur_ghast_spawn_egg",
+        "item.twilightforest.yeti_armor.desc",
+        "item.twilightforest.zombie_scepter",
+        "key.twilightforest.swap_hotbar",
+        "magic_painting.twilightforest.castaway_paradise.title",
+        "misc.twilightforest.core_disabled",
+        "misc.twilightforest.firefly_spawner_radius",
+        "misc.twilightforest.magic_map_fail",
+        "museumcurator.architecture.twilightforest.castlebrick",
+        "museumcurator.equipment.twilightforest.scepters",
+        "museumcurator.lithology.twilightforest.deadrock",
+        "museumcurator.metallurgy.twilightforest.fiery",
+        "stat.twilightforest.blocks_crumbled",
+        "stat.twilightforest.bugs_squished",
+        "stat.twilightforest.skull_candles_made",
+        "stat.twilightforest.tf_shields_broken",
+        "stat.twilightforest.trophy_pedestals_activated",
+        "structure.twilightforest.hedge_maze",
+        "structure.twilightforest.labyrinth",
+        "structure.twilightforest.medium_hollow_hill",
+        "structure.twilightforest.quest_grove",
+        "subtitles.twilightforest.block.builder.replace",
+        "subtitles.twilightforest.block.door.reappear",
+        "subtitles.twilightforest.block.ghast_trap.ambient",
+        "subtitles.twilightforest.block.ghast_trap.warmup",
+        "subtitles.twilightforest.block.reappearing_block.reappear",
+        "subtitles.twilightforest.block.reappearing_block.vanish",
+        "subtitles.twilightforest.block.smoker.start",
+        "subtitles.twilightforest.block.vanish.unlock",
+        "subtitles.twilightforest.block.vanish.vanish",
+        "subtitles.twilightforest.entity.alpha_yeti.grab",
+        "subtitles.twilightforest.entity.alpha_yeti.growl",
+        "subtitles.twilightforest.entity.alpha_yeti.roar",
+        "subtitles.twilightforest.entity.blockchain_goblin.ambient",
+        "subtitles.twilightforest.entity.carminite_ghastguard.ambient",
+        "subtitles.twilightforest.entity.carminite_ghastguard.death",
+        "subtitles.twilightforest.entity.carminite_ghastguard.hurt",
+        "subtitles.twilightforest.entity.carminite_ghastguard.shoot",
+        "subtitles.twilightforest.entity.carminite_ghastling.hurt",
+        "subtitles.twilightforest.entity.death_tome.death",
+        "subtitles.twilightforest.entity.death_tome.hurt",
+        "subtitles.twilightforest.entity.fire_beetle.ambient",
+        "subtitles.twilightforest.entity.fire_beetle.death",
+        "subtitles.twilightforest.entity.fire_beetle.hurt",
+        "subtitles.twilightforest.entity.fire_beetle.shoot",
+        "subtitles.twilightforest.entity.fortification_shield.add",
+        "subtitles.twilightforest.entity.fortification_shield.block",
+        "subtitles.twilightforest.entity.fortification_shield.break",
+        "subtitles.twilightforest.entity.fortification_shield.expire",
+        "subtitles.twilightforest.entity.goblin_knight.ambient",
+        "subtitles.twilightforest.entity.goblin_knight.death",
+        "subtitles.twilightforest.entity.goblin_knight.hurt",
+        "subtitles.twilightforest.entity.goblin_knight.muffled.ambient",
+        "subtitles.twilightforest.entity.goblin_knight.muffled.death",
+        "subtitles.twilightforest.entity.goblin_knight.muffled.hurt",
+        "subtitles.twilightforest.entity.hedge_spider.ambient",
+        "subtitles.twilightforest.entity.hedge_spider.death",
+        "subtitles.twilightforest.entity.hedge_spider.hurt",
+        "subtitles.twilightforest.entity.helmet_crab.ambient",
+        "subtitles.twilightforest.entity.hydra.death",
+        "subtitles.twilightforest.entity.hydra.warn",
+        "subtitles.twilightforest.entity.knight_phantom.ambient",
+        "subtitles.twilightforest.entity.kobold.ambient",
+        "subtitles.twilightforest.entity.kobold.munch",
+        "subtitles.twilightforest.entity.lich.ambient",
+        "subtitles.twilightforest.entity.lich.teleport",
+        "subtitles.twilightforest.entity.lich_clone.hurt",
+        "subtitles.twilightforest.entity.minoshroom.slam",
+        "subtitles.twilightforest.entity.minotaur.ambient",
+        "subtitles.twilightforest.entity.minotaur.attack",
+        "subtitles.twilightforest.entity.minotaur.death",
+        "subtitles.twilightforest.entity.minotaur.hurt",
+        "subtitles.twilightforest.entity.naga.rattle",
+        "subtitles.twilightforest.entity.parrot.imitate.alpha_yeti",
+        "subtitles.twilightforest.entity.parrot.imitate.hostile_wolf",
+        "subtitles.twilightforest.entity.parrot.imitate.hydra",
+        "subtitles.twilightforest.entity.parrot.imitate.redcap",
+        "subtitles.twilightforest.entity.pinch_beetle.ambient",
+        "subtitles.twilightforest.entity.pinch_beetle.attack",
+        "subtitles.twilightforest.entity.pinch_beetle.death",
+        "subtitles.twilightforest.entity.pinch_beetle.hurt",
+        "subtitles.twilightforest.entity.quest_ram.ambient",
+        "subtitles.twilightforest.entity.quest_ram.death",
+        "subtitles.twilightforest.entity.quest_ram.hurt",
+        "subtitles.twilightforest.entity.raven.caw",
+        "subtitles.twilightforest.entity.raven.squawk",
+        "subtitles.twilightforest.entity.redcap.ambient",
+        "subtitles.twilightforest.entity.redcap.death",
+        "subtitles.twilightforest.entity.redcap.hurt",
+        "subtitles.twilightforest.entity.skeleton_druid.ambient",
+        "subtitles.twilightforest.entity.skeleton_druid.shoot",
+        "subtitles.twilightforest.entity.slime_beetle.ambient",
+        "subtitles.twilightforest.entity.slime_beetle.death",
+        "subtitles.twilightforest.entity.slime_beetle.hurt",
+        "subtitles.twilightforest.entity.slime_beetle.squish",
+        "subtitles.twilightforest.entity.squirrel.ambient",
+        "subtitles.twilightforest.entity.tiny_bird.hurt",
+        "subtitles.twilightforest.entity.troll.ambient",
+        "subtitles.twilightforest.entity.troll.grab_rock",
+        "subtitles.twilightforest.entity.ur_ghast.ambient",
+        "subtitles.twilightforest.entity.ur_ghast.death",
+        "subtitles.twilightforest.entity.ur_ghast.hurt",
+        "subtitles.twilightforest.entity.ur_ghast.shoot",
+        "subtitles.twilightforest.entity.ur_ghast.tantrum",
+        "subtitles.twilightforest.entity.wraith.ambient",
+        "subtitles.twilightforest.entity.yeti.grab",
+        "subtitles.twilightforest.environment.acid_rain",
+        "subtitles.twilightforest.item.flask.crack",
+        "subtitles.twilightforest.item.ice_bomb.fired",
+        "subtitles.twilightforest.item.knightmetal_armor.equip",
+        "subtitles.twilightforest.item.lamp.burn",
+        "subtitles.twilightforest.item.life_scepter.drain",
+        "subtitles.twilightforest.item.moonworm.squish",
+        "subtitles.twilightforest.item.travellers_goggles.zoom_in",
+        "subtitles.twilightforest.item.travellers_goggles.zoom_out",
+        "subtitles.twilightforest.item.twilight_scepter.use",
+        "tag.item.c.ingots.fiery",
+        "tag.item.c.storage_blocks.arctic_fur",
+        "tag.item.c.storage_blocks.carminite",
+        "tag.item.c.storage_blocks.fiery",
+        "tag.item.c.storage_blocks.ironwood",
+        "tag.item.c.storage_blocks.knightmetal",
+        "tag.item.c.storage_blocks.steeleaf",
+        "tag.item.twilightforest.banned_uncraftables",
+        "tag.item.twilightforest.boar_tempt_items",
+        "tag.item.twilightforest.deer_tempt_items",
+        "tag.item.twilightforest.dwarf_rabbit_tempt_items",
+        "tag.item.twilightforest.fiery_vial",
+        "tag.item.twilightforest.kept_on_death",
+        "tag.item.twilightforest.penguin_tempt_items",
+        "tag.item.twilightforest.raven_tempt_items",
+        "tag.item.twilightforest.repairs_fiery_tools",
+        "tag.item.twilightforest.repairs_giant_tools",
+        "tag.item.twilightforest.scepters",
+        "tag.item.twilightforest.squirrel_tempt_items",
+        "tag.item.twilightforest.tiny_bird_tempt_items",
+        "travellers_gear.modifier.twilightforest.auto_repair.description",
+        "travellers_gear.modifier.twilightforest.efficient_eater.description",
+        "travellers_gear.modifier.twilightforest.gradual_glide",
+        "travellers_gear.modifier.twilightforest.side_step.description",
+        "travellers_gear.modifier.twilightforest.stealth",
+        "travellers_gear.modifier.twilightforest.swap_hotbar",
+        "travellers_gear.modifier.twilightforest.swap_hotbar.description",
+        "travellers_gear.modifier.twilightforest.swap_hotbar_ability",
+        "travellers_gear.shift_info",
+        "trim_material.twilightforest.fiery",
+        "twilightforest.book.darktower.2",
+        "twilightforest.book.tfstronghold.1",
+        "twilightforest.book.tfstronghold.2",
+        "twilightforest.book.tfstronghold.4",
+        "twilightforest.configuration.section.twilightforest.common.toml",
+        "twilightforest.configuration.section.twilightforest.common.toml.title",
+        "twilightforest.tips.alpha_yeti",
+        "twilightforest.tips.anvil_squashing",
+        "twilightforest.tips.arctic_armor",
+        "twilightforest.tips.baby_jockey",
+        "twilightforest.tips.berry_bushes",
+        "twilightforest.tips.block_and_chain",
+        "twilightforest.tips.burnt_thorns",
+        "twilightforest.tips.carminite_builder",
+        "twilightforest.tips.charm_of_life",
+        "twilightforest.tips.crumble_horn",
+        "twilightforest.tips.druid_hut",
+        "twilightforest.tips.essence_charge",
+        "twilightforest.tips.experiment_115",
+        "twilightforest.tips.fiery_pickaxe",
+        "twilightforest.tips.glass_sword",
+        "twilightforest.tips.hollow_log",
+        "twilightforest.tips.hollow_oak_sapling",
+        "twilightforest.tips.hollow_oak_tree",
+        "twilightforest.tips.labyrinth_vault",
+        "twilightforest.tips.lich_deflection",
+        "twilightforest.tips.lich_scepters",
+        "twilightforest.tips.magic_beans",
+        "twilightforest.tips.magic_leaves",
+        "twilightforest.tips.magic_map",
+        "twilightforest.tips.magic_saplings",
+        "twilightforest.tips.maze_map_focus",
+        "twilightforest.tips.minoshroom",
+        "twilightforest.tips.moon_dial",
+        "twilightforest.tips.moonworm_queen",
+        "twilightforest.tips.mushglooms",
+        "twilightforest.tips.mystic_crown",
+        "twilightforest.tips.naga",
+        "twilightforest.tips.netherite_axe",
+        "twilightforest.tips.ore_meter",
+        "twilightforest.tips.oreberries",
+        "twilightforest.tips.phantom_armor",
+        "twilightforest.tips.pocket_watch",
+        "twilightforest.tips.quest_ram",
+        "twilightforest.tips.red_thread",
+        "twilightforest.tips.redcap",
+        "twilightforest.tips.renewal",
+        "twilightforest.tips.skull_candle",
+        "twilightforest.tips.sorting_tree",
+        "twilightforest.tips.spooky_forest",
+        "twilightforest.tips.structure_conquering",
+        "twilightforest.tips.structure_spawning",
+        "twilightforest.tips.the_walls",
+        "twilightforest.tips.towerwood",
+        "twilightforest.tips.transformation_tree",
+        "twilightforest.tips.trollber_ripening",
+        "twilightforest.tips.twilight_portal",
+        "twilightforest.tips.uncrafting_table",
+        "twilightforest.tips.ur_ghast",
+        "twilightforest.tips.vanishing_block",
+        "twilightforest.tips.wrought_iron",
+        "twilightforest.tips.zombie_healing"
+      ]
+    },
+    "supplementaries": {
+      "english_keys": 1355,
+      "translated_keys": 1355,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 5,
+      "kept": 1350,
+      "revised_keys": [
+        "leaves_type.twilightforest.dark",
+        "wood_type.twilightforest.dark",
+        "wood_type.twilightforest.sorting",
+        "wood_type.twilightforest.time",
+        "wood_type.twilightforest.trans"
+      ]
+    },
+    "theurgy": {
+      "english_keys": 2744,
+      "translated_keys": 2744,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 5,
+      "kept": 2739,
+      "revised_keys": [
+        "item.theurgy.alchemical_sulfur_darkwood.source",
+        "item.theurgy.alchemical_sulfur_sortingwood.source",
+        "item.theurgy.alchemical_sulfur_timewood.source",
+        "item.theurgy.alchemical_sulfur_transwood.source",
+        "item.theurgy.alchemical_sulfur_twilight_oak.source"
+      ]
+    },
+    "mysticalagriculture": {
+      "english_keys": 745,
+      "translated_keys": 745,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 1,
+      "kept": 744,
+      "revised_keys": [
+        "crop.mysticalagriculture.fiery_ingot"
+      ]
+    },
+    "hostilenetworks": {
+      "english_keys": 279,
+      "translated_keys": 296,
+      "keys_without_jar_english": 17,
+      "added": 0,
+      "revised": 2,
+      "kept": 294,
+      "revised_keys": [
+        "hostilenetworks.trivia.towerwood_borer",
+        "hostilenetworks.trivia.yeti"
+      ]
+    },
+    "apotheosis": {
+      "english_keys": 778,
+      "translated_keys": 777,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 1,
+      "kept": 776,
+      "revised_keys": [
+        "bonus.apotheosis:twilight_ore_magnet.desc"
+      ]
+    }
+  },
+  "translated_keys": 7978,
+  "added": 0,
+  "revised": 603,
+  "kept": 7375,
+  "remaining_style_signals": {
+    "twilightforest:config.twilightforest.portal_for_new_player": [
+      "를 위한"
+    ],
+    "twilightforest:config.twilightforest.portal_for_new_player.tooltip": [
+      "를 위한"
+    ],
+    "supplementaries:death.attack.supplementaries.cannonball.player": [
+      "에 의해"
+    ],
+    "supplementaries:death.attack.supplementaries.slingshot": [
+      "에 의해"
+    ],
+    "supplementaries:death.attack.supplementaries.slingshot.item": [
+      "에 의해"
+    ],
+    "supplementaries:gui.supplementaries.orange_trader.receive": [
+      "당신"
+    ],
+    "supplementaries:message.supplementaries.present.info": [
+      "것입니다"
+    ],
+    "supplementaries:supplementaries.configuration.bamboo_spikes.player_loot.description": [
+      "에 의해"
+    ],
+    "supplementaries:supplementaries.configuration.blue_bomb.baby_explosion_radius.description": [
+      "에 의해"
+    ],
+    "supplementaries:supplementaries.configuration.random_adventurer_maps.enabled.description": [
+      "것입니다"
+    ],
+    "theurgy:block.theurgy.sal_ammoniac_tank.tooltip.usage": [
+      "것입니다"
+    ],
+    "theurgy:book.theurgy.the_hermetica.apparatus.basic_vat_automation.setup.text": [
+      "하십시오",
+      "에 의해"
+    ],
+    "theurgy:book.theurgy.the_hermetica.apparatus.mercury_flux.intro.text": [
+      "을 위한"
+    ],
+    "theurgy:book.theurgy.the_hermetica.apparatus.pyromantic_brazier.recipe.text": [
+      "것입니다"
+    ],
+    "theurgy:book.theurgy.the_hermetica.apparatus.reformation_array.functions.text": [
+      "당신",
+      "것입니다"
+    ],
+    "theurgy:book.theurgy.the_hermetica.apparatus.result_pedestal.usage.text": [
+      "것입니다"
+    ],
+    "theurgy:book.theurgy.the_hermetica.apparatus.source_pedestal.sulfur_consumption.text": [
+      "것입니다"
+    ],
+    "theurgy:book.theurgy.the_hermetica.apparatus.vat_redstone.description": [
+      "를 위한"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.about_divination_rods.intro2.text": [
+      "것입니다"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.about_mod.about.text": [
+      "여러분"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.about_mod.about2.text": [
+      "당신",
+      "것입니다"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.about_mod.about3.text": [
+      "을 가지고 있"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.alchemical_niter.intro2.text": [
+      "것입니다"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.alchemical_niter.niter.text": [
+      "것입니다"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.convert_to_other_tier.intro.text": [
+      "것입니다"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.convert_to_other_type.intro.text": [
+      "것입니다"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.credits.create.title": [
+      "여러분"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.credits.intro.text": [
+      "것입니다"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.digestion_exaltation.intro.text": [
+      "것입니다"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.fermentation_transmutation.bulk2.text": [
+      "하십시오"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.incubation.intro.text": [
+      "것입니다"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.incubation_after_exaltation.outro.text": [
+      "당신"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.intro.intro.text": [
+      "것입니다"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.logistics.intro.text": [
+      "을 가지고 있"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.precious_sulfur_attuned_divination_rod.name": [
+      "를 위한"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.purified_gold.description": [
+      "를 위한"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.rare_sulfur_attuned_divination_rod.name": [
+      "를 위한"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.required_items_exaltation.target.text": [
+      "것입니다"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.spagyrics.applications.text": [
+      "것입니다"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.spagyrics.salt.text": [
+      "그것은"
+    ],
+    "theurgy:book.theurgy.the_hermetica.getting_started.sulfuric_flux_emitter.target.text": [
+      "하십시오"
+    ],
+    "theurgy:book.theurgy.the_hermetica.logistics.fluid_inserter.direction.text": [
+      "하십시오"
+    ],
+    "theurgy:book.theurgy.the_hermetica.logistics.logistics_network.advanced.text": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_animals_abundant.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_animals_common.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_animals_rare.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_crops_abundant.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_earthen_matters_abundant.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_earthen_matters_common.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_gems_abundant.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_gems_common.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_gems_precious.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_gems_rare.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_logs_abundant.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_metals_abundant.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_metals_common.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_metals_precious.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_metals_rare.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_mobs_abundant.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_mobs_commond.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_mobs_precious.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_mobs_rare.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_other_minerals_abundant.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_other_minerals_common.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_other_minerals_precious.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.alchemical_niter_other_minerals_rare.tooltip.extended": [
+      "것입니다"
+    ],
+    "theurgy:item.theurgy.empty_ceramic_jar_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.empty_ceramic_jar_labeled_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.empty_jar_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.empty_jar_iron_band_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.empty_jar_labeled_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.fermentation_starter.tooltip": [
+      "를 위한"
+    ],
+    "theurgy:item.theurgy.gems_abundant_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.gems_common_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.gems_precious_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.gems_rare_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.jar_label_frame_abundant_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.jar_label_frame_common_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.jar_label_frame_precious_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.jar_label_frame_rare_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.jar_label_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.metals_abundant_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.metals_common_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.metals_precious_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.metals_rare_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.other_minerals_abundant_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.other_minerals_common_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.other_minerals_precious_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.other_minerals_rare_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item.theurgy.the_hermetica_icon.tooltip": [
+      "을 위한"
+    ],
+    "theurgy:item_attributes.added_by": [
+      "에 의해"
+    ],
+    "theurgy:item_attributes.added_by.inverted": [
+      "에 의해"
+    ],
+    "hostilenetworks:hostilenetworks.trivia.blaze": [
+      "당신"
+    ],
+    "hostilenetworks:hostilenetworks.trivia.death_tome": [
+      "당신",
+      "것입니다"
+    ],
+    "hostilenetworks:hostilenetworks.trivia.naga": [
+      "당신"
+    ],
+    "hostilenetworks:hostilenetworks.trivia.eternal_starlight.thirst_walker": [
+      "당신"
+    ]
+  },
+  "errors": []
+}
