@@ -9,15 +9,24 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
-다음 작업은 4순위 재점검이에요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+다음 작업은 5순위 재점검이에요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+
+## 재검수 4순위 재점검 · 인벤토리·정보·가이드 UI · 게임 적용 완료, 배포 대기
+
+- [x] 언어 20개 2,443키 중 197키 수정. 모드 내장 한국어와 같던 111키도 다시 심사해 18키 수정.
+- [x] 피해 공식·확률이 틀린 설명, 받침이 안 맞는 조사 5곳, 화면에 남던 영어 `s` 2곳 교정.
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 14파일 선택 적용.
+- [ ] 5~6순위를 같은 방법으로 다시 검수.
+- [ ] 8.1-stable.21을 만들지 사용자와 결정.
+
+[재검수 보고](versions/8.1/reports/quality_rereview_info_ui_2.md).
 
 ## 재검수 3순위 재점검 · Sophisticated 계열 · 게임 적용 완료, 배포 대기
 
 - [x] 언어 4개 1,137키 중 188키와 `storage` 퀘스트 설명 1곳 수정. 모드 내장 한국어와 같던 291키도 다시 심사해 45키 수정.
 - [x] 정반대로 번역된 압축 버튼 1개 교정, 헷갈리던 블록 이름과 통·상자 부위 이름 정리.
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 3파일 선택 적용.
-- [ ] 4~6순위를 같은 방법으로 다시 검수.
-- [ ] 8.1-stable.21을 만들지 사용자와 결정.
+- [x] 4순위 재점검 진행.
 
 [재검수 보고](versions/8.1/reports/quality_rereview_sophisticated_2.md).
 

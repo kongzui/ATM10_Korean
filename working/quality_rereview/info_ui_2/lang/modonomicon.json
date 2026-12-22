@@ -1,0 +1,7 @@
+{
+  "modonomicon.command.error.load_progress": "잘못된 진행 코드입니다!",
+  "modonomicon.gui.bookmarks.info": "책갈피로 이동하려면 목록에서 클릭하세요.\n\\\n\\\n책갈피를 추가하려면 항목을 열고 오른쪽 아래의 \"책갈피 추가\" 버튼을 클릭하세요.\n\\\n\\\n책갈피를 제거하려면 그 책갈피로 이동한 뒤 오른쪽 아래의 \"책갈피 제거\" 버튼을 클릭하세요.\n",
+  "modonomicon.gui.hover.book_link.error": "잘못된 링크: %s. 책의 저자나 번역가에게 수정을 요청하세요. 자세한 내용은 로그의 \"Failed to parse book link.\" 메시지에서 확인할 수 있습니다.",
+  "modonomicon.gui.hover.book_page_link_locked_info.hint": "힌트: 이 페이지는 항목 %s에 있으며, 그 항목은 범주 %s에 있습니다.",
+  "modonomicon.gui.recipe_page.recipe_missing": "다음 제작법을 찾을 수 없습니다: %s. 모드에 문제가 있거나 모드팩에서 비활성화했을 수 있습니다."
+}

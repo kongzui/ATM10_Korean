@@ -1,0 +1,11 @@
+{
+  "datapack.tempad.required_location_upgrade": "위치 저장에 업그레이드 필요",
+  "item.tempad.knowledge_projector.card_usage": "위치 카드에 좌표를 기록하려면 그 좌표에 %s 또는 %s가 있거나, 좌표가 이미 저장된 표준 %s가 필요합니다. 카드를 %s 또는 %s에 우클릭하면 장치와 연결됩니다. %s에 저장된 위치의 정보 패널을 카드로 우클릭하면 위치 데이터가 기록됩니다.",
+  "item.tempad.knowledge_projector.chronomark_usage": "크로노마크 데이터를 %s에 기록하려면 크로노마크를 놓고 %s로 우클릭하세요. 그러면 카드가 기록되어 %s와 함께 사용할 수 있습니다. %s는 사용자가 소유한 크로노마크와 %s를 자동으로 표시하지만, 기록된 %s는 다른 사람과 공유할 수 있습니다.",
+  "item.tempad.knowledge_projector.chronometer_overview": "크로노미터는 소지한 다른 장치에 쓸 크로논을 자동 생성하는 장치입니다. 기본 장치보다 더 빠르게 크로논을 생성합니다.",
+  "item.tempad.knowledge_projector.location_broadcasters_toggle": "손에 들고 사용하면 작동 모드가 바뀝니다. 순간이동이 켜지면 화면이 초록색, 꺼지면 빨간색으로 빛납니다. 소지자는 다른 사용자가 자신의 위치로 시간 문을 열 수 있는 때를 정할 수 있습니다.",
+  "item.tempad.knowledge_projector.marker_usage": "시간 문 마커 데이터를 %s에 기록하려면 마커를 놓고 %s로 우클릭하세요. 그러면 카드가 기록되어 %s와 함께 사용할 수 있습니다. %s는 사용자가 소유한 시간 문 마커와 %s를 자동으로 표시하지만, 장치에 연결된 %s는 다른 사람과 공유할 수 있습니다.",
+  "item.tempad.knowledge_projector.time_twister_overview": "시간 왜곡기는 사용자가 개인 시간선의 중요한 사건을 따라 과거로 돌아갈 수 있는 휴대용 장치입니다.",
+  "item.tempad.knowledge_projector.workstation_usage": "도킹 패드를 %s 아이템으로 우클릭해 도킹하면 뒷면의 카세트 슬롯이 잠금 해제되어 업그레이드 테이프를 사용할 수 있습니다. 카세트 슬롯을 업그레이드 테이프로 우클릭하면, 도킹된 %s에 그 업그레이드가 아직 없을 때 적용됩니다.",
+  "item.tempad.location_card.shift_toolip": "[%s] 키를 누르고 있으면 자세한 정보를 볼 수 있습니다"
+}

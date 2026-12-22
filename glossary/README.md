@@ -428,6 +428,12 @@
 | Multiversal | 다중 우주 | 기술 용어 | Tempad | 확정 | `다차원`과 섞지 않음(Dimension의 `차원`과 구분) |
 | Witch Doctor / Familiar | 주술사 / 사역마 | 특전·기능명 | Corail Tombstone | 확정 | `마녀 의사` 오역 교정 |
 | Grave Dust | 무덤 가루 | 아이템명 | Corail Tombstone | 확정 | Dust는 `가루`(`먼지` X) |
+| Slab / Wall (건축 블록) | 반 블록 / 담장 | 블록명 | 전체 프로젝트 | 확정 | 바닐라 공식 이름. `슬래브`, `벽` X. 2026-12-22 Tombstone 대리석 10개 교정 |
+| Villager | 주민 | Minecraft 공식 몹 이름 | 전체 프로젝트 | 확정 | `마을 주민` X. Villager Gift는 `주민 선물` |
+| Discretion / Diversion (효과) | 은밀함 / 교란 | 효과명 | Corail Tombstone | 확정 | 덜 들키게 하는 효과와 생물이 노리지 못하게 하는 효과. `신중함`, `방해` X |
+| Impregnated Diamond | 마력이 스며든 다이아몬드 | 아이템명 | Corail Tombstone | 확정 | Imbued Arrow는 `마력이 깃든 화살` |
+| Limbo | 림보 | 세계관 용어 | Corail Tombstone | 확정 | `연옥`은 Purgatory |
+| Loot Chest / Barrel / Shulker (Lootr) | 전리품 상자 / 통 / 셜커 상자 | 블록명 | Lootr | 확정 | 설명의 `Lootr chest`도 게임 속 이름으로 씀. 액자·장식된 도자기는 `전리품이 든 ~` |
 | Trash Slot (슬롯) | 삭제 슬롯 | UI 용어 | TrashSlot | 확정 | 모드명 `TrashSlot`과 구분 |
 | Phantom | 팬텀 | Minecraft 공식 몹 이름 | 전체 프로젝트 | 확정 | `망령`으로 옮기지 않음 |
 

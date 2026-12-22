@@ -1,0 +1,9 @@
+{
+  "patchouli.gui.lexicon.remove_bookmark": "(Shift-클릭하여 제거)",
+  "patchouli.gui.lexicon.not_anchored": "구조물을 고정하려면 블록을 우클릭하세요.",
+  "patchouli.gui.lexicon.history.info": "이곳에는 최근에 본 항목 몇 개가 저장됩니다.$(br2)책을 넘겨 보면 항목이 자동으로 추가되거나 제거됩니다. 오래 보관하려면 책갈피에 추가하세요.$(br2)$(o)팁: 항목 버튼을 Shift-클릭해 보세요!$()",
+  "patchouli.gui.lexicon.keybind_missing": "알 수 없는 단축키: %s",
+  "patchouli.gui.lexicon.button.back": "뒤로",
+  "patchouli.gui.lexicon.button.resize.verybig.message": "대체 모니터가 얼마나 큰 건가요",
+  "patchouli.gui.lexicon.button.mark_category_read": "이 범주를 읽은 것으로 표시"
+}

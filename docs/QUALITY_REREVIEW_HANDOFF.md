@@ -1,45 +1,46 @@
 # 품질 재검수 인수인계서
 
-작성일: 2026-12-22. 마지막 작업은 3순위 재점검. 새 세션이 4순위 재점검부터 이어서 할 수 있게 지금 상태와 문서에 흩어져 있던
+작성일: 2026-12-22. 마지막 작업은 4순위 재점검. 새 세션이 5순위 재점검부터 이어서 할 수 있게 지금 상태와 문서에 흩어져 있던
 요령을 모았어요. 규칙은 `AGENTS.md`, 순서와 절차는 [재검수 계획](QUALITY_REREVIEW_PLAN.md)이 원본이고, 다르면 그쪽을 따라요.
 
 ## 1. 새 세션에서 할 말
 
-> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 4순위 인벤토리·정보·가이드 UI 재점검 시작해줘. 끝나면 게임에 적용하고 바뀐 부분 예시도 보여줘.
+> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 5순위 초반 기반 도구·기계·물류 재점검 시작해줘. 끝나면 게임에 적용하고 바뀐 부분 예시도 보여줘.
 
 다음 순위도 숫자와 이름만 바꿔 쓰면 돼요.
 
 ## 2. 지금 상태
 
-- 단계 B(7~17순위) 검수와 1·2·3·7·8순위 재점검이 끝났고, 모두 게임에 적용했어요. 남은 초안이나 적용 대기 파일은 없어요.
-- 배포판은 아직 8.1-stable.20(1~9순위)이에요. 10~17순위와 다섯 재점검은 게임에만 들어 있어요. stable.21은 사용자가 만들자고 할 때만
+- 단계 B(7~17순위) 검수와 1·2·3·4·7·8순위 재점검이 끝났고, 모두 게임에 적용했어요. 남은 초안이나 적용 대기 파일은 없어요.
+- 배포판은 아직 8.1-stable.20(1~9순위)이에요. 10~17순위와 여섯 재점검은 게임에만 들어 있어요. stable.21은 사용자가 만들자고 할 때만
   만들어요.
-- 4순위 재점검은 **시작하지 않았어요.** 범위 파일도 만들지 않았어요.
+- 5순위 재점검은 **시작하지 않았어요.** 범위 파일도 만들지 않았어요.
 - 사용자가 게임 화면에서 확인할 곳: 인벤토리 왼쪽 위 톱니바퀴(FTB Library), 탐험가의 나침반 구조물 이름, Mekanism Ponder 화면,
-  Sophisticated Storage 장식 테이블의 부위 이름.
+  Sophisticated Storage 장식 테이블의 부위 이름, Tempad 지식 투사기 설명, Lootr 발전 과제.
 - 사용자에게 의견을 물어 둔 이름: 지도의 `환경 생물`(Ambient), `무너진 The Aether 차원문`, 배낭의
-  `재입고 업그레이드`(Restock). 답이 오면 되돌리거나 유지해요.
+  `재입고 업그레이드`(Restock), Tombstone의 `은밀함`(Discretion)·`교란`(Diversion)·`마력이 스며든 다이아몬드`(Impregnated
+  Diamond). 답이 오면 되돌리거나 유지해요.
 
 ## 3. 다음 할 일
 
 | 차례 | 계열 | 분량 | 참고 |
 |---:|---|---|---|
-| 1 | 4 재점검 인벤토리·정보·가이드 UI | 언어 20개 2,443키 | 아래 4장. `trashslot` 설정 설명에 `true로 설정`이 남아 있음 |
-| 2 | 5 재점검 초반 기반 도구·기계·물류 | 언어 20개 1,769키 | 퀘스트는 1순위 재점검에서 봄 |
-| 3 | 6 재점검 Allthemodium·ATM 광물 | 언어 5개 2,662키, 안내서 47필드 | 압축 블록 이름은 규칙 검사로 대조 |
-| 4 | 9순위 퀘스트의 농담 말투 | 퀘스트 277키 | 말투 기준 전에 `~니다`로 통일했음. `기계 업그레이드 기반재`→`베이스`도 정하기 |
-| 5 | 단계 C(18순위부터) | 재검수 계획 3장 | 한 계열씩, 사용자가 시작을 말할 때 |
+| 1 | 5 재점검 초반 기반 도구·기계·물류 | 언어 20개 1,769키 | 아래 4장. 퀘스트는 1순위 재점검에서 봄 |
+| 2 | 6 재점검 Allthemodium·ATM 광물 | 언어 5개 2,662키, 안내서 47필드 | 압축 블록 이름은 규칙 검사로 대조 |
+| 3 | 9순위 퀘스트의 농담 말투 | 퀘스트 277키 | 말투 기준 전에 `~니다`로 통일했음. `기계 업그레이드 기반재`→`베이스`도 정하기 |
+| 4 | 단계 C(18순위부터) | 재검수 계획 3장 | 한 계열씩, 사용자가 시작을 말할 때 |
 
 한 번에 한 계열만 하고 보고한 뒤 멈춰요. 사용자가 계열마다 결과를 보고 고칠 곳을 정해요.
 
-## 4. 4순위를 시작할 때 알아 둘 것
+## 4. 5순위를 시작할 때 알아 둘 것
 
-- 네임스페이스 20개와 작업 원본 경로는 지난 범위 파일 `working/quality_rereview/info_ui/scope.json`에서 그대로 가져와요. 보정 파일
-  `recheck_overrides.json`(enchdesc, lootr, polymorph, controlling, guideme)도 작업 원본이에요. 퀘스트와 KubeJS는 없어요.
-- 새 계열 폴더는 `working/quality_rereview/info_ui_2/`로 만들고 기준 커밋은 시작할 때의 HEAD로 적어요.
-- 모드 내장 한국어와 지금 값이 같은 키가 111개 있어요: lootr 45, patchouli 29, enchdesc 24, trashslot 10, tempad_static 2, appleskin 1.
-- 한국어가 없는 키는 patchouli 13개와 modonomicon 137개예요. 이름을 보면 시험용 책과 데모라 플레이어에게 보이는 키가 있는지만 확인해요.
-- 분량의 절반이 `tombstone` 1,253키예요. 지난번처럼 워커 둘(tombstone / 나머지 19개)로 나누면 돼요.
+- 네임스페이스 20개와 작업 원본 경로는 지난 범위 파일 `working/quality_rereview/early_infra/scope.json`에서 그대로 가져와요. 여러 모드가
+  함께 쓰는 보정 파일 `manual_overrides.json` 3개(iron_jetpacks_equipment, functional_storage, basic_logistics)도 작업 원본이에요.
+- 새 계열 폴더는 `working/quality_rereview/early_infra_2/`로 만들고 기준 커밋은 시작할 때의 HEAD로 적어요.
+- 모드 내장 한국어와 지금 값이 같은 키가 348개로 많아요: functionalstorage 113, quarryplus 85, pipez 59, xnet 28, bhc 19,
+  simplemagnets 18, easy_villagers 10, toolbelt 9, itemcollectors 6, enderstorage 1. 이 키를 원문과 하나씩 비교하는 것이 이번 재점검의 핵심이에요.
+- 한국어가 없는 키는 없어요. 번역투 단어는 거의 정리되어 있어서(`해당` 1, `할 수 있게` 1) 오역·이름 불일치·누락에 집중해요.
+- 분량이 고르게 나뉘어 있어 워커 하나나 둘이면 돼요. 창고·물류(functionalstorage, pipez, xnet 등)는 같은 말을 쓰니 한 워커에게 묶어요.
 
 ## 5. 사용자가 정한 기준
 
@@ -94,7 +95,8 @@ KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고
 | `ui_keep.py <모드,모드>` | 유지한 키의 번역투 검사와 무작위 표본. 안의 계열 이름을 바꿔 씀 |
 | `pp_pre.py`, `pp_paths.txt` | 적용 전 게임 파일 확인과 적용 경로 목록 |
 | `diag.py`, `de_refresh.py` | 전체 검증 진단, 합쳐진 퀘스트 파일 확인 |
-| `sophisticated_2/ORCHESTRATOR_NOTE.md`, `sophisticated_2/orch.py` | 재점검 때 워커에게 준 공통 지시와 오케스트레이터 보정 스크립트의 최신 예. 계열에 맞게 고쳐 씀 |
+| `fastgit.py` | 검증기가 옛 파일을 읽는 속도를 높임. `import fastgit` 뒤에 검증기를 돌리면 같은 검사를 더 빨리 끝냄 |
+| `info_ui_2/ORCHESTRATOR_NOTE.md`, `info_ui_2/orch.py`, `info_ui_2/diff.py`, `info_ui_2/show.py` | 재점검 때 워커에게 준 공통 지시, 보정 스크립트, 수정 비교(`diff.py <모드>`), 원문과 한국어를 짧게 나란히 보기(`show.py <모드>`)의 최신 예. 계열에 맞게 고쳐 씀 |
 
 ## 8. 다른 순위로 넘긴 표기
 
@@ -108,8 +110,8 @@ KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고
 | 20 | Ars Nouveau `크리에이티브 유리 단지`(Source Jar), Ars Additions `마법 조명 랜턴`과 Ars Nouveau `마법 불빛`(둘 다 Magelight), Ars Elemental `흙점술사` |
 | 21 | Iron's Spells `그림자 행인` |
 | 22 | Twilight Forest 발전 과제의 `리치 성`→`리치 탑` |
-| 24 | Aether `흑요석 각반`→`레깅스` |
-| 25 | Occultism `이스늄`과 `이에스늄`, `안정한 웜홀`, `엔드 스톤` |
+| 24 | Aether `흑요석 각반`→`레깅스`, Eternal Starlight 블록 이름의 `벽` 50개→`담장`, Undergarden `벽` 6개 |
+| 25 | Occultism 블록 이름의 `벽` 6개→`담장`, `이스늄`과 `이에스늄`, `안정한 웜홀`, `엔드 스톤` |
 | 27 | PneumaticCraft 주민 직업 `압력 기계`, 모드명 음역 `메카니즘` |
 | 28 | Industrial Foregoing 퀘스트의 `반응기`(`basic_power`에도 있음) |
 | 30 | Integrated Dynamics `크레에이티브 에너지 배터리`(오타) |
@@ -117,9 +119,11 @@ KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고
 | 32 | Theurgy `소울샌드`, `엔드 스톤`, `다크 오크` |
 | 33 | Forbidden Arcanus `Quantum 주입기`, 퀘스트의 `영혼 나무 통나무`→`Soul Tree 원목`, `5등급 대장간`→`5티어 대장간`(모드 화면이 `%s티어`) |
 | 36 | Cooking for Blockheads `주방 모서리` 6개의 색이 서로 바뀜(자홍색↔하늘색, 연두색↔분홍색, 회색↔회백색) |
-| 37 | Railcraft `창의적인 기관차` |
-| 38 | SecurityCraft `다크 오크`, `엔드 스톤`, `렌더링 거리`, `true로 설정` |
+| 37 | Railcraft `창의적인 기관차`, 블록 이름의 `벽` 32개→`담장` |
+| 38 | SecurityCraft `슬래브` 5개→`반 블록`, `벽`→`담장`, `다크 오크`, `엔드 스톤`, `렌더링 거리`, `true로 설정` |
 | 39 | Dungeons Arise `감염된 사원`(Infested Temple), Illager를 `약탈자`로 옮긴 이름, 나침반과 다른 `채굴 시설`·`불타버린 광산` |
+
+`마을 주민`(바닐라 이름은 `주민`)은 Ars Nouveau, Ice and Fire, Iron's Spells, Mahou Tsukai, Reliquary에 한 곳씩 남아 있어요.
 
 `개체`, `재사용 대기 시간` 같은 옛 용어는 Ars Nouveau, PneumaticCraft, Mahou Tsukai, Bumblezone 등 아직 검수하지 않은 모드에
 많이 남아 있어요. 그 순위에서 용어집대로 바꿔요.
