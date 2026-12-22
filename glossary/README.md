@@ -712,6 +712,25 @@
 | Lamp of Cinders / Moon Dial / Map Focus | 잿불의 램프 / 달시계 / 지도 포커스 | 아이템명 | The Twilight Forest와 퀘스트 | 확정 | `지도 초점` X |
 | Darkwood / Sortingwood / Timewood / Transwood | 어둠나무 / 분류나무 / 시간나무 / 변화나무 | 나무 이름 | The Twilight Forest와 연동 모드 | 확정 | `다크우드`, `소팅우드` X |
 
+### 품질 재검수 23순위 · Ice and Fire
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Dread ~ / Dreadstone / Dreadwood | 공포의 ~ / 공포석 / 공포나무 | 몹·블록 이름 | Ice and Fire | 확정 | `드빨간` X. Undergarden `Dreadrock`도 `공포석`이지만 다른 모드 |
+| Dread Lands | 공포의 땅 | 장소 | Ice and Fire | 확정 | |
+| Amphithere / Stymphalian Bird / Death Worm | 암피테레 / 스팀팔리안 새 / 데스웜 | 몹 이름 | Ice and Fire와 퀘스트 | 확정 | `원형극장`, `암피테어`, `데스 웜` X |
+| Dragonsteel / Dragonforge | 드래곤 스틸 / 드래곤 대장간 | 재료·블록명 | Ice and Fire와 연동 모드 | 확정 | `용강철`, `드래곤 용광로`, `드래곤 포지` X. Aperture는 `투입구` |
+| ~ Dragon Charge·Ball / Breath | 구체 / 브레스 | 공격 이름 | Ice and Fire와 퀘스트 | 확정 | 바닐라 Dragon's Breath는 `드래곤의 숨결` |
+| Dragon·Hippogryph Armor | 드래곤·히포그리프 방어구 | 장비 이름 | Ice and Fire와 퀘스트 | 확정 | `갑옷` X |
+| Skull(몹 머리뼈 장식) | 두개골 | 아이템명 | Ice and Fire와 퀘스트 | 확정 | 스켈레톤 머리는 바닐라 `스켈레톤 해골` |
+| Cockatrice Scepter | 코카트리스 지팡이 | 아이템명 | Ice and Fire와 퀘스트 | 확정 | 퀘스트의 `Specter`는 원문 오타 |
+| Tide Guardian / Tide Trident | 해류 수호자 / 해류 삼지창 | 장비 이름 | Ice and Fire와 퀘스트 | 확정 | `파도`, `조수` X |
+| Bestiary / Manuscript | 괴물 도감 / 필사본 | 아이템명 | Ice and Fire와 퀘스트 | 확정 | `베스티아리`, `사본` X |
+| Dragon Command Staff / Dragon Seeker | 드래곤 지휘봉 / 드래곤 탐지기 | 아이템명 | Ice and Fire와 퀘스트 | 확정 | 상위 등급은 `(영웅급)`, `(전설급)`, `(신급)` |
+| Pixie Hovel / Pixie Dust | 픽시 오두막 / 픽시 가루 | 블록·아이템명 | Ice and Fire와 퀘스트 | 확정 | `픽시 더스트` X |
+| Hippocampus Slapper / Amphithere Macuahuitl | 히포캄푸스 철썩이 / 암피테레 마쿠아후이틀 | 아이템명 | Ice and Fire와 퀘스트 | 확정 | |
+| Gorgon Temple | 고르곤 신전 | 구조물 | Ice and Fire, 탐험가의 나침반 | 확정 | `고르곤 사원` X |
+
 ### 보류 해소 · 2026-09-29
 
 바닐라 한국어 파일, 모드 JAR 내장 한국어, 한국어 Minecraft 위키·나무위키와 모드 설명을 확인해 정했다.

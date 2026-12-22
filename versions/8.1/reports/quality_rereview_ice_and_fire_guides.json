@@ -1,0 +1,18 @@
+{
+  "family": "ice_and_fire",
+  "guide_files": 4,
+  "revised_files": 2,
+  "edits": 5,
+  "files": {
+    "iceandfire_tinkers/modifiers/flame.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "iceandfire_tinkers/modifiers/frost.json": {
+      "edits": 3,
+      "style_signals": []
+    }
+  },
+  "remaining_style_signals": {},
+  "errors": []
+}

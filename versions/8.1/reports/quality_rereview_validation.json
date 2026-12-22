@@ -85,6 +85,12 @@
       "kubejs_files": 0,
       "guide_files": 0
     },
+    "quality_rereview_ice_and_fire": {
+      "language_keys": 1744,
+      "quest_keys": 173,
+      "kubejs_files": 0,
+      "guide_files": 4
+    },
     "quality_rereview_info_ui": {
       "language_keys": 2443,
       "quest_keys": 0,
@@ -664,9 +670,9 @@
     "project/working/quality_rereview/atm_ores_2/quests/allthemodium.json": "cff11989e72c44a51702fca7789a692321f3234da6cbfa26a471dfd0f3a30e19",
     "instance/config/ftbquests/quests/lang/en_us/chapters/allthemodium.snbt_merged": "1861a438395e3d1e89ce3fa38e60b653e0cc0bc62950f9a452fed7fe3cdf6223",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/allthemodium.snbt": "dc67fbe8dc848dee62968a61a48939e88093bd6d62312d2e06ecd8a9da0b20c9",
-    "project/working/quality_rereview/atm_ores_2/quests/ice__fire.json": "89908383bfa7a2342f709fae42335f662304e1e106215ea320ff1c60893e6b0f",
+    "project/working/quality_rereview/atm_ores_2/quests/ice__fire.json": "0872168bb79b01ec93c31e0945d6e2917a7e898e7093b2a6af950ce0fdc81226",
     "instance/config/ftbquests/quests/lang/en_us/chapters/ice__fire.snbt_merged": "0e64f966ec2055ae695036c7072b84f6514848aea9074601864bdbc18ea6b93f",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/ice__fire.snbt": "d3183d0d7581f95a890c4e4e2539bac3ca57643a7e5cd126b5da437534ff3e10",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/ice__fire.snbt": "15dc701dfb495f9460d4abdf939015fa4daf8aae0f20f57c9c76347c55da9e98",
     "project/working/quality_rereview/atm_ores_2/scope.json": "e6039f053943ea7112bab6b6be046182ec2f267ac89ffca501ee748ff1d9a186",
     "output/resourcepack/ATM10_Korean/assets/jei/lang/ko_kr.json": "405a22f00026050f0890e64d8479c07f40b12661cbd3285bef52ee79dd5a5df3",
     "output/resourcepack/ATM10_Korean/assets/jade/lang/ko_kr.json": "fb79831ece9bd01202b1fdb6299dce23670cbe913d5fe44f9356964aa9d534f4",
@@ -728,6 +734,13 @@
     "instance/config/ftbquests/quests/lang/en_us/chapters/storage.snbt_merged": "71f946af709035a223eab0be147edb41723e39d45ed925500f95571ce5ea90d8",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/storage.snbt": "5dd5a15b7ea509167ff61765541ec661261656ced8fb0e144c6ab5900b20599d",
     "project/working/quality_rereview/early_infra_2/scope.json": "f278588503cc848869bbfd9854f79ab623a6c14c89c91fdf38bb89400d28fa83",
+    "project/working/quality_rereview/ice_and_fire/quests/ice__fire.json": "fcaa682eb0ce5b99430588cc63e6a35aa611938e4be6bc601577eb6b4b6b2ed6",
+    "output/resourcepack/ATM10_Korean/assets/iceandfire/lang/ko_kr.json": "8e4fb51436b6107d4825c77cf13b8eff165513f96b435decdb6a9d994ca74972",
+    "output/resourcepack/ATM10_Korean/assets/iceandfire/patchouli_books/iceandfire/ko_kr/categories/introduction.json": "bdd0a8d8c31745fde18428bd5cc1c686dcafc5dab5ac502cf6fb4929615e140d",
+    "output/resourcepack/ATM10_Korean/assets/iceandfire/patchouli_books/iceandfire/ko_kr/entries/introduction.json": "113da6d00372c2b5f8aa99d812f606deea3caaf119813c3b9525c5c0ab6c683f",
+    "output/resourcepack/ATM10_Korean/assets/iceandfire/tinkers/book/ko_kr/modifiers/flame.json": "9102aad3ccf6f85f17493cc962ce5dfc7753f1a9836bc5e71f9e12d1af988818",
+    "output/resourcepack/ATM10_Korean/assets/iceandfire/tinkers/book/ko_kr/modifiers/frost.json": "2d7dbb8f018d76961a69fcf983c60be47e0f9787d43ce9dcd77072006741090d",
+    "project/working/quality_rereview/ice_and_fire/scope.json": "c868d79cd10a6ce65e45ce9acf6e2e26b9c27e7306957da5ee00571405a7d006",
     "output/resourcepack/ATM10_Korean/assets/appleskin/lang/ko_kr.json": "a837590af3c9f38a39be566fe4ec463ae939ddd02fe9573bbb6fffd0d028989a",
     "output/resourcepack/ATM10_Korean/assets/enchdesc/lang/ko_kr.json": "6037ab732b13ade1d880152b9d49d52c3e3e27f4c93b12eda048371f9fa24ea2",
     "output/resourcepack/ATM10_Korean/assets/moreoverlays/lang/ko_kr.json": "a997d87e1b364c7c24661ebe3d023cc19829409cea38cf8a0a46262f7cae7d86",
@@ -1426,6 +1439,6 @@
     "output/resourcepack/ATM10_Korean/assets/pneumaticcraft/patchouli_books/book/ko_kr/entries/components/plastic.json": "efd558e114e9eaefd407daf33806ce12aa7d0ee814bb1838840614efb0a48268",
     "output/resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/arc_furnace.txt": "2697c41dffc6935f359fa56d6df88a437c53a4b870e226f672407b47d0bac7b7",
     "project/working/quality_rereview/user_feedback_2/scope.json": "b0ebcee1868180d9cfe9ae101aba2b698562f4a2cb6f2dd3e8ffc044c7651a54",
-    "project/working/ftbquests/8.1_overrides.json": "6c3a64676341ea4c7dafe14948aaa4eaff3b25fdbf52c68f54f5add277b23972"
+    "project/working/ftbquests/8.1_overrides.json": "5b4db259beb39f2cc45157a2c752a69006ef39b8ca1fa25a0c27f55eb4251c56"
   }
 }

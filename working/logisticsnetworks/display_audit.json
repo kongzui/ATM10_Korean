@@ -461,6 +461,7 @@
     "config/ftbquests/quests/lang/ko_kr/chapters/generators.snbt_merged": "6324de9613a82d5a9c34af23808c63aa7acaacabab636a2996bc139dc9dcadb8",
     "config/ftbquests/quests/lang/ko_kr/chapters/hostile_neural_networks.snbt": "ed66d9767795725378ca29d774ddd87982897f7b914cbe5ebfdb8df9164367d4",
     "config/ftbquests/quests/lang/ko_kr/chapters/hostile_neural_networks.snbt_merged": "ed66d9767795725378ca29d774ddd87982897f7b914cbe5ebfdb8df9164367d4",
+    "config/ftbquests/quests/lang/ko_kr/chapters/ice__fire.snbt": "15dc701dfb495f9460d4abdf939015fa4daf8aae0f20f57c9c76347c55da9e98",
     "config/ftbquests/quests/lang/ko_kr/chapters/ice__fire.snbt_merged": "d3183d0d7581f95a890c4e4e2539bac3ca57643a7e5cd126b5da437534ff3e10",
     "config/ftbquests/quests/lang/ko_kr/chapters/immersive_engineering.snbt": "58ebe7460fd6847ced83ce611b4baaea72d7cc6e46baa9ef47bc11f533b3f5bd",
     "config/ftbquests/quests/lang/ko_kr/chapters/immersive_engineering.snbt_merged": "58ebe7460fd6847ced83ce611b4baaea72d7cc6e46baa9ef47bc11f533b3f5bd",
@@ -1839,7 +1840,7 @@
   },
   "matches": [],
   "counts": {
-    "quest_files": 963,
+    "quest_files": 964,
     "kubejs_files": 873,
     "quest_chapters": 66
   },

@@ -1,0 +1,26 @@
+{
+  "iceandfire_tinkers/modifiers/flame.json": [
+    {
+      "old": "드래곤스틸 도구에는",
+      "new": "드래곤 스틸 도구에는"
+    },
+    {
+      "old": "Blizzard와 함께 사용할 수 없습니다.",
+      "new": "눈보라와 함께 사용할 수 없습니다."
+    }
+  ],
+  "iceandfire_tinkers/modifiers/frost.json": [
+    {
+      "old": "드래곤스틸 도구에는",
+      "new": "드래곤 스틸 도구에는"
+    },
+    {
+      "old": "Inferno와 함께 사용할 수 없습니다.",
+      "new": "인페르노와 함께 사용할 수 없습니다."
+    },
+    {
+      "old": "둔화 효과 부여",
+      "new": "속도 감소 효과 부여"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "family": "Ice and Fire",
+  "rank": 23,
+  "status": "completed",
+  "baseline_commit": "69de6f82",
+  "quest_files": [
+    "chapters/ice__fire.snbt"
+  ],
+  "language_namespaces": [
+    "iceandfire"
+  ],
+  "language_sources": {
+    "iceandfire": [
+      "working/ice_and_fire/iceandfire/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [],
+  "guide_files": [
+    "resourcepack/ATM10_Korean/assets/iceandfire/patchouli_books/iceandfire/ko_kr/categories/introduction.json",
+    "resourcepack/ATM10_Korean/assets/iceandfire/patchouli_books/iceandfire/ko_kr/entries/introduction.json",
+    "resourcepack/ATM10_Korean/assets/iceandfire/tinkers/book/ko_kr/modifiers/flame.json",
+    "resourcepack/ATM10_Korean/assets/iceandfire/tinkers/book/ko_kr/modifiers/frost.json"
+  ],
+  "guide_roots": {
+    "iceandfire_tinkers": {
+      "output": "resourcepack/ATM10_Korean/assets/iceandfire/tinkers/book/ko_kr",
+      "working": "working/ice_and_fire/guides/ko_kr/tinkers/book/ko_kr"
+    }
+  }
+}
