@@ -1,0 +1,49 @@
+{
+  "family": "mystical_2",
+  "files": {
+    "chapters/elmystical_agriculturerr.snbt": {
+      "english_keys": 278,
+      "translated_keys": 277,
+      "revised": 30,
+      "kept": 247,
+      "revised_keys": [
+        "quest.06EAA74E0A10CBB6.quest_subtitle",
+        "quest.077B2D62FA7650FB.quest_subtitle",
+        "quest.0B37355262121DD5.quest_desc",
+        "quest.15D764CAF047EA7A.title",
+        "quest.1C4ABF4518638A82.quest_desc",
+        "quest.1E0F92F07FDD162E.quest_desc",
+        "quest.1E0F92F07FDD162E.quest_subtitle",
+        "quest.1E0F92F07FDD162E.title",
+        "quest.1F7591DB6D8EC1E7.quest_desc",
+        "quest.212EF8601746C500.quest_desc",
+        "quest.219A5BDA5A01A420.quest_desc",
+        "quest.224CE21E56703F6E.quest_subtitle",
+        "quest.2A7E3F2CD335EAD0.title",
+        "quest.2DDA04088C8220D2.quest_subtitle",
+        "quest.3BB3AA6C29285837.quest_desc",
+        "quest.3D2B4BF905CB606F.quest_desc",
+        "quest.3E555B364FD88B43.quest_subtitle",
+        "quest.3EA2578C3A56FAE8.quest_desc",
+        "quest.41DBE44D7AA0B623.quest_desc",
+        "quest.45549E52B3CE2D23.quest_desc",
+        "quest.4821419D44F8083F.quest_desc",
+        "quest.4821419D44F8083F.quest_subtitle",
+        "quest.4F137DB561F45306.title",
+        "quest.52BB58D470560219.quest_subtitle",
+        "quest.5B1E0E3E876339E7.title",
+        "quest.5F6ACDE014A61F46.quest_desc",
+        "quest.6501A410F1543C70.quest_desc",
+        "quest.685C4A646E092A82.title",
+        "quest.7655E1C6C5E5469F.quest_subtitle",
+        "quest.7D43016926E77150.title"
+      ]
+    }
+  },
+  "english_keys": 278,
+  "translated_keys": 277,
+  "revised": 30,
+  "kept": 247,
+  "remaining_style_signals": {},
+  "errors": []
+}

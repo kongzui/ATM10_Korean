@@ -1,0 +1,21 @@
+{
+  "family": "Mystical Agriculture 재점검",
+  "rank": 9,
+  "status": "completed",
+  "baseline_commit": "954b624d",
+  "quest_files": [
+    "chapters/elmystical_agriculturerr.snbt"
+  ],
+  "language_namespaces": [
+    "mysticalagriculture",
+    "enderio"
+  ],
+  "language_sources": {
+    "mysticalagriculture": [
+      "working/mystical/mysticalagriculture/ko_kr.json"
+    ],
+    "enderio": [
+      "working/enderio/ko_kr.json"
+    ]
+  }
+}

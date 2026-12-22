@@ -529,6 +529,8 @@
 | Soulium Spawner | 소울륨 소환기 | 블록명 | Mystical Agriculture와 퀘스트 | 확정 | `소울륨 생성기`는 소울륨을 만드는 기계로 읽혀 쓰지 않음. 몹이 나타나는 동작은 `스폰` |
 | Crux | 크룩스 | 블록명 요소 | Mystical Agradditions와 퀘스트 | 확정 | 모드·퀘스트에 굳은 표기 유지 |
 | Speed (상태 효과) | 속도 증가 | Minecraft 공식 효과명 | 전체 프로젝트 | 확정 | 1.21 바닐라 표기. `신속` X. Slowness는 `속도 감소` |
+| ~ Seed Base / Machine Upgrade Base / Redstone Filter Base | ~ 씨앗 베이스 / 기계 업그레이드 베이스 / 레드스톤 필터 베이스 | 아이템명 | Mystical Agriculture, Ender IO와 퀘스트 | 확정 | 2026-12-22 `기반재`에서 변경. `업그레이드 베이스`와 같은 표기. `기반재` X |
+| ~ Armor (에센스 장비 세트) | ~ 방어구 | 퀘스트 제목 | Mystical Agriculture 퀘스트 | 확정 | 모드 책의 `에센스 방어구`와 맞춤. `갑옷` X |
 
 ### 품질 재검수 10순위 · Apotheosis 계열·Gateways
 

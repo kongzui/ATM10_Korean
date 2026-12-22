@@ -1,0 +1,35 @@
+{
+  "family": "mystical_2",
+  "files": {
+    "mysticalagriculture": {
+      "english_keys": 745,
+      "translated_keys": 745,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 3,
+      "kept": 742,
+      "revised_keys": [
+        "item.mysticalagriculture.prosperity_seed_base",
+        "item.mysticalagriculture.soulium_seed_base",
+        "item.mysticalagriculture.upgrade_base"
+      ]
+    },
+    "enderio": {
+      "english_keys": 605,
+      "translated_keys": 605,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 1,
+      "kept": 604,
+      "revised_keys": [
+        "item.enderio.redstone_filter_base"
+      ]
+    }
+  },
+  "translated_keys": 1350,
+  "added": 0,
+  "revised": 4,
+  "kept": 1346,
+  "remaining_style_signals": {},
+  "errors": []
+}

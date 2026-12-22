@@ -115,6 +115,12 @@
       "kubejs_files": 0,
       "guide_files": 3
     },
+    "quality_rereview_mystical_2": {
+      "language_keys": 1350,
+      "quest_keys": 277,
+      "kubejs_files": 0,
+      "guide_files": 0
+    },
     "quality_rereview_pack_progress": {
       "language_keys": 13,
       "quest_keys": 2023,
@@ -766,15 +772,18 @@
     "output/resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/steam_age/water_pump.md": "0689927730f759326a6dcb885db71ec40dd2e99dd87ec7411ccae10d8236ef23",
     "output/resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/steam_age.md": "9d1021f6d6d87ee42f0441beeb86cc13a96e0873145e232532f51ca773711763",
     "project/working/quality_rereview/modern_industrialization/scope.json": "b2761ad23de7f118b661e2b90b5921940d344d691dae0792f86edf7c19091f62",
-    "project/working/quality_rereview/mystical/quests/elmystical_agriculturerr.json": "cd08dbd4569dcebb5efa221d84f2d4b04dabc235c8273d16aa48504315cb1201",
+    "project/working/quality_rereview/mystical/quests/elmystical_agriculturerr.json": "31add462f1815692476fe6e10bc85c4f01c3b2f728ebf35fa7155eabd9bddd37",
     "instance/config/ftbquests/quests/lang/en_us/chapters/elmystical_agriculturerr.snbt_merged": "1c5da71123b0bcf616c7b8c273e1612f06ba366c765d6618b43d96c9ae6e1af0",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/elmystical_agriculturerr.snbt": "0a93b6e776258c80d9d054c7a67454ee33e402e0d86c899539b6577a6a543b09",
-    "output/resourcepack/ATM10_Korean/assets/mysticalagriculture/lang/ko_kr.json": "0d838cfc0a0a2ebea62f82cbae401e84c16bcfbc7fcc6bdec2023788e52eb501",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/elmystical_agriculturerr.snbt": "e0f5213d007eeb9204ca80d9144ab4a82b7cd0b25221136a73b7d3795662fae4",
+    "output/resourcepack/ATM10_Korean/assets/mysticalagriculture/lang/ko_kr.json": "0e31117cc98322f5f6ed231e27c780d5e6cc75c81d69c1a3b8c66128b426c6fd",
     "output/resourcepack/ATM10_Korean/assets/mysticalagradditions/lang/ko_kr.json": "7bc8a909bea18f75c39c9d03b7e1b5fa801586db1e213653725963f4a08377b3",
     "output/overrides/config/mysticalcustomization/crops/darkstone.json": "48bf34174ba3b1b93cd1a04eeb89b4e956063b6cc9f7c8d510fa46f73d05a139",
     "output/overrides/config/mysticalcustomization/crops/sky_steel.json": "fc5ad48d42411281bd8ca79c20b84fde6214504a8719a6271d326afa6c1354e2",
     "output/overrides/config/mysticalcustomization/crops/unexplored_wood.json": "2d9a55214128f0cfcf04ef463324aacd17be61514c25a3cbfcd4db10d8b61091",
     "project/working/quality_rereview/mystical/scope.json": "ac0053e7a383a569f86421ecb74feb63da7789e67ff33ecc37d9445352c9b991",
+    "project/working/quality_rereview/mystical_2/quests/elmystical_agriculturerr.json": "580f6e146b33b14d52fae1c27b3a8abb9001ae143df2578221ce82f8db634ae7",
+    "output/resourcepack/ATM10_Korean/assets/enderio/lang/ko_kr.json": "d833d6e1f2b67a6eb20cf0d161d52bbaab2ed0a755ba8f28ac53191e0a492b0a",
+    "project/working/quality_rereview/mystical_2/scope.json": "061a90e18bc1e658c9d77408311847ba16b92e96077c5f5ccc50f325a8c8d58c",
     "project/working/quality_rereview/pack_progress/quests/chapter.json": "231b52f1d0f3c11da4aa9a010b72a4e04e4160fb3046856b6b3f2d5a3ab44b9d",
     "instance/config/ftbquests/quests/lang/en_us/chapter.snbt_merged": "6f7651123dc99df4d4cea36ff39a4f9d18bbe2f651d8250f61f60070795e47ef",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapter.snbt": "4300d66c7605bfd5bb492d836e27afec10288b69a1fd7931fbf46344864c858f",
@@ -868,7 +877,6 @@
     "output/resourcepack/ATM10_Korean/assets/fluxnetworks/lang/ko_kr.json": "4e4a1b967c4c709bc9abada134c0ff424bfaf0a92e0c7aa4ff8face02a8b9d99",
     "output/resourcepack/ATM10_Korean/assets/bigreactors/lang/ko_kr.json": "3e98f73016a17abae6413bbe2c229f7260db8efc4924fae7bd8768ae4e7694ce",
     "output/resourcepack/ATM10_Korean/assets/zerocore/lang/ko_kr.json": "394d9efd3f1d527968ab44997ae7d84a89face02909c95e43c4dcaacdb1db1c5",
-    "output/resourcepack/ATM10_Korean/assets/enderio/lang/ko_kr.json": "98188921c2594966ca44741ee668b318b8aa2570fd4ba458a18e14d72614c1c4",
     "output/resourcepack/ATM10_Korean/assets/powah/guides/powah/book/_ko_kr/energy_blocks/energizing.md": "9a83285f36665bde355c1904533294aaea4710d9182018509f6f2681ef6c2079",
     "output/resourcepack/ATM10_Korean/assets/powah/guides/powah/book/_ko_kr/energy_blocks/energy_discharger.md": "fe6997278c72b11474a5219a23a614302fba88434fa3ac53aa807497f21626e2",
     "output/resourcepack/ATM10_Korean/assets/powah/guides/powah/book/_ko_kr/energy_blocks/energy_hopper.md": "4923b9c37842ca0ee2953841d979515d17deb8383cab155a72c32243730b85b0",
@@ -1148,6 +1156,6 @@
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/industrial_foregoing.snbt": "8037f36e6d0a5e0ce3f164a17660c34e5f22239c6e96b7768044e5e48dfa572e",
     "project/working/quality_rereview/user_feedback/quests/allthemodium.json": "919078cac26aeafb7cac986b224c546901884ea19cbb56f33c667c58b94e0da9",
     "project/working/quality_rereview/user_feedback/scope.json": "78286f3352fd97aefe150e64ec06b06a797838b638e32cb30c11da6177cb8bca",
-    "project/working/ftbquests/8.1_overrides.json": "59bbe3a9e6cabd66a2d6db66cc28082426f6bc12e8439ea9596b88a43ebefa74"
+    "project/working/ftbquests/8.1_overrides.json": "e625b5f7bd6867ce1659ca0aeac6e23c0b39114496e510b777caa23456dba9c7"
   }
 }

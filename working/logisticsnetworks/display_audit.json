@@ -458,6 +458,7 @@
     "config/ftbquests/quests/lang/ko_kr/chapters/deeper_and_darker.snbt_merged": "d6f937c50d15aaa0baf4be0851565f1e0f9e751b0d7f5e8f4b51f975428d5342",
     "config/ftbquests/quests/lang/ko_kr/chapters/draconic_evolution.snbt": "dfbae5d52b6fa0b91f9a96e1e476d5957b7c160b118dd92810406a353158f06f",
     "config/ftbquests/quests/lang/ko_kr/chapters/draconic_evolution.snbt_merged": "d7d3d293c0f35ca9440832baa0a252fda5146ad2173092f4c9c0d46a8eef54e1",
+    "config/ftbquests/quests/lang/ko_kr/chapters/elmystical_agriculturerr.snbt": "e0f5213d007eeb9204ca80d9144ab4a82b7cd0b25221136a73b7d3795662fae4",
     "config/ftbquests/quests/lang/ko_kr/chapters/elmystical_agriculturerr.snbt_merged": "0a93b6e776258c80d9d054c7a67454ee33e402e0d86c899539b6577a6a543b09",
     "config/ftbquests/quests/lang/ko_kr/chapters/eternal_starlight.snbt": "27d67da06aba00cf57a57fa31aeafea9ca4249a1f02120cf472cbe653dc22ff9",
     "config/ftbquests/quests/lang/ko_kr/chapters/eternal_starlight.snbt_merged": "27d67da06aba00cf57a57fa31aeafea9ca4249a1f02120cf472cbe653dc22ff9",
@@ -1856,7 +1857,7 @@
   },
   "matches": [],
   "counts": {
-    "quest_files": 980,
+    "quest_files": 981,
     "kubejs_files": 873,
     "quest_chapters": 66
   },

@@ -9,15 +9,24 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
-1~8순위 재점검이 모두 끝났어요. 다음 작업은 9순위 퀘스트의 농담 말투예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+1~9순위 재점검이 모두 끝났어요. 다음 작업은 단계 C의 첫 계열인 18순위 Silent Gear예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+
+## 재검수 9순위 재점검 · Mystical Agriculture 퀘스트 · 게임 적용 완료, 배포 대기
+
+- [x] 퀘스트 277키를 다시 읽고 30키 수정. 딱딱해진 농담 3개, 옛 효과 이름 `신속` 5개, 빠진 뜻 3개와 번역투·용어 통일.
+- [x] `기반재`를 `베이스`로 통일(Mystical Agriculture 3개, Ender IO 1개).
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 3파일 선택 적용.
+- [ ] 단계 C 18순위 Silent Gear 계열 재검수.
+- [ ] 8.1-stable.21을 만들지 사용자와 결정.
+
+[재검수 보고](versions/8.1/reports/quality_rereview_mystical_2.md).
 
 ## 재검수 6순위 재점검 · Allthemodium·ATM 광물 · 게임 적용 완료, 배포 대기
 
 - [x] 언어 5개 2,662키 중 90키, 안내서 47필드 중 3필드 수정. 압축 블록 기본 이름 199개는 원래 블록 이름과 다시 대조해 고칠 곳 없음.
 - [x] 차원 The Other를 `다른 ~`으로 옮긴 Ice and Fire 퀘스트 17곳을 `디 아더`로 교정, The Beyond를 `더 비욘드`로 통일(언어 2, 퀘스트 5).
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 8파일 선택 적용.
-- [ ] 9순위 Mystical Agriculture 퀘스트의 농담 말투 다시 보기.
-- [ ] 8.1-stable.21을 만들지 사용자와 결정.
+- [x] 9순위 퀘스트의 농담 말투 다시 보기 진행.
 
 [재검수 보고](versions/8.1/reports/quality_rereview_atm_ores_2.md).
 

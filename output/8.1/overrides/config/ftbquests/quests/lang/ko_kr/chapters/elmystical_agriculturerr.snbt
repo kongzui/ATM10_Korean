@@ -16,18 +16,18 @@
 	quest.04B6E31120663EB2.quest_subtitle: "등급: &a2"
 	quest.0591CAFD665CE151.quest_subtitle: "등급: &b4"
 	quest.06A7A3FC8634D2DA.quest_subtitle: "등급: &c5"
-	quest.06EAA74E0A10CBB6.quest_subtitle: "범위: &b36&r 블록"
+	quest.06EAA74E0A10CBB6.quest_subtitle: "범위: &b36&r블록"
 	quest.06EAA74E0A10CBB6.title: "&9임퍼륨 성장 가속기"
 	quest.07564DBB023EE2A6.quest_subtitle: "등급: &b4"
 	quest.07751E1BE48C6024.quest_subtitle: "등급: &b4"
-	quest.077B2D62FA7650FB.quest_subtitle: "범위: &627&r 블록"
+	quest.077B2D62FA7650FB.quest_subtitle: "범위: &627&r블록"
 	quest.077B2D62FA7650FB.title: "&c터튬 성장 가속기"
 	quest.07CC809B6482AB09.quest_subtitle: "등급: &a2"
 	quest.09282E3864752CEE.quest_subtitle: "등급: &63"
 	quest.092A23FDA5D50812.quest_subtitle: "등급: &a2"
 	quest.0A8F44B9B3C8FC0F.quest_subtitle: "등급: &63"
 	quest.0AF5FB1B5AA5AA11.quest_subtitle: "등급: &b4"
-	quest.0B37355262121DD5.quest_desc: ["&a주입 제단&r은 모든 씨앗을 만드는 방법입니다. 먼저 제단을 놓고 나면 받침대를 어디에 놓아야 하는지 보여줍니다.\\n\\n주입을 시작하려면 제단에 &4레드스톤 신호&r가 필요합니다."]
+	quest.0B37355262121DD5.quest_desc: ["모든 씨앗은 &a주입 제단&r에서 만듭니다. 제단을 먼저 놓으면 받침대를 놓을 위치가 표시됩니다.\\n\\n주입을 시작하려면 제단에 &4레드스톤 신호&r가 필요합니다."]
 	quest.0B37355262121DD5.quest_subtitle: "씨앗 만들기"
 	quest.0B37355262121DD5.title: "&4주입 제단"
 	quest.0BE6CE2C264140AD.quest_subtitle: "등급: &a2"
@@ -39,7 +39,7 @@
 	quest.140DADB32EF10D58.quest_subtitle: "등급: &56"
 	quest.15279CAC2FFE6B35.quest_subtitle: "등급: &c5"
 	quest.155A843A562DB7C4.quest_subtitle: "등급: &63"
-	quest.15D764CAF047EA7A.title: "&c터튬 갑옷&r"
+	quest.15D764CAF047EA7A.title: "&c터튬 방어구&r"
 	quest.1609BF52108238B0.quest_subtitle: "등급: &e1"
 	quest.1636F3F12E92CAEA.quest_desc: [
 			"물뿌리개를 사용하려면 물 원천 블록을 우클릭해 물을 채우세요. 작물을 겨냥한 채 우클릭을 누르고 있으면 물뿌리개의 효과 범위 안에 있는 작물에 물을 줍니다."
@@ -51,21 +51,21 @@
 	quest.19AAC139177442C1.quest_subtitle: "등급: &63"
 	quest.19FFD64154AFC89D.quest_subtitle: "등급: &b4"
 	quest.1B700DB77B970E35.quest_subtitle: "등급: &b4"
-	quest.1C4ABF4518638A82.quest_desc: ["강화 효과:\\n\\n - 흡수 II (3:00)\\n - 신속 II (3:00)\\n - 저항 II (3:00)\\n - 재생 II (3:00)\\n - 힘 II (3:00)"]
+	quest.1C4ABF4518638A82.quest_desc: ["강화 효과:\\n\\n - 흡수 II (3:00)\\n - 속도 증가 II (3:00)\\n - 저항 II (3:00)\\n - 재생 II (3:00)\\n - 힘 II (3:00)"]
 	quest.1C4ABF4518638A82.title: "&4수프레뮴 사과"
 	quest.1CC4F8570A7A99EB.quest_desc: ["&d에센스&r는 Mystical Agriculture에서 자원을 재배하는 출발점입니다.\\n\\n&e인퍼륨 에센스&r는 모든 에센스의 기본 등급입니다. 광석을 채굴하거나 몹을 처치하거나 씨앗을 만들어 재배하면 얻을 수 있습니다! \\n\\n더 높은 등급의 에센스를 만들려면 &9주입 수정&r이 필요합니다. "]
 	quest.1CC4F8570A7A99EB.quest_subtitle: "등급: &e1"
 	quest.1CC4F8570A7A99EB.title: "&a인퍼륨"
 	quest.1CF8263756EE8F2A.quest_desc: ["이 특별한 &e가루&r는 &d신비한 깨달음&r 마법이 부여된 &d에센스 무기&r로 위더와 엔더 드래곤을 처치하면 얻을 수 있습니다."]
 	quest.1CF8263756EE8F2A.title: "&5인지의 가루&r"
-	quest.1E0F92F07FDD162E.quest_desc: ["자원 작물을 만들려면 &b번영 씨앗 기반재&r가 필요합니다."]
-	quest.1E0F92F07FDD162E.quest_subtitle: "모든 건 (씨앗) 기반재부터"
-	quest.1E0F92F07FDD162E.title: "&b번영 씨앗 기반재"
+	quest.1E0F92F07FDD162E.quest_desc: ["자원 작물을 만들려면 &b번영 씨앗 베이스&r가 필요합니다."]
+	quest.1E0F92F07FDD162E.quest_subtitle: "전 (씨앗) 베이스에 푹 빠졌어요"
+	quest.1E0F92F07FDD162E.title: "&b번영 씨앗 베이스"
 	quest.1E2B363E3365A62F.quest_desc: ["Allthemodium 씨앗이 자라려면 경작지 아래에 마법 토양을 놓아야 합니다."]
 	quest.1E2B363E3365A62F.quest_subtitle: "등급: &b마법"
 	quest.1E414D285E7A5FE2.title: "&c터튬 도구"
 	quest.1E7DC8E0493BE99E.quest_subtitle: "등급: &e1"
-	quest.1F7591DB6D8EC1E7.quest_desc: ["강화 효과:\\n\\n - 흡수 II (3:00)\\n - 신속 II (3:00)\\n - 저항 II (3:00)\\n - 재생 II (3:00)\\n - 힘 II (3:00)\\n - 성급함 II (3:00)"]
+	quest.1F7591DB6D8EC1E7.quest_desc: ["강화 효과:\\n\\n - 흡수 II (3:00)\\n - 속도 증가 II (3:00)\\n - 저항 II (3:00)\\n - 재생 II (3:00)\\n - 힘 II (3:00)\\n - 성급함 II (3:00)"]
 	quest.1F7591DB6D8EC1E7.title: "&5인사늄 사과"
 	quest.1F88C697817A7680.quest_desc: ["강화 효과:\\n\\n - 흡수 II (3:00)"]
 	quest.1F88C697817A7680.title: "&a인퍼륨 사과"
@@ -73,11 +73,11 @@
 	quest.202B1F54D3F06DAB.quest_desc: ["6등급 에센스입니다. 수프레뮴 4개와 주입 수정을 조합해 만듭니다."]
 	quest.202B1F54D3F06DAB.quest_subtitle: "등급: &56"
 	quest.202B1F54D3F06DAB.title: "&5인사늄"
-	quest.212EF8601746C500.quest_desc: ["강화 효과:\\n\\n - 흡수 II (3:00)\\n - 신속 II (3:00)\\n - 저항 II (3:00)\\n - 재생 II (3:00)"]
+	quest.212EF8601746C500.quest_desc: ["강화 효과:\\n\\n - 흡수 II (3:00)\\n - 속도 증가 II (3:00)\\n - 저항 II (3:00)\\n - 재생 II (3:00)"]
 	quest.212EF8601746C500.title: "&9임퍼륨 사과"
 	quest.217DB12EA32E1724.quest_desc: ["&b주입 수정&r은 에센스의 등급을 올리는 데 필요합니다. 예를 들어 인퍼륨 에센스 4개와 주입 수정을 조합하면 프루덴튬 에센스 1개를 얻습니다.\\n\\n나중에는 부서지지 않는 주입 수정도 만들 수 있습니다."]
 	quest.217DB12EA32E1724.title: "&b주입 수정"
-	quest.219A5BDA5A01A420.quest_desc: ["&4마스터 주입 수정&r은 주입 수정과 똑같이 작동하지만 절대 파괴되지 않습니다."]
+	quest.219A5BDA5A01A420.quest_desc: ["&4마스터 주입 수정&r은 주입 수정과 똑같이 작동하지만 절대 부서지지 않습니다."]
 	quest.219A5BDA5A01A420.title: "&4마스터 주입 수정"
 	quest.21A90474590FCDB8.quest_desc: ["\"화로\"는 바닐라 화로의 상위 버전입니다. 기계 업그레이드를 장착해 속도와 연료 효율을 높일 수 있습니다."]
 	quest.21A90474590FCDB8.title: "화로"
@@ -85,7 +85,7 @@
 	quest.21F654C968722841.quest_subtitle: "등급: &b4"
 	quest.222739E77C745519.quest_subtitle: "등급: &b4"
 	quest.224CE21E56703F6E.quest_desc: ["마법봉으로 주입 제단을 활성화할 수 있습니다. 제단을 우클릭해 주입 과정을 시작하세요."]
-	quest.224CE21E56703F6E.quest_subtitle: "마법사가 되었습니다(이름을 넣으세요)!"
+	quest.224CE21E56703F6E.quest_subtitle: "넌 마법사야, (이름을 넣으세요)!"
 	quest.224CE21E56703F6E.title: "&2마법봉"
 	quest.22D0C3F454F5E8F1.quest_subtitle: "등급: &b4"
 	quest.23C36E4B5DCEBFDD.quest_desc: ["이 퀘스트는 AllTheMods 모드팩에 쓰기 위해 &6AllTheMods 스태프&r 또는 &2커뮤니티 기여자&r가 작성했습니다.\\n\\n모든 &6AllTheMods&r 모드팩은 &eAll Rights Reserved&r 라이선스를 따르므로, &6AllTheMods 팀&r이 배포하지 않은 공개 모드팩에서는 명시적인 허가 없이 이 퀘스트를 사용할 수 없습니다.\\n\\n이 퀘스트는 일부러 숨겨 두었습니다. 이 메시지가 보인다면 편집 모드인 상태입니다."]
@@ -102,7 +102,7 @@
 	quest.2A049419C78E96F4.quest_subtitle: "등급: &a2"
 	quest.2A2CC461B9620BDC.quest_subtitle: "등급: &a2"
 	quest.2A7E3F2CD335EAD0.quest_desc: ["&a에센스 장비&r 제작은 인퍼륨 방어구부터 시작합니다.\\n\\n에센스처럼 더 높은 등급으로 업그레이드할 수 있으며, &b땜장이 작업대&r에서 &9증강&r도 장착할 수 있습니다!"]
-	quest.2A7E3F2CD335EAD0.title: "&a인퍼륨 갑옷"
+	quest.2A7E3F2CD335EAD0.title: "&a인퍼륨 방어구"
 	quest.2AECDD9E2DEA708C.quest_subtitle: "등급: &a2"
 	quest.2AFBE48DA832FF02.quest_subtitle: "등급: &c5"
 	quest.2B0553F307A024F7.quest_subtitle: "등급: &c5"
@@ -116,7 +116,7 @@
 	quest.2C9C9CB71941DC01.title: "&c터튬"
 	quest.2D0BA4183DCA2751.quest_subtitle: "등급: &a2"
 	quest.2DDA04088C8220D2.quest_desc: ["번영 파편은 이 모드의 핵심 제작 재료입니다. 번영 광석을 찾으려면 채굴하러 가세요."]
-	quest.2DDA04088C8220D2.quest_subtitle: "마침내 번영을 누릴 수 있겠습니까?"
+	quest.2DDA04088C8220D2.quest_subtitle: "드디어 번영을 누릴 수 있을까요?"
 	quest.2DDA04088C8220D2.title: "&b번영 파편"
 	quest.2E37997A065A29F1.quest_subtitle: "등급: &c5"
 	quest.2FA6B8A1C8713DE0.quest_desc: ["6등급 또는 마법 등급 씨앗이 자라려면 경작지 바로 아래에 해당 크룩스를 놓아야 합니다."]
@@ -140,15 +140,15 @@
 	quest.38A77DBAD24C4B53.quest_subtitle: "등급: &63"
 	quest.3AD4367855B3E595.quest_subtitle: "등급: &b4"
 	quest.3B884E05AE2EEBFC.quest_subtitle: "등급: &c5"
-	quest.3BB3AA6C29285837.quest_desc: ["강화 효과:\\n\\n - 흡수 II (3:00)\\n - 신속 II (3:00)"]
+	quest.3BB3AA6C29285837.quest_desc: ["강화 효과:\\n\\n - 흡수 II (3:00)\\n - 속도 증가 II (3:00)"]
 	quest.3BB3AA6C29285837.title: "&2프루덴튬 사과"
 	quest.3C9F5EB59D72AC90.quest_desc: ["각성 수프레뮴 주괴 블록은 &6ATM의 별&r을 제작하는 데 필요합니다."]
-	quest.3D2B4BF905CB606F.quest_desc: ["각성 드라코늄 씨앗이 자라려면 바로 아래에 각성 드라코늄 크룩스를 놓아야 합니다."]
+	quest.3D2B4BF905CB606F.quest_desc: ["각성 드라코늄 씨앗이 자라려면 경작지 아래에 각성 드라코늄 크룩스를 놓아야 합니다."]
 	quest.3D2B4BF905CB606F.quest_subtitle: "등급: &56"
 	quest.3DDB7C8E61BA048F.quest_subtitle: "등급: &a2"
-	quest.3E555B364FD88B43.quest_subtitle: "범위: &c45&r 블록"
+	quest.3E555B364FD88B43.quest_subtitle: "범위: &c45&r블록"
 	quest.3E555B364FD88B43.title: "&4수프레뮴 성장 가속기"
-	quest.3EA2578C3A56FAE8.quest_desc: ["영혼 추출기를 사용하면 영혼 항아리를 넣고 몹 아이템으로 채울 수 있습니다. 예를 들어 썩은 살점을 추가하면 좀비 영혼의 일부를 얻을 수 있습니다."]
+	quest.3EA2578C3A56FAE8.quest_desc: ["영혼 추출기에 영혼 항아리와 몹 전리품을 넣으면 항아리에 영혼을 채울 수 있습니다. 예를 들어 썩은 살점을 넣으면 좀비 영혼의 일부를 얻습니다."]
 	quest.404AA0F5557D7E35.quest_desc: ["Unobtainium 씨앗이 자라려면 경작지 아래에 마법 토양을 놓아야 합니다."]
 	quest.404AA0F5557D7E35.quest_subtitle: "등급: &b마법"
 	quest.408D8B1CFBA22BAF.quest_desc: ["위더 방호 블록, 위더 방호 벽돌, 위더 방호 유리는 폭발 저항이 매우 높으며 위더나 엔더 드래곤이 파괴할 수 없습니다."]
@@ -156,21 +156,21 @@
 	quest.409A92D40F539485.quest_subtitle: "등급: &e1"
 	quest.40B13424FA523E11.quest_subtitle: "등급: &a2"
 	quest.41D246E896BD791F.quest_subtitle: "등급: &63"
-	quest.41DBE44D7AA0B623.quest_desc: ["땜장이 작업대에서 에센스 장비에 증강을 추가할 수 있습니다!"]
+	quest.41DBE44D7AA0B623.quest_desc: ["땜장이 작업대에서 에센스 장비에 증강을 장착할 수 있습니다!"]
 	quest.4221D6CDDF90DACB.quest_subtitle: "등급: &b4"
 	quest.44B22160850ACAB2.quest_desc: ["네더의 별 씨앗이 자라려면 경작지 아래에 네더의 별 크룩스를 놓아야 합니다."]
 	quest.44B22160850ACAB2.quest_subtitle: "등급: &56"
 	quest.4526E151BAE88310.quest_subtitle: "등급: &e1"
 	quest.4530C14828C3D153.quest_subtitle: "등급: &b4"
-	quest.45549E52B3CE2D23.quest_desc: ["대낫은 넓은 범위의 작물을 한 번에 수확하는 도구이며 무기로도 쓸 수 있습니다."]
+	quest.45549E52B3CE2D23.quest_desc: ["대낫은 넓은 범위의 작물을 한 번에 수확하는 도구입니다. 무기로도 꽤 쓸 만합니다."]
 	quest.47045A0E8E3457C2.quest_subtitle: "등급: &63"
 	quest.47A91A89E9879863.quest_subtitle: "등급: &a2"
 	quest.4821419D44F8083F.quest_desc: [
-			"&9성장 가속기&r는 경작지 바로 아래에 놓으면 씨앗의 성장 속도를 조금 높입니다. 각 등급은 위쪽으로 가속할 수 있는 범위가 다르며, 인퍼륨의 범위가 9블록으로 가장 짧습니다. "
+			"&9성장 가속기&r는 경작지 바로 아래에 놓으면 씨앗의 성장 속도를 아주 조금 높입니다. 각 등급은 위쪽으로 가속할 수 있는 범위가 다르며, 인퍼륨의 범위가 9블록으로 가장 짧습니다. "
 			""
 			"참고: 모든 등급의 성장 가속기는 같은 빈도로 성장 틱을 제공합니다. 높은 등급은 범위가 더 넓어 한 작물 아래에 더 많이 쌓을 수 있습니다. 성장 가속기가 최대 범위 안에 있기만 하면 어느 등급을 사용해도 됩니다."
 		]
-	quest.4821419D44F8083F.quest_subtitle: "범위: &e9&r 블록"
+	quest.4821419D44F8083F.quest_subtitle: "범위: &e9&r블록"
 	quest.4821419D44F8083F.title: "&a인퍼륨 성장 가속기"
 	quest.48BF71269DEA1AB1.title: "&4수프레뮴 경작지"
 	quest.49E3C40B3C24C36A.quest_subtitle: "등급: &c5"
@@ -183,11 +183,11 @@
 	quest.4EF5DE3FBA2A7AE3.quest_desc: ["인퍼륨 에센스로 주괴를 만들면 에센스 &9도구&r와 &9방어구&r를 제작할 수 있습니다.\\n\\n에센스 도구는 더 높은 등급으로 업그레이드할 수 있으며, 방어구처럼 &3땜장이 작업대&r에서 &5증강&r을 장착할 수 있습니다."]
 	quest.4EF5DE3FBA2A7AE3.title: "&a인퍼륨 도구"
 	quest.4F0DD86CF6E5F1B5.quest_subtitle: "등급: &b4"
-	quest.4F137DB561F45306.title: "&2프루덴튬 갑옷&r"
+	quest.4F137DB561F45306.title: "&2프루덴튬 방어구&r"
 	quest.51592B271E56C6B2.quest_subtitle: "등급: &a2"
 	quest.5210DC0095996B62.quest_subtitle: "등급: &b4"
 	quest.521C9B00B1D87DEB.quest_subtitle: "등급: &b4"
-	quest.52BB58D470560219.quest_subtitle: "범위: &c54&r 블록"
+	quest.52BB58D470560219.quest_subtitle: "범위: &c54&r블록"
 	quest.52BB58D470560219.title: "&6각성 수프레뮴 성장 가속기"
 	quest.5311404799117060.quest_subtitle: "등급: &b4"
 	quest.53E5A8F2B05C2989.quest_subtitle: "등급: &63"
@@ -208,13 +208,13 @@
 	quest.593A32072E7FD91D.quest_subtitle: "등급: &c5"
 	quest.594F6ED00D1619EE.quest_subtitle: "등급: &a2"
 	quest.5A17C762CDB680B5.quest_subtitle: "등급: &63"
-	quest.5B1E0E3E876339E7.title: "&4수프레뮴 갑옷"
+	quest.5B1E0E3E876339E7.title: "&4수프레뮴 방어구"
 	quest.5B52389583A70E66.quest_subtitle: "등급: &c5"
 	quest.5BC4250E4C9F803C.title: "&9임퍼륨 경작지"
 	quest.5C590DB2F3D935E5.quest_desc: ["씨앗 재처리기는 에센스 씨앗을 다시 해당 에센스로 변환합니다."]
 	quest.5C590DB2F3D935E5.quest_subtitle: "재활용!"
 	quest.5EE485880EA9FACF.quest_subtitle: "등급: &63"
-	quest.5F6ACDE014A61F46.quest_desc: ["강화 효과:\\n\\n - 흡수 II (3:00)\\n - 신속 II (3:00)\\n - 저항 II (3:00)"]
+	quest.5F6ACDE014A61F46.quest_desc: ["강화 효과:\\n\\n - 흡수 II (3:00)\\n - 속도 증가 II (3:00)\\n - 저항 II (3:00)"]
 	quest.5F6ACDE014A61F46.title: "&c터튬 사과"
 	quest.5F72C0C82F3C0310.quest_subtitle: "등급: &c5"
 	quest.600388EAB96609E4.quest_subtitle: "등급: &a2"
@@ -222,7 +222,7 @@
 	quest.6235B9923BE0AAEB.title: "&b마법 부여기"
 	quest.62D572BAB055F56F.quest_subtitle: "등급: &e1"
 	quest.64B04D1CBC923789.quest_subtitle: "등급: &b4"
-	quest.6501A410F1543C70.quest_desc: ["신비로운 비료는 뼛가루보다 강력합니다. 사용한 작물이나 묘목을 즉시 완전히 성장시킵니다."]
+	quest.6501A410F1543C70.quest_desc: ["신비로운 비료는 뼛가루처럼 쓰지만 효과가 더 뛰어납니다. 사용한 작물이나 묘목을 즉시 완전히 성장시킵니다."]
 	quest.6501A410F1543C70.title: "&d신비로운 비료"
 	quest.66AADD32A528A56D.quest_subtitle: "등급: &63"
 	quest.66B503EB65475B98.quest_subtitle: "등급: &63"
@@ -234,7 +234,7 @@
 	quest.67DBE6C59C0D9D1B.quest_subtitle: "등급: &c5"
 	quest.67DBE6C59C0D9D1B.title: "&4수프레뮴"
 	quest.67DDFA6FB1F9EECA.title: "&9임퍼륨 도구"
-	quest.685C4A646E092A82.title: "&6각성 수프레뮴 갑옷"
+	quest.685C4A646E092A82.title: "&6각성 수프레뮴 방어구"
 	quest.6950FC974624C6AA.quest_subtitle: "등급: &63"
 	quest.69F63F3B48E4344E.quest_subtitle: "등급: &63"
 	quest.6A18B971C3DB83AE.quest_subtitle: "등급: &63"
@@ -263,7 +263,7 @@
 	quest.75D09040185B0E40.quest_subtitle: "등급: &a2"
 	quest.76071C22A73A2026.title: "&c터튬 경작지"
 	quest.76516C997B63905A.quest_subtitle: "등급: &b4"
-	quest.7655E1C6C5E5469F.quest_subtitle: "범위: &a18&r 블록"
+	quest.7655E1C6C5E5469F.quest_subtitle: "범위: &a18&r블록"
 	quest.7655E1C6C5E5469F.title: "&2프루덴튬 성장 가속기"
 	quest.77C6667B4C37589C.quest_desc: ["기계 업그레이드는 &aMystical Agriculture&r 기계의 작동 속도를 높입니다."]
 	quest.780E0163033CCD9B.quest_subtitle: "등급: &b4"
@@ -277,7 +277,7 @@
 	quest.7B7F7626FB6813FA.quest_subtitle: "등급: &63"
 	quest.7BC289DEF023FEAA.quest_subtitle: "등급: &63"
 	quest.7CFA92CC48D1E7E3.quest_subtitle: "등급: &c5"
-	quest.7D43016926E77150.title: "&9임퍼륨 갑옷&r"
+	quest.7D43016926E77150.title: "&9임퍼륨 방어구&r"
 	quest.7DFF18CFEB0B8DBE.quest_desc: ["가능한 한 빨리 &a인퍼륨&r 재배를 시작하세요!\\n\\n씨앗을 기르는 데 꼭 필요하지는 않지만, &e에센스 경작지&r를 만들면 씨앗, 특히 인퍼륨 씨앗의 성장 속도가 증가합니다. 다만 일부 씨앗은 정해진 등급의 경작지에만 심을 수 있습니다."]
 	quest.7DFF18CFEB0B8DBE.title: "&a인퍼륨 경작지"
 	quest.7EFEE009212A4FD4.quest_subtitle: "등급: &63"
