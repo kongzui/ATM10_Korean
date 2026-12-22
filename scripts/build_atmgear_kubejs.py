@@ -46,7 +46,7 @@ REPLACEMENTS: dict[str, list[tuple[str, str, int]]] = {
         ("§7§oIt's less... talkative now", "§7§o이제 좀... 말수가 줄었네요", 3),
         (
             "§7§oThese arent the ingots you are looking for",
-            "§7§o찾으시는 주괴가 아닙니다",
+            "§7§o찾으시는 주괴는 이게 아니에요",
             3,
         ),
         (
@@ -80,7 +80,36 @@ REPLACEMENTS: dict[str, list[tuple[str, str, int]]] = {
             1,
         ),
     ],
+    "kubejs/client_scripts/RecipeViewer.js": [
+        (
+            "§8Drop a §cPolymorphic Catalyst§8 into §1Water§8 to get Polymorphic Fluid",
+            "§8§c다형성 촉매§8를 §1물§8에 떨어뜨리면 다형성 유체가 됩니다",
+            1,
+        ),
+        (
+            "§8Drop a §dPortal Fluid Catalyst§8 into Polymorphic Fluid§8 in t§dThe End§8 to get §5Unstable Portal Fluid",
+            "§8§d엔드§8에서 §8다형성 유체에 §d포털 유체 촉매§8를 떨어뜨리면 §5불안정한 포털 유체가 됩니다",
+            1,
+        ),
+        (
+            "§8Drop a §cPolymorphic Catalyst§8 into §bWater§8 to get Polymorphic Fluid",
+            "§8§c다형성 촉매§8를 §b물§8에 떨어뜨리면 다형성 유체가 됩니다",
+            1,
+        ),
+        (
+            "§8Drop a §dPortal Fluid Catalyst§8 into §dPolymorphic Fluid§8 in §5The End§8 to get §5Unstable Portal Fluid",
+            "§8§d다형성 유체§8에 §d포털 유체 촉매§8를 §5엔드§8에서 떨어뜨리면 §5불안정한 포털 유체가 됩니다",
+            1,
+        ),
+    ],
     "kubejs/startup_scripts/CustomAdditions.js": [
+        ("Blaze Powder Block", "블레이즈 가루 블록", 1),
+        ("Saltpeter Block", "초석 블록", 1),
+        (
+            "Dragon or Dragon Roost not found nearby...",
+            "근처에서 드래곤이나 드래곤 둥지를 찾지 못했습니다...",
+            1,
+        ),
         ("Silent Allthemodium Plate", "Silent Gear Allthemodium 판", 1),
         ("Silent Vibranium Plate", "Silent Gear Vibranium 판", 1),
         ("Silent Unobtainium Plate", "Silent Gear Unobtainium 판", 1),

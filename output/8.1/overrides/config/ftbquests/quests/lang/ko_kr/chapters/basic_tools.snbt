@@ -23,10 +23,10 @@
 	quest.275D97BF0CE9DCD4.quest_subtitle: "채굴 등급: &b3"
 	quest.299F56B753286D0C.quest_subtitle: "채굴 등급: &e5"
 	quest.29A05589E96C0569.quest_subtitle: "채굴 등급: &54"
-	quest.2A6753C806D2AF8D.quest_desc: ["필요한 것보다 훨씬 큰 피해를 줍니다! 다만 몇 가지 단점도 있습니다."]
+	quest.2A6753C806D2AF8D.quest_desc: ["필요한 것보다 훨씬 큰 피해를 줘요! 단점도 좀 있긴 하지만요."]
 	quest.2A6753C806D2AF8D.quest_subtitle: "&f∞ &c공격 피해"
 	quest.2B9AF0D6ED8BA628.quest_subtitle: "&f6 &c공격 피해"
-	quest.2DB53A77C3CD90F1.quest_desc: ["식물학자의 곡괭이는 상호작용한 블록을 이끼 낀 형태로 바꿉니다. 이끼 낀 형태가 있는 블록에 한해서요."]
+	quest.2DB53A77C3CD90F1.quest_desc: ["식물학자의 곡괭이는 상호작용한 블록을 이끼 낀 형태로 바꿉니다. 단, 이끼 낀 형태가 있는 블록만 바뀝니다."]
 	quest.2DB53A77C3CD90F1.quest_subtitle: "채굴 등급: &b3"
 	quest.2E6D11A5F5626A6C.quest_subtitle: "채굴 등급: &f2"
 	quest.2EE4E88FC814AFA4.quest_subtitle: "채굴 등급: &91"
@@ -89,7 +89,7 @@
 	quest.7F076FC4F2187692.quest_subtitle: "&f8 &c공격 피해"
 	task.01EFD73293B10452.title: "조율된 소울륨 단검"
 	task.04048BE5351DB782.title: "탐험 모드 다이아몬드 검"
-	task.18DA9065596F9097.title: "모드 금속 철 곡괭이"
+	task.18DA9065596F9097.title: "모드 금속 철 등급 곡괭이"
 	task.20210147BF5613E5.title: "탐험 모드 철 검"
 	task.20BE26C2CE1F9749.title: "수프레뮴 곡괭이"
 	task.224A2A7012749DFC.title: "마법 모드 철 곡괭이"

@@ -1,0 +1,56 @@
+{
+  "family": "pack_progress_2",
+  "files": {
+    "kubejs": {
+      "english_keys": 0,
+      "translated_keys": 189,
+      "keys_without_jar_english": 189,
+      "added": 151,
+      "revised": 0,
+      "kept": 38,
+      "revised_keys": []
+    },
+    "atm": {
+      "english_keys": 0,
+      "translated_keys": 8,
+      "keys_without_jar_english": 8,
+      "added": 0,
+      "revised": 0,
+      "kept": 8,
+      "revised_keys": []
+    },
+    "atm10_localization": {
+      "english_keys": 0,
+      "translated_keys": 6,
+      "keys_without_jar_english": 6,
+      "added": 0,
+      "revised": 0,
+      "kept": 6,
+      "revised_keys": []
+    },
+    "allthetweaks": {
+      "english_keys": 26,
+      "translated_keys": 5,
+      "keys_without_jar_english": 0,
+      "added": 3,
+      "revised": 0,
+      "kept": 2,
+      "revised_keys": []
+    },
+    "ftbquestslangsplitter": {
+      "english_keys": 13,
+      "translated_keys": 13,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 0,
+      "kept": 13,
+      "revised_keys": []
+    }
+  },
+  "translated_keys": 221,
+  "added": 154,
+  "revised": 0,
+  "kept": 67,
+  "remaining_style_signals": {},
+  "errors": []
+}

@@ -29,6 +29,7 @@ REREVIEW_ROOT = PROJECT_ROOT / "working/quality_rereview"
 OUTPUT = PROJECT_ROOT / "output/8.1"
 QUEST_LANG = "overrides/config/ftbquests/quests/lang/ko_kr"
 PACK_ASSETS = "resourcepack/ATM10_Korean/assets"
+ADDED_ENGLISH = "added_english.json"
 PLACEHOLDER_RE = re.compile(r"%(?:\d+\$)?[a-zA-Z%]|\{\d+\}")
 FORMAT_RE = re.compile(r"[&§][0-9a-fk-or]", re.IGNORECASE)
 PATCHOULI_TAG_RE = re.compile(r"\$\([^)]*\)")
@@ -44,6 +45,17 @@ def families() -> list[tuple[str, dict]]:
         if scope.get("status") == "completed":
             result.append((path.parent.name, scope))
     return result
+
+
+def added_language_english(namespace: str) -> dict[str, str]:
+    """재검수에서 새로 추가한 언어 키의 영어 원문을 계열 전체에서 모아요."""
+    added: dict[str, str] = {}
+    for name, _ in families():
+        path = REREVIEW_ROOT / name / ADDED_ENGLISH
+        if path.exists():
+            data = json.loads(path.read_text(encoding="utf-8"))
+            added.update(data.get(namespace, {}))
+    return added
 
 
 def scope_paths(scope: dict) -> set[str]:
@@ -138,7 +150,14 @@ def verify_languages(scope: dict, record) -> int:
         relative = f"{PACK_ASSETS}/{namespace}/lang/ko_kr.json"
         current = json.loads((OUTPUT / relative).read_text(encoding="utf-8"))
         baseline = json.loads(git_text(scope["baseline_commit"], relative))
-        if list(current) != list(baseline):
+        # 새 키는 뒤에만 붙고, 번역 전 영어 원문을 기준으로 같은 검사를 받아요.
+        added = {
+            key: value
+            for key, value in added_language_english(namespace).items()
+            if key not in baseline
+        }
+        baseline.update({key: added[key] for key in current if key in added})
+        if list(current) != list(baseline) or not set(added) <= set(current):
             raise ValueError(f"{namespace}: 기준 대비 키 목록·순서가 바뀌었어요")
         for key, value in current.items():
             old = baseline[key]

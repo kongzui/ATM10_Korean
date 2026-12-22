@@ -13,7 +13,7 @@
 			"{image:atm:textures/questpics/allthemodium/all_city.png width:200 height:100 align:center}"
 		]
 	quest.111E4ACF7D570EE8.title: "고대 도시"
-	quest.11E957CDEFA0CAAB.quest_desc: ["&5&lThe Beyond&r에 오신 것을 환영합니다! \\n\\n이곳에는 아무것도 없습니다! \\n\\n천사 블록이 필요할 수도 있습니다."]
+	quest.11E957CDEFA0CAAB.quest_desc: ["&5&lThe Beyond&r에 오신 것을 환영합니다! \\n\\n이곳에는 아무것도 없어요! \\n\\n천사 블록이 필요할지도 몰라요."]
 	quest.11E957CDEFA0CAAB.title: "&5&lThe Beyond"
 	quest.144BB025516E0994.quest_desc: [
 			"&3Vibranium&r은 &6Allthemodium&r 다음 광물이므로 &6Allthemodium 곡괭이&r나 같은 채굴 등급의 도구가 있어야 캘 수 있습니다.\\n\\n&c&l네더&r에서는 희귀하게, &b&l디 아더&r에서는 풍부하게 발견됩니다.\\n\\n더 많이 얻으려면 광석 가공을 권합니다.\\n\\n멋진 색상의 ATM 광석이지만 아쉽게도 아이템 활용처는 가장 적습니다."
@@ -25,15 +25,15 @@
 			"용해 챔버는 &l&7Industrial Foregoing&r이 추가하는 기계로, &3Vibranium&r과 &5Unobtainium&r을 결합할 때도 사용합니다. \\n\\n같은 모드의 몹 도살 공장에서 얻는 &d분홍색 슬라임&r이 필요합니다. \\n\\n&b&l디 아더&r의 피글린 마을에서 흔히 발견되는 영혼 용암도 필요합니다. \\n\\n주괴와 피글리치 심장을 정확한 순서로 넣고 전력을 공급하면 완성됩니다!\\n"
 			"{ \"text\": \"Industrial Foregoing 퀘스트라인\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"193F91842D2ED7D9\" } }"
 		]
-	quest.15FEA03A2CDBA33B.quest_desc: ["&b&l디 아더&r는 여러 해 동안 수없이 바뀌었지만 언제나 모험의 무대였습니다! \\n\\n새로운 생물 군계와 블록, 구조물이 수십 가지나 있습니다. \\n\\n피글린 마을, 고대 피라미드, 던전뿐 아니라 When Dungeons Arise와 &b&lIce &fand &cFire&r의 구조물도 있습니다. 모든 구조물에 훌륭한 전리품이 있고, 그 구조물에서만 얻을 수 있는 물건도 있습니다! \\n\\n&3Vibranium&r과 다른 광석을 직접 캐거나, 구조물에서 그보다 더 좋은 물건을 찾을 수도 있습니다! \\n\\n다만 &b&l디 아더&r에서는 채석기로 캘 수 없는 블록이 많습니다. 여기서는 편법이 통하지 않습니다."]
+	quest.15FEA03A2CDBA33B.quest_desc: ["&b&l디 아더&r는 여러 해 동안 수없이 바뀌었지만 언제나 모험의 무대였습니다! \\n\\n새로운 생물 군계와 블록, 구조물이 수십 가지나 있습니다. \\n\\n피글린 마을, 고대 피라미드, 던전뿐 아니라 When Dungeons Arise와 &b&lIce &fand &cFire&r의 구조물도 있습니다. 모든 구조물에 훌륭한 전리품이 있고, 그 구조물에서만 얻을 수 있는 물건도 있습니다! \\n\\n&3Vibranium&r과 다른 광석을 직접 캐도 되고, 구조물에서 그 광석이나 더 좋은 물건을 찾을 수도 있습니다! \\n\\n다만 &b&l디 아더&r에서는 채석기로 캘 수 없는 블록이 많습니다. 여기서는 꼼수가 안 통해요."]
 	quest.15FEA03A2CDBA33B.title: "&l&b디 아더&r"
 	quest.162D2286A69D6E07.quest_desc: [
-			"일반 &6Allthemodium 방어구&r와 능력치는 비슷하지만, Ars Nouveau 주문에 쓰이는 마나 증가, 마나 재생, 주문 위력 효과가 세트로 붙습니다!"
+			"일반 &6Allthemodium 방어구&r와 능력치는 비슷하지만, Ars Nouveau 주문에 쓰이는 마나 증가, 마나 재생, 주문력 효과가 세트로 붙습니다!"
 			"{image:atm:textures/questpics/allthemodium/all_armor_allarcane.png width:100 height:175 align:center}"
 		]
 	quest.162D2286A69D6E07.title: "&6Allthemodium 비전술사 방어구"
 	quest.18FAD56CDE05646A.quest_desc: ["예전에는 &7&l채굴 차원&r의 채석기가 모든 것을 캐면서 &6Allthemodium 광석&r만 남겼습니다. \\n\\n이제는 &6Allthemodium&r도 캐지만 드롭은 소멸시킵니다... 채석기를 사용할 때 조심하세요! \\n\\n&6Allthemodium&r만 찾는다면 광석 감지 물약을 마시고 직접 채굴하는 것을 권합니다!"]
-	quest.19E356E67EF17E4A.quest_desc: ["역사상 가장 훌륭한 도구입니다! 스위스 군용 칼과 비슷하지만 더 좋죠! \\n\\n최고 채굴 등급으로 블록을 캐고, 나무를 손쉽게 베고, 길을 만들며, 공격력도 강합니다!"]
+	quest.19E356E67EF17E4A.quest_desc: ["역사상 가장 훌륭한 도구입니다! 스위스 군용 칼과 비슷하지만 더 좋죠! \\n\\n최고 채굴 등급으로 블록을 캐고, 나무를 손쉽게 베고, 길도 만듭니다. 그리고 당연히, 한 대 맞으면 엄청 아파요!"]
 	quest.19E356E67EF17E4A.title: "&6Allthemodium &5합금 &3팩셀"
 	quest.1A05C605A52A4218.quest_desc: ["&5Unobtainium&r이 &6Allthemodium&r과 결합되었습니다!"]
 	quest.1A05C605A52A4218.title: "&5Unobtainium&r-&6Allthemodium&r 합금 주괴"
@@ -52,12 +52,12 @@
 		]
 	quest.226B8B60AF864FEF.title: "&3Vibranium 대장장이 형판&r"
 	quest.24934231538B6492.quest_desc: [
-			"고대 피라미드는 &b&l디 아더&r에 있는 여러 구조물 중 하나입니다. \\n\\n말 그대로 피라미드이며, 이번에는 지하실이 없습니다! \\n\\n대신 피글리치가 기다립니다.\\n"
+			"고대 피라미드는 &b&l디 아더&r에 있는 여러 구조물 중 하나입니다. \\n\\n보다시피 피라미드고요, 아니요, 이번엔 지하실이 없어요! \\n\\n대신 피글리치가 있죠.\\n"
 			"{image:atm:textures/questpics/allthemodium/all_pyramid.png width:200 height:100 align:center}"
 		]
 	quest.24934231538B6492.title: "고대 피라미드"
 	quest.272CF280BAE6870E.quest_desc: [
-			"일반 &6Allthemodium 방어구&r와 능력치는 비슷하지만 Iron's Spells 주문의 위력이 더 강해집니다. \\n\\n최대 마나와 마나 재생 능력치도 붙습니다!"
+			"일반 &6Allthemodium 방어구&r와 능력치는 비슷하지만 Iron's Spells 주문에 적용되는 주문력이 더 높아집니다. \\n\\n최대 마나와 마나 재생 능력치도 붙습니다!"
 			"{image:atm:textures/questpics/allthemodium/all_armor_allmage.png width:100 height:175 align:center}"
 		]
 	quest.272CF280BAE6870E.title: "&6Allthemodium 마법사 방어구"
@@ -72,7 +72,7 @@
 	quest.39B6D9FD21419776.quest_desc: ["{image:atm:textures/questpics/allthemodium/all_armor_vibmage.png width:100 height:175 align:center}"]
 	quest.39B6D9FD21419776.title: "&3Vibranium 마법사 방어구"
 	quest.3F8D515D7B81B0E3.quest_desc: [
-			"대장장이 형판이 또 있다고요?!?!?!\\n\\n그래도 이번에는 고고학으로 찾을 필요가 없습니다!\\n\\n&b&l디 아더&r의 던전 구조물에 있는 시련 생성기를 공략하면 얻을 수 있습니다. 정확히는 도서관 방에 있는 생성기입니다!\\n"
+			"대장장이 형판이 또 있다고요?!?!?!\\n\\n그래도 이번에는 고고학까진 필요 없네요!\\n\\n&b&l디 아더&r의 던전 구조물에 있는 시련 생성기를 공략하면 얻을 수 있습니다. 정확히는 도서관 방에 있는 생성기입니다!\\n"
 			"{image:atm:textures/questpics/allthemodium/all_library.png width:200 height:100 align:center}"
 		]
 	quest.3F8D515D7B81B0E3.title: "&5Unobtainium 대장장이 형판"
@@ -80,11 +80,11 @@
 	quest.44D5EDB8711EC7A0.title: "&6Allthemodium 철퇴"
 	quest.47F734CDD5793F26.title: "&5Unobtainium 쇠뇌"
 	quest.4A079D40C0AF6BC3.quest_desc: [
-			"아니요, &5&lThe Beyond&r에서는 찾을 수 없습니다. \\n\\n&5Unobtainium 광석&r은 엔드 고지 생물 군계에서 매우 드물게 발견됩니다. 보통 엔드 도시도 이곳에 생성됩니다! \\n\\n광석을 캐려면 &3Vibranium 곡괭이&r나 같은 등급의 도구가 필요합니다. \\n\\n광석 가공을 권한다는 말은 이제 안 해도 되겠죠?"
+			"아니요, &5&lThe Beyond&r에는 없어요. \\n\\n&5Unobtainium 광석&r은 엔드 고지 생물 군계에서 매우 드물게 발견됩니다. 보통 엔드 도시도 이곳에 생성됩니다! \\n\\n광석을 캐려면 &3Vibranium 곡괭이&r나 같은 등급의 도구가 필요합니다. \\n\\n광석 가공을 권한다는 말은 이제 안 해도 되겠죠?"
 			"{image:atm:textures/questpics/allthemodium/all_3.png width:100 height:100 align:center}"
 		]
 	quest.4A079D40C0AF6BC3.title: "&5Unobtainium 주괴&r"
-	quest.4B2146C9527C54E7.quest_desc: ["2장까지 왔다면 당연히 &2&l바닐라 Minecraft&r는 클리어했을 겁니다! \\n\\n지금쯤 &c네더라이트&r도 얻고 &2&lMinecraft&r의 보스도 모두 처치했겠죠. 그럼 다음은 무엇일까요? \\n\\n바로 &6&lAllthemodium&r입니다! &6Allthemodium&r을 얻으려면 먼저 &c네더라이트&r가 필요하니 거기서 시작해 봅시다!"]
+	quest.4B2146C9527C54E7.quest_desc: ["2장까지 왔다면 당연히 &2&l바닐라 Minecraft&r는 클리어했겠죠! \\n\\n지금쯤 &c네더라이트&r도 얻고 &2&lMinecraft&r의 보스도 모두 처치했겠죠. 그럼 다음은 무엇일까요? \\n\\n바로 &6&lAllthemodium&r입니다! &6Allthemodium&r을 얻으려면 먼저 &c네더라이트&r가 필요하니 거기서 시작해 봅시다!"]
 	quest.4B2146C9527C54E7.title: "&6&lAllthemodium"
 	quest.4E28B67554CBDAB7.quest_desc: ["모든 검 중에서 두 번째로 강합니다. 가장 강한 검은 무한한 피해를 주니, 무한과는 겨룰 수가 없죠."]
 	quest.4E28B67554CBDAB7.title: "&6Allthemodium &5합금 &3칼날"
@@ -101,7 +101,7 @@
 	quest.5AAF6CA41209B365.title: "&3Vibranium 도구"
 	quest.5B46B5BF4ADB2BE9.quest_desc: ["네, 길을 만들 수 있으니 걱정 마세요!"]
 	quest.5B46B5BF4ADB2BE9.title: "&6Allthemodium &5합금 &3삽"
-	quest.5BA986D7928BF09F.quest_desc: ["피글리치는 &6&lAllthemodium&r이 추가하는 보스입니다. \\n\\n체력이 9999하트나 되며 지금은 공격하지 않지만, 공격이 추가되면 틀림없이 무시무시할 겁니다! \\n\\n처치하면 합금과 ATM의 별에 필요한 피글리치 심장을 떨어뜨립니다! \\n\\n(HNN이나 Ender IO 등으로 자동 사냥하는 방법을 찾아보세요!)"]
+	quest.5BA986D7928BF09F.quest_desc: ["피글리치는 &6&lAllthemodium&r이 추가하는 보스입니다. \\n\\n체력이 9999하트나 되며 지금은 공격하지 않지만, 믿어 주세요, 공격이 생기면 정말 무시무시할 거예요! \\n\\n처치하면 합금과 ATM의 별에 필요한 피글리치 심장을 떨어뜨립니다! \\n\\n(HNN이나 Ender IO 등으로 자동 사냥하는 방법을 찾아보세요!)"]
 	quest.5BA986D7928BF09F.title: "피글리치 보스"
 	quest.5FA68047A3C05E80.quest_desc: ["주문 슬롯 15개!"]
 	quest.5FA68047A3C05E80.title: "&5Unobtainium 주문서"
@@ -113,7 +113,7 @@
 	quest.6E0624750DF8CD18.quest_desc: ["이제는 직접 제작할 수 없고 항상 &c네더라이트&r 장비를 업그레이드해야 합니다. \\n네, 마법 부여를 유지하고 내구도도 수리해 줍니다!"]
 	quest.6E0624750DF8CD18.title: "&6Allthemodium 도구"
 	quest.6ECDD26CCCBC07C3.quest_desc: [
-			"&c네더라이트 방어구&r에서 바로 업그레이드하므로 &5마법 부여&r가 유지됩니다. \\n\\n&6Allthemodium&r 풀세트는 방어력 24, 방어 강도 20, 밀치기 저항 50%를 제공합니다. \\n\\n그게 전부가 아닙니다! \\n\\n&6투구&r: &9수중 호흡&r, &3&l워든&r의 &0어둠 효과&r 면역, &7겉날개&r 충돌 피해 무효. \\n&6흉갑&r: &d마법 피해 저항&r 50%와 &c화염 저항&r. \\n&6레깅스&r: &9물갈퀴&r와 &0시듦&r 면역. \\n&6부츠&r: 낙하 피해 저항, &b가루눈&r과 &c용암&r 위 보행."
+			"&c네더라이트 방어구&r에서 바로 업그레이드하므로 &5마법 부여&r가 유지됩니다. \\n\\n&6Allthemodium&r 풀세트는 방어력 24, 방어 강도 20, 밀치기 저항 50%를 제공합니다. \\n\\n설마 이게 전부라고 생각하셨나요? \\n\\n&6투구&r: &9수중 호흡&r, &3&l워든&r의 &0어둠 효과&r 면역, &7겉날개&r 충돌 피해 무효. \\n&6흉갑&r: &d마법 피해 저항&r 50%와 &c화염 저항&r. \\n&6레깅스&r: &9물갈퀴&r와 &0시듦&r 면역. \\n&6부츠&r: 낙하 피해 저항, &b가루눈&r과 &c용암&r 위 보행."
 			"{image:atm:textures/questpics/allthemodium/all_armor_all.png width:100 height:175 align:center}"
 		]
 	quest.6ECDD26CCCBC07C3.title: "&6Allthemodium 방어구"
@@ -126,7 +126,7 @@
 			"멋진 마법 모드네요! &d&lArs Nouveau&r의 마법 부여 장치로 &5Unobtainium&r과 &6Allthemodium&r을 결합합니다! \\n\\n마법 부여 장치는 여러 조합에 쓰이는 멀티블록입니다. 아케인 코어 위에 마법 부여 장치를 놓고, 같은 Y 높이의 주변에 받침대를 배치하세요. \\n\\n받침대에 재료를 순서와 관계없이 올리고 주변에 마나를 준비한 뒤 장치에 마나 보석을 넣으면 제작이 시작됩니다. 그러면 &5Unobtainium&r-&6Allthemodium&r 합금 주괴가 완성됩니다!\\n"
 			"{ \"text\": \"Ars Nouveau 퀘스트\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"6AEDA2F9BEB57759\" } }"
 		]
-	quest.766EEB89C6DF3575.quest_desc: ["이터널 스텔라는 대장장이 작업대에서 아이템과 결합해 파괴 불가로 만들거나 합금 도구를 제작할 때 사용합니다! \\n\\n먼저 재료를 넉넉히 채운 3티어 헤파이스토스 대장간이 필요합니다. \\n\\n그다음 블랙홀에 아이템을 먹여 얻는 엑스페트리파이드 구슬 3개가 필요합니다. \\n\\n직접 채굴해야 하는 스텔라라이트 조각과 &6Allthemodium 주괴&r도 준비하세요!"]
+	quest.766EEB89C6DF3575.quest_desc: ["이터널 스텔라는 대장장이 작업대에서 아이템과 결합해 파괴 불가로 만들거나 합금 도구를 제작할 때 사용합니다! \\n\\n먼저 재료를 넉넉히 채운 3티어 헤파이스토스 대장간이 필요합니다. \\n\\n그다음 블랙홀에 아이템을 먹여 얻는 엑스페트리파이드 구슬 3개가 필요합니다. \\n\\n직접 채굴해야 하는 스텔라라이트 조각, 그리고 역시 채굴해서 얻는 &6Allthemodium 주괴&r도 필요합니다!"]
 	quest.77AD61FCA9BC9AFB.quest_desc: ["주문 슬롯 14개!"]
 	quest.77AD61FCA9BC9AFB.title: "&3Vibranium 주문서"
 	quest.795A860668072830.quest_desc: ["{image:atm:textures/questpics/allthemodium/all_armor_vibarcane.png width:100 height:175 align:center}"]
@@ -137,7 +137,7 @@
 		]
 	quest.7CC96CE9901F25BB.quest_desc: ["&l&5Forbidden \\& Arcanus&r는 헤파이스토스 대장간이라는 멀티블록을 중심으로 하는 마법 모드입니다.\\n\\n대장간 툴팁의 설명에 따라 건설하세요! 완성하면 의식에 필요한 아우레알, 영혼, 피, 경험치의 4가지 자원을 공급할 수 있습니다.\\n\\n의식을 통해 대장간도 업그레이드해야 합니다. 필요한 정보는 JEI에서 확인할 수 있습니다."]
 	quest.7DE2154159D273C3.quest_desc: [
-			"&3Vibranium 방어구&r는 &6Allthemodium 방어구&r의 업그레이드입니다. \\n\\n모든 능력치가 높아져 방어력 32, 방어 강도 36, 밀치기 저항 80%를 제공합니다. \\n\\n새로운 효과나 능력은 없지만 &d마법 피해 저항&r이 75%로 높아집니다!"
+			"&3Vibranium 방어구&r는 &6Allthemodium 방어구&r의 업그레이드입니다. \\n\\n모든 능력치가 높아져 방어력 32, 방어 강도 36, 밀치기 저항 80%를 제공합니다. \\n\\n아쉽게도 새로운 효과나 능력은 없지만... &d마법 피해 저항&r이 75%로 높아집니다!"
 			"{image:atm:textures/questpics/allthemodium/all_armor_vib.png width:100 height:175 align:center}"
 		]
 	quest.7DE2154159D273C3.title: "&3Vibranium 방어구"

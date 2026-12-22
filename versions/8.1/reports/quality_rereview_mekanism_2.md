@@ -65,6 +65,8 @@
   같아요. 원래 파일은 `temp/backups/20261222_123836_056620/`에 있어요.
 - 적용 뒤 표시 경로 감사 4개를 갱신하고 `verify_stable_release.py --version 8.1 --no-write`를 통과했어요.
 - 게임 화면은 직접 보지 못했어요.
+- 나중에 확인한 내용: Ponder 문구는 언어 파일이 js보다 우선이라 js만 고쳐서는 화면에 나오지 않았어요.
+  [1순위 재점검](quality_rereview_pack_progress_2.md)에서 한국어 키 78개를 넣어 바로잡았어요.
 
 ## 다른 계열로 넘긴 표기
 

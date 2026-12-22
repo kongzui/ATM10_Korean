@@ -12,6 +12,7 @@ from typing import Any
 
 from local_paths import resolve_source_root
 from quality_rereview_quests import STYLE_SIGNALS
+from verify_quality_rereview import ADDED_ENGLISH
 from verify_quality_rereview import PACK_ASSETS
 from verify_quality_rereview import git_text
 from version_context import active_output_root
@@ -70,6 +71,13 @@ def main() -> int:
     namespaces = list(scope["language_namespaces"])
     sources: dict[str, list[str]] = scope.get("language_sources", {})
     english = jar_english(resolve_source_root(args.instance), namespaces)
+    # 한국어가 없던 키는 영어 원문을 함께 적어 둔 것만 새로 추가한다.
+    added_path = root / ADDED_ENGLISH
+    added_english: dict[str, dict[str, str]] = (
+        json.loads(added_path.read_text(encoding="utf-8"))
+        if added_path.exists()
+        else {}
+    )
     output_root = active_output_root() / PACK_ASSETS
 
     errors: list[str] = []
@@ -90,7 +98,20 @@ def main() -> int:
             if revision_path.stem.split("__")[0] == namespace:
                 revisions.update(json.loads(revision_path.read_text(encoding="utf-8")))
         updated = dict(current)
+        added = added_english.get(namespace, {})
+        errors.extend(
+            f"{namespace}: 새 키의 번역이 없어요 {key}"
+            for key in added
+            if key not in revisions
+        )
         for key, value in revisions.items():
+            if key in added and key not in baseline:
+                errors.extend(
+                    f"{namespace}: {error}"
+                    for error in check(key, added[key], added[key], value)
+                )
+                updated[key] = value
+                continue
             if key not in current:
                 errors.append(f"{namespace}: 기존 산출물에 없는 키 {key}")
                 continue
@@ -101,7 +122,7 @@ def main() -> int:
                 )
             )
             updated[key] = value
-        if list(updated) != list(baseline):
+        if [key for key in updated if key not in added] != list(baseline):
             errors.append(f"{namespace}: 기준 대비 키 목록이 달라요")
         writes[output_path] = updated
         for source in sources.get(namespace, []):
@@ -120,13 +141,14 @@ def main() -> int:
             hits = [signal for signal in STYLE_SIGNALS if signal in value]
             if hits:
                 signals[f"{namespace}:{key}"] = hits
-        revised = [key for key in updated if updated[key] != baseline[key]]
+        revised = [key for key in baseline if updated.get(key) != baseline[key]]
         report_files[namespace] = {
             "english_keys": len(english[namespace]),
             "translated_keys": len(updated),
             "keys_without_jar_english": len(set(updated) - set(english[namespace])),
+            "added": len(added),
             "revised": len(revised),
-            "kept": len(updated) - len(revised),
+            "kept": len(baseline) - len(revised),
             "revised_keys": revised,
         }
 
@@ -136,6 +158,7 @@ def main() -> int:
         "translated_keys": sum(
             item["translated_keys"] for item in report_files.values()
         ),
+        "added": sum(item["added"] for item in report_files.values()),
         "revised": sum(item["revised"] for item in report_files.values()),
         "kept": sum(item["kept"] for item in report_files.values()),
         "remaining_style_signals": signals,

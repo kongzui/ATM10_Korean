@@ -157,10 +157,10 @@ RecipeViewerEvents.removeEntries('item', allthemods => {
 
 RecipeViewerEvents.addInformation('item', allthemods => {
     allthemods.add('justdirethings:polymorphic_catalyst', [
-        '§8Drop a §cPolymorphic Catalyst§8 into §1Water§8 to get Polymorphic Fluid'
+        '§8§c다형성 촉매§8를 §1물§8에 떨어뜨리면 다형성 유체가 됩니다'
     ])
     allthemods.add('justdirethings:portal_fluid_catalyst', [
-        '§8Drop a §dPortal Fluid Catalyst§8 into Polymorphic Fluid§8 in t§dThe End§8 to get §5Unstable Portal Fluid'
+        '§8§d엔드§8에서 §8다형성 유체에 §d포털 유체 촉매§8를 떨어뜨리면 §5불안정한 포털 유체가 됩니다'
     ])
 })
 
@@ -169,10 +169,10 @@ RecipeViewerEvents.addInformation('fluid', allthemods => {
         '§8반응 챔버: §e물 4000 mB§8 + §e퀀텀 주입 가루 1개§8 = §b퀀텀 주입액 1000 mB'
     ])
     allthemods.add("justdirethings:polymorphic_fluid_source", [
-        '§8Drop a §cPolymorphic Catalyst§8 into §bWater§8 to get Polymorphic Fluid'
+        '§8§c다형성 촉매§8를 §b물§8에 떨어뜨리면 다형성 유체가 됩니다'
     ])
     allthemods.add("justdirethings:unstable_portal_fluid_source", [
-        '§8Drop a §dPortal Fluid Catalyst§8 into §dPolymorphic Fluid§8 in §5The End§8 to get §5Unstable Portal Fluid'
+        '§8§d다형성 유체§8에 §d포털 유체 촉매§8를 §5엔드§8에서 떨어뜨리면 §5불안정한 포털 유체가 됩니다'
     ])
 })
 

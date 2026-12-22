@@ -11,9 +11,9 @@ StartupEvents.registry('block', allthemods => {
     allthemods.create('fire_essence_block').displayName('불 에센스 블록').stoneSoundType().mapColor('stone').hardness(0.6).renderType('translucent').notSolid();
     allthemods.create('water_essence_block').displayName('물 에센스 블록').stoneSoundType().mapColor('stone').hardness(0.6).renderType('translucent').notSolid();
 
-    allthemods.create('blaze_powder_block').displayName('Blaze Powder Block').stoneSoundType().mapColor('stone').hardness(1);
+    allthemods.create('blaze_powder_block').displayName('블레이즈 가루 블록').stoneSoundType().mapColor('stone').hardness(1);
     // allthemods.create('blaze_block').displayName('Blaze Block').stoneSoundType().mapColor('stone').hardness(1);
-    allthemods.create('saltpeter_block').displayName('Saltpeter Block').stoneSoundType().mapColor('stone').hardness(1);
+    allthemods.create('saltpeter_block').displayName('초석 블록').stoneSoundType().mapColor('stone').hardness(1);
 })
 
 StartupEvents.registry('item', allthemods => {
@@ -129,7 +129,7 @@ global.iceAndFirePearls = (/** @type {$ServerLevel_}} */ level, /** @type {$Play
         // console.log(`IceAndFire Pearl event took: ${currentStopwatch.elapsed("milliseconds")} ms`)
         return true
     } else {
-        player.statusMessage = "Dragon or Dragon Roost not found nearby..."
+        player.statusMessage = "근처에서 드래곤이나 드래곤 둥지를 찾지 못했습니다..."
         // console.log(`IceAndFire Pearl event took: ${currentStopwatch.elapsed("milliseconds")} ms`)
         return false
     }
