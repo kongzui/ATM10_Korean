@@ -5,8 +5,9 @@
       "english_keys": 3239,
       "translated_keys": 3239,
       "keys_without_jar_english": 0,
-      "revised": 431,
-      "kept": 2808,
+      "added": 0,
+      "revised": 434,
+      "kept": 2805,
       "revised_keys": [
         "advancements.mekanism.advanced_control_circuit.title",
         "advancements.mekanism.alarm.description",
@@ -417,9 +418,12 @@
         "miner.mekanism.require_replace",
         "module.mekanism.gravitational_modulating_unit",
         "module.mekanism.gravitational_modulation",
+        "module.mekanism.hydraulic_propulsion_unit",
+        "module.mekanism.laser_dissipation_unit",
         "module.mekanism.magnetic_attraction",
         "module.mekanism.magnetic_attraction_unit",
         "module.mekanism.mode_change",
+        "module.mekanism.shearing_unit",
         "multiblock.mekanism.invalid_controller_conflict",
         "network.mekanism.fluid_needed",
         "qio.mekanism.compensate_tooltip",
@@ -445,8 +449,9 @@
       "english_keys": 364,
       "translated_keys": 364,
       "keys_without_jar_english": 0,
-      "revised": 58,
-      "kept": 306,
+      "added": 0,
+      "revised": 64,
+      "kept": 300,
       "revised_keys": [
         "advancements.mekanismgenerators.solar_generator.description",
         "advancements.mekanismgenerators.wind_generator.title",
@@ -463,6 +468,11 @@
         "configuration.mekanismgenerators.server.generator.heat.fluid_rate",
         "configuration.mekanismgenerators.server.generator.heat.gen.nether.tooltip",
         "configuration.mekanismgenerators.server.generator.heat.gen.tooltip",
+        "configuration.mekanismgenerators.server.hohlraum",
+        "configuration.mekanismgenerators.server.hohlraum.button",
+        "configuration.mekanismgenerators.server.hohlraum.capacity.tooltip",
+        "configuration.mekanismgenerators.server.hohlraum.fill_rate.tooltip",
+        "configuration.mekanismgenerators.server.hohlraum.tooltip",
         "configuration.mekanismgenerators.server.turbine.capacity.chemical.tooltip",
         "configuration.mekanismgenerators.server.turbine.capacity.energy.tooltip",
         "configuration.mekanismgenerators.server.turbine.rate.condenser.tooltip",
@@ -489,6 +499,7 @@
         "fission.mekanismgenerators.damage",
         "fission.mekanismgenerators.force_disabled",
         "fission.mekanismgenerators.invalid_missing_fuel_assembly",
+        "item.mekanismgenerators.hohlraum",
         "reactor.mekanismgenerators.logic.damaged",
         "reactor.mekanismgenerators.logic.toggle_cooling",
         "turbine.mekanismgenerators.invalid_bad_complex",
@@ -512,6 +523,7 @@
       "english_keys": 800,
       "translated_keys": 800,
       "keys_without_jar_english": 0,
+      "added": 0,
       "revised": 0,
       "kept": 800,
       "revised_keys": []
@@ -520,6 +532,7 @@
       "english_keys": 702,
       "translated_keys": 702,
       "keys_without_jar_english": 0,
+      "added": 0,
       "revised": 67,
       "kept": 635,
       "revised_keys": [
@@ -596,6 +609,7 @@
       "english_keys": 3,
       "translated_keys": 3,
       "keys_without_jar_english": 0,
+      "added": 0,
       "revised": 0,
       "kept": 3,
       "revised_keys": []
@@ -604,6 +618,7 @@
       "english_keys": 13,
       "translated_keys": 13,
       "keys_without_jar_english": 0,
+      "added": 0,
       "revised": 1,
       "kept": 12,
       "revised_keys": [
@@ -614,6 +629,7 @@
       "english_keys": 84,
       "translated_keys": 84,
       "keys_without_jar_english": 0,
+      "added": 0,
       "revised": 3,
       "kept": 81,
       "revised_keys": [
@@ -626,6 +642,7 @@
       "english_keys": 11,
       "translated_keys": 11,
       "keys_without_jar_english": 0,
+      "added": 0,
       "revised": 4,
       "kept": 7,
       "revised_keys": [
@@ -637,8 +654,9 @@
     }
   },
   "translated_keys": 5216,
-  "revised": 564,
-  "kept": 4652,
+  "added": 0,
+  "revised": 573,
+  "kept": 4643,
   "remaining_style_signals": {
     "mekanism:advancements.mekanism.installer.title": [
       "당신",

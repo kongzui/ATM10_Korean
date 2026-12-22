@@ -413,7 +413,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 16 | Modern Industrialization 계열 | 언어 3개 2,230키, 퀘스트 183키, 가이드 39파일 | 언어 238, 퀘스트 28, 가이드 34파일 138곳 | 언어 1,992, 퀘스트 155, 가이드 5파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_modern_industrialization.md) |
 | 17 | Draconic Evolution | 언어 1개 735키, 퀘스트 254키 | 언어 261, 퀘스트 54(+Apotheosis 1) | 언어 474, 퀘스트 200 | 대기 | [보고](../versions/8.1/reports/quality_rereview_draconic.md) |
 | 7 재점검 | Applied Energistics 2와 애드온 | 언어 17개 2,099키, 퀘스트 266키, 가이드 223파일 | 언어 139, 퀘스트 45, 가이드 86파일 209곳 | 언어 1,960, 퀘스트 221, 가이드 137파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_ae2_2.md) |
-| 8 재점검 | Mekanism 계열 | 언어 8개 5,216키, 퀘스트 468키, KubeJS 10파일 | 언어 564, 퀘스트 138, Ponder 5파일 14줄 | 언어 4,652, 퀘스트 330 | 대기 | [보고](../versions/8.1/reports/quality_rereview_mekanism_2.md) |
+| 8 재점검 | Mekanism 계열 | 언어 8개 5,216키, 퀘스트 468키, KubeJS 10파일 | 언어 573, 퀘스트 143, Ponder 5파일 14줄 | 언어 4,643, 퀘스트 325 | 대기 | [보고](../versions/8.1/reports/quality_rereview_mekanism_2.md) |
 | 1 재점검 | 팩 공통 진행 퀘스트 | 퀘스트 2,023키, 언어 5개 67키, KubeJS 6파일 | 퀘스트 283, 언어 새 번역 154, KubeJS 3파일 10줄 | 퀘스트 1,740, 언어 67 | 대기 | [보고](../versions/8.1/reports/quality_rereview_pack_progress_2.md) |
 
 ### 단계 B에 남은 일
@@ -422,8 +422,6 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 
 - 1순위는 재점검을 마쳤어요. 사용자가 1~6순위를 다시 검수하기로 했으니 다음은 2순위부터 한 계열씩 진행해요.
 - 9순위 퀘스트도 농담 말투 기준을 정하기 전에 합쇼체로 통일했어요. 딱딱해진 농담이 남았는지 다시 봐요.
-- 모드에 원래 있던 한국어라는 이유로 유지했던 Mekanism 이름은 새 기준으로 다시 심사할 후보예요. 사용자와 정한 뒤 바꿔요:
-  `에너지 가위 기구`(Shearing), `수력 추진 기구`(Hydraulic), `레이저 굴절 기구`(Dissipation), `홀로륨`(Hohlraum).
 - 10~17순위와 세 재점검(1·7·8순위)은 게임에만 적용했어요. 화면을 확인한 뒤 8.1-stable.21로 묶을지 정해요.
 
 계열 작업 자료는 `working/quality_rereview/<계열>/`에 두고, 퀘스트 수정본은

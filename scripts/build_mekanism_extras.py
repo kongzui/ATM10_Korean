@@ -190,7 +190,7 @@ REPLACEMENTS = {
         "핵융합로를 가동하려면 몇 가지가 필요합니다."
     ),
     "You will need to put a Hohlraum filled with D-T fuel in the Controller.": (
-        "제어기에 D-T 연료로 채운 홀로륨을 넣으세요."
+        "제어기에 D-T 연료로 채운 홀라움을 넣으세요."
     ),
     "You will need to shoot 400MRF using Lasers into the Laser Matrix.": (
         "레이저 초점 매트릭스에 레이저로 400MRF를 발사해야 합니다."

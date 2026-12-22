@@ -56,5 +56,11 @@
   "configuration.mekanismgenerators.storage.bio_generator.energy": "바이오연료 발전기 에너지 저장량",
   "configuration.mekanismgenerators.storage.heat_generator.energy": "열 발전기 에너지 저장량",
   "configuration.mekanismgenerators.storage.solar_generator.energy": "태양광 발전기 에너지 저장량",
-  "configuration.mekanismgenerators.storage.wind_generator.energy": "풍력 발전기 에너지 저장량"
+  "configuration.mekanismgenerators.storage.wind_generator.energy": "풍력 발전기 에너지 저장량",
+  "configuration.mekanismgenerators.server.hohlraum": "홀라움",
+  "configuration.mekanismgenerators.server.hohlraum.button": "홀라움 편집",
+  "configuration.mekanismgenerators.server.hohlraum.capacity.tooltip": "홀라움의 용량(mB)입니다.",
+  "configuration.mekanismgenerators.server.hohlraum.fill_rate.tooltip": "홀라움이 D-T 연료를 수용할 수 있는 속도(mB/t)입니다.",
+  "configuration.mekanismgenerators.server.hohlraum.tooltip": "홀라움 설정입니다.",
+  "item.mekanismgenerators.hohlraum": "홀라움"
 }

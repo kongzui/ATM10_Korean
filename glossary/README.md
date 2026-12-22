@@ -380,7 +380,7 @@
 | Kitchensink pack | 온갖 모드를 담은 모드팩 | 영어 관용 표현 | 팩 소개 퀘스트 | 확정 | 2026-09-29 `키친싱크 모드팩`에서 변경. 한국 플레이어에게 낯선 관용구라 뜻으로 풀어 씀 |
 | Common / Uncommon / Rare / Epic / Legendary (보상) | 일반 / 고급 / 희귀 / 영웅 / 전설 | 보상 등급 | FTB Quests 보상 테이블 | 확정 | 한국 게임의 표준 등급명. 아이템 등급 `Advanced`의 `고급`과는 문맥으로 구분하며 `언커먼`, `에픽`처럼 음역하지 않음 |
 | Modularium | 모듈라리움 | 재료명 | KubeJS 아이템과 룬 멀티블록 | 확정 | 정착된 이름이 없는 조어라 음역 |
-| Enchanting Base (Inferium 등) | 마법 부여 바탕 | 제작 재료 | 룬 마법 부여기 재료와 퀘스트 | 확정 | 블록 이름 `받침대`(Pedestal)와 혼동되지 않게 `바탕`(경험치 케이크 `바탕`과 같음). `마법 부여 받침대` X |
+| Enchanting Base (Inferium 등) | 마법 부여 베이스 | 제작 재료 | 룬 마법 부여기 재료와 퀘스트 | 확정 | 마법을 넣기 전의 책. 게임에서 쓰는 `베이스 아이템`처럼 외래어로 씀. `마법 부여 받침대`(Pedestal과 혼동)·`바탕` X |
 | Fire / Ice / Lightning Eye·Pearl | 화염·얼음·번개의 눈 / 진주 | 아이템명 | Ice and Fire 드래곤 탐지 아이템 | 확정 | Ice and Fire의 `화염 드래곤` 표기를 따름. Cataclysm의 `불의 눈`과 다른 아이템 |
 | Patrick Star | 뚱이 별 | 아이템명 | AllTheTweaks·ATM의 별 퀘스트 | 확정 | 내장 `뚱이`에서 변경. `ATM의 별`과 짝을 이루는 별 아이템 |
 | AllTheCatalystium | AllTheCatalystium | 재료명 | AllTheTweaks | 확정 | `Allthemodium`처럼 ATM 고유 이름은 원문 유지. 내장 `올더카탈리스튬` X |
@@ -478,6 +478,10 @@
 | Injection Rate (핵융합로) | 주입 속도 | UI 용어 | Mekanism: Generators·JEI 멀티블록 | 확정 | `융합 속도` X |
 | Gravitational Modulating (Additional) Unit | 중력 조작 (부가) 기구 | 모듈명 | Mekanism·gmut | 확정 | 모드 내장 한국어. `중력 조절` X |
 | Magnetic Attraction Unit | 자력 기구 | 모듈명 | Mekanism | 확정 | 모드 내장 한국어. `자성 인력` X |
+| Shearing Unit | 가위질 기구 | 모듈명 | Mekanism과 퀘스트 | 확정 | 내장 `에너지 가위 기구`에서 변경. 원문에 `에너지`가 없음 |
+| Hydraulic Propulsion Unit | 유압 추진 기구 | 모듈명 | Mekanism과 퀘스트 | 확정 | 내장 `수력 추진 기구`에서 변경. Hydraulic은 `유압` |
+| Laser Dissipation Unit | 레이저 분산 기구 | 모듈명 | Mekanism과 퀘스트 | 확정 | 내장 `레이저 굴절 기구`에서 변경. Dissipation은 흩어 없앤다는 뜻 |
+| Hohlraum | 홀라움 | 아이템명 | Mekanism: Generators와 퀘스트·Ponder | 확정 | 내장 `홀로륨`에서 변경. 실제 핵융합 용어의 발음 |
 | Unit (메카슈트·메카툴 모듈) | 기구 | 이름 요소 | Mekanism 계열 | 확정 | `유닛`·`장치` X |
 | Supercritical Phase Shifter (SPS) | 초임계 상전이 장치 | 구조물명 | Mekanism과 퀘스트·Ponder | 확정 | 모드 내장 한국어. `초임계 위상 변환기` X |
 | Damage / Damage Critical (원자로) | 손상도 / 손상 심각 | UI 용어 | Mekanism: Generators | 확정 | 기계가 망가진 정도이므로 `피해` X |

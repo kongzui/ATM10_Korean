@@ -32,7 +32,7 @@
   "configuration.mekanismgenerators.server.generator.heat.fluid_rate.tooltip": "열 발전기에 heatGeneration 줄을 전달하려고 소비하는 용암의 양(mB)입니다.",
   "configuration.mekanismgenerators.server.generator.heat.tank_capacity.tooltip": "열 발전기의 유체 탱크 용량(mB)입니다.",
   "configuration.mekanismgenerators.server.generator.heat.tooltip": "열 발전기 설정입니다.",
-  "configuration.mekanismgenerators.server.hohlraum.tooltip": "홀로륨 설정입니다.",
+  "configuration.mekanismgenerators.server.hohlraum.tooltip": "홀라움 설정입니다.",
   "configuration.mekanismgenerators.server.turbine": "산업용 터빈",
   "configuration.mekanismgenerators.server.turbine.blades": "코일당 블레이드 수",
   "configuration.mekanismgenerators.server.turbine.blades.tooltip": "각 전자기 코일이 지원하는 터빈 블레이드 수입니다.",

@@ -17,7 +17,7 @@ Ponder.registry((allthemods) => {
 			scene.text(60, '핵융합로를 가동하려면 몇 가지가 필요합니다.', [2, 2.5, 4.5]).placeNearTarget().attachKeyFrame();
 			scene.idle(80)
 
-			scene.text(100, '제어기에 D-T 연료로 채운 홀로륨을 넣으세요.', [4.5, 5, 3.5]).attachKeyFrame();
+			scene.text(100, '제어기에 D-T 연료로 채운 홀라움을 넣으세요.', [4.5, 5, 3.5]).attachKeyFrame();
 			scene.showControls(100, [4.5, 5.5, 3.5], 'down').withItem('mekanismgenerators:hohlraum');
 			scene.idle(110);
 
