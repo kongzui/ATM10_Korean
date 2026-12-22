@@ -1,0 +1,83 @@
+{
+  "family": "draconic",
+  "files": {
+    "chapters/draconic_evolution.snbt": {
+      "english_keys": 254,
+      "translated_keys": 254,
+      "revised": 54,
+      "kept": 200,
+      "revised_keys": [
+        "quest.04BF68E4554D69AA.title",
+        "quest.052E261F934AB439.quest_desc",
+        "quest.10690FDB9E892250.title",
+        "quest.106D08542AAFA166.quest_desc",
+        "quest.106D08542AAFA166.title",
+        "quest.129E09C03E40BA57.title",
+        "quest.12BDE512C734D19A.quest_desc",
+        "quest.131AA933D59D3017.title",
+        "quest.154D9EA863FD2A32.title",
+        "quest.164BBBD98163F64C.quest_desc",
+        "quest.166D2A191871F80E.title",
+        "quest.16FF2219F110F50A.quest_desc",
+        "quest.16FF2219F110F50A.title",
+        "quest.1F7D147C9AF6A4FC.title",
+        "quest.20D8DA523E900A52.quest_desc",
+        "quest.22D383BAEF8A2B39.quest_desc",
+        "quest.285656AF1F870AF8.quest_desc",
+        "quest.2AAE61752728EA8D.quest_desc",
+        "quest.2B6D71DAF72EAFA4.title",
+        "quest.2DB2A4A1182FE0BB.title",
+        "quest.30F97EB743B0A07F.title",
+        "quest.3235FBD9CE21D5EE.quest_desc",
+        "quest.34D3F6D54F5B26C2.quest_desc",
+        "quest.35767977FB9E0B1B.title",
+        "quest.366431661CC43A6E.quest_desc",
+        "quest.389655CD41C7A691.title",
+        "quest.3B4CEE8A8CE0D6CB.title",
+        "quest.3CB8F5F1D33C8F9F.title",
+        "quest.40F34EBE09DA7752.quest_desc",
+        "quest.4638F21544D6D337.title",
+        "quest.4B9FF9E972B0E530.quest_desc",
+        "quest.4B9FF9E972B0E530.title",
+        "quest.4CD2ADD3601B8191.title",
+        "quest.5021D159A5EC2315.title",
+        "quest.51CF09EC333DB1A3.quest_desc",
+        "quest.52C3F61D678B00F5.quest_desc",
+        "quest.52EA9793A7100E75.title",
+        "quest.542AD6FD1927C3E6.title",
+        "quest.594BBD31461F212D.title",
+        "quest.5BC6CC3C09F512A7.quest_desc",
+        "quest.5BC6CC3C09F512A7.title",
+        "quest.5E8D527DE9D7DD46.quest_desc",
+        "quest.6601ACCDDF6CA5FF.quest_desc",
+        "quest.6616A62426ED4D15.title",
+        "quest.69986817D58AC8BE.title",
+        "quest.6B8F2E05429C185F.title",
+        "quest.6DBD81BA83B1D0A5.title",
+        "quest.7081E9BF44EFBCB0.title",
+        "quest.710C7FEFAA6C0979.title",
+        "quest.713D3B3954E58C4A.title",
+        "quest.75F0405FFAB9C080.quest_desc",
+        "quest.75F0405FFAB9C080.title",
+        "quest.7D159D333B2AC57E.quest_desc",
+        "quest.7D159D333B2AC57E.title"
+      ]
+    }
+  },
+  "english_keys": 254,
+  "translated_keys": 254,
+  "revised": 54,
+  "kept": 200,
+  "remaining_style_signals": {
+    "chapters/draconic_evolution.snbt:quest.01612963DBBAC9A1.quest_desc": [
+      "여러분"
+    ],
+    "chapters/draconic_evolution.snbt:quest.4AAADEC52D16461A.quest_desc": [
+      "여러분"
+    ],
+    "chapters/draconic_evolution.snbt:quest.7A4ABFCD12202A91.quest_desc": [
+      "것입니다"
+    ]
+  },
+  "errors": []
+}

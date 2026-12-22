@@ -1,0 +1,20 @@
+{
+  "family": "Draconic Evolution",
+  "rank": 17,
+  "status": "completed",
+  "baseline_commit": "9691905",
+  "quest_files": [
+    "chapters/draconic_evolution.snbt"
+  ],
+  "language_namespaces": [
+    "draconicevolution"
+  ],
+  "language_sources": {
+    "draconicevolution": [
+      "working/draconic_evolution/draconicevolution/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [],
+  "guide_roots": {},
+  "guide_files": []
+}

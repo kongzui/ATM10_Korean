@@ -43,6 +43,12 @@
       "kubejs_files": 0,
       "guide_files": 0
     },
+    "quality_rereview_draconic": {
+      "language_keys": 735,
+      "quest_keys": 254,
+      "kubejs_files": 0,
+      "guide_files": 0
+    },
     "quality_rereview_early_infra": {
       "language_keys": 1769,
       "quest_keys": 0,
@@ -360,9 +366,9 @@
     "output/resourcepack/ATM10_Korean/assets/merequester/ae2guide/_ko_kr/merequester.md": "84f72270c9ca85e7e1b2227797830135bf2768d5634e526f9960860cfa577e56",
     "output/resourcepack/ATM10_Korean/assets/arseng/ae2guide/_ko_kr/arseng-index.md": "baf544fdb1f410ed0baec333dc513ed6b011c2a98bd30d70d85473e67ed36359",
     "project/working/quality_rereview/ae2/scope.json": "e8804e4d9b3c12057a2d597ace8553fabc8ebe49c49c3a715d5796e8982200e2",
-    "project/working/quality_rereview/apotheosis/quests/apotheosis_2.json": "655fe9553cae72132ca67b5993eb4e421cae798f3d1036119404f867258ee7d3",
+    "project/working/quality_rereview/apotheosis/quests/apotheosis_2.json": "921d3e154a3e3dec915adc46760c03c8c1aec39b2712a512ce74553c459a3ab6",
     "instance/config/ftbquests/quests/lang/en_us/chapters/apotheosis_2.snbt_merged": "9c63002f08c0b84d6ad079f8c9d6bd86a22c32b1cd41aaf0e50d90063d34bd66",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/apotheosis_2.snbt": "33c2c8295a46a28592a157bd880ca6bb9cdf302c455fd172239c91ff008a5dfa",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/apotheosis_2.snbt": "7819a4650703fb903b8111dc1a6faf787e64ca86d7881e7fb06e906fe6ddd3db",
     "project/working/quality_rereview/apotheosis/quests/apotheosis_gear.json": "203c3ef9dbc64e108c8024d8194a975e08ab8b4bcc399375d432b1e44972f680",
     "instance/config/ftbquests/quests/lang/en_us/chapters/apotheosis_gear.snbt_merged": "4e035d99684f4d8a6633f8aa10adbbff2f1b5d6d41028f997e46e96a79fcb468",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/apotheosis_gear.snbt": "fd84c35877437a7b10faad7f57f8040ca71d3b623da8809d2418f533bdacf2db",
@@ -561,6 +567,11 @@
     "output/resourcepack/ATM10_Korean/assets/create_hypertube/lang/ko_kr.json": "b7316d9b09eb4248c6265ed7b0e5eaabe3bf70134ddb20a4435c7c3f0fb1f8cc",
     "output/resourcepack/ATM10_Korean/assets/bellsandwhistles/lang/ko_kr.json": "15a4ffb7e4c57e350f238f0370bcde296b775ba14f3eca11bf29461ff678e7a4",
     "project/working/quality_rereview/create/scope.json": "55a7a313dd68fbdf9848f3e8a0f4e685e3547ed741a2be166be20341edc03cf4",
+    "project/working/quality_rereview/draconic/quests/draconic_evolution.json": "f8df7185fd6c1b8da4d33b3061e6c8c016d4e8ab2cd23ea3712ae28a48f24183",
+    "instance/config/ftbquests/quests/lang/en_us/chapters/draconic_evolution.snbt_merged": "c9961389782ee29f7acd9f8eea37e0670c18e1986f0f18e54adb5426ba47fe24",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/draconic_evolution.snbt": "dfbae5d52b6fa0b91f9a96e1e476d5957b7c160b118dd92810406a353158f06f",
+    "output/resourcepack/ATM10_Korean/assets/draconicevolution/lang/ko_kr.json": "f60785663e1f41c523de373ae81b86f4db22d74776379f27d55aaee6dbbcf1d0",
+    "project/working/quality_rereview/draconic/scope.json": "94aca6599e5908411e17128824bdb47a6aefdde89e2f914c52977b99f613b10a",
     "output/resourcepack/ATM10_Korean/assets/ironfurnaces/lang/ko_kr.json": "f7115c7a89e61fefcb5419afc0f1e2a4d57648181babeb14b30804a307cb4b2d",
     "output/resourcepack/ATM10_Korean/assets/mininggadgets/lang/ko_kr.json": "73cfa3798c618435b08b877317cd9f21c6e9733e2db66ba97ff68e0a9a7a119a",
     "output/resourcepack/ATM10_Korean/assets/buildinggadgets2/lang/ko_kr.json": "a5bf4c3158761ae7c4a0f8266819d6f39e35121acf5ec88bf7bd716abbeeb145",
@@ -1034,6 +1045,6 @@
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/industrial_foregoing.snbt": "8037f36e6d0a5e0ce3f164a17660c34e5f22239c6e96b7768044e5e48dfa572e",
     "project/working/quality_rereview/user_feedback/quests/allthemodium.json": "919078cac26aeafb7cac986b224c546901884ea19cbb56f33c667c58b94e0da9",
     "project/working/quality_rereview/user_feedback/scope.json": "78286f3352fd97aefe150e64ec06b06a797838b638e32cb30c11da6177cb8bca",
-    "project/working/ftbquests/8.1_overrides.json": "ff652a0d6c4b1ec4b858af8bd247a259aa20b0d04c6521bebb0aa9331514add7"
+    "project/working/ftbquests/8.1_overrides.json": "b6827c01022916e385fc017512e56f03400c83d6fc2fd87d5b97401d60a687c7"
   }
 }

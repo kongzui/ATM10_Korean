@@ -567,6 +567,12 @@
 | Wyvern / Draconic / Chaotic | 와이번 / 드라코닉 / 카오틱 | 등급·이름 요소 | Draconic Evolution과 퀘스트 | 확정 | `용검`, `용곡괭이`처럼 뜻으로 옮기지 않음. Chaos는 `카오스` |
 | Reactor (Draconic Evolution) | 반응로 | 구조물 용어 | Draconic Evolution과 퀘스트 | 확정 | 핵 발전이 아니며 화면 제목과 같은 `드라코닉 반응로`. Extreme Reactors의 `원자로`와 구분 |
 | Core / Capacitor | 코어 / 축전기 | 아이템명 요소 | Draconic Evolution과 퀘스트 | 확정 | `핵`, `커패시터` X |
+| Undying (모듈) | 불사 | 모듈명·UI 용어 | Draconic Evolution과 퀘스트 | 확정 | 재료인 바닐라 `불사의 토템`과 맞춤. `불멸` X |
+| Guardian (Draconic Evolution) | 가디언 | 엔티티명 요소 | Draconic Evolution과 퀘스트 | 확정 | `카오스 가디언`, `가디언 수정`. `수호자` X |
+| Large Shield Capacity / Shield Recovery | 대형 보호막 용량 / 보호막 회복 | 모듈명 | Draconic Evolution과 퀘스트 | 확정 | `대용량 보호막 용량`, `보호막 복구` X |
+| Quantum Energy Tunnel | 양자 에너지 터널 | 모듈명 | Draconic Evolution과 퀘스트 | 확정 | AE2 `P2P 터널`과 같은 말. `통로` X |
+| Stabilized Mob Spawner | 안정화된 몬스터 생성기 | 블록명 | Draconic Evolution, Apotheosis 퀘스트 | 확정 | 바닐라 `몬스터 생성기`와 맞춤 |
+| Rotor (반응로 안정기) | 회전자 | 부품명 | Draconic Evolution | 확정 | `로터`와 섞지 않음 |
 | Dislocator | 전위기 | 아이템명 | Draconic Evolution과 퀘스트 | 확정 | 동작은 `순간이동`, 아이템 전위기의 끌어당기는 동작은 문맥에 맞게 풀어 씀 |
 
 ### 보류 해소 · 2026-09-29

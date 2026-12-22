@@ -61,6 +61,10 @@ VALIDATION_ERROR_EXCEPTIONS = {
     "quest.6F152402756DA35E.quest_desc": {"숫자 불일치"},
     # Mekanism 원자로 챕터의 2 Billion mB를 한국어 단위 20억 mB로 옮긴다.
     "quest.03840E4C74731E0C.quest_desc": {"숫자 불일치"},
+    # Draconic 반응로의 1 Billion OP와 500,000,000 OP를 10억, 5억으로 옮긴다.
+    "quest.6601ACCDDF6CA5FF.quest_desc": {"숫자 불일치"},
+    # Draconic 반응로 활성화의 500 Million OP를 5억 OP로 옮긴다.
+    "quest.7D159D333B2AC57E.quest_desc": {"숫자 불일치"},
 }
 
 
