@@ -397,7 +397,13 @@
 | Options (설정 화면) | 설정 | 공통 UI 용어 | 전체 프로젝트 | 확정 | 설정 화면·범주 이름은 `옵션`과 섞지 않음 |
 | Global Waypoint | 전역 웨이포인트 | 지도 UI 용어 | JourneyMap | 확정 | JourneyMap 안의 다수 표기. Waystones의 `전체 공개 웨이스톤`과는 모드별로 구분 |
 | 나무 종류 이름 | 붙여 씀(정글나무, 아카시아나무) | 표기 규칙 | 구조물·설명 | 확정 | 바닐라 표기를 따름 |
-| If true / If false (설정 설명) | 켜면 / 끄면 | 문체 규칙 | 설정 툴팁 | 확정 | `참이면/거짓이면` 직역을 쓰지 않음 |
+| If true / If false (설정 설명) | 켜면 / 끄면 | 문체 규칙 | 설정 툴팁 | 확정 | `참이면/거짓이면`, `true이면/false이면`을 쓰지 않음 |
+| Top Left / Top Right / Bottom Left / Bottom Right | 왼쪽 위 / 오른쪽 위 / 왼쪽 아래 / 오른쪽 아래 | UI 위치 용어 | 전체 프로젝트 | 확정 | `좌측 상단`·`우측 하단` X. Top Center는 `위쪽 가운데` |
+| Reset (버튼·설정) | 초기화 | UI 용어 | 전체 프로젝트 | 확정 | `재설정`과 섞지 않음 |
+| Render Distance | 렌더 거리 | Minecraft 공식 설정명 | 전체 프로젝트 | 확정 | `렌더링 거리` X |
+| Death Waypoint / Deathpoint | 사망 웨이포인트 | 지도 UI 용어 | FTB Chunks·JourneyMap | 확정 | `사망 지점` X |
+| Ambient Creature | 환경 생물 | 지도 UI 용어 | JourneyMap | 확정 | 박쥐 같은 분류. `주변 생물`은 가까이 있는 생물로 읽혀 쓰지 않음 |
+| Lich Tower / Naga Courtyard | 리치 탑 / 나가 안뜰 | 구조물명 | The Twilight Forest·나침반·퀘스트 | 확정 | 축소 모형 블록과 같은 이름. `리치 타워`·`나가의 정원` X |
 
 ### 품질 재검수 3순위 · Sophisticated
 

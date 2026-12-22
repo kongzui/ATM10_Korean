@@ -149,7 +149,12 @@ def verify_languages(scope: dict, record) -> int:
     for namespace in scope.get("language_namespaces", []):
         relative = f"{PACK_ASSETS}/{namespace}/lang/ko_kr.json"
         current = json.loads((OUTPUT / relative).read_text(encoding="utf-8"))
-        baseline = json.loads(git_text(scope["baseline_commit"], relative))
+        # 한국어 파일이 없던 모드는 기준 커밋에 파일이 없으므로 모든 키를 새 키로 봐요.
+        baseline = (
+            {}
+            if namespace in scope.get("new_language_namespaces", [])
+            else json.loads(git_text(scope["baseline_commit"], relative))
+        )
         # 새 키는 뒤에만 붙고, 번역 전 영어 원문을 기준으로 같은 검사를 받아요.
         added = {
             key: value

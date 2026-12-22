@@ -1,0 +1,653 @@
+{
+  "family": "common_ui_recheck",
+  "files": {
+    "jei": {
+      "english_keys": 312,
+      "translated_keys": 312,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 13,
+      "kept": 299,
+      "revised_keys": [
+        "jei.chat.error.no.cheat.permission.op",
+        "jei.config.client.bookmarks.addBookmarksToFrontEnabled.description",
+        "jei.config.client.bookmarks.bookmarkOutputAsRecipe.description",
+        "jei.config.client.tooltips.bookmarkTooltipFeatures.description",
+        "jei.config.client.tooltips.enableRecipesGuiIngredientsSummary.description",
+        "jei.config.client.lookups.lookupFluidContentsEnabled.description",
+        "jei.config.client.lookups.lookupBlockTagsEnabled.description",
+        "jei.config.client.search",
+        "jei.config.client.ingredientList.layoutMode.description",
+        "jei.config.client.bookmarkList.layoutMode.description",
+        "jei.config.debug.debug.logSuffixTreeStats.description",
+        "description.jei.wooden.door.2",
+        "description.jei.wooden.door.3"
+      ]
+    },
+    "jade": {
+      "english_keys": 410,
+      "translated_keys": 410,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 32,
+      "kept": 378,
+      "revised_keys": [
+        "narration.jade.negative",
+        "config.jade.hide_from_tab_list_extra_msg",
+        "config.jade.boss_bar_overlap_extra_msg",
+        "config.jade.display_item_extra_msg",
+        "config.jade.tts_mode_extra_msg",
+        "config.jade.item_mod_name_extra_msg",
+        "config.jade.overlay_pos_extra_msg",
+        "config.jade.overlay_alpha_extra_msg",
+        "config.jade.animation_desc",
+        "config.jade.animation_extra_msg",
+        "config.jade.plugin_jade.registry_name_extra_msg",
+        "config.jade.plugin_jade.registry_name_advanced_tooltips_desc",
+        "config.jade.plugin_jade.registry_name.special_desc",
+        "config.jade.plugin_jade.item_mod_name",
+        "config.jade.plugin_jade.mod_name_extra_msg",
+        "config.jade.plugin_jade.coordinates_extra_msg",
+        "config.jade.plugin_jade.block_face_extra_msg",
+        "config.jade.plugin_minecraft.potion_effects_extra_msg",
+        "config.jade.plugin_minecraft.mob_breeding_extra_msg",
+        "config.jade.plugin_minecraft.tnt_stability_desc",
+        "config.jade.plugin_minecraft.beehive",
+        "config.jade.plugin_minecraft.beehive_extra_msg",
+        "config.jade.plugin_minecraft.note_block_desc",
+        "jade.instrument.bass",
+        "jade.instrument.basedrum",
+        "jade.instrument.bell",
+        "config.jade.plugin_minecraft.item_storage_extra_msg",
+        "config.jade.plugin_minecraft.item_storage.detailed_amount",
+        "config.jade.plugin_minecraft.fluid_storage_extra_msg",
+        "config.jade.plugin_minecraft.animal_owner_extra_msg",
+        "jade.access.block.eye",
+        "jade.theme.jade.dark"
+      ]
+    },
+    "ftbquests": {
+      "english_keys": 768,
+      "translated_keys": 768,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 47,
+      "kept": 721,
+      "revised_keys": [
+        "item.ftbquests.custom_icon.tooltip",
+        "item.ftbquests.task_screen_configurator.tooltip",
+        "key.ftbquests.gui.player_prefs",
+        "key.ftbquests.gui_quest_panel.add_line",
+        "ftbquests.tags.tooltip",
+        "ftbquests.file.suppress_all_autoclaiming",
+        "ftbquests.file.suppress_all_autoclaiming.tooltip",
+        "ftbquests.image.click_action_data.tooltip",
+        "ftbquests.image.text.text_inset.tooltip",
+        "ftbquests.chapter.visibility.hide_quest_until_deps_visible",
+        "ftbquests.click_action_type.custom_event",
+        "ftbquests.quest.dependency_requirement.one_completed",
+        "ftbquests.quest.min_required_header",
+        "ftbquests.quest.hidden_quests_footer",
+        "ftbquests.gui.reset_progress",
+        "ftbquests.gui.remove_dependencies_self",
+        "ftbquests.gui.required_by",
+        "ftbquests.gui.change_progress.reset",
+        "ftbquests.gui.change_progress.reset_deps",
+        "ftbquests.gui.linked_quest_id",
+        "ftbquests.gui.confirm_esc",
+        "ftbquests.gui.kr.paste_no_deps",
+        "ftbquests.task.completed",
+        "ftbquests.task.max_input",
+        "ftbquests.task.ftbquests.item.valid_for",
+        "ftbquests.task.ftbquests.item.match_components",
+        "ftbquests.task.ftbquests.item.match_components.tooltip",
+        "ftbquests.task.ftbquests.observation",
+        "ftbquests.task.ftbquests.observation.to_observe",
+        "ftbquests.reward.autoclaim.enabled",
+        "ftbquests.reward.autoclaim.no_toast",
+        "ftbquests.reward.autoclaim.invisible",
+        "ftbquests.reward.exclude_from_claim_all",
+        "ftbquests.reward.exclude_from_claim_all.tooltip",
+        "ftbquests.reward.ftbquests.item.only_one.tooltip",
+        "ftbquests.reward.ftbquests.command.feedback_message",
+        "ftbquests.reward.ftbquests.toast",
+        "ftbquests.reward.ftbquests.gamestage.silent",
+        "ftbquests.reward_table.empty_weight",
+        "ftbquests.reward_table.loot_size",
+        "ftbquests.barrier.teleport.dimension",
+        "ftbquests.barrier.teleport.pitch",
+        "ftbquests.barrier.teleport.yaw",
+        "jei.ftbquests.lootcrates.dropped_by",
+        "commands.ftbquests.import_rewards_from_chest.usage",
+        "ftbquests.notifications.completion_style.tooltip",
+        "ftbquests.notifications.reward_style.tooltip"
+      ]
+    },
+    "ftbchunks": {
+      "english_keys": 344,
+      "translated_keys": 346,
+      "keys_without_jar_english": 2,
+      "added": 0,
+      "revised": 38,
+      "kept": 308,
+      "revised_keys": [
+        "ftbchunks.config.client.appearance.claimed_chunks_on_map",
+        "ftbchunks.biome_blend.none",
+        "ftbchunks.biome_blend.blend_15x15",
+        "ftbchunks.config.client.waypoints.death_waypoint_autoremove_distance",
+        "ftbchunks.config.client.waypoints.death_waypoint_autoremove_distance.tooltip",
+        "ftbchunks.config.client.advanced.memory.max_zoom_constraint.tooltip",
+        "ftbchunks.config.client.minimap.proportional.tooltip",
+        "key.ftbchunks.toggle_minimap",
+        "ftbchunks.gui.hold_alt_for_dates",
+        "ftbchunks.gui.opened_as",
+        "ftbchunks.gui.admin_mode_info",
+        "ftbteamsconfig.ftbchunks.allow_named_fake_players.tooltip",
+        "ftbteamsconfig.ftbchunks.allow_fake_players_by_id.tooltip",
+        "ftbteamsconfig.ftbchunks.allow_pvp.tooltip",
+        "ftbteamsconfig.ftbchunks.location_mode.tooltip",
+        "ftbchunks.config.server.force_loading.force_load_mode.tooltip",
+        "ftbchunks.config.server.pvp_mode.tooltip",
+        "ftbchunks.config.server.ally_mode.tooltip",
+        "ftbchunks.config.server.no_wilderness.tooltip",
+        "ftbchunks.config.server.claiming.max_idle_days_before_unclaim.tooltip",
+        "ftbchunks.config.server.force_loading.max_idle_days_before_unforce.tooltip",
+        "ftbchunks.config.server.protect_unknown_explosions.tooltip",
+        "ftbchunks.config.server.claiming.party_limit_mode.tooltip",
+        "ftbchunks.config.server.require_game_stage.tooltip",
+        "ftbchunks.config.server.location_mode_override.tooltip",
+        "ftbchunks.config.server.piston_protection.tooltip",
+        "ftbchunks.config.server.flowing_fluid_protection.tooltip",
+        "ftbchunks.config.server.fire_spread_protection.tooltip",
+        "ftbchunks.config.server.fake_players.max_prevented_log_age.tooltip",
+        "ftbchunks.waypoint.shared",
+        "minimap.info.ftbchunks.biome.description",
+        "minimap.info.ftbchunks.fps.description",
+        "minimap.info.ftbchunks.game_time.description",
+        "minimap.info.ftbchunks.debug.description",
+        "minimap.info.ftbchunks.player_pos.description",
+        "minimap.info.ftbchunks.real_time.description",
+        "minimap.info.ftbchunks.zone.description",
+        "ftbchunks.commands.no_personal_info"
+      ]
+    },
+    "ftbteams": {
+      "english_keys": 112,
+      "translated_keys": 113,
+      "keys_without_jar_english": 1,
+      "added": 0,
+      "revised": 17,
+      "kept": 96,
+      "revised_keys": [
+        "ftbteams.player_already_in_party",
+        "ftbteams.not_in_party",
+        "ftbteams.not_member",
+        "ftbteams.not_officer",
+        "ftbteams.not_invited",
+        "ftbteams.kicked_no_lives",
+        "ftbteams.api_override",
+        "ftbteams.gui.kick",
+        "ftbteams.gui.kick.confirm",
+        "ftbteams.gui.promote",
+        "ftbteams.gui.promote.confirm",
+        "ftbteams.gui.demote",
+        "ftbteams.gui.demote.confirm",
+        "ftbteams.gui.remove_ally",
+        "ftbteams.gui.remove_ally.confirm",
+        "ftbteams.message.invited",
+        "ftbteams.message.add_ally"
+      ]
+    },
+    "ftbultimine": {
+      "english_keys": 89,
+      "translated_keys": 89,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 4,
+      "kept": 85,
+      "revised_keys": [
+        "ftbultimine.info.denied_tool",
+        "ftbultimine.client_settings.overlay.require_sneak_for_menu.tooltip",
+        "ftbultimine.server_settings.costs_limits.require_valid_tool_for_block.tooltip",
+        "ftbultimine.server_settings.misc.cancel_on_block_break_fail.tooltip"
+      ]
+    },
+    "ftbessentials": {
+      "english_keys": 94,
+      "translated_keys": 94,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 10,
+      "kept": 84,
+      "revised_keys": [
+        "ftbessentials.muted",
+        "ftbessentials.flight.disabled",
+        "ftbessentials.flight.enabled",
+        "ftbessentials.god_mode.disabled",
+        "ftbessentials.god_mode.enabled",
+        "ftbessentials.kit.cooldown_reset",
+        "ftbessentials.kit.cooldown_reset_all",
+        "ftbessentials.speed_boost.none",
+        "ftbessentials.leaderboard.no_data",
+        "ftbessentials.home.show_home"
+      ]
+    },
+    "ftbfiltersystem": {
+      "english_keys": 65,
+      "translated_keys": 65,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 5,
+      "kept": 60,
+      "revised_keys": [
+        "item.ftbfiltersystem.smart_filter.tooltip.2",
+        "ftbfiltersystem.message.parse_failed",
+        "ftbfiltersystem.message.matched",
+        "ftbfiltersystem.message.not_matched",
+        "filter.ftbfiltersystem.item_tag.tooltip"
+      ]
+    },
+    "journeymap": {
+      "english_keys": 1397,
+      "translated_keys": 1402,
+      "keys_without_jar_english": 5,
+      "added": 0,
+      "revised": 106,
+      "kept": 1296,
+      "revised_keys": [
+        "controlify.binding.journeymap.create_waypoint",
+        "jm.advanced.chunk_caching.tooltip",
+        "jm.advanced.drawstep_update_rate",
+        "jm.advanced.gl_error_check.tooltip",
+        "jm.advanced.minimap_maptype_overlay.tooltip",
+        "jm.advanced.minimap_preset_overlay.tooltip",
+        "jm.colorpalette.copy_non_existing",
+        "jm.colorpalette.example_label",
+        "jm.common.automap_dialog_summary_2",
+        "jm.common.automap_dialog_warning_2",
+        "jm.common.birthday",
+        "jm.common.disabled_by_server",
+        "jm.common.disabled_feature",
+        "jm.common.enabled_by_server",
+        "jm.common.fullscreen.minimal_mode.tooltip",
+        "jm.common.fullscreen_drag_scale.tooltip",
+        "jm.common.importexport_dialog_import_summary",
+        "jm.common.importexport_dialog_summary",
+        "jm.common.importexport_export_button",
+        "jm.common.info_slot.movement_speed.game",
+        "jm.common.invalidatelods_status_done",
+        "jm.common.map_filter.brightness",
+        "jm.common.map_filter.night",
+        "jm.common.map_filter.night.tooltip",
+        "jm.common.map_style_blendfoliage",
+        "jm.common.map_style_nether_surface_lighting",
+        "jm.common.radar_max_ambient_creatures",
+        "jm.common.radar_max_ambient_creatures.tooltip",
+        "jm.common.renderstats.tooltip",
+        "jm.common.show_ambient_creatures",
+        "jm.common.show_ambient_creatures.tooltip",
+        "jm.common.show_ambient_names",
+        "jm.common.show_ambient_names.tooltip",
+        "jm.common.tile_display_quality.tooltip",
+        "jm.common.waypoint.notification.from",
+        "jm.common.website",
+        "jm.config.category.webmap.download",
+        "jm.fullscreen.hotkeys_east",
+        "jm.fullscreen.hotkeys_north",
+        "jm.fullscreen.hotkeys_south",
+        "jm.fullscreen.hotkeys_waypoint",
+        "jm.fullscreen.hotkeys_west",
+        "jm.fullscreen.pause_game.tooltip",
+        "jm.minimap.hud_render_layer.tooltip",
+        "jm.minimap.hud_render_layer_after_effects",
+        "jm.minimap.hud_render_layer_after_effects.tooltip",
+        "jm.minimap.hud_render_layer_after_scoreboard",
+        "jm.minimap.hud_render_layer_after_scoreboard.tooltip",
+        "jm.minimap.hud_render_layer_before_effects",
+        "jm.minimap.hud_render_layer_before_effects.tooltip",
+        "jm.minimap.hud_render_layer_before_scoreboard",
+        "jm.minimap.hud_render_layer_before_scoreboard.tooltip",
+        "jm.minimap.info_slot.bottom.tooltip",
+        "jm.minimap.info_slot.top.tooltip",
+        "jm.minimap.orientation.button.tooltip",
+        "jm.minimap.orientation.north.tooltip",
+        "jm.minimap.orientation.playerheading",
+        "jm.minimap.position_bottomleft",
+        "jm.minimap.position_bottomright",
+        "jm.minimap.position_center",
+        "jm.minimap.position_center.tooltip",
+        "jm.minimap.position_topcenter",
+        "jm.minimap.position_topcenter.tooltip",
+        "jm.minimap.position_topleft",
+        "jm.minimap.position_topright",
+        "jm.minimap.shape.tooltip",
+        "jm.server.cave_render_range",
+        "jm.server.cave_render_range.tooltip",
+        "jm.server.edit.chkbox.teleport.tooltip",
+        "jm.server.edit.chkbox.world.id.tooltip",
+        "jm.server.edit.fullscreen_server_biomes.tooltip",
+        "jm.server.edit.label.selection.dimension.tooltip",
+        "jm.server.edit.label.selection.global.tooltip",
+        "jm.server.edit.toggle.base.none",
+        "jm.server.global_waypoints_only.tooltip",
+        "jm.server.see_underground_players.tooltip",
+        "jm.server.surface_render_range",
+        "jm.server.surface_render_range.tooltip",
+        "jm.waypoint.auto_hide_label_vertical.angle.tooltip",
+        "jm.waypoint.disable_share.tooltip",
+        "jm.waypoint.double_click_create",
+        "jm.waypoint.double_click_create.tooltip",
+        "jm.waypoint.edit.color.tooltip",
+        "jm.waypoint.edit_group.icon_override.tooltip",
+        "jm.waypoint.editor.coord_layout.tooltip",
+        "jm.waypoint.group.edit_settings.hide_custom.tooltip",
+        "jm.waypoint.icon.color.tooltip",
+        "jm.waypoint.icon.set.mapdeco",
+        "jm.waypoint.ignore_render_distance",
+        "jm.waypoint.map.render_enabled.tooltip",
+        "jm.waypoint.options.locator_bar.tooltip",
+        "jm.waypoint.settings.override_colors.tooltip",
+        "jm.waypoint.settings.override_settings.tooltip",
+        "jm.waypoint.settings.reset_colors",
+        "jm.waypoint.settings.reset_colors.tooltip",
+        "jm.waypoint.teleport_command.tooltip",
+        "jm.webmap.donate_title",
+        "jm.webmap.email_sub_title",
+        "jm.webmap.error_world_not_opened",
+        "jm.webmap.follow_button_title",
+        "jm.webmap.rss_feed_title",
+        "jm.webmap.show_menu_text",
+        "key.category.journeymap.hotkeys.tooltip",
+        "key.journeymap.fullscreen_actions",
+        "key.journeymap.fullscreen_chat_position",
+        "jm.server.ops_see_hidden_players.tooltip"
+      ]
+    },
+    "curios": {
+      "english_keys": 48,
+      "translated_keys": 76,
+      "keys_without_jar_english": 28,
+      "added": 0,
+      "revised": 1,
+      "kept": 75,
+      "revised_keys": [
+        "curios.modifiers.curio"
+      ]
+    },
+    "waystones": {
+      "english_keys": 356,
+      "translated_keys": 356,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 11,
+      "kept": 345,
+      "revised_keys": [
+        "commands.waystones.list.at_distance",
+        "commands.waystones.waystone_not_found",
+        "waystones.configuration.general.restrictedWaystones.tooltip",
+        "waystones.configuration.general.allowEveryoneToManageGlobalWaystones.tooltip",
+        "waystones.configuration.general.warpPlateCooldownTime.tooltip",
+        "waystones.configuration.teleports.enableCosts.tooltip",
+        "waystones.configuration.teleports.enableCooldowns.tooltip",
+        "waystones.configuration.teleports.enableDurability.tooltip",
+        "waystones.configuration.teleports.enableModifiers.tooltip",
+        "waystones.configuration.worldGen.nameGenerationPresets.tooltip",
+        "waystones.configuration.compatibility.fixVanillaTeleportBug.tooltip"
+      ]
+    },
+    "naturescompass": {
+      "english_keys": 44,
+      "translated_keys": 44,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 0,
+      "kept": 44,
+      "revised_keys": []
+    },
+    "explorerscompass": {
+      "english_keys": 68,
+      "translated_keys": 788,
+      "keys_without_jar_english": 720,
+      "added": 22,
+      "revised": 7,
+      "kept": 759,
+      "revised_keys": [
+        "structure.dungeons_arise.abandoned_temple",
+        "structure.dungeons_arise.infested_temple",
+        "structure.mes.phantom_citadel",
+        "structure.minecolonies.barbarian_camp",
+        "structure.minecolonies.lostmesacity_colony",
+        "structure.cataclysm.frosted_prison",
+        "structure.deeperdarker.ancient_temple"
+      ]
+    },
+    "ftblibrary": {
+      "english_keys": 113,
+      "translated_keys": 113,
+      "keys_without_jar_english": 0,
+      "added": 113,
+      "revised": 0,
+      "kept": 0,
+      "revised_keys": []
+    },
+    "twilightforest": {
+      "english_keys": 2061,
+      "translated_keys": 2061,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 2,
+      "kept": 2059,
+      "revised_keys": [
+        "structure.twilightforest.lich_tower",
+        "structure.twilightforest.naga_courtyard"
+      ]
+    },
+    "repurposed_structures": {
+      "english_keys": 163,
+      "translated_keys": 163,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 1,
+      "kept": 162,
+      "revised_keys": [
+        "structure.repurposed_structures.stronghold_nether"
+      ]
+    },
+    "ars_nouveau": {
+      "english_keys": 2467,
+      "translated_keys": 2488,
+      "keys_without_jar_english": 21,
+      "added": 0,
+      "revised": 1,
+      "kept": 2487,
+      "revised_keys": [
+        "curios.identifier.an_focus"
+      ]
+    }
+  },
+  "translated_keys": 9688,
+  "added": 135,
+  "revised": 295,
+  "kept": 9258,
+  "remaining_style_signals": {
+    "ftbquests:commands.ftbquests.command.feedback.reloaded.disclaimer": [
+      "를 위한"
+    ],
+    "ftbfiltersystem:filter.ftbfiltersystem.custom.tooltip": [
+      "를 위한"
+    ],
+    "twilightforest:advancement.twilightforest.progress_knights.desc": [
+      "당신",
+      "것입니다"
+    ],
+    "twilightforest:advancement.twilightforest.progress_trophy_pedestal.desc": [
+      "당신"
+    ],
+    "twilightforest:advancement.twilightforest.progression_end.desc": [
+      "것입니다"
+    ],
+    "twilightforest:config.twilightforest.disable_portal.tooltip": [
+      "를 위한"
+    ],
+    "twilightforest:config.twilightforest.portal_for_new_player": [
+      "를 위한"
+    ],
+    "twilightforest:config.twilightforest.portal_for_new_player.tooltip": [
+      "를 위한"
+    ],
+    "twilightforest:container.twilightforest.uncrafting_table.uncrafting_disabled": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.ant": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.ant.item": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.axing": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.axing.item": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.chillingBreath": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.clamped": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.clamped.item": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.frozen": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.frozen.item": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.hydraBite": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.hydraFire": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.leafBrain": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.leafBrain.item": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.ominousFire.zombified_player": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.ominousFire.zombified_player.self": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.scorched": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.scorched.item": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.spiked": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.spiked.item": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.squish": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.thrownAxe": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.thrownPickaxe": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.yeeted.entity": [
+      "에 의해"
+    ],
+    "twilightforest:death.attack.twilightforest.yeeted.item": [
+      "에 의해"
+    ],
+    "twilightforest:misc.twilightforest.core_disabled": [
+      "에 의해"
+    ],
+    "twilightforest:twilightforest.book.darktower.2": [
+      "에 의해"
+    ],
+    "twilightforest:twilightforest.tips.anvil_squashing": [
+      "에 의해"
+    ],
+    "twilightforest:twilightforest.tips.carminite_builder": [
+      "당신"
+    ],
+    "twilightforest:twilightforest.tips.charm_of_life": [
+      "당신"
+    ],
+    "twilightforest:twilightforest.tips.crumble_horn": [
+      "것입니다"
+    ],
+    "twilightforest:twilightforest.tips.magic_leaves": [
+      "것입니다"
+    ],
+    "twilightforest:twilightforest.tips.netherite_axe": [
+      "것입니다"
+    ],
+    "twilightforest:twilightforest.tips.the_walls": [
+      "당신"
+    ],
+    "twilightforest:twilightforest.tips.trollber_ripening": [
+      "것입니다"
+    ],
+    "twilightforest:twilightforest.tips.vanishing_block": [
+      "것입니다"
+    ],
+    "ars_nouveau:ars_nouveau.familiar.owned": [
+      "를 가지고 있"
+    ],
+    "ars_nouveau:ars_nouveau.glyph_desc.glyph_extract": [
+      "에 의해"
+    ],
+    "ars_nouveau:ars_nouveau.glyph_desc.glyph_snare": [
+      "에 의해"
+    ],
+    "ars_nouveau:ars_nouveau.not_enough_exp": [
+      "을 위한"
+    ],
+    "ars_nouveau:ars_nouveau.page.threads": [
+      "를 가지고 있"
+    ],
+    "ars_nouveau:ars_nouveau.spell.validation.adding.action_augmentation_policy": [
+      "에 의해"
+    ],
+    "ars_nouveau:ars_nouveau.spell.validation.exists.action_augmentation_policy": [
+      "에 의해"
+    ],
+    "ars_nouveau:ars_nouveau.spell.validation.exists.action_augmentation_policy.zero": [
+      "에 의해"
+    ],
+    "ars_nouveau:ars_nouveau.spell.validation.exists.augment_compatibility": [
+      "에 의해"
+    ],
+    "ars_nouveau:ars_nouveau.tome_flavor.lufia_tome": [
+      "당신"
+    ],
+    "ars_nouveau:ars_nouveau.tooltip.scryers_oculus": [
+      "여러분"
+    ],
+    "ars_nouveau:ars_nouveau.whirlisprig.ignore": [
+      "것입니다"
+    ],
+    "ars_nouveau:tooltip.wixie_shard2": [
+      "를 위한"
+    ],
+    "ars_nouveau:whirlisprig.content": [
+      "것입니다"
+    ],
+    "ars_nouveau:whirlisprig.diverse_enough": [
+      "것입니다"
+    ]
+  },
+  "errors": []
+}

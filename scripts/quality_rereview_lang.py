@@ -86,10 +86,21 @@ def main() -> int:
     writes: dict[Path, dict[str, str]] = {}
     for namespace in namespaces:
         output_path = output_root / namespace / "lang/ko_kr.json"
-        current = json.loads(output_path.read_text(encoding="utf-8"))
-        baseline = json.loads(
-            git_text(
-                scope["baseline_commit"], f"{PACK_ASSETS}/{namespace}/lang/ko_kr.json"
+        # 한국어 파일이 아예 없던 모드는 빈 기준에서 시작해 새 키만 채운다.
+        is_new = namespace in scope.get("new_language_namespaces", [])
+        current = (
+            json.loads(output_path.read_text(encoding="utf-8"))
+            if output_path.exists() or not is_new
+            else {}
+        )
+        baseline = (
+            {}
+            if is_new
+            else json.loads(
+                git_text(
+                    scope["baseline_commit"],
+                    f"{PACK_ASSETS}/{namespace}/lang/ko_kr.json",
+                )
             )
         )
         # 큰 네임스페이스는 `<이름>__NN.json`으로 나눠 받으며, 이름 순서대로 겹쳐 쓴다.
@@ -133,7 +144,8 @@ def main() -> int:
             )
             for key, value in revisions.items():
                 if key in source_data:
-                    if source_data[key] not in {baseline[key], current[key], value}:
+                    known = {baseline.get(key), current.get(key), value}
+                    if source_data[key] not in known:
                         errors.append(f"{source}:{key}: 작업 원본이 산출물과 달라요")
                     source_data[key] = value
             writes[source_path] = source_data
@@ -179,6 +191,7 @@ def main() -> int:
         return 1
     if args.write_output:
         for path, data in writes.items():
+            path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(
                 json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
             )

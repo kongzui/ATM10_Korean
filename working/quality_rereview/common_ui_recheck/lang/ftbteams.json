@@ -1,0 +1,19 @@
+{
+  "ftbteams.player_already_in_party": "'%s' 님은 이미 파티에 속해 있습니다!",
+  "ftbteams.not_in_party": "만들거나 가입한 파티가 없습니다!",
+  "ftbteams.not_member": "%s 님은 %s의 팀원이 아닙니다!",
+  "ftbteams.not_officer": "%s 님은 %s의 관리자가 아닙니다!",
+  "ftbteams.kicked_no_lives": "파티에 남은 목숨이 없어 사망한 %s 님을 추방했습니다!",
+  "ftbteams.api_override": "이 모드팩에서는 인벤토리의 '내 팀' 버튼으로만 파티를 생성할 수 있습니다!",
+  "ftbteams.gui.kick": "%s 님 추방",
+  "ftbteams.gui.kick.confirm": "%s 님을 추방하시겠습니까?",
+  "ftbteams.gui.promote": "%s 님을 관리자로 임명",
+  "ftbteams.gui.promote.confirm": "%s 님을 관리자로 임명하시겠습니까?",
+  "ftbteams.gui.demote": "%s 님 강등",
+  "ftbteams.gui.demote.confirm": "%s 님을 강등하시겠습니까?",
+  "ftbteams.gui.remove_ally": "%s 님과의 동맹 해제",
+  "ftbteams.gui.remove_ally.confirm": "%s 님과의 동맹을 해제하시겠습니까?",
+  "ftbteams.message.invited": "%s 님에게 초대를 보냈습니다",
+  "ftbteams.message.add_ally": "%s 님이 이제 내 팀의 동맹이 되었습니다!",
+  "ftbteams.not_invited": "%s에 초대받지 않았습니다!"
+}

@@ -1,0 +1,88 @@
+{
+  "family": "항상 보는 공통 UI 재점검",
+  "rank": 2,
+  "status": "completed",
+  "baseline_commit": "ec70c1dd",
+  "quest_files": [],
+  "language_namespaces": [
+    "jei",
+    "jade",
+    "ftbquests",
+    "ftbchunks",
+    "ftbteams",
+    "ftbultimine",
+    "ftbessentials",
+    "ftbfiltersystem",
+    "journeymap",
+    "curios",
+    "waystones",
+    "naturescompass",
+    "explorerscompass",
+    "ftblibrary",
+    "twilightforest",
+    "repurposed_structures",
+    "ars_nouveau"
+  ],
+  "language_sources": {
+    "jei": [
+      "working/common_ui/jei/jei/ko_kr.json"
+    ],
+    "jade": [
+      "working/common_ui/jade/jade/ko_kr.json"
+    ],
+    "ftbquests": [
+      "working/common_ui/atm10_common/ftbquests/ko_kr.json"
+    ],
+    "ftbchunks": [
+      "working/common_ui/map_team/ftbchunks/ko_kr.json"
+    ],
+    "ftbteams": [
+      "working/common_ui/map_team/ftbteams/ko_kr.json"
+    ],
+    "ftbultimine": [
+      "working/common_ui/convenience/ftbultimine/ko_kr.json"
+    ],
+    "ftbessentials": [
+      "working/ftb_essentials_filters/ftbessentials/ko_kr.json"
+    ],
+    "ftbfiltersystem": [
+      "working/ftb_essentials_filters/ftbfiltersystem/ko_kr.json"
+    ],
+    "journeymap": [
+      "working/common_ui/map_team/journeymap/ko_kr.json"
+    ],
+    "curios": [
+      "working/common_ui/curios_effects/curios/ko_kr.json"
+    ],
+    "waystones": [
+      "working/waystones/ko_kr.json",
+      "working/common_ui/compass/waystones/ko_kr.json"
+    ],
+    "naturescompass": [
+      "working/common_ui/compass/naturescompass/ko_kr.json"
+    ],
+    "explorerscompass": [
+      "working/common_ui/compass/explorerscompass/ko_kr.json",
+      "working/common_ui/compass/explorerscompass/structure_overrides.json",
+      "working/common_ui/compass/explorerscompass/structure_fallbacks.json"
+    ],
+    "twilightforest": [
+      "working/twilight_forest/twilightforest/ko_kr.json"
+    ],
+    "repurposed_structures": [
+      "working/repurposed_structures/ko_kr.json"
+    ],
+    "ars_nouveau": [
+      "working/ars_nouveau/ars_nouveau/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [],
+  "new_language_namespaces": [
+    "ftblibrary"
+  ],
+  "name_sync_only": [
+    "twilightforest",
+    "repurposed_structures",
+    "ars_nouveau"
+  ]
+}

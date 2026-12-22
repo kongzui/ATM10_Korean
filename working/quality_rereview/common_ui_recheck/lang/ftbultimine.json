@@ -1,0 +1,6 @@
+{
+  "ftbultimine.info.denied_tool": "이 도구는 허용되지 않습니다",
+  "ftbultimine.client_settings.overlay.require_sneak_for_menu.tooltip": "켜면 Ultimine 키를 누를 때 웅크리기까지 해야 모양 메뉴가 표시됩니다.",
+  "ftbultimine.server_settings.costs_limits.require_valid_tool_for_block.tooltip": "켜면 손에 든 도구가 Ultimine 대상 블록을 정상적으로 캘 수 있어야 합니다.\n즉, 그 블록의 드롭 아이템을 얻을 수 있는 도구여야 합니다.\n'Ultimine 사용 시 도구 필요'도 참고하세요.",
+  "ftbultimine.server_settings.misc.cancel_on_block_break_fail.tooltip": "고급 설정: 파괴 불가능한 블록이 발견되면 그 블록을 건너뛰는 대신 채굴을 중단합니다."
+}

@@ -1,0 +1,13 @@
+{
+  "commands.waystones.list.at_distance": "%d블록 거리에 있음",
+  "commands.waystones.waystone_not_found": "이 위치에서 웨이스톤을 찾을 수 없습니다.",
+  "waystones.configuration.general.restrictedWaystones.tooltip": "다른 플레이어의 편집을 막을 웨이스톤 생성 유형 목록입니다. PLAYER는 그 웨이스톤의 소유자만 편집할 수 있게 하는 특별한 유형입니다.",
+  "waystones.configuration.general.allowEveryoneToManageGlobalWaystones.tooltip": "켜면 모든 플레이어가 전체 공개 웨이스톤을 관리할 수 있습니다.",
+  "waystones.configuration.teleports.enableCosts.tooltip": "끄면 모든 경험치 비용이 사라집니다. 더 세밀하게 제어하려면 warpRequirements를 참조하세요.",
+  "waystones.configuration.teleports.enableCooldowns.tooltip": "끄면 모든 쿨타임이 사라집니다. 더 세밀하게 제어하려면 warpRequirements를 참조하세요.",
+  "waystones.configuration.teleports.enableDurability.tooltip": "끄면 워프 스톤의 내구도가 감소하지 않습니다.",
+  "waystones.configuration.teleports.enableModifiers.tooltip": "켜면 워프 수정자 아이템으로 순간이동할 때 상태 효과를 적용할 수 있습니다.",
+  "waystones.configuration.compatibility.fixVanillaTeleportBug.tooltip": "켜면 바닐라와 다른 모드를 포함한 모든 엔티티 순간이동에 Waystones의 엔티티 순간이동 패킷 수정 사항을 적용합니다.",
+  "waystones.configuration.general.warpPlateCooldownTime.tooltip": "엔티티가 도착 지점인 워프 플레이트에서 다시 순간이동하려면 그 플레이트를 벗어나 있어야 하는 시간(틱)입니다.",
+  "waystones.configuration.worldGen.nameGenerationPresets.tooltip": "이 이름들은 PRESET 이름 생성 모드에 사용됩니다. 자세한 내용은 nameGenerationMode 설정을 참조하세요."
+}

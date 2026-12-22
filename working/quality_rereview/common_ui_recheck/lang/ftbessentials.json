@@ -1,0 +1,12 @@
+{
+  "ftbessentials.muted": "관리자에게 음소거당해 채팅을 사용할 수 없습니다!",
+  "ftbessentials.flight.disabled": "비행을 비활성화했습니다",
+  "ftbessentials.flight.enabled": "비행을 활성화했습니다",
+  "ftbessentials.god_mode.disabled": "무적 모드를 비활성화했습니다",
+  "ftbessentials.god_mode.enabled": "무적 모드를 활성화했습니다",
+  "ftbessentials.kit.cooldown_reset": "키트 %s의 쿨타임을 초기화했습니다(대상 UUID: %s)",
+  "ftbessentials.kit.cooldown_reset_all": "모든 플레이어의 키트 %s 쿨타임을 초기화했습니다",
+  "ftbessentials.speed_boost.none": "%s에게 적용된 속도 증가가 없습니다",
+  "ftbessentials.leaderboard.no_data": "데이터가 없습니다!",
+  "ftbessentials.home.show_home": "%s: %s 떨어져 있음"
+}

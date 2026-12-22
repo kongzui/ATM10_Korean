@@ -1,0 +1,15 @@
+{
+  "jei.chat.error.no.cheat.permission.op": "OP 권한(/op)이 있는 플레이어",
+  "jei.config.client.bookmarks.addBookmarksToFrontEnabled.description": "켜면 새 북마크를 목록 맨 앞에 추가하고, 끄면 맨 뒤에 추가합니다.",
+  "jei.config.client.bookmarks.bookmarkOutputAsRecipe.description": "켜면 제작법 결과물에서 북마크 키를 누를 때 재료 대신 제작법을 북마크합니다.",
+  "jei.config.client.tooltips.bookmarkTooltipFeatures.description": "북마크 툴팁의 추가 기능입니다.",
+  "jei.config.client.tooltips.enableRecipesGuiIngredientsSummary.description": "결과물의 툴팁에 제작에 필요한 재료 요약을 표시합니다.",
+  "jei.config.client.lookups.lookupFluidContentsEnabled.description": "유체가 든 아이템의 제작법을 조회할 때 그 유체의 제작법도 조회합니다.",
+  "jei.config.client.lookups.lookupBlockTagsEnabled.description": "아이템 태그를 검색할 때 아이템에 포함된 기본 블록의 태그도 포함합니다.",
+  "jei.config.client.search": "검색",
+  "jei.config.client.ingredientList.layoutMode.description": "RECTANGULAR는 제외된 격자 칸을 잘라내면서도 페이지 탐색 컨트롤은 재료 격자에 맞춰 정렬합니다. MAXIMIZE_AVAILABLE_SPACE는 제외 영역을 피해 페이지 탐색 컨트롤의 크기와 위치를 조절할 수 있습니다.",
+  "jei.config.client.bookmarkList.layoutMode.description": "RECTANGULAR는 제외된 격자 칸을 잘라내면서도 페이지 탐색 컨트롤은 북마크 격자에 맞춰 정렬합니다. MAXIMIZE_AVAILABLE_SPACE는 제외 영역을 피해 페이지 탐색 컨트롤의 크기와 위치를 조절할 수 있습니다.",
+  "jei.config.debug.debug.logSuffixTreeStats.description": "JEI 디버깅을 돕기 위해 검색에 사용되는 접미사 트리 정보를 기록합니다.",
+  "description.jei.wooden.door.2": "문을 클릭하면 열려 있던 문은 닫히고 닫혀 있던 문은 열립니다.",
+  "description.jei.wooden.door.3": "나무 문은 레드스톤 회로로 열거나 닫을 수 있습니다."
+}

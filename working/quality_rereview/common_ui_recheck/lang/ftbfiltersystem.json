@@ -1,0 +1,7 @@
+{
+  "item.ftbfiltersystem.smart_filter.tooltip.2": "웅크린 채 우클릭: 보조 손의 아이템으로 필터 테스트",
+  "ftbfiltersystem.message.parse_failed": "필터를 분석하지 못했습니다: %s",
+  "ftbfiltersystem.message.matched": "필터와 일치합니다: %s",
+  "ftbfiltersystem.message.not_matched": "필터와 일치하지 않습니다: %s",
+  "filter.ftbfiltersystem.item_tag.tooltip": "아이템 태그와 비교하며, 그 태그에 속한 아이템이 일치합니다.\n텍스트 입력란에서 표시할 아이템 태그를 검색할 수 있습니다."
+}
