@@ -14,7 +14,7 @@ navigation:
 <ItemLink id="quartz_cluster" />을 평면으로 부숩니다. 다 자라지 않은 서투스 봉오리가 아무것도 나오지
 않는 대신 <ItemLink id="certus_quartz_dust" />를 떨어뜨린다는, 수상할 만큼 고마운 특성을 이용해 필터링합니다.
 
-<ItemLink id="flawless_budding_quartz" />을 사용하면 완전히 자동으로 작동합니다. 흠 있는, 금 간, 손상된
+<ItemLink id="flawless_budding_quartz" />을 사용하면 완전히 자동으로 작동합니다. 흠 있는, 깎여나간, 손상된
 싹 틔우는 서투스 석영을 사용하면 블록을 수동으로 교체해야 합니다. 또는
 [반자동 서투스 농장](semiauto-certus-farm.md)과 [고급 서투스 농장](advanced-certus-farm.md)에서 설명하는
 방식으로 자동화할 수 있습니다.

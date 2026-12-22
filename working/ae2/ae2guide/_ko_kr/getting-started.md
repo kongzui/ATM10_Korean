@@ -44,7 +44,7 @@ Applied Energistics 2를 시작하려면 먼저 [운석](ae2-mechanics/meteorite
 <ItemLink id="certus_quartz_dust" /> 1개가 나옵니다. 완전히 자란 군집을 부수면
 <ItemLink id="certus_quartz_crystal" /> 4개가 나오며, 행운을 사용하면 수량이 늘어납니다.
 
-싹 틔우는 서투스 석영 블록에는 흠잡을 데 없는, 흠 있는, 금 간, 손상된 총 4개 등급이 있습니다.
+싹 틔우는 서투스 석영 블록에는 흠잡을 데 없는, 흠 있는, 깎여나간, 손상된 총 4개 등급이 있습니다.
 
 <GameScene zoom="4" background="transparent">
 <ImportStructure src="assets/assemblies/budding_blocks.snbt" />

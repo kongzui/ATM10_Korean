@@ -441,7 +441,8 @@
 | Processing Pattern | 가공 패턴 | 아이템명 | AE2와 애드온 | 확정 | Advanced Processing Pattern은 `고급 가공 패턴`. `처리 패턴` X |
 | Spatial IO | 공간 입출력 | 기술 용어 | AE2와 가이드 | 확정 | `공간 I/O` X. IO Port는 `입출력 포트` |
 | Multiblock | 멀티블록 | 기술 용어 | AE2와 애드온, 퀘스트 | 확정 | `다중 블록` X |
-| Chipped Budding Certus Quartz | 금 간 싹 틔우는 서투스 석영 | 블록명 | AE2 | 확정 | 바닐라 `금 간 모루`와 맞춤. `깎인`은 Cut Certus Quartz에만 씀 |
+| Chipped Budding Certus Quartz | 깎여나간 싹 틔우는 서투스 석영 | 블록명 | AE2 | 확정 | 모드 내장 한국어를 따름. `깎인`은 Cut Certus Quartz에만 씀. `금 간` X |
+| Return Inventory (패턴 공급기) | 반환 슬롯 | UI 용어 | AE2 | 확정 | 완성품이 돌아와 네트워크로 들어가는 칸. 가이드의 return slots와 같은 이름 |
 | Facade | 덮개 | 부품명 | AE2 | 확정 | `가림판` X |
 | Types (저장 셀) | 종류 | UI 용어 | AE2와 애드온 | 확정 | `유형` X. 셀 하나에 담는 서로 다른 아이템 수 |
 | Of (저장 셀 용량) | / | UI 용어 | AE2 | 확정 | `0 / 1024 바이트`처럼 숫자 사이에 들어감. `의`로 옮기면 순서가 어긋남 |
