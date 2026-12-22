@@ -1,0 +1,30 @@
+{
+  "family": "Occultism",
+  "rank": 25,
+  "status": "completed",
+  "baseline_commit": "83287934",
+  "quest_files": [
+    "chapters/occultism.snbt"
+  ],
+  "language_namespaces": [
+    "occultism",
+    "bibliowoods",
+    "ars_ocultas"
+  ],
+  "language_sources": {
+    "occultism": [
+      "working/occultism/occultism/ko_kr.json"
+    ],
+    "bibliowoods": [
+      "working/bibliocraft_family/bibliowoods_ko_kr.json"
+    ],
+    "ars_ocultas": [
+      "working/ars_nouveau/ars_ocultas/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [],
+  "guide_files": [
+    "resourcepack/ATM10_Korean/assets/ars_nouveau/patchouli_books/worn_notebook/ko_kr/entries/gem.json",
+    "resourcepack/ATM10_Korean/assets/ars_nouveau/patchouli_books/worn_notebook/ko_kr/entries/spirit_jar.json"
+  ]
+}

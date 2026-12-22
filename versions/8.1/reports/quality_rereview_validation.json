@@ -145,6 +145,12 @@
       "kubejs_files": 0,
       "guide_files": 0
     },
+    "quality_rereview_occultism": {
+      "language_keys": 14422,
+      "quest_keys": 164,
+      "kubejs_files": 0,
+      "guide_files": 2
+    },
     "quality_rereview_pack_progress": {
       "language_keys": 13,
       "quest_keys": 2023,
@@ -615,9 +621,9 @@
     "project/working/quality_rereview/ars_nouveau/quests/building_tips.json": "b9038b11f07838b89001f75ad1f81e9a1ca789516347f37551da6021adf977c6",
     "instance/config/ftbquests/quests/lang/en_us/chapters/building_tips.snbt_merged": "29e12c23a4ea29ffd2e0191f1e3c309ccc0aefccc86899d8855bd44be5c26e87",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/building_tips.snbt": "09db68b1be90f28c8fac1ab26edcbc57e1680de76dbde5fcf46ea30620baf7c0",
-    "project/working/quality_rereview/ars_nouveau/quests/occultism.json": "23a29e418685bef859184d97f718365b562ace403a93991fd27e02511a163621",
+    "project/working/quality_rereview/ars_nouveau/quests/occultism.json": "adc94b7583c9895278318ac222ec742ee73b84e53ec281b737b9b0e2f0235d1b",
     "instance/config/ftbquests/quests/lang/en_us/chapters/occultism.snbt_merged": "b5d0f5c751b548360769d34038d50346c2c97904a7f8766b187949aaa1f4e6b2",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/occultism.snbt": "a91b6dd02cacc1e14a70a60e0c8bff0eccffed034ca52384e315f3c80a4d6434",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/occultism.snbt": "718dcd4a2ba08aed40515e14da85c5b4312ecfbf17e7dcca46252399dd50724d",
     "output/resourcepack/ATM10_Korean/assets/ars_nouveau/lang/ko_kr.json": "b64371a06e8ed4979202bdadaf98c8b74a18b1902441aa2f5083eb7621cb1eb7",
     "output/resourcepack/ATM10_Korean/assets/ars_additions/lang/ko_kr.json": "d245a10e3de14b066e4bd28d3d3020e88d3739c068d920dead29e0740efb5655",
     "output/resourcepack/ATM10_Korean/assets/ars_elemancy/lang/ko_kr.json": "bf6a3cc53fedb8c0342269056923a17c61a2d524ef85fe1d7eadd877f8f41d7e",
@@ -625,13 +631,13 @@
     "output/resourcepack/ATM10_Korean/assets/ars_creo/lang/ko_kr.json": "0b7c67e455398328aa5972f45b4812ef0b03d83ccf6f69d18defc57fa199396a",
     "output/resourcepack/ATM10_Korean/assets/ars_controle/lang/ko_kr.json": "a63ea1f4b80a97a6c27810391f8ccb75a65eb3ad43a84201543cdfa0888c7f27",
     "output/resourcepack/ATM10_Korean/assets/ars_technica/lang/ko_kr.json": "c621de83a9cc8d5a20af1afc9ce20fd6f4c1aec98bed8298ef67890c3288982f",
-    "output/resourcepack/ATM10_Korean/assets/ars_ocultas/lang/ko_kr.json": "c5b9727dfaba574996a702324c19042e63f40c97cc88f754934620dacaedf9d7",
+    "output/resourcepack/ATM10_Korean/assets/ars_ocultas/lang/ko_kr.json": "99b68ef1cade92cc498bf47270d17497687c76842e4ae94ac85eb224be24f067",
     "output/resourcepack/ATM10_Korean/assets/ars_unification/lang/ko_kr.json": "6a2a1c9744cc050e08f132fd38ffaeedc74f3a327fca0efee11376f366c67a4b",
     "output/resourcepack/ATM10_Korean/assets/not_enough_glyphs/lang/ko_kr.json": "1b8aceaad2d47bb81302b526129b4b9b1a844e5ae7d3ef25fb553991ea4f2190",
     "output/resourcepack/ATM10_Korean/assets/starbunclemania/lang/ko_kr.json": "aae319bcb6982c3e1ea23f92d48d1499060aa2b186c2c5f51c151bb6d6920433",
     "output/resourcepack/ATM10_Korean/assets/ars_nouveau/patchouli_books/worn_notebook/ko_kr/categories/ars_ocultas.json": "19b5577f7aa88fc75cbbb7aab512f70103897ffcc12e6d4f6480b28ed3eed3c7",
-    "output/resourcepack/ATM10_Korean/assets/ars_nouveau/patchouli_books/worn_notebook/ko_kr/entries/gem.json": "78b7d5907c97b95866bd5d219c04d11894e3a5d8930bdbbb27b8a32dff2ff92c",
-    "output/resourcepack/ATM10_Korean/assets/ars_nouveau/patchouli_books/worn_notebook/ko_kr/entries/spirit_jar.json": "6a0cd041aedc88a4ae71d11195f4449058e3e67b3077a5acb254edaba02a8dcc",
+    "output/resourcepack/ATM10_Korean/assets/ars_nouveau/patchouli_books/worn_notebook/ko_kr/entries/gem.json": "33683bdf2f2b9b7c7abd67b10ea066c090ca2e283698ba36159ea73370c86952",
+    "output/resourcepack/ATM10_Korean/assets/ars_nouveau/patchouli_books/worn_notebook/ko_kr/entries/spirit_jar.json": "e67ee0c4a2b7e87a7a31fd01a48e7ba44f47dd1f96a84fa6afc58826a82c62e1",
     "project/working/quality_rereview/ars_nouveau/scope.json": "bd0cfa0e2a9906f124b3c92bf4392dc38617cf65cb40ae4f1cf7c75ee27bc7a7",
     "project/working/quality_rereview/artifacts_relics/quests/artifacts.json": "91763f50686537946d08355452a83555643a1b4ce5f294ac534d091f0e64a42d",
     "instance/config/ftbquests/quests/lang/en_us/chapters/artifacts.snbt_merged": "c8d5509f1f9e70a0a872e7fe4f67b5f42b1b6c988f2a2eb22abe1e9de863aa5e",
@@ -1044,6 +1050,10 @@
     "project/working/quality_rereview/mystical_2/quests/elmystical_agriculturerr.json": "580f6e146b33b14d52fae1c27b3a8abb9001ae143df2578221ce82f8db634ae7",
     "output/resourcepack/ATM10_Korean/assets/enderio/lang/ko_kr.json": "d833d6e1f2b67a6eb20cf0d161d52bbaab2ed0a755ba8f28ac53191e0a492b0a",
     "project/working/quality_rereview/mystical_2/scope.json": "061a90e18bc1e658c9d77408311847ba16b92e96077c5f5ccc50f325a8c8d58c",
+    "project/working/quality_rereview/occultism/quests/occultism.json": "a1071631fc193fdc775499b69c1ccac4c3c3c627d4844defe2922f2f56ba3461",
+    "output/resourcepack/ATM10_Korean/assets/occultism/lang/ko_kr.json": "5e4a6aed563cd5df7c0c0e7b861fb9b0b5c73be7fd20ead23488bbbc01db3ada",
+    "output/resourcepack/ATM10_Korean/assets/bibliowoods/lang/ko_kr.json": "10b85cb60299c0066b48f7f3a1b4ebcf6dc93e2d6f6c997b1b7966ed3c6cf355",
+    "project/working/quality_rereview/occultism/scope.json": "f0bc30497a12da745003c0a2017fc3e12809b013351db3637207c81269481a31",
     "project/working/quality_rereview/pack_progress/quests/chapter.json": "231b52f1d0f3c11da4aa9a010b72a4e04e4160fb3046856b6b3f2d5a3ab44b9d",
     "instance/config/ftbquests/quests/lang/en_us/chapter.snbt_merged": "6f7651123dc99df4d4cea36ff39a4f9d18bbe2f651d8250f61f60070795e47ef",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapter.snbt": "4300d66c7605bfd5bb492d836e27afec10288b69a1fd7931fbf46344864c858f",
@@ -1439,6 +1449,6 @@
     "output/resourcepack/ATM10_Korean/assets/pneumaticcraft/patchouli_books/book/ko_kr/entries/components/plastic.json": "efd558e114e9eaefd407daf33806ce12aa7d0ee814bb1838840614efb0a48268",
     "output/resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/arc_furnace.txt": "2697c41dffc6935f359fa56d6df88a437c53a4b870e226f672407b47d0bac7b7",
     "project/working/quality_rereview/user_feedback_2/scope.json": "b0ebcee1868180d9cfe9ae101aba2b698562f4a2cb6f2dd3e8ffc044c7651a54",
-    "project/working/ftbquests/8.1_overrides.json": "5b4db259beb39f2cc45157a2c752a69006ef39b8ca1fa25a0c27f55eb4251c56"
+    "project/working/ftbquests/8.1_overrides.json": "d044a3ef851fa8555610caed025074c33dd6b20d5d6c5d3221930ea64d3fd8dd"
   }
 }

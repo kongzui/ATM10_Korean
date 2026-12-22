@@ -731,6 +731,27 @@
 | Hippocampus Slapper / Amphithere Macuahuitl | 히포캄푸스 철썩이 / 암피테레 마쿠아후이틀 | 아이템명 | Ice and Fire와 퀘스트 | 확정 | |
 | Gorgon Temple | 고르곤 신전 | 구조물 | Ice and Fire, 탐험가의 나침반 | 확정 | `고르곤 사원` X |
 
+### 품질 재검수 25순위 · Occultism
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Spirit / Soul | 정령 / 영혼 | 개념 | Occultism 계열과 퀘스트 | 확정 | Dictionary of Spirits는 `정령 사전`. `영혼 사전` X |
+| Foliot / Djinni / Afrit / Marid | 폴리엇 / 지니 / 아프리트 / 마리드 | 정령 등급 | Occultism 계열과 퀘스트 | 확정 | `폴리오`, `증류주` X |
+| Otherworld / The Other Place | 이계 / 저편 | 장소 | Occultism 계열과 퀘스트 | 확정 | |
+| Otherstone / Otherrock / Otherworld·Otherplanks ~ | 이계석 / 이계암 / 이계나무 ~ | 블록 이름 | Occultism, BiblioWoods와 퀘스트 | 확정 | `내세석`, `내세나무`, `기타 판자` X |
+| Iesnium | 이에스늄 | 재료 | Occultism 계열과 퀘스트 | 확정 | `이스늄` X |
+| Sacrificial Bowl / Golden Ritual Bowl / Sacrificial Altar | 제물 그릇 / 황금 의식 그릇 / 제물 제단 | 블록 이름 | Occultism, Ars Ocultas와 퀘스트 | 확정 | `희생의 그릇`, `희생 제단` X |
+| Book of Binding / Book of Calling | 속박의 책 / 부름의 책 | 아이템명 | Occultism과 퀘스트 | 확정 | |
+| Unbound ~(이름) | 풀려난 ~ | 몹 이름 | Occultism과 퀘스트 | 확정 | 문장에서는 `속박하지 않은` |
+| Crusher / Smelter / Crystallizer / Transporter / Janitor | 분쇄꾼 / 제련꾼 / 결정화꾼 / 운반꾼 / 청소부 | 정령 직업 | Occultism과 퀘스트 | 확정 | 기계 `분쇄기` 등과 구분 |
+| Familiar | 사역마 | 몹 분류 | Occultism과 퀘스트 | 확정 | `익숙한 ~` X. Greedy는 `욕심쟁이` |
+| Pentacle / Infusion·Binding·Possession Ritual | 마법진 / 주입·속박·빙의 의식 | 개념 | Occultism과 퀘스트 | 확정 | 마법진 이름은 한국어로(`아비아르의 원` 등) |
+| Storage Actuator / Stabilizer / Accessor / Dimensional Matrix | 저장소 작동기 / 저장소 안정기 / 저장소 접속기 / 차원 매트릭스 | 블록 이름 | Occultism과 퀘스트 | 확정 | Actuator Base는 `베이스` |
+| Dimensional Mineshaft / Battlefield | 차원 갱도 / 차원 전장 | 블록 이름 | Occultism과 퀘스트 | 확정 | `차원 수갱` X |
+| Demon's Dream / Tallow / Third Eye | 악마의 꿈 / 동물 기름 / 제3의 눈 | 이름 | Occultism과 퀘스트 | 확정 | `악령의 꿈`, `수지` X |
+| Spiritfire / Spirit Attuned Gem / Divination Rod | 정령불 / 정령 조율 보석 / 점술 막대 | 이름 | Occultism, Ars Nouveau 낡은 공책과 퀘스트 | 확정 | |
+| Occult / Occultist | 비술 / 비술사 | 개념 | Occultism | 확정 | `오컬트` X. 모드명은 원문 |
+
 ### 보류 해소 · 2026-09-29
 
 바닐라 한국어 파일, 모드 JAR 내장 한국어, 한국어 Minecraft 위키·나무위키와 모드 설명을 확인해 정했다.
