@@ -9,7 +9,17 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
-다음 작업은 3순위 재점검이에요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+다음 작업은 4순위 재점검이에요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+
+## 재검수 3순위 재점검 · Sophisticated 계열 · 게임 적용 완료, 배포 대기
+
+- [x] 언어 4개 1,137키 중 186키 수정. 모드 내장 한국어와 같던 291키도 다시 심사해 43키 수정.
+- [x] 정반대로 번역된 압축 버튼 1개 교정, 헷갈리던 블록 이름과 통·상자 부위 이름 정리.
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 3파일 선택 적용.
+- [ ] 4~6순위를 같은 방법으로 다시 검수.
+- [ ] 8.1-stable.21을 만들지 사용자와 결정.
+
+[재검수 보고](versions/8.1/reports/quality_rereview_sophisticated_2.md).
 
 ## 재검수 2순위 재점검 · 항상 보는 공통 UI · 게임 적용 완료, 배포 대기
 
@@ -17,8 +27,7 @@
 - [x] 인벤토리 왼쪽 위 톱니바퀴(FTB Library)가 영어로 나오던 문제를 확인하고 113키 새로 번역.
 - [x] 나침반에서 영어로 나오던 구조물 22개 이름 추가, 모드 파일끼리 다르던 이름 4개 통일.
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 16파일 선택 적용.
-- [ ] 3~6순위를 같은 방법으로 다시 검수.
-- [ ] 8.1-stable.21을 만들지 사용자와 결정.
+- [x] 3순위 재점검 진행.
 
 [재검수 보고](versions/8.1/reports/quality_rereview_common_ui_recheck.md).
 

@@ -133,6 +133,12 @@
       "kubejs_files": 0,
       "guide_files": 0
     },
+    "quality_rereview_sophisticated_2": {
+      "language_keys": 1137,
+      "quest_keys": 0,
+      "kubejs_files": 0,
+      "guide_files": 0
+    },
     "quality_rereview_user_feedback": {
       "language_keys": 0,
       "quest_keys": 467,
@@ -1098,11 +1104,12 @@
     "output/resourcepack/ATM10_Korean/assets/refinedstorage_jei_integration/lang/ko_kr.json": "eeaa6a9727ab67723a6ae7b7421d621cdc322cebb981bb7ec0ae13769d853204",
     "output/resourcepack/ATM10_Korean/assets/refinedstorage_mekanism_integration/lang/ko_kr.json": "bb7b41db8de36ed7c47327ff7625c1596915414142d40a17af0fccb0715d1388",
     "project/working/quality_rereview/refined_storage/scope.json": "7220d3dec002f95344994c6391447727aae2bc9d236a8f1c4b49e7f6b843882f",
-    "output/resourcepack/ATM10_Korean/assets/sophisticatedcore/lang/ko_kr.json": "5bab8b973cc10da73df38cdd09d66ce7be74cb3372b75a1efd163fa83fcaaba0",
-    "output/resourcepack/ATM10_Korean/assets/sophisticatedbackpacks/lang/ko_kr.json": "cbf2bd2bf0d52f4ea09775c1b923c9a770e411f648c7a8e703769d9e5e57d866",
-    "output/resourcepack/ATM10_Korean/assets/sophisticatedstorage/lang/ko_kr.json": "4772443fd536e75d6193fc5cdfc512148c2756e686ae9a3780de031cc99f23e5",
+    "output/resourcepack/ATM10_Korean/assets/sophisticatedcore/lang/ko_kr.json": "378553ec99b2d452180ef16ca0cbbfc7f4b2fa50e92cf722b186b5d643d280e4",
+    "output/resourcepack/ATM10_Korean/assets/sophisticatedbackpacks/lang/ko_kr.json": "5b6b6354d2f18d28ba34e72bf798cd205e9e7a7ecef1df3eb5b611e184babfb0",
+    "output/resourcepack/ATM10_Korean/assets/sophisticatedstorage/lang/ko_kr.json": "a3148a53afd664df89c5f052101771b858f6bc7b235a447863775d99ad6c2a35",
     "output/resourcepack/ATM10_Korean/assets/sophisticatedstorageinmotion/lang/ko_kr.json": "106ecda22c12e907adb062c2b6c54f8867d15dbb783b8dab032f3dc0bf2797fe",
     "project/working/quality_rereview/sophisticated/scope.json": "e6ebf3f6d6d372168a4d3a9d390748bc5e7a251df9a3bd72dedd0be4e54d06cf",
+    "project/working/quality_rereview/sophisticated_2/scope.json": "9b7012cf100c22681b83f9ea6299430e9d56d35f64fe97a3480275ac07b02f67",
     "project/working/quality_rereview/user_feedback/quests/forbidden__arcanus.json": "f19f57ad232a0170a5661c9adbd44483d97ab3e275aeb6199c59f21ba1f0c1e8",
     "instance/config/ftbquests/quests/lang/en_us/chapters/forbidden__arcanus.snbt_merged": "6e21b03c5a8fad0a808cbc377d6809a4f698fc0e615b0a76425a33728dcbe1f1",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/forbidden__arcanus.snbt": "0fa2f7e660f76446be3056407716b10f0c27e4a78906b780b28077e2b39010c5",

@@ -412,6 +412,12 @@
 | Glassblower / Carpenters Table / Loom Table / Tinkering Table / Mason Table / Alchemy Bench / Botanist's Workbench | 유리공 작업대 / 목수 작업대 / 직조 작업대 / 땜장이 작업대 / 석공 작업대 / 연금술 작업대 / 식물학자 작업대 | 블록명 | Chipped 및 연동 업그레이드 | 확정 | Sophisticated의 Chipped 업그레이드 이름도 이 블록 이름을 따름 |
 | Slowness | 속도 감소 | Minecraft 공식 효과명 | 전체 프로젝트 | 확정 | 1.21 바닐라 표기. `둔화`, `구속`과 섞지 않음 |
 | Limited Barrel | 제한된 통 | 블록명 | Sophisticated Storage | 확정 | 설정 이름도 아이템 이름과 같게 씀 |
+| Upgrade Base | 업그레이드 베이스 | 아이템명 | Sophisticated Backpacks·Storage, Silent Gear | 확정 | 2026-12-22 `업그레이드 기반 부품`에서 변경. `마법 부여 베이스`와 같은 표기 |
+| Storage Link / Storage Connector | 저장소 연결기 / 저장소 이음 블록 | 블록명 | Sophisticated Storage | 확정 | 앞은 떨어진 저장소를 제어기에 무선으로 잇고, 뒤는 저장소 사이 빈칸을 메움. `저장소 연결 장치` X |
+| Accent·Trim / Main (통·상자·배낭 부위) | 테두리 / 본체 | UI 용어 | Sophisticated 계열 | 확정 | `장식 테이블`의 `장식`과 구분 |
+| Swap (도구·무기) | 교체 | 기능 용어 | Sophisticated Backpacks | 확정 | 도구 교체 업그레이드의 버튼·키 이름도 `전환`이 아니라 `교체` |
+| No Sort | 정렬 제외 | UI 용어 | Sophisticated 계열 | 확정 | `미정렬` X |
+| Uncraftable (압축 업그레이드) | 압축 해제할 수 있는 | 기능 용어 | Sophisticated 계열 | 확정 | `제작할 수 없는`이 아니라 다시 풀 수 있다는 뜻 |
 
 ### 품질 재검수 4순위 · 인벤토리·정보·가이드 UI
 
