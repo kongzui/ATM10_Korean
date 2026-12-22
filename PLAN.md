@@ -9,12 +9,11 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
-## 재검수 17순위 · Draconic Evolution · 저장소 반영 완료, 게임 적용 대기
+## 재검수 17순위 · Draconic Evolution · 게임 적용 완료, 배포 대기
 
 - [x] 언어 735키 중 261키, 퀘스트 254키 중 54키와 Apotheosis 퀘스트 1키 수정.
 - [x] `용검`·`원자로 안정기`처럼 갈린 이름과 뒤바뀐 수치·오역 정리.
-- [x] 재검수·저장소 검증 통과.
-- [ ] 마인크래프트를 끈 뒤 3파일 선택 적용과 전체 검증 재실행.
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 3파일 선택 적용.
 - [ ] 단계 B의 마지막 일인 AE2·Mekanism 재점검.
 
 [재검수 보고](versions/8.1/reports/quality_rereview_draconic.md).

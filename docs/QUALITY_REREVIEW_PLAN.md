@@ -378,7 +378,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | A | 1~6 | 1 완료(stable.8), 2 완료(1부 stable.9, 2부 stable.11), 3 완료(stable.12), 4 완료(stable.13), 5 완료(stable.14), 6 완료(stable.15) |
 | 후속 | 1·2순위 용어 교체 | 완료(stable.10). `솔라리움`만 Ender IO 계열 때 교체 |
 | 제보 | 사용자 제보 수정 | 완료(stable.19). 계열 순서와 별개 |
-| B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~16 완료(게임 적용, 배포 대기), 17 완료(게임 적용·배포 대기). AE2·Mekanism 재점검 남음 |
+| B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~17 완료(게임 적용, 배포 대기). AE2·Mekanism 재점검 남음 |
 | C | 18~30 | 미착수 |
 | D | 31~39 | 미착수 |
 | E | 40~41 | 미착수 |
@@ -406,13 +406,12 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 14 | Productive Bees·Trees | 언어 3개 5,326키, 퀘스트 721키, 가이드 112파일 | 언어 1,991(+새 번역 27), 퀘스트 247, 가이드 63파일 94곳 | 언어 3,335, 퀘스트 474, 가이드 49파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_productive.md) |
 | 15 | 전력 | 언어 6개 1,540키, 퀘스트 110키, 가이드 121파일 | 언어 104, 퀘스트 18, 가이드 40파일 80곳 | 언어 1,436, 퀘스트 92, 가이드 81파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_power.md) |
 | 16 | Modern Industrialization 계열 | 언어 3개 2,230키, 퀘스트 183키, 가이드 39파일 | 언어 238, 퀘스트 28, 가이드 34파일 138곳 | 언어 1,992, 퀘스트 155, 가이드 5파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_modern_industrialization.md) |
-| 17 | Draconic Evolution | 언어 1개 735키, 퀘스트 254키 | 언어 261, 퀘스트 54(+Apotheosis 1) | 언어 474, 퀘스트 200 | 대기(게임 적용 전) | [보고](../versions/8.1/reports/quality_rereview_draconic.md) |
+| 17 | Draconic Evolution | 언어 1개 735키, 퀘스트 254키 | 언어 261, 퀘스트 54(+Apotheosis 1) | 언어 474, 퀘스트 200 | 대기 | [보고](../versions/8.1/reports/quality_rereview_draconic.md) |
 
 ### 단계 B에 남은 일
 
 17순위까지 새 검수는 끝났고 작업 트리에 남은 초안은 없어요.
 
-- 17순위는 마인크래프트가 실행 중이어서 게임에 적용하지 못했어요. 게임을 끈 뒤 3파일을 적용하고 전체 검증을 다시 실행해요.
 - 남은 마지막 일은 AE2(7순위)와 Mekanism(8순위) 재점검이에요.
 - 1·7·8·9순위 퀘스트는 농담 말투 기준을 정하기 전에 합쇼체로 통일했어요. 합쇼체로 바뀌어 딱딱해진 농담이
   있는지 7·8순위 재점검 때 함께 확인해요.

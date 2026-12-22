@@ -423,6 +423,7 @@
     "config/ftbquests/quests/lang/ko_kr/chapters/aether.snbt": "f8c327d695bf9f2379361f110e9da6c067a354824eb18c38dda661000ebf6089",
     "config/ftbquests/quests/lang/ko_kr/chapters/aether.snbt_merged": "f8c327d695bf9f2379361f110e9da6c067a354824eb18c38dda661000ebf6089",
     "config/ftbquests/quests/lang/ko_kr/chapters/allthemodium.snbt_merged": "821153d8e9ee0130da2ecb9650cde9128f0eefeed37c41b2fe75c709b81aa5e1",
+    "config/ftbquests/quests/lang/ko_kr/chapters/apotheosis_2.snbt": "7819a4650703fb903b8111dc1a6faf787e64ca86d7881e7fb06e906fe6ddd3db",
     "config/ftbquests/quests/lang/ko_kr/chapters/apotheosis_2.snbt_merged": "33c2c8295a46a28592a157bd880ca6bb9cdf302c455fd172239c91ff008a5dfa",
     "config/ftbquests/quests/lang/ko_kr/chapters/apotheosis_gear.snbt_merged": "fd84c35877437a7b10faad7f57f8040ca71d3b623da8809d2418f533bdacf2db",
     "config/ftbquests/quests/lang/ko_kr/chapters/apothic_enchanting.snbt_merged": "6696b8f4e3f62d12166603317cf197d786b33456ca045d06386cf2365ac3b18f",
@@ -445,7 +446,7 @@
     "config/ftbquests/quests/lang/ko_kr/chapters/create.snbt_merged": "649c5dd44e2490dceb1086be0eb9fe134698f2e87b53e923214ce49f453a0a5a",
     "config/ftbquests/quests/lang/ko_kr/chapters/deeper_and_darker.snbt": "d6f937c50d15aaa0baf4be0851565f1e0f9e751b0d7f5e8f4b51f975428d5342",
     "config/ftbquests/quests/lang/ko_kr/chapters/deeper_and_darker.snbt_merged": "d6f937c50d15aaa0baf4be0851565f1e0f9e751b0d7f5e8f4b51f975428d5342",
-    "config/ftbquests/quests/lang/ko_kr/chapters/draconic_evolution.snbt": "d7d3d293c0f35ca9440832baa0a252fda5146ad2173092f4c9c0d46a8eef54e1",
+    "config/ftbquests/quests/lang/ko_kr/chapters/draconic_evolution.snbt": "dfbae5d52b6fa0b91f9a96e1e476d5957b7c160b118dd92810406a353158f06f",
     "config/ftbquests/quests/lang/ko_kr/chapters/draconic_evolution.snbt_merged": "d7d3d293c0f35ca9440832baa0a252fda5146ad2173092f4c9c0d46a8eef54e1",
     "config/ftbquests/quests/lang/ko_kr/chapters/elmystical_agriculturerr.snbt_merged": "0a93b6e776258c80d9d054c7a67454ee33e402e0d86c899539b6577a6a543b09",
     "config/ftbquests/quests/lang/ko_kr/chapters/eternal_starlight.snbt": "27d67da06aba00cf57a57fa31aeafea9ca4249a1f02120cf472cbe653dc22ff9",
@@ -1835,7 +1836,7 @@
   },
   "matches": [],
   "counts": {
-    "quest_files": 959,
+    "quest_files": 960,
     "kubejs_files": 873,
     "quest_chapters": 66
   }

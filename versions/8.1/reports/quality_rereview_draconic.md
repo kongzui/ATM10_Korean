@@ -50,7 +50,6 @@
 - `verify_quality_rereview.py`와 `ruff` 통과. 유지한 언어 키 45개를 무작위로 다시 확인했고 퀘스트는 전부 읽었어요.
 - 게임이 켜지며 퀘스트 언어 파일을 합쳐 표시 경로 감사 4개의 해시가 달라졌어요. 합쳐진 내용이 직전 커밋 `4b5741e6`의 산출물과 같은
   것을 확인하고 갱신했어요.
-- 게임이 실행 중이라 월드·지도 파일이 계속 바뀌어서 `verify_stable_release.py --version 8.1 --no-write`를 그대로는 통과시킬 수 없었어요.
-  인스턴스 변경 비교만 첫 스냅샷으로 고정해 실행했고 나머지 검사는 모두 통과했어요.
-- **게임 적용 대기**: 마인크래프트가 실행 중이어서 적용하지 않았어요. 게임을 끈 뒤 3파일(`draconicevolution` 언어,
-  `draconic_evolution`·`apotheosis_2` 퀘스트)을 적용하고 전체 검증을 다시 실행해야 해요.
+- 처음에는 마인크래프트가 실행 중이어서 적용을 미뤘고, 게임을 끈 뒤 3파일(`draconicevolution` 언어,
+  `draconic_evolution`·`apotheosis_2` 퀘스트)을 선택 적용했어요. 계획 밖 변경은 없고 저장소와 게임 파일이 같아요.
+- 적용 뒤 표시 경로 감사 4개를 갱신하고 `verify_stable_release.py --version 8.1 --no-write`를 통과했어요.
