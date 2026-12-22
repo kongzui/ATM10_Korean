@@ -34,6 +34,8 @@ PLACEHOLDER_RE = re.compile(r"%(?:\d+\$)?[a-zA-Z%]|\{\d+\}")
 FORMAT_RE = re.compile(r"[&§][0-9a-fk-or]", re.IGNORECASE)
 PATCHOULI_TAG_RE = re.compile(r"\$\([^)]*\)")
 NUMBER_RE = re.compile(r"\d+(?:[.,]\d+)*")
+# Immersive Engineering 설명서의 링크·설정 태그에서 화면에 보이는 글만 떼어 낼 때 써요.
+MANUAL_VISIBLE_RE = re.compile(r"^(<link;[^;>]*;)[^;>]*|^(<config;b;[^;>]*)[^>]*")
 JS_STRING_RE = re.compile(r"'(?:\\.|[^'\\\n])*'|\"(?:\\.|[^\"\\\n])*\"")
 
 
@@ -207,6 +209,14 @@ def same_guide_shape(new: object, old: object, where: str) -> None:
         raise ValueError(f"{where}: 문자열이 아닌 가이드 값이 바뀌었어요")
 
 
+def guide_tags(text: str) -> list[str]:
+    """태그 목록을 돌려줘요. 번역할 수 있는 링크·설정 태그의 보이는 글은 비교에서 빼요."""
+    return [
+        MANUAL_VISIBLE_RE.sub(lambda match: match.group(1) or match.group(2), tag)
+        for tag in TAG_RE.findall(text)
+    ]
+
+
 def markdown_guide_errors(
     new: str, old: str, where: str, expected_numbers: list[str] | None = None
 ) -> list[str]:
@@ -218,6 +228,8 @@ def markdown_guide_errors(
     new = new.replace("\r\n", "\n")
     old = old.replace("\r\n", "\n")
     errors = []
+    if guide_tags(new) != guide_tags(old):
+        errors.append(f"{where}: 태그가 기준과 달라요")
     new_meta = FRONT_MATTER_RE.match(new)
     old_meta = FRONT_MATTER_RE.match(old)
     if bool(new_meta) != bool(old_meta) or (
@@ -227,7 +239,6 @@ def markdown_guide_errors(
     ):
         errors.append(f"{where}: 제목 밖의 front matter가 바뀌었어요")
     for label, pattern in (
-        ("태그", TAG_RE),
         ("인라인 코드", INLINE_CODE_RE),
         ("링크", LINK_TARGET_RE),
         ("이미지", IMAGE_TARGET_RE),

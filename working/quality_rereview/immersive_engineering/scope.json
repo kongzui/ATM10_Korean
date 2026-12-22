@@ -1,0 +1,225 @@
+{
+  "family": "Immersive Engineering",
+  "rank": 26,
+  "status": "completed",
+  "baseline_commit": "2495f4a5",
+  "quest_files": [
+    "chapters/immersive_engineering.snbt"
+  ],
+  "language_namespaces": [
+    "immersiveengineering"
+  ],
+  "language_sources": {
+    "immersiveengineering": [
+      "working/immersive_engineering/immersiveengineering/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [],
+  "guide_files": [
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/accumulator_backpack.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/accumulators.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/alloy_kiln.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/arc_furnace.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/assembler.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/automated_engineers_workbench.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/automaton_wolves.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/balloon.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/basic_metal_products.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/basic_tools.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/basic_wiring.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/blueprints.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/bottling_machine.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/buzzsaw.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/catwalks.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/charging_station.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/chemical_thrower.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/chutes.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/circuit_breakers.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/clinker_brick.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/coke_and_graphite.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/coke_oven.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/collapsible_glider.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/concrete.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/conveyor_belts.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/crafting_components.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/crude_blast_furnace.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/crusher.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/current_transformer.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/diesel_generator.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/doors_and_trapdoors.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/ear_defenders.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/electromagnet.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/engineered_bricks.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/engineered_lighting.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/engineers_circuit_workbench.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/engineers_crafting_table.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/engineers_skyhook.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/engineers_toolbox.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/engineers_workbench.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/esoteric_components.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/excavator.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/external_heater.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/feedthrough_insulators.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/fermenter.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/fluid_outlet.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/fluid_pipes.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/fluid_pump.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/fluid_router.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/garden_cloche.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/gunpowder_barrels.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/heavy_plated_shield.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/hempcrete.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/improved_blast_furnace.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/industrial_byproducts.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/industrial_dyes.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/industrial_fluids.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/industrial_hemp.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/introduction.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/item_batcher.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/item_hatch.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/item_router.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/jerrycan.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/kinetic_generators.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/large_constructions.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/lightning_rod.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/logic_unit.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/machine_components.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/machine_interface.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/maintenance_kit.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/metal_constructions.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/metal_press.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/mineral_deposits.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/mining_drill.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/mixer.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/ores.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/other_engineers.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/pipe_valve.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/posts_and_wallmounts.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/radio_tower.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/railgun.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/razor_wire.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/redstone_probe.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/redstone_state_cells.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/redstone_switchboard.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/redstone_timer.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/redstone_wiring.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/refinery.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/resin_and_duroplast.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/resonanz_observer.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/revolver.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/revolver_cartridges.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/sawmill.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/scaffolding_and_ladders.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/shaders.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/signs.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/silo.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/siren.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/slag_products.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/squeezer.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/storage_barrels.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/storage_crates.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/storage_minecarts.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/storage_shelf.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/strip_curtains.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/tank.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/tesla_coil.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/thermoelectric_generator.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/transformers.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/treated_wood.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/turntable.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/turrets.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/warning_signs.txt",
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/windows.txt"
+  ],
+  "guide_number_exceptions": {
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/assembler.txt": {
+      "numbers": [
+        "18",
+        "2",
+        "3",
+        "3",
+        "3"
+      ],
+      "reason": "설명서 문장을 다시 옮기며 숫자 표기가 달라짐. 영어의 수 낱말(two, three 등)을 숫자로 적어 원문의 숫자 표기와 개수가 다름"
+    },
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/automated_engineers_workbench.txt": {
+      "numbers": [
+        "2"
+      ],
+      "reason": "설명서 문장을 다시 옮기며 숫자 표기가 달라짐. 영어의 수 낱말(two, three 등)을 숫자로 적어 원문의 숫자 표기와 개수가 다름"
+    },
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/basic_tools.txt": {
+      "numbers": [
+        "2"
+      ],
+      "reason": "설명서 문장을 다시 옮기며 숫자 표기가 달라짐. 영어의 수 낱말(two, three 등)을 숫자로 적어 원문의 숫자 표기와 개수가 다름"
+    },
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/doors_and_trapdoors.txt": {
+      "numbers": [
+        "06",
+        "15",
+        "1961"
+      ],
+      "reason": "설명서 문장을 다시 옮기며 숫자 표기가 달라짐. 숫자는 영어 원문과 같음"
+    },
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/fermenter.txt": {
+      "numbers": [
+        "2"
+      ],
+      "reason": "설명서 문장을 다시 옮기며 숫자 표기가 달라짐. 영어의 수 낱말(two, three 등)을 숫자로 적어 원문의 숫자 표기와 개수가 다름"
+    },
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/large_constructions.txt": {
+      "numbers": [
+        "1"
+      ],
+      "reason": "설명서 문장을 다시 옮기며 숫자 표기가 달라짐. 영어의 수 낱말(two, three 등)을 숫자로 적어 원문의 숫자 표기와 개수가 다름"
+    },
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/machine_components.txt": {
+      "numbers": [
+        "1"
+      ],
+      "reason": "설명서 문장을 다시 옮기며 숫자 표기가 달라짐. 영어의 수 낱말(two, three 등)을 숫자로 적어 원문의 숫자 표기와 개수가 다름"
+    },
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/mixer.txt": {
+      "numbers": [
+        "2"
+      ],
+      "reason": "설명서 문장을 다시 옮기며 숫자 표기가 달라짐. 영어의 수 낱말(two, three 등)을 숫자로 적어 원문의 숫자 표기와 개수가 다름"
+    },
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/silo.txt": {
+      "numbers": [
+        "15",
+        "2",
+        "24",
+        "3",
+        "41472",
+        "6",
+        "6"
+      ],
+      "reason": "설명서 문장을 다시 옮기며 숫자 표기가 달라짐. 영어의 수 낱말(two, three 등)을 숫자로 적어 원문의 숫자 표기와 개수가 다름"
+    },
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/siren.txt": {
+      "numbers": [
+        "3"
+      ],
+      "reason": "설명서 문장을 다시 옮기며 숫자 표기가 달라짐. 영어의 수 낱말(two, three 등)을 숫자로 적어 원문의 숫자 표기와 개수가 다름"
+    },
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/squeezer.txt": {
+      "numbers": [
+        "2"
+      ],
+      "reason": "설명서 문장을 다시 옮기며 숫자 표기가 달라짐. 영어의 수 낱말(two, three 등)을 숫자로 적어 원문의 숫자 표기와 개수가 다름"
+    },
+    "resourcepack/ATM10_Korean/assets/immersiveengineering/manual/ko_kr/tank.txt": {
+      "numbers": [
+        "1",
+        "15",
+        "2",
+        "4",
+        "4",
+        "512"
+      ],
+      "reason": "설명서 문장을 다시 옮기며 숫자 표기가 달라짐. 영어의 수 낱말(two, three 등)을 숫자로 적어 원문의 숫자 표기와 개수가 다름"
+    }
+  }
+}

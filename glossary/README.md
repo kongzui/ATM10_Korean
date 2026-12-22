@@ -773,6 +773,26 @@
 | Spiritfire / Spirit Attuned Gem / Divination Rod | 정령불 / 정령 조율 보석 / 점술 막대 | 이름 | Occultism, Ars Nouveau 낡은 공책과 퀘스트 | 확정 | |
 | Occult / Occultist | 비술 / 비술사 | 개념 | Occultism | 확정 | `오컬트` X. 모드명은 원문 |
 
+### 품질 재검수 26순위 · Immersive Engineering
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| LV / MV / HV ~(이름) | LV / MV / HV ~ | 전압 등급 | Immersive Engineering과 퀘스트 | 확정 | `저압`, `중압`, `고압` X. 문장에서는 `저전압`, `중전압`, `고전압` |
+| Engineer's ~ | 공학자의 ~ | 이름 요소 | Immersive Engineering과 퀘스트 | 확정 | `엔지니어의 ~` X |
+| Hempcrete | 헴프크리트 | 블록 이름 | Immersive Engineering | 확정 | `대마크리트` X |
+| Industrial Squeezer / Industrial Fermenter | 산업용 압착기 / 산업용 발효기 | 기계명 | Immersive Engineering과 퀘스트 | 확정 | 문장에서는 `압착기`, `발효기`로 줄여 씀 |
+| Arc Furnace / Bottling Machine / Garden Cloche | 아크로 / 병입기 / 원예용 온실 | 기계명 | Immersive Engineering과 퀘스트 | 확정 | |
+| Item Batcher | 아이템 일괄 처리기 | 기계명 | Immersive Engineering과 퀘스트 | 확정 | `배치 처리기` X |
+| Current Transformer | 계기용 변류기 | 블록 이름 | Immersive Engineering | 확정 | `변압기`(Transformer)와 구분 |
+| Sawmill | 제재기 | 기계명 | Immersive Engineering과 퀘스트 | 확정 | 장소처럼 읽히는 `제재소` X |
+| Cartridge / Empty Casing / Empty Shell | 카트리지 / 빈 탄피 / 빈 산탄 탄피 | 탄약 이름 | Immersive Engineering과 퀘스트 | 확정 | `탄약통`, `빈 포탄` X |
+| Projectile(설계도 분류) | 발사체 | 이름 요소 | Immersive Engineering과 퀘스트 | 확정 | `일반 발사체`, `특수 발사체`. `투사체` X |
+| Circuit Backplane / Additional Augers | 회로 기판 / 추가 드릴 날 | 부품 이름 | Immersive Engineering과 퀘스트 | 확정 | `백플레인`, `오거` X |
+| Mineral Deposit / Mineral Vein | 광물 매장지 / 광맥 | 개념 | Immersive Engineering | 확정 | `광상` X |
+| Port(멀티블록) | 포트 | UI·구조 용어 | Immersive Engineering과 퀘스트 | 확정 | Connection은 `연결부` |
+| Machinist / Structural Engineer / Outfitter | 기계공 / 구조 공학자 / 의상 제작자 | 주민 직업 | Immersive Engineering과 퀘스트 | 확정 | |
+| Commando / Fusilier / Bulwark | 코만도 / 퓨질리어 / 불워크 | 몹 이름 | Immersive Engineering과 퀘스트 | 확정 | |
+
 ### 보류 해소 · 2026-09-29
 
 바닐라 한국어 파일, 모드 JAR 내장 한국어, 한국어 Minecraft 위키·나무위키와 모드 설명을 확인해 정했다.

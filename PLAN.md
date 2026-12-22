@@ -9,7 +9,16 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
-1~25순위가 끝났어요. 다음 계열은 26순위 Immersive Engineering이에요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+1~26순위가 끝났어요. 다음 계열은 27순위 PneumaticCraft예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+
+## 재검수 26순위 · Immersive Engineering
+
+- [x] 언어 1,952키 가운데 351키, 퀘스트 245키 가운데 140키, 설명서 114쪽 가운데 110쪽 수정.
+- [x] `고압`과 `HV`, `탄약통`과 `카트리지`처럼 섞인 이름을 하나로 맞추고 설명서 본문과 퀘스트 설명의 번역투를 다시 씀.
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 112파일 선택 적용.
+- [ ] 다음 배포판(stable.22)에 포함.
+
+[재검수 보고](versions/8.1/reports/quality_rereview_immersive_engineering.md).
 
 ## 재검수 25순위 · Occultism
 
@@ -105,6 +114,7 @@
 - [x] 단계 C 23순위 Ice and Fire 재검수(아래).
 - [x] 단계 C 24순위 차원·보스 6종 재검수(아래).
 - [x] 단계 C 25순위 Occultism 재검수(아래).
+- [x] 단계 C 26순위 Immersive Engineering 재검수(아래).
 
 [배포 안내](docs/releases/8.1-stable.21.md).
 
