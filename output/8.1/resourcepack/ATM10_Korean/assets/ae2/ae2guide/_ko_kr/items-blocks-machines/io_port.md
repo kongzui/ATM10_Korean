@@ -31,7 +31,7 @@ ME 입출력 포트는 [저장 셀](../items-blocks-machines/storage_cells.md)�
 ME 입출력 포트는 다음 [업그레이드](upgrade_cards.md)를 지원합니다.
 
 *   <ItemLink id="speed_card" />는 작업당 이동량을 늘립니다.
-*   <ItemLink id="redstone_card" />는 강한 신호, 약한 신호 또는 펄스당 한 번 작동하는 레드스톤 제어를 추가합니다.
+*   <ItemLink id="redstone_card" />는 신호가 있을 때, 신호가 없을 때 또는 펄스당 한 번 작동하는 레드스톤 제어를 추가합니다.
 
 ## 제작법
 

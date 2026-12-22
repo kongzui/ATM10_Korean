@@ -39,7 +39,7 @@ navigation:
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="2.3 3 2.3" max="2.7 3.3 2.7">
-        (4) 레벨 방출기: 조약돌과 원하는 수량으로 설정하고 "수량이 한도 미만일 때 방출"로 지정했습니다.
+        (4) 레벨 방출기: 조약돌과 원하는 수량으로 설정하고 "수치가 설정값 미만이면 신호를 보냅니다"로 지정했습니다.
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="1 2 3" max="2 3 2">
@@ -62,7 +62,7 @@ navigation:
 * <ItemLink id="annihilation_plane" /> (1)은 설정 GUI가 없지만 효율과 내구성 마법을 부여하여 전력 소모를 줄일 수 있습니다.
 * <ItemLink id="storage_bus" /> (2)는 기본 설정입니다.
 * <ItemLink id="toggle_bus" /> (3)은 반드시 주 네트워크가 아니라 석영 섬유의 서브네트워크 쪽에 있어야 합니다. 그렇지 않으면 토글할 때마다 주 네트워크가 재부팅됩니다.
-* <ItemLink id="level_emitter" /> (4)는 원하는 아이템과 수량으로 설정하고 "수량이 한도 미만일 때 방출"로 지정했습니다.
+* <ItemLink id="level_emitter" /> (4)는 원하는 아이템과 수량으로 설정하고 "수치가 설정값 미만이면 신호를 보냅니다"로 지정했습니다.
 * <ItemLink id="interface" /> (5)는 기본 설정입니다.
 
 ## 작동 원리

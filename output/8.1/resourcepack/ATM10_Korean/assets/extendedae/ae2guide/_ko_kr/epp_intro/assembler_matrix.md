@@ -28,7 +28,7 @@ item_ids:
 </Row>
 
 조립기 매트릭스는 <ItemLink id="ae2:molecular_assembler" />와 <ItemLink id="ae2:pattern_provider" />를 합친 멀티블록 구조물입니다.
-ME 네트워크에 <ItemLink id="ae2:crafting_accelerator" />가 충분하다면 많은 제작 작업을 동시에 실행하면서 채널도 절약할 수 있습니다.
+ME 네트워크에 <ItemLink id="ae2:crafting_accelerator" />이 충분하다면 많은 제작 작업을 동시에 실행하면서 채널도 절약할 수 있습니다.
 
 ## 구조
 

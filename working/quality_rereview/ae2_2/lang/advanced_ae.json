@@ -1,0 +1,14 @@
+{
+  "item.advanced_ae.adv_processing_pattern": "고급 가공 패턴",
+  "gui.tooltips.advanced_ae.AttackSpeedTooltip": "공격 속도를 %s만큼 높입니다.",
+  "gui.tooltips.advanced_ae.AutoFeedTooltip": "ME 시스템에 있는 음식을 자동으로 먹도록 설정할 수 있습니다.",
+  "gui.tooltips.advanced_ae.AutoStockTooltip": "인벤토리에 지정한 수량의 아이템을 유지하도록 설정할 수 있습니다.",
+  "gui.tooltips.advanced_ae.HpBufferTooltip": "최대 체력이 +%s 늘어납니다.",
+  "gui.tooltips.advanced_ae.LavaImmunityTooltip": "용암과 불에 면역이 됩니다.",
+  "gui.tooltips.advanced_ae.LuckTooltip": "행운을 %s만큼 높입니다.",
+  "gui.tooltips.advanced_ae.MagnetTooltip": "월드의 아이템을 인벤토리로 끌어오도록 설정할 수 있습니다. 최대 범위는 %s입니다.",
+  "gui.tooltips.advanced_ae.ReachTooltip": "도달 거리를 %s만큼 늘립니다.",
+  "gui.tooltips.advanced_ae.StrengthTooltip": "힘을 %s만큼 높입니다.",
+  "gui.tooltips.advanced_ae.SwimSpeedTooltip": "수영 속도를 높입니다.",
+  "gui.tooltips.advanced_ae.RegulateOn": "필터 수량을 넘는 아이템은 다시 반입합니다"
+}

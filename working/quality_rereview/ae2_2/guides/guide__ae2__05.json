@@ -1,0 +1,98 @@
+{
+  "ae2/getting-started.md": [
+    {
+      "old": "흠 있는, 깎인, 손상된 총",
+      "new": "흠 있는, 금 간, 손상된 총"
+    },
+    {
+      "old": "ME는 물질 에너지(Matter Energy)의 약자이며, 영어로는 각 글자를 따로 읽습니다.",
+      "new": "ME는 '엠이'라고 읽으며, 물질 에너지(Matter Energy)의 약자입니다."
+    },
+    {
+      "old": "괴짜 과학자가 만든 다중 블록 상자와",
+      "new": "괴짜 과학자가 만든 멀티블록 상자와"
+    },
+    {
+      "old": "1.  ME 드라이브를 놓습니다.",
+      "new": "1.  ME 드라이브를 놓으세요."
+    },
+    {
+      "old": "에너지 수용기에 에너지를 공급합니다.",
+      "new": "에너지 수용기에 에너지를 공급하세요."
+    },
+    {
+      "old": "ME 제작 터미널을 설치합니다.",
+      "new": "ME 제작 터미널을 설치하세요."
+    },
+    {
+      "old": "5.  저장 셀을 ME 드라이브에 넣습니다.",
+      "new": "5.  저장 셀을 ME 드라이브에 넣으세요."
+    },
+    {
+      "old": "6.  이익을 누립니다.",
+      "new": "6.  이득!"
+    },
+    {
+      "old": "7.  터미널 설정을 이것저것 조정합니다.",
+      "new": "7.  터미널 설정을 이것저것 만져 보세요."
+    },
+    {
+      "old": "8.  궁극의 힘과 능력을 만끽합니다.",
+      "new": "8.  궁극의 힘과 능력을 만끽하세요."
+    },
+    {
+      "old": "아직 꽤 작다는 사실을 깨닫습니다.",
+      "new": "아직 꽤 작다는 사실을 깨달으세요."
+    }
+  ],
+  "ae2/items-blocks-machines/annihilation_plane.md": [
+    {
+      "old": "몇 개에 높은 수준의 행운을 부여해",
+      "new": "몇 개에 말도 안 되게 높은 행운을 부여해"
+    },
+    {
+      "old": "다시 말해 *드롭 아이템을 기준으로*",
+      "new": "다시 말하지만 *드롭 아이템을 기준으로*"
+    }
+  ],
+  "ae2/items-blocks-machines/budding_certus.md": [
+    {
+      "old": "흠 있는, 깎인, 손상된 블록의 4등급",
+      "new": "흠 있는, 금 간, 손상된 블록의 4등급"
+    },
+    {
+      "old": "흠 있는, 깎인, 손상된 싹 틔우는 서투스 블록에서는",
+      "new": "흠 있는, 금 간, 손상된 싹 틔우는 서투스 블록에서는"
+    },
+    {
+      "old": "흠 있는, 깎인, 손상된 싹 틔우는 서투스 블록은 이전",
+      "new": "흠 있는, 금 간, 손상된 싹 틔우는 서투스 블록은 이전"
+    }
+  ],
+  "ae2/items-blocks-machines/cables.md": [
+    {
+      "old": "중요하게도 **채널은",
+      "new": "특히 알아 두세요. **채널은"
+    },
+    {
+      "old": "동작을 일부 덮어씁니다.",
+      "new": "규칙을 약간 바꿉니다."
+    }
+  ],
+  "ae2/items-blocks-machines/charger.md": [
+    {
+      "old": "<ItemLink id=\"charged_certus_quartz_crystal\" />은 <ItemLink id=\"certus_quartz_crystal\" />으로 만들고,",
+      "new": "충전기에서 <ItemLink id=\"charged_certus_quartz_crystal\" />은 <ItemLink id=\"certus_quartz_crystal\" />으로,"
+    },
+    {
+      "old": "[플루익스 연구원](fluix_researcher.md)의 작업소 블록이기도",
+      "new": "[플루익스 연구원](fluix_researcher.md)의 직업 블록이기도"
+    }
+  ],
+  "ae2/items-blocks-machines/controller.md": [
+    {
+      "old": "다중 블록 제어기는",
+      "new": "멀티블록 제어기는"
+    }
+  ]
+}

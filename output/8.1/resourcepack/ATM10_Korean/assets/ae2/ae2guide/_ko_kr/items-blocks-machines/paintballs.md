@@ -96,8 +96,8 @@ item_ids:
   <ItemImage id="red_lumen_paint_ball" scale="4" />
 </Row>
 
-일반 페인트볼과 똑같이 작동하지만 <ItemLink id="matter_cannon" />으로 쏜 자국에서 빛이 납니다.
-조명탄 발사기처럼 쓸 만합니다.
+일반 페인트볼과 똑같이 작동하지만 <ItemLink id="matter_cannon" />로 쏜 자국에서 빛이 납니다.
+조명탄 총 비슷하게 쓸 수 있겠네요.
 
 ## 제작법
 

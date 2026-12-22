@@ -1,0 +1,72 @@
+{
+  "family": "ae2_2",
+  "files": {
+    "chapters/applied_energistics_2.snbt": {
+      "english_keys": 175,
+      "translated_keys": 175,
+      "revised": 21,
+      "kept": 154,
+      "revised_keys": [
+        "quest.140DE53DC0FCD9F4.quest_subtitle",
+        "quest.16299B9AE87257DC.quest_subtitle",
+        "quest.1710B3D05215A71E.quest_desc",
+        "quest.1B686954D34A0F23.quest_subtitle",
+        "quest.1F7DFA5AA65F2812.quest_desc",
+        "quest.2077D64428E9C067.quest_subtitle",
+        "quest.2F16B6A173525277.quest_desc",
+        "quest.2FB231069D2E4E77.quest_desc",
+        "quest.30E853CE699E669B.quest_desc",
+        "quest.3E3DF8E967D95DB0.quest_desc",
+        "quest.460A8F17F3ED6CAF.quest_subtitle",
+        "quest.525F25F4ADE45B50.quest_subtitle",
+        "quest.5CD8D169181C7339.quest_desc",
+        "quest.5CD8D169181C7339.quest_subtitle",
+        "quest.6144202A97C6CD1C.quest_desc",
+        "quest.6144202A97C6CD1C.quest_subtitle",
+        "quest.69B7DE2283B4EE6C.quest_subtitle",
+        "quest.6E15447FC3D678E0.quest_subtitle",
+        "quest.6E15447FC3D678E0.title",
+        "quest.7C40F1963FC5BF65.quest_desc",
+        "task.7E0D9E6342295AB0.title"
+      ]
+    },
+    "chapters/extended__advanced_ae.snbt": {
+      "english_keys": 91,
+      "translated_keys": 91,
+      "revised": 24,
+      "kept": 67,
+      "revised_keys": [
+        "quest.03164C4C7813CE2B.quest_desc",
+        "quest.09F43EB79DDBD127.title",
+        "quest.0D8B4DAB82ABEF9D.title",
+        "quest.12749A25600C7FF3.quest_desc",
+        "quest.12749A25600C7FF3.title",
+        "quest.14FC9E4A3C80C0AE.quest_desc",
+        "quest.14FC9E4A3C80C0AE.title",
+        "quest.18499D33BA12A8A9.quest_desc",
+        "quest.18499D33BA12A8A9.quest_subtitle",
+        "quest.1A20BBBAFBEDF911.title",
+        "quest.1B90B94D07BBDD09.quest_desc",
+        "quest.27FC0C092EE00532.quest_subtitle",
+        "quest.34FBD04361657724.quest_subtitle",
+        "quest.3972EE0ECB215843.quest_desc",
+        "quest.3CF32F2314839B1D.quest_desc",
+        "quest.3CF32F2314839B1D.title",
+        "quest.48357A7486125C52.quest_desc",
+        "quest.52CD31F48715B17C.quest_desc",
+        "quest.55DFC96B4CDBFA7D.title",
+        "quest.56DE217FEAE3F036.quest_desc",
+        "quest.56DE217FEAE3F036.quest_subtitle",
+        "quest.7725CB7D0AE55180.quest_desc",
+        "quest.78215D704E6095B0.quest_desc",
+        "quest.7E35ED5B30697722.quest_desc"
+      ]
+    }
+  },
+  "english_keys": 266,
+  "translated_keys": 266,
+  "revised": 45,
+  "kept": 221,
+  "remaining_style_signals": {},
+  "errors": []
+}

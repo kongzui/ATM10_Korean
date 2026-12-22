@@ -17,7 +17,7 @@ ME 고급 패턴 공급기에 아이템을 보낼 위치를 알려 주려면 해
 
 <ItemImage id="advanced_ae:adv_pattern_encoder" scale="4"></ItemImage>
 
-인코딩된 처리 패턴을 왼쪽 슬롯에 넣으면 패턴을 디코딩하고 모든 원재료를 목록으로 표시합니다.
+인코딩된 가공 패턴을 왼쪽 슬롯에 넣으면 패턴을 디코딩하고 모든 원재료를 목록으로 표시합니다.
 
 ![고급 패턴 인코더 GUI](../pic/ape_pattern.png)
 

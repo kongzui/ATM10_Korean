@@ -81,6 +81,7 @@ Mekanism 1,821키, Twilight Forest 1,764키, JourneyMap 1,371키, Mahou Tsukai 1
 | 15 | 전력: Powah·Flux·Extreme Reactors·Ender IO | 1,540 | 110 | 3·4 | Powah·Flux·Ender IO GPT |
 | 16 | Modern Industrialization 계열 | 2,230 | 183 | 3·4 | 그룹명 음역, 가이드북 |
 | 17 | Draconic Evolution | 735 | 254 | 3·4 | 최종 장비·반응로 안내 |
+| 7 재점검 | Applied Energistics 2와 애드온 | 언어 17개 2,099키, 퀘스트 266키, 가이드 223파일 | 언어 139, 퀘스트 45, 가이드 86파일 209곳 | 언어 1,960, 퀘스트 221, 가이드 137파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_ae2_2.md) |
 
 ### 단계 C. 많이 선택하는 대형 콘텐츠
 
@@ -378,7 +379,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | A | 1~6 | 1 완료(stable.8), 2 완료(1부 stable.9, 2부 stable.11), 3 완료(stable.12), 4 완료(stable.13), 5 완료(stable.14), 6 완료(stable.15) |
 | 후속 | 1·2순위 용어 교체 | 완료(stable.10). `솔라리움`만 Ender IO 계열 때 교체 |
 | 제보 | 사용자 제보 수정 | 완료(stable.19). 계열 순서와 별개 |
-| B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~17 완료(게임 적용, 배포 대기). AE2·Mekanism 재점검 남음 |
+| B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~17 완료(게임 적용, 배포 대기). AE2 재점검 완료(게임 적용), Mekanism 재점검 남음 |
 | C | 18~30 | 미착수 |
 | D | 31~39 | 미착수 |
 | E | 40~41 | 미착수 |
@@ -412,9 +413,9 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 
 17순위까지 새 검수는 끝났고 작업 트리에 남은 초안은 없어요.
 
-- 남은 마지막 일은 AE2(7순위)와 Mekanism(8순위) 재점검이에요.
-- 1·7·8·9순위 퀘스트는 농담 말투 기준을 정하기 전에 합쇼체로 통일했어요. 합쇼체로 바뀌어 딱딱해진 농담이
-  있는지 7·8순위 재점검 때 함께 확인해요.
+- AE2(7순위) 재점검은 끝났고, 남은 마지막 일은 Mekanism(8순위) 재점검이에요.
+- 1·8·9순위 퀘스트는 농담 말투 기준을 정하기 전에 합쇼체로 통일했어요. 합쇼체로 바뀌어 딱딱해진 농담이
+  있는지 8순위 재점검 때 함께 확인해요.
 
 계열 작업 자료는 `working/quality_rereview/<계열>/`에 두고, 퀘스트 수정본은
 `scripts/quality_rereview_quests.py <계열> --write-output`으로 산출물과 8.1 수동 검수 목록에

@@ -427,6 +427,7 @@
     "config/ftbquests/quests/lang/ko_kr/chapters/apotheosis_2.snbt_merged": "33c2c8295a46a28592a157bd880ca6bb9cdf302c455fd172239c91ff008a5dfa",
     "config/ftbquests/quests/lang/ko_kr/chapters/apotheosis_gear.snbt_merged": "fd84c35877437a7b10faad7f57f8040ca71d3b623da8809d2418f533bdacf2db",
     "config/ftbquests/quests/lang/ko_kr/chapters/apothic_enchanting.snbt_merged": "6696b8f4e3f62d12166603317cf197d786b33456ca045d06386cf2365ac3b18f",
+    "config/ftbquests/quests/lang/ko_kr/chapters/applied_energistics_2.snbt": "8192a04404650b2c60d340cbcae8c8d1553398d113726c1ecfe2c34f270e7cee",
     "config/ftbquests/quests/lang/ko_kr/chapters/applied_energistics_2.snbt_merged": "a81765b2b9fbd7f50ff2621112c88b5ccec868160eb6618d2cdd7effe23998ec",
     "config/ftbquests/quests/lang/ko_kr/chapters/ars_nouveau.snbt": "91d2c70ebae8e33a8bdea346172e6c6d4474dd16141c445a94469e018f783a1b",
     "config/ftbquests/quests/lang/ko_kr/chapters/ars_nouveau.snbt_merged": "91d2c70ebae8e33a8bdea346172e6c6d4474dd16141c445a94469e018f783a1b",
@@ -453,6 +454,7 @@
     "config/ftbquests/quests/lang/ko_kr/chapters/eternal_starlight.snbt_merged": "27d67da06aba00cf57a57fa31aeafea9ca4249a1f02120cf472cbe653dc22ff9",
     "config/ftbquests/quests/lang/ko_kr/chapters/evilcraft.snbt": "7316dca532c514025825723de80672a8966d156a1a31c967cf4d9d6da416210f",
     "config/ftbquests/quests/lang/ko_kr/chapters/evilcraft.snbt_merged": "7316dca532c514025825723de80672a8966d156a1a31c967cf4d9d6da416210f",
+    "config/ftbquests/quests/lang/ko_kr/chapters/extended__advanced_ae.snbt": "ca5761ad5583a4261b0a6f701a7e14722b6c91fe732e0c07c553cc2e8b1ca9dc",
     "config/ftbquests/quests/lang/ko_kr/chapters/extended__advanced_ae.snbt_merged": "d1ae7c8a00160d7e60c82399910320efc41e787fe1549bf65054075437fb279f",
     "config/ftbquests/quests/lang/ko_kr/chapters/extreme_reactors.snbt_merged": "a3d5bedfd5410b2106b84eb3cb00a91004551a36670b20ff5ee434dd2e14106a",
     "config/ftbquests/quests/lang/ko_kr/chapters/food_and_farming.snbt_merged": "9ead43ec83f2dbd5d52ad405fddc45b1a52bcdf01ce68e7f139b9490a71e0ad1",
@@ -1892,7 +1894,7 @@
     }
   ],
   "counts": {
-    "quest_files": 960,
+    "quest_files": 962,
     "kubejs_files": 873,
     "quest_chapters": 66
   },

@@ -1,0 +1,118 @@
+{
+  "ae2/ae2-mechanics/import-export-storage.md": [
+    {
+      "old": "자동화와 물류 구성을 설계할 때는 네트워크 저장소로 밀어 넣고 가져오는 동작과 사건을 염두에 두어야",
+      "new": "자동화와 물류 구성을 설계할 때는 네트워크 저장소로 밀어 넣고 가져오는 동작과 이벤트를 염두에 두어야"
+    }
+  ],
+  "ae2/ae2-mechanics/me-network-connections.md": [
+    {
+      "old": "[채널](channels.md)을 운반하는데, 이 때문에 혼동하기 쉽습니다. 터널이 설치된 네트워크와 터널이 운반하는",
+      "new": "[채널](channels.md)을 운반하는데, 어째서인지 다들 여기서 헷갈려하죠. 터널이 설치된 네트워크와 터널이 운반하는"
+    },
+    {
+      "old": "방향성 네트워크 연결을 제공하지 않는 다른 부품으로는 <ItemLink id=\"import_bus\" />,",
+      "new": "설치한 방향으로 네트워크 연결을 제공하지 않는 부품으로는 이 밖에도 <ItemLink id=\"import_bus\" />,"
+    }
+  ],
+  "ae2/ae2-mechanics/spatial-io.md": [
+    {
+      "old": "  title: 공간 I/O",
+      "new": "  title: 공간 입출력"
+    },
+    {
+      "old": "# 공간 I/O",
+      "new": "# 공간 입출력"
+    },
+    {
+      "old": "공간 I/O는 월드의",
+      "new": "공간 입출력은 월드의"
+    },
+    {
+      "old": "공간 I/O 자체로 순간이동 장치를 만들 수는 있지만",
+      "new": "공간 입출력 자체로 텔레포터를 만들 수는 있지만"
+    },
+    {
+      "old": "# 다중 블록 구성",
+      "new": "# 멀티블록 구성"
+    },
+    {
+      "old": "공간 I/O가 작동하고",
+      "new": "공간 입출력이 작동하고"
+    },
+    {
+      "old": "한 네트워크에는 공간 I/O",
+      "new": "한 네트워크에는 공간 입출력"
+    },
+    {
+      "old": "공간 I/O 작업을 제어합니다. 다중 블록 구성의",
+      "new": "공간 입출력 작업을 제어합니다. 멀티블록 구성의"
+    },
+    {
+      "old": "공간 I/O 작업을 수행하려면",
+      "new": "공간 입출력 작업을 수행하려면"
+    },
+    {
+      "old": "셀을 입력 슬롯에 다시 넣어 I/O 포트를",
+      "new": "셀을 입력 슬롯에 다시 넣어 입출력 포트를"
+    },
+    {
+      "old": "공간 I/O 구성의 주요 부품으로",
+      "new": "공간 입출력 구성의 주요 부품으로"
+    },
+    {
+      "old": "이 크기는 셀 이름의 크기와 같다는 뜻이 아닙니다.",
+      "new": "이 크기는 셀 이름에 적힌 크기와 다릅니다."
+    },
+    {
+      "old": "셀의 XYZ 크기가 I/O 포트에 표시되는 지정 공간과 일치하지 않으면 I/O 포트가",
+      "new": "셀의 XYZ 크기가 입출력 포트에 표시되는 지정 공간과 일치하지 않으면 입출력 포트가"
+    }
+  ],
+  "ae2/ae2-mechanics/subnetworks.md": [
+    {
+      "old": "* 특별한 인터페이스 위 저장 버스 상호작용으로 주 네트워크에서",
+      "new": "* 인터페이스에 저장 버스를 붙이는 특수 상호작용으로 주 네트워크에서"
+    }
+  ],
+  "ae2/example-setups/advanced-certus-farm.md": [
+    {
+      "old": "<ItemLink id=\"formation_plane\" /> (5)은",
+      "new": "<ItemLink id=\"formation_plane\" /> (5)는"
+    },
+    {
+      "old": "<ItemLink id=\"import_bus\" /> (6)는",
+      "new": "<ItemLink id=\"import_bus\" /> (6)은"
+    },
+    {
+      "old": "<ItemLink id=\"interface\" /> (8)는",
+      "new": "<ItemLink id=\"interface\" /> (8)은"
+    },
+    {
+      "old": "<ItemLink id=\"certus_quartz_crystal\" />로 필터링합니다.",
+      "new": "<ItemLink id=\"certus_quartz_crystal\" />으로 필터링합니다."
+    },
+    {
+      "old": "<ItemLink id=\"certus_quartz_crystal\" />로 필터링하며,",
+      "new": "<ItemLink id=\"certus_quartz_crystal\" />으로 필터링하며,"
+    },
+    {
+      "old": "   <ItemLink id=\"certus_quartz_crystal\" />로 필터링되어 있기 때문입니다.",
+      "new": "   <ItemLink id=\"certus_quartz_crystal\" />으로 필터링되어 있기 때문입니다."
+    }
+  ],
+  "ae2/example-setups/bucket-emptier.md": [
+    {
+      "old": "(1) 패턴 공급기: 제작 잠금을 \"레드스톤 신호가 있을 때\"로 설정하고",
+      "new": "(1) 패턴 공급기: 제작 잠그기를 \"레드스톤 신호를 받으면\"으로 설정하고"
+    },
+    {
+      "old": "(1)은 제작 잠금을 \"레드스톤 신호가 있을 때\"로 설정하고 차단 모드를",
+      "new": "(1)은 제작 잠그기를 \"레드스톤 신호를 받으면\"으로 설정하고 차단 모드를"
+    },
+    {
+      "old": "<ItemLink id=\"annihilation_plane\" /> (4)은",
+      "new": "<ItemLink id=\"annihilation_plane\" /> (4)는"
+    }
+  ]
+}

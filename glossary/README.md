@@ -438,6 +438,14 @@
 | Crafting Grid | 제작 칸 | UI 용어 | 전체 프로젝트 | 확정 | Crafting Tweaks·JEI·Sophisticated 등 다수 표기. `제작 격자`, `제작대`로 쓰지 않음 |
 | Sky Bronze / Sky Osmium | 천령 청동 / 천령 오스뮴 | 재료명 | MEGA Cells 및 압축 블록 | 확정 | Sky Steel(`천령 강철`)과 같은 계열 파생 이름 |
 | Recipe (가이드 제목) | 제작법 | 가이드 제목 | GuideME 등 가이드 전체 | 확정 | `## 조합법` 제목도 `## 제작법` |
+| Processing Pattern | 가공 패턴 | 아이템명 | AE2와 애드온 | 확정 | Advanced Processing Pattern은 `고급 가공 패턴`. `처리 패턴` X |
+| Spatial IO | 공간 입출력 | 기술 용어 | AE2와 가이드 | 확정 | `공간 I/O` X. IO Port는 `입출력 포트` |
+| Multiblock | 멀티블록 | 기술 용어 | AE2와 애드온, 퀘스트 | 확정 | `다중 블록` X |
+| Chipped Budding Certus Quartz | 금 간 싹 틔우는 서투스 석영 | 블록명 | AE2 | 확정 | 바닐라 `금 간 모루`와 맞춤. `깎인`은 Cut Certus Quartz에만 씀 |
+| Facade | 덮개 | 부품명 | AE2 | 확정 | `가림판` X |
+| Types (저장 셀) | 종류 | UI 용어 | AE2와 애드온 | 확정 | `유형` X. 셀 하나에 담는 서로 다른 아이템 수 |
+| Of (저장 셀 용량) | / | UI 용어 | AE2 | 확정 | `0 / 1024 바이트`처럼 숫자 사이에 들어감. `의`로 옮기면 순서가 어긋남 |
+| MEGA Source Cell / MEGA Mana Cell | MEGA 마나 셀 / MEGA Botania 마나 셀 | 아이템명 | MEGA Cells | 확정 | Ars Nouveau의 Source는 `마나`. Botania의 Mana와 이름이 겹치지 않게 구분 |
 
 ### 품질 재검수 8순위 · Mekanism 계열
 

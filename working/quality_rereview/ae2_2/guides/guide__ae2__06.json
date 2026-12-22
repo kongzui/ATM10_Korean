@@ -1,0 +1,78 @@
+{
+  "ae2/items-blocks-machines/crafting_cpu_multiblock.md": [
+    {
+      "old": "제작 CPU 다중 블록(저장소, 보조 처리 장치, 모니터, 유닛)",
+      "new": "제작 CPU 멀티블록(저장소, 보조 처리 유닛, 모니터, 유닛)"
+    },
+    {
+      "old": "CPU 다중 블록 2개가",
+      "new": "CPU 멀티블록 2개가"
+    },
+    {
+      "old": "*   CPU가 플레이어의 요청만, <ItemLink id=\"export_bus\" />와 <ItemLink id=\"crafting_card\" /> 같은 자동화의 요청만,",
+      "new": "*   CPU가 플레이어의 요청만, <ItemLink id=\"export_bus\" />(<ItemLink id=\"crafting_card\" /> 장착) 같은 자동화의 요청만,"
+    },
+    {
+      "old": "제작 CPU는 다중 블록이며",
+      "new": "제작 CPU는 멀티블록이며"
+    },
+    {
+      "old": "# 제작 보조 처리 장치",
+      "new": "# 제작 보조 처리 유닛"
+    },
+    {
+      "old": "(선택 사항) 제작 보조 처리 장치는",
+      "new": "(선택 사항) 제작 보조 처리 유닛은"
+    },
+    {
+      "old": "제작기 하나가 처리하는 것보다",
+      "new": "조립기 하나가 처리하는 것보다"
+    },
+    {
+      "old": "재료 묶음을 주변 제작기 사이에",
+      "new": "재료 묶음을 주변 조립기 사이에"
+    },
+    {
+      "old": "이 단계는 모두 \"예약됨\"으로",
+      "new": "이 단계는 모두 \"예정됨\"으로"
+    },
+    {
+      "old": "보조 처리 장치가 하나 늘어날 때마다",
+      "new": "보조 처리 유닛이 하나 늘어날 때마다"
+    },
+    {
+      "old": "설치한 보조 처리 장치 수가",
+      "new": "설치한 보조 처리 유닛 수가"
+    }
+  ],
+  "ae2/items-blocks-machines/crank.md": [
+    {
+      "old": "게임 초반은 원래 고생스러운 법입니다.",
+      "new": "게임 초반엔 원래 다 이렇게 고생하는 거죠?"
+    }
+  ],
+  "ae2/items-blocks-machines/energy_cells.md": [
+    {
+      "old": "시험용 크리에이티브 아이템으로, 무제한 전력을 제공합니다.",
+      "new": "시험용 크리에이티브 아이템으로, 무제한 파워어어어!!! 뭐 그런 걸 제공해요."
+    }
+  ],
+  "ae2/items-blocks-machines/export_bus.md": [
+    {
+      "old": "강한 신호, 약한 신호 또는 펄스당 한 번 작동하는",
+      "new": "신호가 있을 때, 신호가 없을 때 또는 펄스당 한 번 작동하는"
+    }
+  ],
+  "ae2/items-blocks-machines/import_bus.md": [
+    {
+      "old": "강한 신호, 약한 신호 또는 펄스당 한 번 작동하는",
+      "new": "신호가 있을 때, 신호가 없을 때 또는 펄스당 한 번 작동하는"
+    }
+  ],
+  "ae2/items-blocks-machines/fluix_researcher.md": [
+    {
+      "old": "대응하는 작업소 블록은",
+      "new": "해당하는 직업 블록은"
+    }
+  ]
+}

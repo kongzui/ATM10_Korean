@@ -65,6 +65,8 @@ VALIDATION_ERROR_EXCEPTIONS = {
     "quest.6601ACCDDF6CA5FF.quest_desc": {"숫자 불일치"},
     # Draconic 반응로 활성화의 500 Million OP를 5억 OP로 옮긴다.
     "quest.7D159D333B2AC57E.quest_desc": {"숫자 불일치"},
+    # AE2 가속 카드의 one second를 1초로 옮긴다.
+    "quest.1F7DFA5AA65F2812.quest_desc": {"숫자 불일치"},
 }
 
 

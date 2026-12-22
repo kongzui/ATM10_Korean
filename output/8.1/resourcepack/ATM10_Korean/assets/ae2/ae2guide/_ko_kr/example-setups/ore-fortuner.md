@@ -8,7 +8,7 @@ navigation:
 # 광물 행운 자동화
 
 <ItemLink id="annihilation_plane" />에는 행운을 비롯한 곡괭이 마법 부여를 적용할 수 있습니다. 따라서
-<ItemLink id="formation_plane" />과 <ItemLink id="annihilation_plane" /> 여러 개로 광물을 빠르게 설치하고
+<ItemLink id="formation_plane" />과 행운을 부여한 <ItemLink id="annihilation_plane" /> 몇 개로 광물을 빠르게 설치하고
 캐는 것이 대표적인 활용법입니다.
 
 <ItemLink id="import_bus" />는 "속도가 붙는" 방식이므로 이 구성은 처음에는 느리다가 몇 초 뒤 최고 속도에 도달합니다.

@@ -91,7 +91,7 @@ navigation:
 ### 군집 파괴 장치
 
 * 첫 번째 <ItemLink id="annihilation_plane" /> (1)은 설정할 GUI가 없지만 행운을 부여할 수 있습니다.
-* 첫 번째 <ItemLink id="storage_bus" /> (2)는 <ItemLink id="certus_quartz_crystal" />로 필터링합니다.
+* 첫 번째 <ItemLink id="storage_bus" /> (2)는 <ItemLink id="certus_quartz_crystal" />으로 필터링합니다.
 
 ### 서투스 블록 파괴 장치
 
@@ -100,14 +100,14 @@ navigation:
 
 ### 싹 틔우는 블록 배치 장치
 
-* <ItemLink id="formation_plane" /> (5)은 기본 설정을 사용합니다.
-* <ItemLink id="import_bus" /> (6)는 <ItemLink id="flawed_budding_quartz" />으로 필터링합니다.
+* <ItemLink id="formation_plane" /> (5)는 기본 설정을 사용합니다.
+* <ItemLink id="import_bus" /> (6)은 <ItemLink id="flawed_budding_quartz" />으로 필터링합니다.
 
 ### 주 네트워크
 
-* 세 번째 <ItemLink id="storage_bus" /> (7)은 <ItemLink id="certus_quartz_crystal" />로 필터링하며,
+* 세 번째 <ItemLink id="storage_bus" /> (7)은 <ItemLink id="certus_quartz_crystal" />으로 필터링하며,
   [우선순위](../ae2-mechanics/import-export-storage.md#storage-priority)를 주 저장소보다 높게 설정합니다.
-* <ItemLink id="interface" /> (8)는 흠 있는 싹 틔우는 서투스 석영 1개를 비축하도록 설정하며
+* <ItemLink id="interface" /> (8)은 흠 있는 싹 틔우는 서투스 석영 1개를 비축하도록 설정하며
   <ItemLink id="crafting_card" />를 설치합니다.
 
 ## 작동 방식
@@ -118,7 +118,7 @@ navigation:
 
 1. <ItemLink id="annihilation_plane" />은 앞의 블록을 부수려 하지만 <ItemLink id="quartz_cluster" />만
    부술 수 있습니다. 서브네트워크의 유일한 저장소인 <ItemLink id="storage_bus" />가
-   <ItemLink id="certus_quartz_crystal" />로 필터링되어 있기 때문입니다.
+   <ItemLink id="certus_quartz_crystal" />으로 필터링되어 있기 때문입니다.
 2. <ItemLink id="storage_bus" />는 서투스 석영 수정을 통에 저장합니다.
 
 ### 서투스 블록 파괴 장치

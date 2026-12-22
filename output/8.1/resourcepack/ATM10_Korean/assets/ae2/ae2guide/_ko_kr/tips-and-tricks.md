@@ -14,7 +14,7 @@ navigation:
 * 완전한 블록 형태의 [장치](ae2-mechanics/devices.md)는 8개 이하로 묶으세요. 단,
   [채널](ae2-mechanics/channels.md)이 네트워크를 따라 어떻게 전달되는지 완전히 이해했다면 예외입니다.
 * 모든 [패턴](items-blocks-machines/patterns.md)에 사용할 목재 하나를 정해 계속 사용하세요. 패턴에서
-  대체 재료를 허용해도 가끔은 잘 작동하지만, 어디서나 같은 목재를 사용하면 번거로움이 크게 줄어듭니다.
+  대체 재료를 허용해서 해결될 때도 있지만, 어디서나 같은 목재를 사용하면 번거로움이 크게 줄어듭니다.
 * [패턴](items-blocks-machines/patterns.md)을 <ItemLink id="pattern_access_terminal" />에서 세로로 배치하거나
   여러 [패턴 공급기](items-blocks-machines/pattern_provider.md)에 나누어 넣어 제작법을 병렬로 처리하세요.
 * 네트워크가 순간적인 전력 사용량 증가를 견딜 수 있도록 [에너지 셀](items-blocks-machines/energy_cells.md)을 추가하세요.

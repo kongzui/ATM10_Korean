@@ -41,7 +41,7 @@ item_ids:
 *   <ItemLink id="fuzzy_card" />는 내구도 수준으로 필터링하거나 아이템 NBT를 무시하게 합니다.
 *   <ItemLink id="crafting_card" />는 필요한 아이템을 얻도록 [자동 제작](../ae2-mechanics/autocrafting.md) 시스템에 제작 요청을 보냅니다.
     가능하면 저장소에서 아이템을 꺼내거나, 항상 새 아이템의 제작을 요청하도록 설정할 수 있습니다.
-*   <ItemLink id="redstone_card" />는 강한 신호, 약한 신호 또는 펄스당 한 번 작동하는 레드스톤 제어를 추가합니다.
+*   <ItemLink id="redstone_card" />는 신호가 있을 때, 신호가 없을 때 또는 펄스당 한 번 작동하는 레드스톤 제어를 추가합니다.
 
 ## 속도
 

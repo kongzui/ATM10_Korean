@@ -24,7 +24,7 @@ ME 제어기는 [ME 네트워크](../ae2-mechanics/me-network-connections.md)의
 제어기 블록 하나가 작동하려면 6 AE/t가 필요합니다. 각 제어기 블록은 8,000 AE를 저장하므로
 대규모 네트워크에는 추가 에너지 저장소가 필요할 수 있습니다. 자세한 내용은 [에너지](../ae2-mechanics/energy.md)를 참고하세요.
 
-다중 블록 제어기는 상당히 자유로운 형태로 만들 수 있습니다.
+멀티블록 제어기는 상당히 자유로운 형태로 만들 수 있습니다.
 
 <GameScene zoom="2" background="transparent">
   <ImportStructure src="../assets/assemblies/controllers.snbt" />

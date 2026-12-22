@@ -1,0 +1,52 @@
+{
+  "ae2/items-blocks-machines/singularities.md": [
+    {
+      "old": "***크리퍼를 포함해 거의 모든 폭발이 작동합니다.***",
+      "new": "***크리퍼 폭발을 포함해 거의 모든 폭발로 만들 수 있습니다.***"
+    }
+  ],
+  "ae2/items-blocks-machines/sky_stone_tank.md": [
+    {
+      "old": "그 밖에는 특별한 점이 없습니다.",
+      "new": "딱히 더 할 말은 없네요."
+    }
+  ],
+  "ae2/items-blocks-machines/spatial_anchor.md": [
+    {
+      "old": "필요하다면 <ItemLink id=\"certus_quartz_wrench\" />로 회전할 수 있습니다.",
+      "new": "굳이 그러고 싶다면 <ItemLink id=\"certus_quartz_wrench\" />로 회전할 수도 있습니다."
+    }
+  ],
+  "ae2/items-blocks-machines/storage_bus.md": [
+    {
+      "old": "의 기능이 상호작용해 새로운 원리를 만들어 내도록 설계되었으므로,",
+      "new": " 기능이 서로 맞물려 새로운 활용법이 생겨나도록 설계되었으므로,"
+    }
+  ],
+  "ae2/items-blocks-machines/storage_cells.md": [
+    {
+      "old": "[종류의 선불 비용](../ae2-mechanics/bytes-and-types.md) 때문에",
+      "new": "[종류에 먼저 할당되는 비용](../ae2-mechanics/bytes-and-types.md) 때문에"
+    },
+    {
+      "old": "할당된 공간이 가득 찼을 때 삭제하므로 농장이 막히는 일을 방지하는 데 유용합니다.",
+      "new": "할당된 공간이 가득 찼을 때 삭제합니다. 농장이 막히는 일을 방지하는 데 유용합니다."
+    }
+  ],
+  "ae2/items-blocks-machines/terminals.md": [
+    {
+      "old": "모든 종류의 판자로 막대기를 만드는 식으로 작동합니다.",
+      "new": "어떤 종류의 판자로든 막대기를 만드는 식의 제작이 가능해집니다."
+    }
+  ],
+  "ae2/items-blocks-machines/tiny_tnt.md": [
+    {
+      "old": "서버에서 TNT와 크리퍼를 비활성화하고 싶다면 설정에서 블록 피해를 끌 수 있습니다.",
+      "new": "설정에서 소형 TNT의 블록 피해를 끌 수 있습니다. 서버에서 TNT와 크리퍼를 비활성화하려는 경우에도"
+    },
+    {
+      "old": "그러면 지형을 훼손할 가능성 없이 특이점을 만들 수 있습니다.",
+      "new": "지형이 훼손될 걱정 없이 특이점을 만들 수 있습니다."
+    }
+  ]
+}

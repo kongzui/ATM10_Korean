@@ -1,0 +1,426 @@
+{
+  "family": "ae2_2",
+  "guide_files": 223,
+  "revised_files": 86,
+  "edits": 209,
+  "files": {
+    "advanced_ae/aae_intro/aae_intro-index.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "advanced_ae/aae_intro/advanced_pattern_encoder.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "advanced_ae/aae_intro/advanced_pattern_provider.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "advanced_ae/aae_intro/quantum_armor.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "advanced_ae/aae_intro/quantum_crafter.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "advanced_ae/aae_intro/reaction_chamber.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "advanced_ae/aae_intro/stock_export_bus.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "ae2/ae2-mechanics/autocrafting.md": {
+      "edits": 10,
+      "style_signals": [
+        "것입니다"
+      ]
+    },
+    "ae2/ae2-mechanics/bytes-and-types.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/ae2-mechanics/certus-growth.md": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "ae2/ae2-mechanics/channels.md": {
+      "edits": 1,
+      "style_signals": [
+        "것입니다"
+      ]
+    },
+    "ae2/ae2-mechanics/energy.md": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "ae2/ae2-mechanics/import-export-storage.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/ae2-mechanics/me-network-connections.md": {
+      "edits": 2,
+      "style_signals": [
+        "것입니다"
+      ]
+    },
+    "ae2/ae2-mechanics/meteorites.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/ae2-mechanics/spatial-io.md": {
+      "edits": 13,
+      "style_signals": []
+    },
+    "ae2/ae2-mechanics/subnetworks.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/example-setups/advanced-certus-farm.md": {
+      "edits": 6,
+      "style_signals": []
+    },
+    "ae2/example-setups/bucket-emptier.md": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "ae2/example-setups/bucket-filler.md": {
+      "edits": 7,
+      "style_signals": []
+    },
+    "ae2/example-setups/cell-dumper-filler.md": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "ae2/example-setups/charger-automation.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "ae2/example-setups/furnace-automation.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "ae2/example-setups/level-emitter-autostocking.md": {
+      "edits": 7,
+      "style_signals": []
+    },
+    "ae2/example-setups/main-network.md": {
+      "edits": 3,
+      "style_signals": [
+        "것입니다"
+      ]
+    },
+    "ae2/example-setups/ore-fortuner.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/example-setups/pipe-subnet.md": {
+      "edits": 6,
+      "style_signals": []
+    },
+    "ae2/example-setups/processor-automation.md": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "ae2/example-setups/recursive-crafting-setup.md": {
+      "edits": 5,
+      "style_signals": [
+        "것입니다"
+      ]
+    },
+    "ae2/example-setups/regulated-cobble-gen.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "ae2/example-setups/semiauto-certus-farm.md": {
+      "edits": 5,
+      "style_signals": []
+    },
+    "ae2/example-setups/simple-certus-farm.md": {
+      "edits": 6,
+      "style_signals": []
+    },
+    "ae2/example-setups/specialized-local-storage.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/example-setups/storage-types.md": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "ae2/example-setups/throw-in-water-automation.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "ae2/getting-started.md": {
+      "edits": 11,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/annihilation_plane.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/budding_certus.md": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/cables.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/charger.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/controller.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/crafting_cpu_multiblock.md": {
+      "edits": 11,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/crank.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/energy_cells.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/export_bus.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/fluix_researcher.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/import_bus.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/io_port.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/level_emitter.md": {
+      "edits": 4,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/matter_cannon.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/p2p_tunnels.md": {
+      "edits": 3,
+      "style_signals": [
+        "것입니다"
+      ]
+    },
+    "ae2/items-blocks-machines/paintballs.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/pattern_provider.md": {
+      "edits": 4,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/presses.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/quantum_bridge.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/singularities.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/sky_dust.md": {
+      "edits": 1,
+      "style_signals": [
+        "것입니다"
+      ]
+    },
+    "ae2/items-blocks-machines/sky_stone_tank.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/spatial_anchor.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/storage_bus.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/storage_cells.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/terminals.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/tiny_tnt.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "ae2/items-blocks-machines/upgrade_cards.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "ae2/tips-and-tricks.md": {
+      "edits": 1,
+      "style_signals": [
+        "것입니다"
+      ]
+    },
+    "appflux/appflux/terminal_interact.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "enderdrives/enderdrives_intro/tapedrive_intro.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "expandedae/qol-features.md": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "extendedae/epp_intro/active_formation_plane.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "extendedae/epp_intro/assembler_matrix.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "extendedae/epp_intro/circuit_cutter.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "extendedae/epp_intro/entro_crystal.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "extendedae/epp_intro/entro_dust.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "extendedae/epp_intro/entro_shard.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "extendedae/epp_intro/extended_inscriber.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "extendedae/epp_intro/extended_modecular_assembler.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "extendedae/epp_intro/extended_pattern_provider.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "extendedae/epp_intro/pattern_modifier.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "extendedae/epp_intro/precise_storage_bus.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "extendedae/epp_intro/smart_annihilation_plane.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "extendedae/epp_intro/threshold_level_emitter.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "megacells/bulk_cell.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "megacells/crafting.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "megacells/extras.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "megacells/radioactive_cell.md": {
+      "edits": 3,
+      "style_signals": [
+        "를 위한"
+      ]
+    },
+    "megacells/storage.md": {
+      "edits": 1,
+      "style_signals": [
+        "을 위한"
+      ]
+    }
+  },
+  "remaining_style_signals": {
+    "ae2/ae2-mechanics/autocrafting.md": [
+      "것입니다"
+    ],
+    "ae2/ae2-mechanics/channels.md": [
+      "것입니다"
+    ],
+    "ae2/ae2-mechanics/me-network-connections.md": [
+      "것입니다"
+    ],
+    "ae2/example-setups/main-network.md": [
+      "것입니다"
+    ],
+    "ae2/example-setups/recursive-crafting-setup.md": [
+      "것입니다"
+    ],
+    "ae2/items-blocks-machines/certus_quartz_crystal_charged.md": [
+      "것입니다"
+    ],
+    "ae2/items-blocks-machines/certus_quartz_dust.md": [
+      "것입니다"
+    ],
+    "ae2/items-blocks-machines/ender_dust.md": [
+      "것입니다"
+    ],
+    "ae2/items-blocks-machines/fluix_dust.md": [
+      "것입니다"
+    ],
+    "ae2/items-blocks-machines/molecular_assembler.md": [
+      "것입니다"
+    ],
+    "ae2/items-blocks-machines/p2p_tunnels.md": [
+      "것입니다"
+    ],
+    "ae2/items-blocks-machines/sky_dust.md": [
+      "것입니다"
+    ],
+    "ae2/tips-and-tricks.md": [
+      "것입니다"
+    ],
+    "ae2wtlib/ae2wtlib/wireless_terminals.md": [
+      "것입니다"
+    ],
+    "ae2wtlib/ae2wtlib/wireless_universal_terminal.md": [
+      "것입니다"
+    ],
+    "megacells/radioactive_cell.md": [
+      "를 위한"
+    ],
+    "megacells/storage.md": [
+      "을 위한"
+    ]
+  },
+  "errors": []
+}

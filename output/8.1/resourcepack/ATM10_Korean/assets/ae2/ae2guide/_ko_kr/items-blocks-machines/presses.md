@@ -54,6 +54,6 @@ item_ids:
 
 이름 프레스는 모루와 비슷하게 각인기에서 아이템에 이름을 붙이는 데 사용할 수 있습니다.
 
-제작하려면 <ItemLink id="certus_quartz_cutting_knife" /> 또는 <ItemLink id="nether_quartz_cutting_knife" />를 우클릭해
+제작하려면 <ItemLink id="certus_quartz_cutting_knife" /> 또는 <ItemLink id="nether_quartz_cutting_knife" />을 우클릭해
 금속 주괴를 넣고, 판에 새길 이름을 입력한 뒤 완성된 판을 꺼내면 됩니다. 각인기에는 판을 한두 개 사용할 수 있습니다.
 두 개를 사용하면 위쪽 슬롯의 이름 다음에 아래쪽 슬롯의 이름을 결합해 인쇄합니다.

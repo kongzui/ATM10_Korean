@@ -127,7 +127,7 @@ navigation:
 ## P2P에서의 연결
 
 [P2P 터널](../items-blocks-machines/p2p_tunnels.md) 중 한 종류는 아이템, 유체 또는 레드스톤 신호 대신
-[채널](channels.md)을 운반하는데, 이 때문에 혼동하기 쉽습니다. 터널이 설치된 네트워크와 터널이 운반하는
+[채널](channels.md)을 운반하는데, 어째서인지 다들 여기서 헷갈려하죠. 터널이 설치된 네트워크와 터널이 운반하는
 네트워크는 서로 관계가 없습니다. 같은 네트워크일 수도 있지만 그럴 필요는 없으며, 보통은 서로 다릅니다.
 
 <GameScene zoom="6" background="transparent">
@@ -194,7 +194,7 @@ navigation:
 </GameScene>
 </Row>
 
-방향성 네트워크 연결을 제공하지 않는 다른 부품으로는 <ItemLink id="import_bus" />,
+설치한 방향으로 네트워크 연결을 제공하지 않는 부품으로는 이 밖에도 <ItemLink id="import_bus" />,
 <ItemLink id="storage_bus" />, <ItemLink id="cable_interface" />처럼 대부분의
 [케이블 부품](../ae2-mechanics/cable-subparts.md) [장치](../ae2-mechanics/devices.md)가 있습니다.
 

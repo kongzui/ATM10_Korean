@@ -44,8 +44,8 @@ item_ids:
 
 새로 만든 대용량 셀은 바로 작동하지 않습니다. 먼저 저장할 아이템을 지정하도록 *파티션*(필터)을 설정해야
 합니다. <ItemLink id="ae2:cell_workbench" />나 편리한 <ItemLink id="portable_cell_workbench" />에서
-설정할 수 있습니다. 설정을 마치면 해당 아이템을 받아들이기 시작하며, 필터를 지정한 순간부터 그
-아이템이 전송되는 첫 번째이자 아마 유일한 저장소로 자신을 우선합니다.
+설정할 수 있습니다. 설정을 마치면 해당 아이템을 받아들이기 시작하며, 필터를 지정한 순간부터 이 셀은 그
+아이템을 가장 먼저, 그리고 아마도 유일하게 받는 저장소가 됩니다.
 
 ![비어 있는 대용량 셀](assets/diagrams/bulk_cell_empty.png)
 ![파티션을 설정한 대용량 셀](assets/diagrams/bulk_cell_partitioned.png)

@@ -16,7 +16,7 @@ navigation:
 여기서는 ["파이프" 서브네트워크](pipe-subnet.md)를 사용해 AE2만으로 만드는 자세한 방법을 설명합니다.
 
 이 구성은 <ItemLink id="pattern_provider" />를 사용하므로 [자동 제작](../ae2-mechanics/autocrafting.md)
-설비에 통합하기 위한 것입니다. 프로세서만 따로 자동화하려면 패턴 공급기를 다른 통으로 바꾸고 위쪽 통에 재료를 직접 넣으세요.
+설비에 통합해 쓰는 용도입니다. 프로세서만 따로 자동화하려면 패턴 공급기를 다른 통으로 바꾸고 위쪽 통에 재료를 직접 넣으세요.
 
 이 구성은 이전 AE2 버전과도 호환됩니다. <ItemLink id="inscriber" />에 면별 입출력 제한이 있더라도
 파이프 서브네트워크가 올바른 면으로 넣고 꺼내기 때문입니다.
@@ -53,7 +53,7 @@ navigation:
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="4 4 0" max="4.3 3 1" thickness=".05">
-        (4) 반출 버스 #2: 금괴로 필터링했으며 가속 카드가 2장 있습니다.
+        (4) 반출 버스 #2: 금 주괴로 필터링했으며 가속 카드가 2장 있습니다.
         <Row><ItemImage id="minecraft:gold_ingot" scale="2" /> <ItemImage id="speed_card" scale="2" /></Row>
   </BoxAnnotation>
 
@@ -177,7 +177,7 @@ navigation:
 
 1. <ItemLink id="pattern_provider" />가 재료를 통에 넣습니다.
 2. 첫 번째 [파이프 서브네트워크](pipe-subnet.md)(주황색)가 통에서 실리콘, 레드스톤 가루, 해당 프로세서 재료
-   (금괴, 서투스 석영 수정 또는 다이아몬드)를 꺼내 적절한 <ItemLink id="inscriber" />에 넣습니다.
+   (금 주괴, 서투스 석영 수정 또는 다이아몬드)를 꺼내 적절한 <ItemLink id="inscriber" />에 넣습니다.
 3. 앞의 <ItemLink id="inscriber" /> 4대가 <ItemLink id="printed_silicon" />과 <ItemLink id="printed_logic_processor" />,
    <ItemLink id="printed_calculation_processor" /> 또는 <ItemLink id="printed_engineering_processor" />를 만듭니다.
 4. 두 번째와 세 번째 [파이프 서브네트워크](pipe-subnet.md)(초록색)가 앞의 <ItemLink id="inscriber" /> 4대에서 인쇄된 회로를 꺼내

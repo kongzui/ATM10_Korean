@@ -50,7 +50,7 @@ item_ids:
     대부분의 용도에는 하나면 충분합니다.
 *   <ItemLink id="dense_energy_cell" />은 1.6M AE를 저장합니다. 저장된 전력만으로 네트워크를 가동하거나
     대규모 [공간 저장소](../ae2-mechanics/spatial-io.md) 설비의 막대한 순간 에너지 소비를 감당할 때 사용합니다.
-*   <ItemLink id="creative_energy_cell" />은 시험용 크리에이티브 아이템으로, 무제한 전력을 제공합니다.
+*   <ItemLink id="creative_energy_cell" />은 시험용 크리에이티브 아이템으로, 무제한 파워어어어!!! 뭐 그런 걸 제공해요.
 
 ## 제작법
 

@@ -8,7 +8,7 @@ navigation:
 # 에너지
 
 네트워크가 작동하려면 에너지가 필요합니다. 네트워크에는 [장치](../ae2-mechanics/devices.md)가 직접
-사용하는 공동 에너지 저장고가 있으며, <ItemLink id="vibration_chamber" />와
+사용하는 공동 에너지 저장고가 있으며, <ItemLink id="vibration_chamber" />과
 <ItemLink id="energy_acceptor" />, 그리고 <ItemLink id="controller" />가 에너지를 공급합니다.
 <ItemLink id="network_tool" />로 네트워크의 아무 곳이나 우클릭하거나, 제어기가 있다면 제어기를
 우클릭하여 네트워크 에너지 통계를 볼 수 있습니다. 네트워크 전체가 에너지를 함께 저장하고 분배하므로
@@ -38,7 +38,7 @@ AE2는 내부적으로 Forge의 Forge Energy나 Fabric의 TechReborn Energy를 �
 직접 생산하거나 <ItemLink id="crystal_resonance_generator" />로 수동 공급 없이 생산할 수도 있습니다.
 다만 AE2는 더 좋은 발전 기능을 가진 다른 기술 모드와 함께 사용하도록 설계되었습니다.
 
-따라서 기지의 에너지 분배 구조를 설계할 때는 AE2 네트워크 전체를 하나의 거대한 다중 블록 기계로
+따라서 기지의 에너지 분배 구조를 설계할 때는 AE2 네트워크 전체를 하나의 거대한 멀티블록 기계로
 생각하는 것이 좋습니다.
 
 Forge Energy와 TechReborn Energy의 변환 비율은 다음과 같습니다.
@@ -78,4 +78,4 @@ Forge Energy와 TechReborn Energy의 변환 비율은 다음과 같습니다.
 <ItemLink id="dense_energy_cell" />은 1.6M AE를 저장합니다. 저장된 전력만으로 네트워크를 가동하거나
 대규모 [공간 저장소](spatial-io.md)가 순간적으로 소비하는 막대한 에너지를 감당할 때 사용합니다.
 
-<ItemLink id="creative_energy_cell" />은 시험용 크리에이티브 아이템으로, 무한한 전력을 제공합니다.
+<ItemLink id="creative_energy_cell" />은 시험용 크리에이티브 아이템으로, 무제한 파워어어어!!! 뭐 그런 걸 제공해요.

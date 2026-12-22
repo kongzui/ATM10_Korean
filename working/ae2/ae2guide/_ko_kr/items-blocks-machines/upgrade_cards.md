@@ -53,7 +53,7 @@ item_ids:
   <ItemImage id="advanced_card" scale="2" />
 </Row>
 
-카드는 기본 또는 고급 카드 기반으로 제작합니다.
+업그레이드 카드는 기본 카드나 고급 카드를 바탕으로 제작합니다.
 
 <Row>
   <RecipeFor id="basic_card" />

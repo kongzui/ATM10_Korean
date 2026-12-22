@@ -31,7 +31,7 @@ item_ids:
 
 <RecipeFor id="quantum_entangled_singularity" />
 
-***크리퍼를 포함해 거의 모든 폭발이 작동합니다.***
+***크리퍼 폭발을 포함해 거의 모든 폭발로 만들 수 있습니다.***
 
 항상 한 쌍으로 생성되지만 <ItemLink id="singularity" />은 하나만 필요합니다.
 

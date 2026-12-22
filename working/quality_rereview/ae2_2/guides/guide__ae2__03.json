@@ -1,0 +1,143 @@
+{
+  "ae2/example-setups/bucket-filler.md": [
+    {
+      "old": "<ItemLink id=\"pattern_provider\" />를 사용하므로 [자동 제작](../ae2-mechanics/autocrafting.md) 구성에 통합하기",
+      "new": "<ItemLink id=\"pattern_provider\" />를 사용하므로 [자동 제작](../ae2-mechanics/autocrafting.md) 구성에 통합해"
+    },
+    {
+      "old": "위한 장치입니다.",
+      "new": "쓰는 장치입니다."
+    },
+    {
+      "old": "때로는 유체 자체가 아니라 유체가 든 양동이가 필요합니다. 다른 모드의 기계가 처리할 수도 있지만 항상",
+      "new": "살다 보면 번거롭게도 유체 자체가 아니라 유체가 든 양동이가 필요할 때가 있죠. Thermal Expansion의"
+    },
+    {
+      "old": "편리한 기계가 있는 것은 아닙니다. 다행히 기본 Minecraft의 <ItemLink id=\"minecraft:dispenser\" />를",
+      "new": "Fluid Transposer 같은 기계가 대신해 주기도 하지만, 그런 편리한 모드가 늘 있는 것은 아닙니다. 다행히 바닐라"
+    },
+    {
+      "old": "사용할 수 있습니다.",
+      "new": "Minecraft에는 조금 덜 편리한 방법인 <ItemLink id=\"minecraft:dispenser\" />가 있습니다."
+    },
+    {
+      "old": "제작 잠금을 \"레드스톤 신호가 있을 때\"로 설정하고 관련 가공 패턴을 넣습니다.",
+      "new": "제작 잠그기를 \"레드스톤 신호를 받으면\"으로 설정하고 관련 가공 패턴을 넣습니다."
+    },
+    {
+      "old": "(1)은 제작 잠금을 \"레드스톤 신호가 있을 때\"로 설정하고 관련",
+      "new": "(1)은 제작 잠그기를 \"레드스톤 신호를 받으면\"으로 설정하고 관련"
+    }
+  ],
+  "ae2/example-setups/cell-dumper-filler.md": [
+    {
+      "old": "(1) I/O 포트: GUI 중앙의 화살표 버튼으로 \"네트워크로 데이터 전송\" 또는 \"저장 셀로 데이터",
+      "new": "(1) 입출력 포트: GUI 중앙의 화살표 버튼으로 \"데이터를 네트워크로 전송\" 또는 \"데이터를 저장 셀로"
+    },
+    {
+      "old": "(1)은 GUI 중앙의 화살표 버튼으로 \"네트워크로 데이터 전송\" 또는 \"저장 셀로",
+      "new": "(1)은 GUI 중앙의 화살표 버튼으로 \"데이터를 네트워크로 전송\" 또는 \"데이터를"
+    },
+    {
+      "old": "데이터 전송\"을 선택합니다. 최대 속도를",
+      "new": "저장 셀로 전송\"을 선택합니다. 최대 속도를"
+    }
+  ],
+  "ae2/example-setups/charger-automation.md": [
+    {
+      "old": "설비에 통합하기 위한 것입니다. <ItemLink id=\"charger\" />",
+      "new": "설비에 통합해 쓰는 용도입니다. <ItemLink id=\"charger\" />"
+    },
+    {
+      "old": "2. 충전기가 재료를 충전합니다.",
+      "new": "2. 충전기가 충전기답게 재료를 충전합니다."
+    }
+  ],
+  "ae2/example-setups/furnace-automation.md": [
+    {
+      "old": "설비에 통합하기 위한 것입니다. 화로 하나만",
+      "new": "설비에 통합해 쓰는 용도입니다. 화로 하나만"
+    },
+    {
+      "old": "4. 화로가 아이템을 제련합니다.",
+      "new": "4. 화로가 화로답게 아이템을 제련합니다."
+    }
+  ],
+  "ae2/example-setups/level-emitter-autostocking.md": [
+    {
+      "old": "모드는 \"신호가 있으면 활성화\", 제작 동작은 \"비축된 아이템 사용 안 함\"으로 설정합니다.",
+      "new": "모드는 \"신호를 받을 때 활성화\", 제작 동작은 \"재고 아이템을 사용하지 않음\"으로 설정합니다."
+    },
+    {
+      "old": "(2) 레벨 방출기: 원하는 아이템과 수량을 지정하고 \"수량이 한도 미만이면 방출\"로 설정합니다.",
+      "new": "(2) 레벨 방출기: 원하는 아이템과 수량을 지정하고 \"수치가 설정값 미만이면 신호를 보냅니다\"로 설정합니다."
+    },
+    {
+      "old": "\"레드스톤 모드\"는 \"신호가 있으면 활성화\", \"제작 동작\"은",
+      "new": "\"레드스톤 모드\"는 \"신호를 받을 때 활성화\", \"제작 동작\"은"
+    },
+    {
+      "old": "\"비축된 아이템 사용 안 함\"으로 설정합니다.",
+      "new": "\"재고 아이템을 사용하지 않음\"으로 설정합니다."
+    },
+    {
+      "old": "(2)는 원하는 아이템과 수량을 지정하고 \"수량이 한도 미만이면 방출\"로",
+      "new": "(2)는 원하는 아이템과 수량을 지정하고 \"수치가 설정값 미만이면 신호를 보냅니다\"로"
+    },
+    {
+      "old": "2. 레드스톤 신호를 받고 <ItemLink id=\"crafting_card\" />가 설치되어 있으며 비축된 아이템을 사용하지",
+      "new": "2. 레드스톤 신호를 받으면, <ItemLink id=\"crafting_card\" />가 있고 재고 아이템을 사용하지"
+    },
+    {
+      "old": "않도록 설정된 <ItemLink id=\"export_bus\" />는 네트워크의 [자동 제작](../ae2-mechanics/autocrafting.md)에",
+      "new": "않도록 설정한 <ItemLink id=\"export_bus\" />는 네트워크의 [자동 제작](../ae2-mechanics/autocrafting.md)에"
+    }
+  ],
+  "ae2/example-setups/main-network.md": [
+    {
+      "old": "8개씩 묶으면 채널이 잘못 연결될 수 없습니다.",
+      "new": "8개씩 묶어 두면 채널 경로가 잘못 잡힐 일이 없습니다."
+    },
+    {
+      "old": "가림판으로 벽 뒤의 장치를 숨길 수 있습니다.",
+      "new": "덮개를 씌워 장치를 벽 뒤에 숨길 수 있습니다.",
+      "all": true
+    },
+    {
+      "old": "주로 멋을 내기 위한 것입니다.",
+      "new": "주로 멋으로 만든 것입니다."
+    }
+  ],
+  "ae2/example-setups/ore-fortuner.md": [
+    {
+      "old": "<ItemLink id=\"formation_plane\" />과 <ItemLink id=\"annihilation_plane\" /> 여러 개로 광물을 빠르게 설치하고",
+      "new": "<ItemLink id=\"formation_plane\" />과 행운을 부여한 <ItemLink id=\"annihilation_plane\" /> 몇 개로 광물을 빠르게 설치하고"
+    }
+  ],
+  "ae2/example-setups/pipe-subnet.md": [
+    {
+      "old": "<ItemLink id=\"storage_bus\" /> (2)이므로 아이템이나 유체가 목적지 인벤토리에 들어가 전송됩니다. 이 때문에",
+      "new": "<ItemLink id=\"storage_bus\" /> (2)이므로 아이템이나 유체가 목적지 인벤토리에 들어가 전송됩니다. 저장소가 이것뿐이어야 하므로"
+    },
+    {
+      "old": "<ItemLink id=\"storage_bus\" />이므로 출발지 인벤토리에서 아이템이나 유체를 가져와 전송합니다.",
+      "new": "<ItemLink id=\"storage_bus\" />이므로(저장소가 이것뿐이어야 해서 주 네트워크가 아닌 서브네트워크로 구성합니다) 출발지 인벤토리에서 아이템이나 유체를 가져와 전송합니다."
+    },
+    {
+      "old": "반입·반출 버스 외에도 [장치](../ae2-mechanics/devices.md) 중에는 아이템을",
+      "new": "알고 보니 반입·반출 버스 말고도 [장치](../ae2-mechanics/devices.md) 중에는 아이템을"
+    },
+    {
+      "old": "[네트워크 저장소](../ae2-mechanics/import-export-storage.md)로 넣고 가져오는 것이 있습니다. 여기서는",
+      "new": "[네트워크 저장소](../ae2-mechanics/import-export-storage.md)로 넣고 가져오는 것이 또 있네요! 여기서는"
+    },
+    {
+      "old": "비슷합니다. 일부는 비축하고 일부는 비축하지 않도록 설정해 저장 버스를 통해 원격으로 넣고 꺼낼 수 있습니다.",
+      "new": "비슷합니다. 일부는 비축하고 일부는 비축하지 않도록 설정해 저장 버스를 통해 원격으로 넣고 꺼낼 수도 있습니다. 굳이 그러고 싶다면 말이죠."
+    },
+    {
+      "old": "바로 <ItemLink id=\"interface\" />가 그 역할을 합니다!",
+      "new": "듣고 보니 딱... <ItemLink id=\"interface\" />네요!"
+    }
+  ]
+}

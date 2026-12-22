@@ -1,0 +1,88 @@
+{
+  "extendedae/epp_intro/active_formation_plane.md": [
+    {
+      "old": "별도의 서브넷을",
+      "new": "별도의 서브네트워크를"
+    }
+  ],
+  "extendedae/epp_intro/assembler_matrix.md": [
+    {
+      "old": "<ItemLink id=\"ae2:crafting_accelerator\" />가 충분하다면",
+      "new": "<ItemLink id=\"ae2:crafting_accelerator\" />이 충분하다면"
+    }
+  ],
+  "extendedae/epp_intro/circuit_cutter.md": [
+    {
+      "old": "이제 회로 절단기를 사용해 보세요! 재료 블록을",
+      "new": "회로 절단기는 재료 블록을"
+    }
+  ],
+  "extendedae/epp_intro/entro_crystal.md": [
+    {
+      "old": "*\"플루익스 결정에",
+      "new": "*\"플루익스 수정에"
+    }
+  ],
+  "extendedae/epp_intro/entro_dust.md": [
+    {
+      "old": "<ItemLink id=\"extendedae:entro_ingot\" />을 제작할",
+      "new": "<ItemLink id=\"extendedae:entro_ingot\" />를 제작할"
+    }
+  ],
+  "extendedae/epp_intro/entro_shard.md": [
+    {
+      "old": "<ItemLink id=\"extendedae:entro_crystal\" />로 다시",
+      "new": "<ItemLink id=\"extendedae:entro_crystal\" />으로 다시"
+    }
+  ],
+  "extendedae/epp_intro/extended_inscriber.md": [
+    {
+      "old": "최대 중첩 수를 바꾸는",
+      "new": "최대 스택 크기를 바꾸는"
+    },
+    {
+      "old": "피하려면 중첩 수를 1로",
+      "new": "피하려면 스택 크기를 1로"
+    }
+  ],
+  "extendedae/epp_intro/extended_modecular_assembler.md": [
+    {
+      "old": "<ItemLink id=\"ae2:crafting_accelerator\" />가 있어야",
+      "new": "<ItemLink id=\"ae2:crafting_accelerator\" />이 있어야"
+    }
+  ],
+  "extendedae/epp_intro/extended_pattern_provider.md": [
+    {
+      "old": "서브넷이 왜 필요하겠습니까?",
+      "new": "서브네트워크가 왜 필요하겠어요?"
+    }
+  ],
+  "extendedae/epp_intro/pattern_modifier.md": [
+    {
+      "old": "처리 패턴의 입력 및 출력 수량을",
+      "new": "가공 패턴의 입력 및 출력 수량을"
+    },
+    {
+      "old": "특정 입력 및 출력 재료를",
+      "new": "특정 입력 또는 출력 재료를"
+    }
+  ],
+  "extendedae/epp_intro/precise_storage_bus.md": [
+    {
+      "old": "수량을 기준으로 필터링할 수 있는",
+      "new": "수량 한도를 설정할 수 있는"
+    }
+  ],
+  "extendedae/epp_intro/smart_annihilation_plane.md": [
+    {
+      "old": "별도의 서브넷을",
+      "new": "별도의 서브네트워크를"
+    }
+  ],
+  "extendedae/epp_intro/threshold_level_emitter.md": [
+    {
+      "old": "하한 임계값은 100, 상한 임계값은 150, 이렇게 설정했다고",
+      "new": "하한 임계값을 100, 상한 임계값을 150으로 설정했다고"
+    }
+  ]
+}

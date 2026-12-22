@@ -40,7 +40,7 @@ item_ids:
 *   <ItemLink id="speed_card" />는 작업당 이동량을 늘립니다.
 *   <ItemLink id="fuzzy_card" />는 내구도 수준으로 필터링하거나 아이템 NBT를 무시하게 합니다.
 *   <ItemLink id="inverter_card" />는 필터를 허용 목록에서 차단 목록으로 바꿉니다.
-*   <ItemLink id="redstone_card" />는 강한 신호, 약한 신호 또는 펄스당 한 번 작동하는 레드스톤 제어를 추가합니다.
+*   <ItemLink id="redstone_card" />는 신호가 있을 때, 신호가 없을 때 또는 펄스당 한 번 작동하는 레드스톤 제어를 추가합니다.
 
 ## 속도
 

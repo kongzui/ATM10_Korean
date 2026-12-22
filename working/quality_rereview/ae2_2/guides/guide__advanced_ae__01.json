@@ -1,0 +1,30 @@
+{
+  "advanced_ae/aae_intro/advanced_pattern_encoder.md": [
+    {
+      "old": "인코딩된 처리 패턴을",
+      "new": "인코딩된 가공 패턴을"
+    }
+  ],
+  "advanced_ae/aae_intro/advanced_pattern_provider.md": [
+    {
+      "old": "*Mekanism을 콕 집어 하는 말입니다.*",
+      "new": "*Mekanism, 듣고 있죠?*"
+    }
+  ],
+  "advanced_ae/aae_intro/quantum_armor.md": [
+    {
+      "old": "이제 상상만 할 필요가 없습니다.",
+      "new": "이제 상상만 하지 않아도 돼요."
+    },
+    {
+      "old": "수직 이동을 바꾸어, 더 높은 점프 높이나 단차 이동 보조 수치를 설정할 수 있게 합니다.",
+      "new": "수직 이동을 바꾸어, 점프 높이를 높이거나 단차 이동 보조를 설정할 수 있게 합니다."
+    }
+  ],
+  "advanced_ae/aae_intro/reaction_chamber.md": [
+    {
+      "old": "시스템 전원이 켜졌다 꺼지면서 화면이 깜박일 수",
+      "new": "시스템 전원이 켜졌다 꺼졌다 하면서 깜박거릴 수"
+    }
+  ]
+}

@@ -17,4 +17,4 @@ item_ids:
 
 ME 스마트 소멸 평면은 설정 인벤토리에 따라 블록을 부수거나 아이템을 흡수할 수 있는 <ItemLink id="ae2:annihilation_plane" />입니다.
 
-별도의 서브넷을 구성할 필요가 없습니다. <ItemLink id="ae2:import_bus" />처럼 작동하지만, 상자에서 아이템을 가져오는 대신 블록을 부숩니다.
+별도의 서브네트워크를 구성할 필요가 없습니다. <ItemLink id="ae2:import_bus" />처럼 작동하지만, 상자에서 아이템을 가져오는 대신 블록을 부숩니다.

@@ -104,7 +104,7 @@ item_ids:
 
 앞서 설명했듯이 <ItemLink id="megacells:accumulation_processor" />는 모든 MEGA 기반 시설을 만드는
 첫 단계이며, 여기에는 더 높은 등급의 저장 셀도 포함됩니다. 이 프로세서를 사용하면
-<ItemLink id="ae2:cell_component_256k" />를 **1M MEGA 저장 부품**("1024k"와 같음)부터 M 등급의 최고 단계인
+<ItemLink id="ae2:cell_component_256k" />을 **1M MEGA 저장 부품**("1024k"와 같음)부터 M 등급의 최고 단계인
 **256M**까지 *훨씬 더* 확장할 수 있습니다. 이는 256k보다 용량이 *천 배 이상* 큽니다.
 
 <RecipeFor id="cell_component_1m" />

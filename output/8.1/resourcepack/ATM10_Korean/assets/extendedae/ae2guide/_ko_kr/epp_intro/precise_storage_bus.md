@@ -15,6 +15,6 @@ item_ids:
   <ImportStructure src="../structure/cable_precise_storage_bus.snbt"></ImportStructure>
 </GameScene>
 
-ME 정밀 저장 버스는 수량을 기준으로 필터링할 수 있는 <ItemLink id="ae2:storage_bus" />입니다. 설정한 한도까지만 아이템을 삽입합니다.
+ME 정밀 저장 버스는 수량 한도를 설정할 수 있는 <ItemLink id="ae2:storage_bus" />입니다. 설정한 한도까지만 아이템을 삽입합니다.
 
 ![GUI](../pic/pre_storage_bus.png)

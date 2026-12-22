@@ -16,7 +16,7 @@ navigation:
   <ImportStructure src="../assets/assemblies/cell_dumper_filler.snbt" />
 
 <BoxAnnotation color="#dddddd" min="1 1 0" max="2 2 1">
-        (1) I/O 포트: GUI 중앙의 화살표 버튼으로 "네트워크로 데이터 전송" 또는 "저장 셀로 데이터
+        (1) 입출력 포트: GUI 중앙의 화살표 버튼으로 "데이터를 네트워크로 전송" 또는 "데이터를 저장 셀로
         전송"을 선택합니다. 가속 카드를 3개 설치합니다.
         <ItemImage id="speed_card" scale="2" />
   </BoxAnnotation>
@@ -42,8 +42,8 @@ navigation:
 
 ## 설정
 
-* <ItemLink id="io_port" /> (1)은 GUI 중앙의 화살표 버튼으로 "네트워크로 데이터 전송" 또는 "저장 셀로
-  데이터 전송"을 선택합니다. 최대 속도를 위해 가속 카드 3개를 설치합니다.
+* <ItemLink id="io_port" /> (1)은 GUI 중앙의 화살표 버튼으로 "데이터를 네트워크로 전송" 또는 "데이터를
+  저장 셀로 전송"을 선택합니다. 최대 속도를 위해 가속 카드 3개를 설치합니다.
 * <ItemLink id="storage_bus" /> (2)는 기본 설정을 사용합니다.
 
 ## 작동 방식

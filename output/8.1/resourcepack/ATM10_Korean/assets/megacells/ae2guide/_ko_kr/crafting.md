@@ -39,7 +39,7 @@ item_ids:
 
 저장 셀과 마찬가지로 MEGA는 제작 CPU에도 더 큰 저장 등급을 제공합니다. 늘어난 성능을 감당하려면 전용
 <ItemLink id="ae2:crafting_unit" />인 **MEGA 제작 유닛**이 필요하지만, 더 많은 메모리로 가장 큰 제작
-작업도 쉽게 처리합니다. 검은색 외형도 *아주 멋집니다*.
+작업도 쉽게 처리합니다. 검은색 외형도 *꽤나 멋지죠*.
 
 <RecipeFor id="mega_crafting_unit" />
 <RecipeFor id="1m_crafting_storage" />
@@ -72,7 +72,7 @@ item_ids:
 
 <ItemLink id="ae2:pattern_provider" />를 보완하는 **MEGA 패턴 공급기**는 적합한 AE2 장치의 더 큰
 버전을 제공한다는 흐름을 이어갑니다. 패턴 용량이 두 배여서 총 18개 패턴을 보관하고 처리할 수 있습니다.
-대신 [**처리 패턴**](ae2:items-blocks-machines/patterns.md)만 담을 수 있으므로
+대신 [**가공 패턴**](ae2:items-blocks-machines/patterns.md)만 담을 수 있으므로
 <ItemLink id="ae2:molecular_assembler" />와는 제대로 작동하지 않습니다.
 
 <Row>

@@ -20,6 +20,6 @@ navigation:
 ## 운석 찾기
 
 운석은 제법 흔하며 땅에 커다란 구덩이를 남기므로 이미 몇 개쯤 발견했을 수도 있습니다. 아직 찾지
-못했다면 <ItemLink id="meteorite_compass" />가 가장 가까운 신비한 큐브를 가리킵니다.
+못했다면 <ItemLink id="meteorite_compass" />이 가장 가까운 신비한 큐브를 가리킵니다.
 
 ![운석 구덩이](../assets/assemblies/meteorite-crater.png)

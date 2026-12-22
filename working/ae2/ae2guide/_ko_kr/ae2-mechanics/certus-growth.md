@@ -7,7 +7,7 @@ navigation:
 
 # 서투스 성장
 
-## 시작하기 페이지에서 가져온 기본 내용
+## 사실상 시작하기 페이지 복붙
 
 <GameScene zoom="6" background="transparent">
 <ImportStructure src="../assets/assemblies/budding_certus_1.snbt" />
@@ -18,7 +18,7 @@ navigation:
 봉오리를 부수면 행운의 영향을 받지 않고 <ItemLink id="certus_quartz_dust" /> 1개가 나옵니다. 완전히
 자란 군집을 부수면 <ItemLink id="certus_quartz_crystal" /> 4개가 나오며, 행운을 사용하면 수량이 늘어납니다.
 
-싹 틔우는 서투스 석영 블록에는 흠잡을 데 없는, 흠 있는, 깎인, 손상된 총 4개 등급이 있으며, 처음에는
+싹 틔우는 서투스 석영 블록에는 흠잡을 데 없는, 흠 있는, 금 간, 손상된 총 4개 등급이 있으며, 처음에는
 [운석](../ae2-mechanics/meteorites.md)에서 찾을 수 있습니다.
 
 <GameScene zoom="4" background="transparent">
@@ -53,6 +53,6 @@ navigation:
 ![일반적인 구성](../assets/diagrams/certus_farm_speed_chart_2.png)
 
 <ItemLink id="energy_acceptor" />나 <ItemLink id="vibration_chamber" />까지 만들 석영이 부족하다면,
-<ItemLink id="crank" />을 만들어 수정 성장 가속기 끝에 붙일 수 있습니다.
+<ItemLink id="crank" />를 만들어 수정 성장 가속기 끝에 붙일 수 있습니다.
 
 서투스 석영을 자동으로 수확하는 방법은 [여기](../example-setups/simple-certus-farm.md)에 설명되어 있습니다.

@@ -20,7 +20,7 @@ navigation:
   <ImportStructure src="../assets/assemblies/bucket_emptier.snbt" />
 
 <BoxAnnotation color="#dddddd" min="2 1 0" max="3 2 1">
-        (1) 패턴 공급기: 제작 잠금을 "레드스톤 신호가 있을 때"로 설정하고 차단 모드를 켭니다.
+        (1) 패턴 공급기: 제작 잠그기를 "레드스톤 신호를 받으면"으로 설정하고 차단 모드를 켭니다.
         관련 가공 패턴을 넣습니다.
 
         <Row>
@@ -59,7 +59,7 @@ navigation:
 
 ## 설정
 
-* <ItemLink id="pattern_provider" /> (1)은 제작 잠금을 "레드스톤 신호가 있을 때"로 설정하고 차단 모드를
+* <ItemLink id="pattern_provider" /> (1)은 제작 잠그기를 "레드스톤 신호를 받으면"으로 설정하고 차단 모드를
   켜며, 관련 <ItemLink id="processing_pattern" />을 넣습니다.
 
     ![비우기 패턴](../assets/diagrams/water_empty_pattern.png)
@@ -67,7 +67,7 @@ navigation:
 
 * <ItemLink id="interface" /> (2)는 기본 설정을 사용합니다.
 * 첫 번째 <ItemLink id="storage_bus" /> (3)은 기본 설정을 사용합니다.
-* <ItemLink id="annihilation_plane" /> (4)은 설정할 GUI가 없습니다.
+* <ItemLink id="annihilation_plane" /> (4)는 설정할 GUI가 없습니다.
 * <ItemLink id="import_bus" /> (5)는 양동이로 필터링합니다.
   <ItemImage id="minecraft:bucket" scale="2" />
 * 두 번째 <ItemLink id="storage_bus" /> (6)은 기본 설정을 사용합니다.

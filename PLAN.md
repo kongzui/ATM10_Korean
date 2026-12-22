@@ -9,12 +9,21 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
+## 재검수 7순위 재점검 · Applied Energistics 2와 애드온 · 게임 적용 완료, 배포 대기
+
+- [x] 언어 2,099키 중 139키, 퀘스트 266키 중 45키, 가이드 223파일 중 86파일 209곳 수정.
+- [x] 딱딱해진 농담 말투, 빠진 문장, 깨져 보이던 수량 표시와 갈린 이름 정리.
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 95파일 선택 적용.
+- [ ] 단계 B의 마지막 일인 Mekanism 재점검.
+
+[재검수 보고](versions/8.1/reports/quality_rereview_ae2_2.md).
+
 ## 재검수 17순위 · Draconic Evolution · 게임 적용 완료, 배포 대기
 
 - [x] 언어 735키 중 261키, 퀘스트 254키 중 54키와 Apotheosis 퀘스트 1키 수정.
 - [x] `용검`·`원자로 안정기`처럼 갈린 이름과 뒤바뀐 수치·오역 정리.
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 3파일 선택 적용.
-- [ ] 단계 B의 마지막 일인 AE2·Mekanism 재점검.
+- [x] 단계 B의 AE2 재점검 진행. Mekanism 재점검은 남음.
 
 [재검수 보고](versions/8.1/reports/quality_rereview_draconic.md).
 

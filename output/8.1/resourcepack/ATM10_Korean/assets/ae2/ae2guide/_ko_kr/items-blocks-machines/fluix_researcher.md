@@ -15,7 +15,7 @@ categories:
 <BlockImage id="charger" scale="8" />
 </Row>
 
-플루익스 연구원은 주민 직업입니다. 대응하는 작업소 블록은 <ItemLink id="charger" />입니다.
+플루익스 연구원은 주민 직업입니다. 해당하는 직업 블록은 <ItemLink id="charger" />입니다.
 
 ## 거래
 

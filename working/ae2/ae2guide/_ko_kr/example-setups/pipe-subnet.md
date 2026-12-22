@@ -39,7 +39,7 @@ AE2 [장치](../ae2-mechanics/devices.md)로 아이템·유체 파이프를 흉�
 
 출발지 인벤토리의 <ItemLink id="import_bus" /> (1)이 아이템이나 유체를 반입하여
 [네트워크 저장소](../ae2-mechanics/import-export-storage.md)에 저장하려 합니다. 네트워크의 유일한 저장소가
-<ItemLink id="storage_bus" /> (2)이므로 아이템이나 유체가 목적지 인벤토리에 들어가 전송됩니다. 이 때문에
+<ItemLink id="storage_bus" /> (2)이므로 아이템이나 유체가 목적지 인벤토리에 들어가 전송됩니다. 저장소가 이것뿐이어야 하므로
 주 네트워크가 아닌 서브네트워크로 구성합니다. <ItemLink id="quartz_fiber" />를 통해 전력을 공급합니다.
 두 버스 모두 필터를 설정할 수 있으며, 필터가 없으면 접근 가능한 모든 것을 전송합니다. 반입·저장 버스를
 여러 개씩 사용해도 작동합니다.
@@ -71,7 +71,7 @@ AE2 [장치](../ae2-mechanics/devices.md)로 아이템·유체 파이프를 흉�
 
 목적지 인벤토리의 <ItemLink id="export_bus" />가 필터의 아이템을
 [네트워크 저장소](../ae2-mechanics/import-export-storage.md)에서 가져오려 합니다. 네트워크의 유일한 저장소가
-<ItemLink id="storage_bus" />이므로 출발지 인벤토리에서 아이템이나 유체를 가져와 전송합니다.
+<ItemLink id="storage_bus" />이므로(저장소가 이것뿐이어야 해서 주 네트워크가 아닌 서브네트워크로 구성합니다) 출발지 인벤토리에서 아이템이나 유체를 가져와 전송합니다.
 <ItemLink id="quartz_fiber" />로 전력을 공급합니다. 반출 버스는 필터가 있어야 작동하므로 반드시 설정해야
 합니다. 저장·반출 버스를 여러 개씩 사용해도 작동합니다.
 
@@ -141,12 +141,12 @@ AE2 [장치](../ae2-mechanics/devices.md)로 아이템·유체 파이프를 흉�
 
 ## 인터페이스
 
-반입·반출 버스 외에도 [장치](../ae2-mechanics/devices.md) 중에는 아이템을
-[네트워크 저장소](../ae2-mechanics/import-export-storage.md)로 넣고 가져오는 것이 있습니다. 여기서는
+알고 보니 반입·반출 버스 말고도 [장치](../ae2-mechanics/devices.md) 중에는 아이템을
+[네트워크 저장소](../ae2-mechanics/import-export-storage.md)로 넣고 가져오는 것이 또 있네요! 여기서는
 <ItemLink id="interface" />가 중요합니다. 비축하도록
 설정되지 않은 아이템이 들어오면 인터페이스가 네트워크 저장소로 밀어내므로 반입 버스 → 저장 버스 파이프와
 비슷하게 활용할 수 있습니다. 아이템 비축을 설정하면 네트워크 저장소에서 가져오므로 저장 버스 → 반출 버스와
-비슷합니다. 일부는 비축하고 일부는 비축하지 않도록 설정해 저장 버스를 통해 원격으로 넣고 꺼낼 수 있습니다.
+비슷합니다. 일부는 비축하고 일부는 비축하지 않도록 설정해 저장 버스를 통해 원격으로 넣고 꺼낼 수도 있습니다. 굳이 그러고 싶다면 말이죠.
 
 <GameScene zoom="6" background="transparent">
 <ImportStructure src="../assets/assemblies/interface_pipes.snbt" />
@@ -190,7 +190,7 @@ AE2 [장치](../ae2-mechanics/devices.md)로 아이템·유체 파이프를 흉�
 파이프는 적합하지 않습니다. 공급기는 인접 인벤토리로 재료를 *밀어내므로* 아이템을 반입할 수 있는 인접
 인벤토리가 필요합니다.
 
-바로 <ItemLink id="interface" />가 그 역할을 합니다! 공급기를 방향성 또는 평면 부품 형태로 만들거나
+듣고 보니 딱... <ItemLink id="interface" />네요! 공급기를 방향성 또는 평면 부품 형태로 만들거나
 인터페이스를 평면 부품 형태로 만들어 둘이 네트워크 연결을 형성하지 않게 하세요.
 
 <GameScene zoom="6" background="transparent">

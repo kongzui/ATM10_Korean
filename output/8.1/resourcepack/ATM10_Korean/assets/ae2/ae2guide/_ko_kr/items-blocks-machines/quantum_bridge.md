@@ -52,7 +52,7 @@ item_ids:
 
 <BlockImage id="quantum_link" scale="8" />
 
-이 블록 하나를 <ItemLink id="quantum_ring" />으로 둘러싸면 양자 네트워크 브리지가 만들어집니다.
+이 블록 하나를 <ItemLink id="quantum_ring" />로 둘러싸면 양자 네트워크 브리지가 만들어집니다.
 이 블록에는 케이블을 연결할 수 없으며 완전한 브리지가 만들어져야 네트워크의 일부로 등록됩니다.
 
 이 블록의 인벤토리에는 <ItemLink id="quantum_entangled_singularity" /> 하나만 들어가며 자동화 장치로 접근할 수 있습니다.

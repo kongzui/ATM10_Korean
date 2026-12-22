@@ -22,7 +22,7 @@ AE2 네트워크의 [장치](../ae2-mechanics/devices.md)가 작동하려면 네
 
 기본적으로 로드한 청크의 무작위 틱도 활성화하며, AE2 설정에서 끌 수 있습니다.
 
-필요하다면 <ItemLink id="certus_quartz_wrench" />로 회전할 수 있습니다.
+굳이 그러고 싶다면 <ItemLink id="certus_quartz_wrench" />로 회전할 수도 있습니다.
 
 ## 설정
 

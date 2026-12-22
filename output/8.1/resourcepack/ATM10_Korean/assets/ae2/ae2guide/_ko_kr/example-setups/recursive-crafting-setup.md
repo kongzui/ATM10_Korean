@@ -28,13 +28,13 @@ navigation:
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="2.3 1 0.3" max="2.7 1.3 0.7">
-        (2) 레벨 방출기: "네더라이트 강화 대장장이 형판"으로 설정하고 "아이템 제작을 위해 레드스톤 방출"로 지정했습니다.
+        (2) 레벨 방출기: "네더라이트 강화 대장장이 형판"으로 설정하고 "아이템을 제작하도록 레드스톤 신호를 보냅니다"로 지정했습니다.
         <Row><ItemImage id="minecraft:netherite_upgrade_smithing_template" scale="2" /> <ItemImage id="crafting_card" scale="2" /></Row>
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="2 0 0" max="2.3 1 1">
         (3) 반입 버스 #1: 인터페이스가 비축하는 아이템으로 필터링했습니다. 레드스톤 카드가 있으며 레드스톤 모드는
-        "신호가 있을 때 활성"입니다.
+        "신호를 받을 때 활성화"입니다.
         <Row>
         <ItemImage id="minecraft:diamond" scale="2" />
         <ItemImage id="minecraft:netherrack" scale="2" />
@@ -73,8 +73,8 @@ navigation:
 ## 설정
 
 * <ItemLink id="interface" /> (1)은 필요한 추가 재료인 다이아몬드와 네더랙을 비축하도록 설정했습니다.
-* <ItemLink id="level_emitter" /> (2)는 "네더라이트 강화 대장장이 형판"으로 설정하고 "아이템 제작을 위해 레드스톤 방출"로 지정했습니다.
-* 첫 번째 <ItemLink id="import_bus" /> (3)은 인터페이스가 비축하는 아이템으로 필터링했습니다. 레드스톤 카드가 있으며 레드스톤 모드는 "신호가 있을 때 활성"입니다.
+* <ItemLink id="level_emitter" /> (2)는 "네더라이트 강화 대장장이 형판"으로 설정하고 "아이템을 제작하도록 레드스톤 신호를 보냅니다"로 지정했습니다.
+* 첫 번째 <ItemLink id="import_bus" /> (3)은 인터페이스가 비축하는 아이템으로 필터링했습니다. 레드스톤 카드가 있으며 레드스톤 모드는 "신호를 받을 때 활성화"입니다.
 * 첫 번째 <ItemLink id="storage_bus" /> (4)는 두 번째 저장 버스보다 [우선순위](../ae2-mechanics/import-export-storage.md#storage-priority)를 *높게* 설정했습니다.
 * <ItemLink id="molecular_assembler" /> (5)에는 대장장이 형판 복제 패턴과 직접 넣어 둔 대장장이 형판 하나가 있습니다.
 
@@ -85,7 +85,7 @@ navigation:
 
 ## 작동 원리
 
-1. <ItemLink id="level_emitter" />는 <ItemLink id="crafting_card" />를 넣고 "아이템 제작을 위해 레드스톤 방출"로 설정했기 때문에
+1. <ItemLink id="level_emitter" />는 <ItemLink id="crafting_card" />를 넣고 "아이템을 제작하도록 레드스톤 신호를 보냅니다"로 설정했기 때문에
    [패턴](../items-blocks-machines/patterns.md)인 것처럼 작동합니다. 따라서 "네더라이트 강화 대장장이 형판"이
    [터미널](../items-blocks-machines/terminals.md)에 [자동 제작](../ae2-mechanics/autocrafting.md) 가능한 항목으로 표시됩니다.
 2. 플레이어나 시스템 자체가 해당 아이템 제작을 요청하면 레벨 방출기가 켜집니다.

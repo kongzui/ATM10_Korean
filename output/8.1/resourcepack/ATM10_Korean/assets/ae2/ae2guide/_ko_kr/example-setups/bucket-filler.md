@@ -9,12 +9,12 @@ navigation:
 
 [양동이 비우기](bucket-emptier.md)도 참고하세요.
 
-<ItemLink id="pattern_provider" />를 사용하므로 [자동 제작](../ae2-mechanics/autocrafting.md) 구성에 통합하기
-위한 장치입니다.
+<ItemLink id="pattern_provider" />를 사용하므로 [자동 제작](../ae2-mechanics/autocrafting.md) 구성에 통합해
+쓰는 장치입니다.
 
-때로는 유체 자체가 아니라 유체가 든 양동이가 필요합니다. 다른 모드의 기계가 처리할 수도 있지만 항상
-편리한 기계가 있는 것은 아닙니다. 다행히 기본 Minecraft의 <ItemLink id="minecraft:dispenser" />를
-사용할 수 있습니다.
+살다 보면 번거롭게도 유체 자체가 아니라 유체가 든 양동이가 필요할 때가 있죠. Thermal Expansion의
+Fluid Transposer 같은 기계가 대신해 주기도 하지만, 그런 편리한 모드가 늘 있는 것은 아닙니다. 다행히 바닐라
+Minecraft에는 조금 덜 편리한 방법인 <ItemLink id="minecraft:dispenser" />가 있습니다.
 
 **[패턴 인코딩 터미널](../items-blocks-machines/terminals.md#pattern-encoding-terminal)의 유체 대체 기능을
 사용하면 제작법에서 양동이 대신 유체 자체를 사용할 수 있으므로 이 장치가 필요 없는 경우도 많습니다.**
@@ -23,7 +23,7 @@ navigation:
   <ImportStructure src="../assets/assemblies/bucket_filler.snbt" />
 
 <BoxAnnotation color="#dddddd" min="2 1 0" max="3 2 1">
-        (1) 패턴 공급기: 제작 잠금을 "레드스톤 신호가 있을 때"로 설정하고 관련 가공 패턴을 넣습니다.
+        (1) 패턴 공급기: 제작 잠그기를 "레드스톤 신호를 받으면"으로 설정하고 관련 가공 패턴을 넣습니다.
 
         <Row>
         ![채우기 패턴](../assets/diagrams/water_fill_pattern_small.png)
@@ -62,7 +62,7 @@ navigation:
 
 ## 설정
 
-* <ItemLink id="pattern_provider" /> (1)은 제작 잠금을 "레드스톤 신호가 있을 때"로 설정하고 관련
+* <ItemLink id="pattern_provider" /> (1)은 제작 잠그기를 "레드스톤 신호를 받으면"으로 설정하고 관련
   <ItemLink id="processing_pattern" />을 넣습니다.
 
     ![채우기 패턴](../assets/diagrams/water_fill_pattern.png)

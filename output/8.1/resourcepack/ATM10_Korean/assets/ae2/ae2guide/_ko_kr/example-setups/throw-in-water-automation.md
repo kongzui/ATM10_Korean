@@ -8,7 +8,7 @@ navigation:
 # 물에 던지는 제작법 자동화
 
 이 구성은 <ItemLink id="pattern_provider" />를 사용하므로 [자동 제작](../ae2-mechanics/autocrafting.md)
-설비에 통합하기 위한 것입니다.
+설비에 통합해 쓰는 용도입니다.
 
 일부 제작법은 아이템을 물에 던져야 합니다(비슷한 구성으로 다른 곳에 아이템을 던질 수도 있습니다).
 <ItemLink id="formation_plane" />, <ItemLink id="annihilation_plane" />과 보조 설비로 자동화할 수 있으며,
@@ -77,6 +77,6 @@ navigation:
 3. 초록색 서브네트워크의 유일한 저장소인 <ItemLink id="formation_plane" />이 받은 아이템을 물에 떨어뜨립니다.
 4. 주황색 서브네트워크의 <ItemLink id="annihilation_plane" />이 방금 떨어진 아이템을 주우려 하지만 그러지 못합니다.
    패턴 공급기 위의 <ItemLink id="storage_bus" />(주황색 서브네트워크의 유일한 저장소)가 제작 결과물만 받도록 필터링되어 있기 때문입니다.
-5. 아이템이 월드 내 변환을 수행합니다.
+5. 아이템이 월드에서 변환됩니다.
 6. 이제 저장 버스가 해당 아이템을 저장할 수 있으므로 소멸 평면이 앞에 있는 아이템을 주울 수 있습니다.
 7. 저장 버스가 결과물을 패턴 공급기에 저장하여 네트워크로 되돌립니다.

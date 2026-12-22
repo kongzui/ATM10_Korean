@@ -16,12 +16,12 @@ navigation:
     <BoxAnnotation color="#33dd33" min="5 1 10" max="9 7 14" thickness="0.05">
         패턴 공급기와 분자 조립기를 큰 무리로 배치하면 제작·석재 절단·대장장이 작업 패턴을 많이 넣을 수 있습니다.
         체스판 모양은 좁은 공간에서 공급기들이 여러 조립기를 병렬로 사용하게 해 줍니다.
-        8개씩 묶으면 채널이 잘못 연결될 수 없습니다.
+        8개씩 묶어 두면 채널 경로가 잘못 잡힐 일이 없습니다.
     </BoxAnnotation>
 
     <BoxAnnotation color="#33dd33" min="13 10 12" max="14 11 14" thickness="0.05">
         ME 제어기를 실제로 이렇게 크게 만들 필요는 없습니다. 다른 사람의 기지에서 보이는 거대한 고리나 정육면체 설계는
-        주로 멋을 내기 위한 것입니다.
+        주로 멋으로 만든 것입니다.
     </BoxAnnotation>
 
     <BoxAnnotation color="#33dd33" min="13 12 13" max="14 13 14" thickness="0.05">
@@ -35,10 +35,10 @@ navigation:
     </BoxAnnotation>
 
     <BoxAnnotation color="#33dd33" min="15 1 9" max="16 3 14" thickness="0.05">
-        가림판으로 벽 뒤의 장치를 숨길 수 있습니다.
+        덮개를 씌워 장치를 벽 뒤에 숨길 수 있습니다.
     </BoxAnnotation>
     <BoxAnnotation color="#33dd33" min="15 3 12" max="16 10 14" thickness="0.05">
-        가림판으로 벽 뒤의 장치를 숨길 수 있습니다.
+        덮개를 씌워 장치를 벽 뒤에 숨길 수 있습니다.
     </BoxAnnotation>
 
     <BoxAnnotation color="#33dd33" min="13 9 7" max="14 10 9" thickness="0.05">

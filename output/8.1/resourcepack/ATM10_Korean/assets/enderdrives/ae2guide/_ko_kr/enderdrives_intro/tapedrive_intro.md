@@ -74,7 +74,7 @@ item_ids:
 |-------------------------------------|------------------------------------------|
 | <ItemImage id="minecraft:diamond_chestplate" /> | 마법이 부여된 **다이아몬드 흉갑** |
 | <ItemImage id="minecraft:enchanted_book" />     | 마법이 부여된 **책**                 |
-| <ItemImage id="minecraft:splash_potion" />      | 효과가 있는 **투척용 물약**           |
+| <ItemImage id="minecraft:splash_potion" />      | 효과가 있는 **물약**           |
 | <ItemImage id="minecraft:netherite_pickaxe" />  | 내구도가 있는 **도구**                  |
 
 ---
