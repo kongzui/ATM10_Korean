@@ -1,0 +1,8 @@
+{
+  "key.categories.placebo": "Placebo",
+  "placebo.toggleTrails": "후원자 궤적 켜기/끄기",
+  "placebo.toggleWings": "후원자 날개 켜기/끄기",
+  "placebo.cmd.serialize_success": "%s을(를) %s에 저장했습니다.",
+  "placebo.cmd.serialize_failure": "직렬화하는 중 오류가 발생했습니다.",
+  "placebo.cmd.not_found": "%s을(를) 찾을 수 없습니다."
+}

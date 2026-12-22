@@ -1,0 +1,7 @@
+{
+  "name": "무선 네트워크",
+  "description": "여러 네트워크를 무선으로 연결",
+  "parent": "rftoolsbase:category_xnet",
+  "icon": "xnet:antenna",
+  "sortnum": 30
+}

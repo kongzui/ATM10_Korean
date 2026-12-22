@@ -1,0 +1,6 @@
+{
+  "item.tiab.time_in_a_bottle": "시간이 담긴 병",
+  "item.tiab.time_in_a_bottle.tooltip.stored_time": "저장된 시간 %s:%s:%s",
+  "item.tiab.time_in_a_bottle.tooltip.total_accumulated_time": "총 누적 시간 %s:%s:%s",
+  "emi.category.tiab.test": "시간이 담긴 병 차단 목록 블록"
+}

@@ -1,0 +1,54 @@
+{
+  "name": "기본 주문서",
+  "icon": "irons_spellbooks:iron_spell_book",
+  "category": "irons_spellbooks:root",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "제작 가능한 주문서",
+      "text": "많은 주문서는 바닐라 재료와 비전 재료를 조합해 제작할 수 있습니다. 등급이 올라갈 때마다 주문 슬롯이 늘고 추가 보너스도 자주 붙어, 담을 수 있는 주문의 위력과 수가 커집니다."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:copper_spell_book",
+      "recipe2": "irons_spellbooks:iron_spell_book"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:gold_spell_book",
+      "recipe2": "irons_spellbooks:diamond_spell_book"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:netherite_spell_book",
+      "recipe2": "irons_spellbooks:dragonskin_spell_book"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "이름 있는 주문서",
+      "text": "이름 있는 주문서는 세상 구석구석에 숨어 있으며, 제대로 찾아다니는 운 좋은 모험가에게 보너스를 주곤 합니다."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:rotten_spell_book",
+      "text": "한때는 더 강력했을지 모를 책이 썩어 버려 겨우 세 쪽만 남았습니다. 그래도 대부분의 오버월드 주문서보다 강력합니다. 오버월드 곳곳의 똑같이 썩어 가는 장소에서 전리품으로 얻을 수 있습니다."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:villager_spell_book",
+      "text": "평범한 책에 작은 축복을 더하면 신성 마법을 담기에 알맞은 매개체가 됩니다. 주민에게 평판을 쌓으면, 특히 대소환사에게 붙잡힌 포로를 풀어 주면 언젠가 하나쯤 손에 들어옵니다."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:blaze_spell_book",
+      "text": "모든 블레이즈는 자기도 모르게 이 책을 하나씩 품고 있습니다. 문제는 처치한 뒤 재가 되지 않기를 바라야 한다는 점입니다."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:druidic_spell_book",
+      "text": "썩은 주문서에는 아직 강한 마법 에너지가 남아 있습니다. 알맞은 처방을 하면 책이 다시 축복받을 수 있을지도 모릅니다."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "argument.flywheel_backend.id.unknown": "알 수 없는 백엔드 '%s'",
+  "command.flywheel.backend.get": "현재 Flywheel 백엔드는 '%s'입니다",
+  "command.flywheel.backend.set": "Flywheel 백엔드를 변경했습니다: '%s'",
+  "command.flywheel.backend.set.unavailable": "요청한 백엔드 '%s'은(는) 사용할 수 없습니다",
+  "command.flywheel.limit_updates.get.off": "업데이트 제한이 비활성화되어 있습니다",
+  "command.flywheel.limit_updates.get.on": "업데이트 제한이 활성화되어 있습니다",
+  "command.flywheel.limit_updates.set.off": "업데이트 제한을 비활성화했습니다",
+  "command.flywheel.limit_updates.set.on": "업데이트 제한을 활성화했습니다",
+  "command.flywheel.use_light_directions.get.off": "광원 방향을 사용하지 않습니다",
+  "command.flywheel.use_light_directions.get.on": "광원 방향을 사용합니다",
+  "command.flywheel.use_light_directions.set.off": "광원 방향 사용을 껐습니다",
+  "command.flywheel.use_light_directions.set.on": "광원 방향 사용을 켰습니다"
+}

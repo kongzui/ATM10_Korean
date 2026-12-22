@@ -15,6 +15,9 @@
 - 최신 배포판은 8.1-stable.22예요. 지금까지 고친 내용이 모두 들어 있어요. 다음 배포판(stable.23)은 사용자가 만들자고 할 때만 만들어요.
   지난 배포 뒤 바뀐 양과 이름은 `temp/rereview/rel_stats.py <지난 배포 커밋>`으로 셀 수 있어요.
 - 27순위부터는 시작하지 않았어요. 범위 파일도 만들지 않았어요.
+- stable.22 뒤에 [번역 누락 보충](../versions/8.1/reports/missing_translation.md)을 했어요. 게임에는 적용했고 배포판에는 아직 없어요.
+  번역 원본은 `working/missing_translation/`, 도구는 `scripts/missing_languages.py`와 `scripts/missing_guides.py`예요.
+  이 모드들의 값을 고칠 때는 산출물과 번역 원본을 함께 고쳐요. 안내서는 검증기가 둘이 같은지 봐요.
 - 사용자가 게임 화면에서 확인할 곳: 인벤토리 왼쪽 위 톱니바퀴(FTB Library), 탐험가의 나침반 구조물 이름, Mekanism Ponder 화면,
   Sophisticated Storage 장식 테이블의 부위 이름, Tempad 지식 투사기 설명, Lootr 발전 과제,
   Pipez 반전 필터의 `제외:`, XNet의 `중지 조건` 설명, 텔레포트 패드 이동 대상의 `더 비욘드`,
@@ -49,7 +52,6 @@
 |---:|---|---|---|
 | 1 | 27순위 PneumaticCraft | 재검수 계획 3장 | 8장의 27순위 줄도 함께. 아래 4장 |
 | 2 | 단계 C의 나머지(28순위부터) | 재검수 계획 3장 | 한 계열씩, 사용자가 시작을 말할 때 |
-| 따로 | Ice and Fire 괴물 도감 본문 81개 | 약 63KB | 한국어가 없어 새로 번역할 일. 사용자가 하자고 할 때만 |
 
 한 번에 한 계열만 하고 보고한 뒤 멈춰요. 사용자가 계열마다 결과를 보고 고칠 곳을 정해요.
 
@@ -149,8 +151,8 @@ KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고
 | 31 | XyCraft의 모드명 음역 `메카니즘` |
 | 32 | Theurgy `아주르 실버`→`하늘빛 은`, `크림슨 아이언`→`진홍빛 철`, `촉매제`→`촉매`, `소울샌드`, `엔드 스톤`, `다크 오크` |
 | 33 | Forbidden Arcanus `Quantum 주입기`, 퀘스트의 `영혼 나무 통나무`→`Soul Tree 원목`, `5등급 대장간`→`5티어 대장간`(모드 화면이 `%s티어`) |
-| 36 | Cooking for Blockheads `주방 모서리` 6개의 색이 서로 바뀜(자홍색↔하늘색, 연두색↔분홍색, 회색↔회백색) |
-| 37 | RFTools `기계 기반`(Machine Base), Railcraft `창의적인 기관차`, 블록 이름의 `벽` 32개→`담장` |
+| 36 | Cooking for Blockheads `흰색 주방 모서리`→`하얀색` |
+| 37 | RFTools `기계 기반`(Machine Base), Railcraft `창의적인 기관차`, 블록 이름의 `벽` 32개→`담장`, `밝은 회색`→`회백색` 8개(Little Big Redstone 4, Ender IO `연한 회색` 6 등 다른 모드에도 있음) |
 | 38 | SecurityCraft `슬래브` 5개→`반 블록`, `벽`→`담장`, `다크 오크`, `엔드 스톤`, `렌더링 거리`, `true로 설정` |
 | 39 | Dungeons Arise `감염된 사원`(Infested Temple), Illager를 `약탈자`로 옮긴 이름, 나침반과 다른 `채굴 시설`·`불타버린 광산` |
 
@@ -159,9 +161,8 @@ KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고
 `개체`, `재사용 대기 시간` 같은 옛 용어는 PneumaticCraft, Mahou Tsukai 등 아직 검수하지 않은 모드에
 많이 남아 있어요. 그 순위에서 용어집대로 바꿔요.
 
-한국어가 아예 없는 모드의 새 번역은 재검수와 별개예요. 목록은
-[추가 네임스페이스 조사](../versions/8.1/reports/additional_namespace_backlog.md)에 있어요. 플레이어 눈에 잘 띄는 것은 Just Enough Breeding(JEI 탭),
-Just Zoom, Dark Mode Everywhere예요.
+한국어가 아예 없던 모드는 모두 번역했어요. 일부러 남긴 영어와 이유는
+[번역 누락 보충 보고서](../versions/8.1/reports/missing_translation.md) 3장에 있어요.
 
 ## 9. 원래부터 있던 오류
 

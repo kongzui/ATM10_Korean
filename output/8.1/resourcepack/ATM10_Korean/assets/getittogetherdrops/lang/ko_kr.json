@@ -1,0 +1,6 @@
+{
+  "getittogetherdrops.configuration.checkY": "Y축 확인",
+  "getittogetherdrops.configuration.checkY.tooltip": "켜면 떨어진 아이템이 위아래의 아이템도 확인해 합칩니다. 끄면 바닐라처럼 확인하지 않습니다.",
+  "getittogetherdrops.configuration.radius": "반경",
+  "getittogetherdrops.configuration.radius.tooltip": "떨어진 아이템이 합칠 다른 아이템을 찾는 반경(블록)입니다(바닐라는 \"0.5\")."
+}

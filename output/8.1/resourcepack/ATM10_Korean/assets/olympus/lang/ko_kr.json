@@ -1,0 +1,13 @@
+{
+  "olympus.ui.back": "뒤로",
+  "olympus.ui.delete": "삭제",
+  "olympus.ui.cancel": "취소",
+  "olympus.ui.refresh": "새로고침",
+  "olympus.ui.loading": "불러오는 중...",
+  "olympus.ui.tristate.true": "참",
+  "olympus.ui.tristate.false": "거짓",
+  "olympus.ui.tristate.undefined": "지정 안 됨",
+  "olympus.color.preset.recents": "최근 사용",
+  "olympus.color.preset.defaults": "기본값",
+  "olympus.color.preset.mc_colors": "대화 색상"
+}

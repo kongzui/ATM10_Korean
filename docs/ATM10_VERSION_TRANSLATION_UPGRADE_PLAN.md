@@ -10,7 +10,7 @@ stable.21은 10~17순위와 1~9순위 재점검을, stable.22는 18~26순위와 
 [번역 현황](MOD_TRANSLATION_PLAN.md), 다음 실행 체크리스트는 [PLAN](../PLAN.md),
 이미 끝낸 배포의 근거는 [진행 보고](../versions/8.1/reports/upgrade_progress.md)에 있어요.
 단계 0 보완과 단계 1·2의 파일 검수·배포를 마쳤어요. Step Crafter까지 누적했어요.
-단계 3의 Better Advanced Tooltips 설정 5키도 검수했어요. 다음 대상은 Borderless Window예요.
+단계 3도 [번역 누락 보충](../versions/8.1/reports/missing_translation.md)으로 마쳤어요. 배포판에는 아직 넣지 않았어요.
 새 번역의 게임 화면 확인과 직접 표시 문구는 별도이며 보조 코드는 추가하지 않아요.
 
 ## 기준과 배포 방식
@@ -100,6 +100,8 @@ Invasive Optimizations 3키는 실제 표시 여부를 조사하고 필요한 �
 2. Dyenamics and Friends 1,944키: 설치된 연동 모드·활성 리소스팩에서 실제 쓰는 색상/블록부터.
 3. Modonomicon 137키·Patchouli 13키: 공통 UI, 다른 네임스페이스 키, 예제 책·테스트 문구 구분.
 4. Apotheosis·Apothic Attributes 각 1키: `comment_id`라서 사용자 표시 여부부터 확인.
+
+2026-12-22에 1·2번을 번역하고 3·4번은 예제·시험 자료로 확인해 남겼어요. 아래 98개도 모두 처리했어요.
 
 기존 감사가 다루지 않은 [추가 98개 네임스페이스](../versions/8.1/reports/additional_namespace_backlog.md)도
 이 단계에서 조사해요. 별도 output이 없다는 이유만으로 미번역이라고 단정하지 않고,

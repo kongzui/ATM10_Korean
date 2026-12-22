@@ -1,0 +1,10 @@
+{
+  "block.treetap.tap": "수액 꼭지",
+  "block.treetap.sap_collector": "수액 통",
+  "block.treetap.wooden_sap_collector": "수액 통",
+  "item.treetap.tap.modifier": "속도 배율: %s",
+  "jei.treetap.tap_extract": "수액 채취",
+  "jei.treetap.life_cycle.months": "%s",
+  "jei.treetap.life_cycle.all_year": "1년 내내",
+  "config.jade.plugin_treetap.tap": "수액 꼭지"
+}

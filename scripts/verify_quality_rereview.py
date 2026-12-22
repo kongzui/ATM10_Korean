@@ -7,6 +7,7 @@ import json
 import re
 import subprocess
 import tempfile
+import zipfile
 from pathlib import Path
 
 from build_ae2_guide import FRONT_MATTER_RE
@@ -20,6 +21,7 @@ from build_ae2_quests import parse_language_snbt
 from build_ae2_quests import validate_value
 from ftbquests_layout import split_locale_files
 from local_paths import PROJECT_ROOT, resolve_source_root
+from missing_guides import translated_files
 from rebase_ftbquests import MANUAL_OVERRIDES
 from rebase_ftbquests import VALIDATION_ERROR_EXCEPTIONS
 from snapshot_instance import collect
@@ -70,6 +72,10 @@ def scope_paths(scope: dict) -> set[str]:
         f"overrides/kubejs/{relative}" for relative in scope.get("kubejs_files", [])
     )
     paths.update(scope.get("guide_files", []))
+    paths.update(scope.get("new_guide_files", []))
+    paths.update(
+        f"overrides/kubejs/{path}" for path in scope.get("new_kubejs_files", {})
+    )
     return paths
 
 
@@ -281,6 +287,61 @@ def verify_guides(scope: dict, record) -> int:
     return files
 
 
+def verify_new_guides(scope: dict, instance: Path, record) -> int:
+    """한국어가 없던 안내서는 현재 원문과 번역으로 다시 만든 내용과 같아야 해요."""
+    listed = scope.get("new_guide_files", [])
+    if not listed:
+        return 0
+    expected = {
+        f"resourcepack/ATM10_Korean/{name}": content
+        for name, content in translated_files(instance).items()
+    }
+    if set(expected) != set(listed):
+        raise ValueError(
+            f"새 안내서 목록 불일치: {sorted(set(expected) ^ set(listed))}"
+        )
+    for relative in listed:
+        text = (OUTPUT / relative).read_text(encoding="utf-8")
+        if text != expected[relative]:
+            raise ValueError(f"{relative}: 다시 만든 안내서와 달라요")
+        record(OUTPUT / relative, OUTPUT, "output")
+    return len(listed)
+
+
+def verify_new_kubejs(scope: dict, instance: Path, record) -> int:
+    """처음 덮어쓰는 파일은 원본에서 적어 둔 표시 문구만 바뀌어야 해요.
+
+    원본이 게임 폴더의 파일이면 이미 적용됐을 수 있어, 원본에도 같은 교체를 한 뒤 비교해요.
+    """
+    files = scope.get("new_kubejs_files", {})
+    for relative, item in files.items():
+        if "jar" in item:
+            jars = sorted((instance / "mods").glob(item["jar"]))
+            if len(jars) != 1:
+                raise ValueError(f"{relative}: 원본 JAR {len(jars)}개")
+            with zipfile.ZipFile(jars[0]) as archive:
+                source = archive.read(relative)
+        else:
+            source = (instance / "kubejs" / relative).read_bytes()
+        for english, korean in item["replacements"].items():
+            if source.count(english.encode()) + source.count(korean.encode()) != 1:
+                raise ValueError(
+                    f"{relative}: 원본에서 {english}을 한 번 찾지 못했어요"
+                )
+            source = source.replace(english.encode(), korean.encode())
+        path = OUTPUT / "overrides/kubejs" / relative
+        if path.read_bytes().replace(b"\r\n", b"\n") != source.replace(b"\r\n", b"\n"):
+            raise ValueError(f"{relative}: 표시 문구 밖의 내용이 원본과 달라요")
+        if path.suffix == ".json":
+            json.loads(path.read_text(encoding="utf-8"))
+        else:
+            subprocess.run(
+                ["node", "--check", str(path)], check=True, capture_output=True
+            )
+        record(path, OUTPUT, "output")
+    return len(files)
+
+
 def verify_kubejs(scope: dict, record) -> int:
     files = 0
     for relative in scope.get("kubejs_files", []):
@@ -314,7 +375,9 @@ def verify(*, evidence_hash=None):
             quest_keys = verify_quests(name, scope, instance, record)
             language_keys = verify_languages(scope, record)
             kubejs_files = verify_kubejs(scope, record)
+            kubejs_files += verify_new_kubejs(scope, instance, record)
             guide_files = verify_guides(scope, record)
+            guide_files += verify_new_guides(scope, instance, record)
             record(REREVIEW_ROOT / name / "scope.json", PROJECT_ROOT, "project")
             counts[f"quality_rereview_{name}"] = {
                 "language_keys": language_keys,

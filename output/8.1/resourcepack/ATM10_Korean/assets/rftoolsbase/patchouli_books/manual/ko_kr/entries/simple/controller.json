@@ -1,0 +1,23 @@
+{
+  "name": "제어기",
+  "icon": "xnet:controller",
+  "category": "rftoolsbase:category_xnet_simple",
+  "extra_recipe_mappings": {
+    "xnet:controller": 0
+  },
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "text",
+      "text": "제어기는 XNet 네트워크의 심장입니다. 채널을 편집하고, 연결된 블록 사이에서 아이템, 유체, 에너지, 레드스톤이 어떻게 이동할지 정합니다."
+    },
+    {
+      "type": "text",
+      "text": "채널을 추가하고 유형을 고른 다음, 그 채널에 연결기를 추가하세요. 연결기마다 면, 우선순위, 필터, 전송 설정을 따로 정할 수 있습니다."
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:controller"
+    }
+  ]
+}

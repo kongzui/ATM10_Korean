@@ -1,0 +1,46 @@
+<recipe><iceandfire:chain 0 minecraft:air 0 minecraft:chain 0 minecraft:air 0 minecraft:air 0 minecraft:chain 0 minecraft:air 0 minecraft:air 0 minecraft:chain 0 minecraft:air 0 4 10 1>
+
+
+
+
+
+
+
+
+사슬을 만들면 야생 드래곤과 다른 괴물을
+붙잡을 수 있습니다. 담장에 묶습니다.
+드래곤은 조약돌 담장 등 대부분의 담장을
+부수므로, 대장간에 쓰려면 드래곤 뼈
+담장이 필요합니다.
+
+
+<recipe><iceandfire:dragon_bone_wall 0 minecraft:air 0 minecraft:air 0 minecraft:air 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 25 145 0.75>
+
+
+
+
+
+대장간을 제대로 가동하려면 묶거나 길들인
+드래곤을 투입구 바로 앞에 두세요. 유효한
+아이템이 있으면 드래곤이 불길이나 냉기를
+뿜기 시작합니다.
+
+
+
+
+대부분의 아이템은 대장간에 넣으면 각각
+재나 드래곤 얼음이 됩니다. 하지만 철
+주괴와 드래곤 피(화염용은 화염 피,
+얼음용은 얼음 피)를 넣으면 강력한 연금
+금속이 나옵니다.
+
+
+<item><minecraft:iron_ingot 0 110 64 1>
+<item><iceandfire:fire_dragon_blood 0 130 64 1>
+<item><iceandfire:dragonsteel_fire_ingot 0 170 64 1>
+<item><minecraft:iron_ingot 0 110 78 1>
+<item><iceandfire:ice_dragon_blood 0 130 78 1>
+<item><iceandfire:dragonsteel_ice_ingot 0 170 78 1>
+<item><minecraft:iron_ingot 0 110 92 1>
+<item><iceandfire:lightning_dragon_blood 0 130 92 1>
+<item><iceandfire:dragonsteel_lightning_ingot 0 170 92 1>

@@ -1,0 +1,4 @@
+{
+  "bcc.gui.tooltip.compatible_server": "§3서버: %s\n§2클라이언트(나): %s",
+  "bcc.gui.tooltip.incompatible_server": "§6모드팩 버전이 서버와\n§6다릅니다 :(\n \n§4서버: %s\n§4클라이언트(나): %s"
+}

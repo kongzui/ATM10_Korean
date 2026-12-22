@@ -30,6 +30,8 @@ logs/
 crash-reports/
 screenshots/
 simplebackups/
+# Simple Backups 모드의 번역 파일은 배포 대상이다
+!output/*/resourcepack/ATM10_Korean/assets/simplebackups/
 
 # 편집기/운영체제 파일
 .idea/

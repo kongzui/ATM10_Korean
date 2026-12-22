@@ -1,0 +1,9 @@
+{
+  "config.apollib.default": "기본값: ",
+  "config.apollib.done": "저장하고 닫기",
+  "config.apollib.done.tooltip": "변경 사항을 저장하고 화면을 닫습니다.",
+  "config.apollib.export": "내보내기",
+  "config.apollib.export.tooltip": "현재 설정 파일을 클립보드로 내보냅니다.",
+  "config.apollib.back": "뒤로",
+  "config.apollib.back.tooltip": "변경 사항을 저장하지 않고 화면을 닫습니다."
+}

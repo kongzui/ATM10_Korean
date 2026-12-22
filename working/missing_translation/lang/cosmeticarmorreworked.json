@@ -1,0 +1,7 @@
+{
+  "cos.key.opencosarmorinventory": "치장 방어구 인벤토리 열기",
+  "cos.gui.buttoncos": "치장 방어구",
+  "cos.gui.buttonnormal": "일반",
+  "cos.command.clearcosarmor.success.single": "치장 방어구 인벤토리의 아이템 %s개를 %s에게서 제거했습니다",
+  "cos.command.clearcosarmor.success.multiple": "치장 방어구 인벤토리의 아이템 %s개를 플레이어 %s명에게서 제거했습니다"
+}

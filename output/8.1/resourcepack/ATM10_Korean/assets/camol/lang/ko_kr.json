@@ -1,0 +1,12 @@
+{
+  "item.camol.camo_item": "위장 블록",
+  "item.camol.solid_camo_item": "모양 유지 위장 블록",
+  "item.camol.camo_item.camo": "위장 블록 - %s",
+  "item.camol.solid_camo_item.camo": "모양 유지 위장 블록 - %s",
+  "item.camol.camo_item.hover": "블록을 우클릭하면 이 블록으로 위장합니다. 위장한 블록을 우클릭하면 위장을 해제합니다.",
+  "item.camol.camo_item.hover_type": "위장된 블록의 충돌 모양을 그대로 씁니다.",
+  "item.camol.camo_item.hover_empty": "블록과 함께 제작하세요.",
+  "item.camol.solid_camo_item.hover": "블록을 우클릭하면 이 블록으로 위장합니다. 위장한 블록을 우클릭하면 위장을 해제합니다.",
+  "item.camol.solid_camo_item.hover_type": "위장에 쓴 블록의 충돌 모양을 씁니다.",
+  "item.camol.solid_camo_item.hover_empty": "블록과 함께 제작하세요."
+}

@@ -1,0 +1,16 @@
+{
+  "moogs_structures.config.title": "Moog's Structures",
+  "moogs_structures.config.reload_notice": "변경 사항은 월드를 다시 불러오면(타이틀 화면으로 나갔다가 다시 들어가거나 /reload 실행) 적용되며, 새로 생성되는 청크에만 영향을 줍니다.",
+  "moogs_structures.config.category.replace_vanilla": "바닐라 구조물 대체",
+  "moogs_structures.config.category.structures": "구조물",
+  "moogs_structures.config.universal_rarity": "전체 희귀도",
+  "moogs_structures.config.universal_rarity.tooltip": "모든 Moog's 구조물의 간격에 곱하는 값입니다. 클수록 드물게, 작을수록 자주 생성됩니다.",
+  "moogs_structures.config.all_of_mod": "%s 전체",
+  "moogs_structures.config.mod_rarity.tooltip": "모든 %s 구조물의 간격에 곱하는 값입니다.",
+  "moogs_structures.config.preview": "미리 보기",
+  "moogs_structures.config.preview.unavailable": "미리 보기 없음: 이 모드는 미리 보기 링크(mod_slug)를 정하지 않았습니다.",
+  "moogs_structures.config.enabled": "활성화",
+  "moogs_structures.config.disabled": "비활성화",
+  "moogs_structures.cloth_required.title": "Moog's Structure Lib",
+  "moogs_structures.cloth_required.message": "Moog's Structure Lib의 설정 화면을 쓰려면 Cloth Config API가 필요합니다. 게임 안에서 설정하려면 설치하세요."
+}

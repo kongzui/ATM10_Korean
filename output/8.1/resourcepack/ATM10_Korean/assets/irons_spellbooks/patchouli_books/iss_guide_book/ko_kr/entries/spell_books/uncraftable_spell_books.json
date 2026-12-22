@@ -1,0 +1,30 @@
+{
+  "name": "고유 주문서",
+  "icon": "irons_spellbooks:evoker_spell_book",
+  "category": "irons_spellbooks:root",
+  "sortnum": 2,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "고유 주문서",
+      "text": "고유 주문서는 특정 몹이 드물게 떨어뜨리며, 제거하거나 수정할 수 없는 주문이 각인되어 있습니다. 모든 주문서를 만들어 낼 수는 없습니다. 괜히 비전의 기술이라 부르는 게 아니니까요."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "고유 주문 개선",
+      "item": "irons_spellbooks:arcane_anvil",
+      "text": "고유 주문서의 주문은 잠겨 있지만 강화할 수 있습니다. 비전 모루에서 고유 주문서를 그 안의 주문과 같고 레벨이 더 높은 두루마리와 조합하면 잠긴 주문의 레벨이 올라갑니다."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:evoker_spell_book",
+      "text": "기초 우민 마법이 가득 담긴 소환사의 마법서는 소환사, 또는 시전 실력이 더 뛰어난 친척인 대소환사가 떨어뜨립니다."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:necronomicon_spell_book",
+      "text": "수많은 어둠의 주문이 담긴 고대의 책으로, 언데드 주인에게서 빼앗아야만 얻을 수 있습니다."
+    }
+  ]
+}

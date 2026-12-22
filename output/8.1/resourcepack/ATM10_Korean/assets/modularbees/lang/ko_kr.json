@@ -57,5 +57,7 @@
   "config.jade.plugin_modularbees.grid_node_state": "AE2 네트워크 상태 (ModularBees)",
   "config.jade.plugin_modularbees.power_storage": "AE2 전력 상태 (ModularBees)",
   "modularbees.gui.me_import.config": "설정",
-  "modularbees.gui.me_import.storage": "저장소"
+  "modularbees.gui.me_import.storage": "저장소",
+  "Book of Modular Bees": "Modular Bees 안내서",
+  "About how to bee a modular designer.": "모듈 설계자가 되는 꿀팁을 알려 드립니다."
 }

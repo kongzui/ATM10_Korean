@@ -53,5 +53,7 @@
   "message.rftoolsbase.smartwrench_select.gold": "블록 선택기로 사용: 마스터 블록을 선택하려면 웅크린 채 우클릭하고 블록을 마스터와 연결하려면 우클릭하세요.",
   "message.rftoolsbase.smartwrench_select.info1": "모드: ",
   "message.rftoolsbase.smartwrench_select.info2": "블록: ",
-  "message.rftoolsbase.security_manager": "@a내용물: %s스택\n@f이 블록은 보안 카드를 관리합니다."
+  "message.rftoolsbase.security_manager": "@a내용물: %s스택\n@f이 블록은 보안 카드를 관리합니다.",
+  "Technology Guide": "기술 가이드",
+  "This manual is your guide to all things McJty, from the RFTools Suite to xNet, Deep Resonance, and (probably) beyond! $(br)If you find a bug, please report it $(l:rftoolsbase:basics/bugs)here.$()": "RFTools 시리즈부터 XNet, Deep Resonance, 그리고 (아마) 그 이후까지 McJty의 모드를 모두 다루는 가이드입니다! $(br)버그를 발견하면 $(l:rftoolsbase:basics/bugs)여기$()에서 제보 방법을 확인하세요."
 }

@@ -9,7 +9,18 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
-1~26순위가 끝났어요. 다음 계열은 27순위 PneumaticCraft예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+1~26순위가 끝났어요. 재검수는 사용자 요청으로 잠시 멈췄고, 다시 시작하면 27순위 PneumaticCraft부터예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+
+## 번역 누락 보충
+
+- [x] 모드 JAR 전체를 산출물과 대조해 한국어가 없던 화면 문구 5,645키 번역, 기존 값 86키 교정.
+- [x] 한국어 책이 없던 안내서 8묶음 1,071문장 번역(Ice and Fire 괴물 도감 포함).
+- [x] 투명 아이템 액자와 Apotheosis 정예 몹 이름, 관련 퀘스트 3키 통일.
+- [x] 누적 전체 검증, 게임 종료 상태에서 343파일 선택 적용.
+- [ ] 게임 화면 확인(괴물 도감 줄 넘침, 가이드 책 이름).
+- [ ] 다음 배포판(stable.23)에 포함. 사용자가 만들자고 할 때 진행.
+
+[작업 보고](versions/8.1/reports/missing_translation.md).
 
 ## 마법·모험·차원 모드 묶음 배포 · 8.1-stable.22
 
@@ -53,7 +64,7 @@
 - [x] `드빨간`, `원형극장`처럼 깨진 이름과 서로 뒤바뀐 이름을 고치고 퀘스트 설명을 다시 씀.
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 4파일 선택 적용.
 - [x] 8.1-stable.22에 포함.
-- [ ] 괴물 도감 본문 81개는 한국어가 없음(새 번역이라 별도 작업).
+- [x] 한국어가 없던 괴물 도감 본문 81개는 번역 누락 보충 작업에서 번역.
 
 [재검수 보고](versions/8.1/reports/quality_rereview_ice_and_fire.md).
 

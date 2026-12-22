@@ -1,0 +1,34 @@
+{
+  "name": "시전 도구",
+  "icon": "irons_spellbooks:graybeard_staff",
+  "category": "irons_spellbooks:root",
+  "sortnum": 3,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "시전 도구",
+      "text": "시전 도구는 우클릭(사용)해서 선택한 주문을 시전하는 아이템입니다. 대부분 지속 효과도 있어, 마법사다운 전투 방식을 온전히 즐길 수 있습니다."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:graybeard_staff",
+      "text": "마법의 첫걸음은 소박한 막대기 하나면 충분합니다."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:artificer_cane",
+      "text": "때로는 멋을 조금 더하는 것만으로도 시전의 격이 달라집니다."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:ice_staff",
+      "text": "신비한 서리 지팡이의 조각들이 오버월드에 흩어져 있다는 소문이 있습니다. 냉기술사가 탑에 숨겨 둔 연구 자료에 더 자세한 내용이 있을지도 모릅니다."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:blood_staff",
+      "text": "비할 데 없는 소환 능력을 지닌 고대의 지팡이로, 언데드 주인에게서 빼앗아야만 얻을 수 있습니다."
+    }
+  ]
+}

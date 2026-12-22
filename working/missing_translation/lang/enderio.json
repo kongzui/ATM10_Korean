@@ -1,0 +1,13 @@
+{
+  "conduit.enderio.chemical": "화학 물질 도관",
+  "conduit.enderio.pressurized_chemical": "가압 화학 물질 도관",
+  "conduit.enderio.ender_chemical": "엔더 화학 물질 도관",
+  "conduit.enderio.me": "ME 도관",
+  "conduit.enderio.dense_me": "조밀한 ME 도관",
+  "conduit.enderio.heat": "열 도관",
+  "conduit.enderio.rs": "Refined Storage 도관",
+  "item.enderio.basic_chemical_filter": "기본 화학 물질 필터",
+  "tooltip.enderio.conduit.chemical.change_fluid1": "고정된 화학 물질:",
+  "tooltip.enderio.conduit.chemical.change_fluid2": "클릭하여 초기화하세요!",
+  "tooltip.enderio.conduit.chemical.change_fluid3": "화학 물질: %s"
+}

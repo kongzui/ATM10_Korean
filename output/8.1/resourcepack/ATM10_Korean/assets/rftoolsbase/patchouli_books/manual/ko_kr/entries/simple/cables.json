@@ -1,0 +1,31 @@
+{
+  "name": "케이블",
+  "icon": "xnet:netcable_red",
+  "category": "rftoolsbase:category_xnet_simple",
+  "extra_recipe_mappings": {
+    "xnet:netcable_red": 0,
+    "xnet:netcable_green": 0,
+    "xnet:netcable_blue": 0,
+    "xnet:netcable_yellow": 0,
+    "xnet:netcable_routing": 0
+  },
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "색상 케이블은 로컬 네트워크를 이룹니다. 빨간색, 초록색, 파란색, 노란색 케이블은 나란히 놓아도 서로 연결되지 않습니다."
+    },
+    {
+      "type": "text",
+      "text": "라우팅 케이블은 다릅니다. 라우터와 무선 라우터가 여러 제어기 네트워크를 서로 연결할 때 사용합니다."
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:netcable_red"
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:netcable_routing"
+    }
+  ]
+}

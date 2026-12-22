@@ -1,0 +1,12 @@
+{
+  "jei.cobblegengalore.blockgen": "블록 생성기",
+  "jei.cobblegengalore.consumed": "원료 블록을 소모함",
+  "block_gen.tooltip": "속도 배율: %s",
+  "block.cobblegengalore.block_gen_stone": "돌 블록 생성기",
+  "block.cobblegengalore.block_gen_copper": "구리 블록 생성기",
+  "block.cobblegengalore.block_gen_iron": "철 블록 생성기",
+  "block.cobblegengalore.block_gen_gold": "금 블록 생성기",
+  "block.cobblegengalore.block_gen_emerald": "에메랄드 블록 생성기",
+  "block.cobblegengalore.block_gen_diamond": "다이아몬드 블록 생성기",
+  "block.cobblegengalore.block_gen_netherite": "네더라이트 블록 생성기"
+}

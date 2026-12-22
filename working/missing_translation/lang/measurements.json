@@ -1,0 +1,17 @@
+{
+  "_comment": "NeoForge 설정",
+  "item.measurements.tape_measure": "줄자",
+  "text.autoconfig.measurements.title": "Measurements",
+  "text.autoconfig.measurements.option.client": "클라이언트",
+  "text.autoconfig.measurements.option.client.lineColor": "선 색상",
+  "text.autoconfig.measurements.option.client.textColor": "글자 색상",
+  "text.autoconfig.measurements.option.client.textSize": "글자 크기",
+  "text.autoconfig.measurements.option.client.lineWidth": "선 굵기",
+  "text.autoconfig.measurements.option.client.lineWidthMax": "최대 선 굵기",
+  "measurements.configuration.client": "클라이언트",
+  "measurements.configuration.lineColor": "선 색상",
+  "measurements.configuration.textColor": "글자 색상",
+  "measurements.configuration.textSize": "글자 크기",
+  "measurements.configuration.lineWidth": "선 굵기",
+  "measurements.configuration.lineWidthMax": "최대 선 굵기"
+}

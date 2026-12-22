@@ -1,0 +1,11 @@
+{
+  "laserbridges.deimosconfig.title": "Laser Bridges & Doors 설정",
+  "laserbridges.deimosconfig.max_length": "레드스톤 신호가 최대일 때 다리 길이",
+  "laserbridges.deimosconfig.blocks_cut_through_by_lasers": "레이저가 대체할 수 있는 블록",
+  "block.laserbridges.laser_source_block": "레이저 발생기",
+  "block.laserbridges.laser_fence_source_block": "레이저 울타리 발생기",
+  "block.laserbridges.laser_source_fullblock": "레이저 발생기 블록",
+  "block.laserbridges.laser_fence_source_fullblock": "레이저 울타리 발생기 블록",
+  "block.laserbridges.laser_block_powered": "레이저 블록",
+  "block.laserbridges.laser_fence_powered": "레이저 블록"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "초반",
+  "icon": "irons_spellbooks:inscription_table",
+  "category": "irons_spellbooks:root",
+  "sortnum": -3,
+  "read_by_default": false,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "개요",
+      "text": "초반에는 주로 탐험하고 전리품을 모으며 성장합니다. 세상 곳곳, 특히 새로 생긴 마법 구조물에는 마법 전리품이 가득합니다. 하지만 조심하세요! 마법 구조물마다 강력한 마법사가 살고 있으며, 침입자를 곱게 보지 않습니다."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:scroll",
+      "title": "두루마리",
+      "text": "처음 만나는 마법은 두루마리입니다. 바로 소모해 담긴 주문을 시전할 수도 있지만, 각인 테이블에서 주문서에 각인할 때까지 아껴 두는 편이 좋습니다. 각인하면 몇 번이고 다시 쓸 수 있습니다 >>>"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "각인 테이블",
+      "text": "주문서를 제대로 쓰려면 각인 테이블에서 두루마리로 주문을 각인해야 합니다. 주문서에 넣은 두루마리는 되찾을 수 있지만, 그러면 주문 각인이 해제됩니다. 초보용 주문서는 기본 재료로 제작할 수 있습니다."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:inscription_table",
+      "recipe2": "irons_spellbooks:copper_spell_book"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:arcane_essence",
+      "title": "기본 재료",
+      "text": "일부 기본 재료는 바닐라 구조물에서도 드물게 발견됩니다.$(br2)비전 정수를 가죽 갑옷과 조합하면 떠돌이 마법사 방어구를 만들 수 있습니다. 초반에 최대 마나를 늘려 주는 수단입니다."
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "떠돌이 마법사 방어구",
+      "entity": "minecraft:armor_stand{ArmorItems:[{id:'irons_spellbooks:wandering_magician_boots',Count:1b},{id:'irons_spellbooks:wandering_magician_leggings',Count:1b},{id:'irons_spellbooks:wandering_magician_chestplate',Count:1b},{id:'irons_spellbooks:wandering_magician_helmet',Count:1b}],NoBasePlate:1b}"
+    }
+  ]
+}

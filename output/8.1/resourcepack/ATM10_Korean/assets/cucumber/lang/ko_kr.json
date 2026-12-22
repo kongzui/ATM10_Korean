@@ -1,0 +1,18 @@
+{
+  "subtitle.cucumber.watering_can": "물뿌리개",
+  "tooltip.cucumber.hold_shift_for_info": "§e§oShift§r§7를 누르면 자세한 정보가 표시됩니다",
+  "tooltip.cucumber.uses_left": "%s번 더 사용 가능",
+  "tooltip.cucumber.one_use_left": "1번 더 사용 가능",
+  "tooltip.cucumber.unlimited_uses": "무제한 사용",
+  "tooltip.cucumber.empty": "비어 있음",
+  "tooltip.cucumber.filled": "가득 참",
+  "tooltip.cucumber.hold_ctrl_for_tags": "Ctrl을 누르면 태그가 표시됩니다",
+  "tooltip.cucumber.data_components": "데이터 구성 요소:",
+  "tooltip.cucumber.hold_alt_for_data_components": "Alt를 누르면 데이터 구성 요소가 표시됩니다",
+  "tooltip.cucumber.block_tags": "블록 태그:",
+  "tooltip.cucumber.item_tags": "아이템 태그:",
+  "tooltip.cucumber.fluid_tags": "유체 태그:",
+  "tooltip.cucumber.not_yet_implemented": "아직 구현되지 않음",
+  "message.cucumber.filled_energy": "%s이(가) 에너지를 가져갔습니다!",
+  "message.cucumber.filled_energy_error": "%s이(가) 에너지를 가져갈 수 없습니다."
+}

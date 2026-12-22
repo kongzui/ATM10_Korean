@@ -1,0 +1,74 @@
+{
+  "name": "마법 학파",
+  "icon": "irons_spellbooks:lightning_bottle",
+  "category": "irons_spellbooks:root",
+  "sortnum": 20,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "개요",
+      "text": "모든 마법 주문은 하나의 마법 학파에 속합니다. 학파마다 외형과 기능을 아우르는 주제가 있고, 제작 재료로 쓰는 대표 아이템인 집중 재료가 있습니다. 또한 학파 전용 장비로 학파를 강화할 수 있어, 한 학파의 강력한 대가가 되거나 여러 학파를 섞어 만능 마법사가 될 수 있습니다."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:blaze_rod",
+      "title": "화염",
+      "text": "화염 학파의 집중 재료는 블레이즈 막대기이며, 직접 피해와 지속 피해가 중심입니다."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:frozen_bone",
+      "title": "얼음",
+      "text": "얼음 학파의 집중 재료는 얼어붙은 뼈이며, 피해와 군중 제어가 중심입니다."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:lightning_bottle",
+      "title": "번개",
+      "text": "번개 학파의 집중 재료는 번개의 병이며, 집중 피해가 중심입니다."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:divine_pearl",
+      "title": "신성",
+      "text": "신성 학파의 집중 재료는 신성한 진주이며, 지원과 치유, 아군 강화가 중심입니다."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:ender_pearl",
+      "title": "엔더",
+      "text": "엔더 학파의 집중 재료는 엔더 진주입니다. 온갖 비전과 신비를 주제로 하며, 공격부터 유틸리티, 기동까지 다양한 주문이 있습니다."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:blood_vial",
+      "title": "피",
+      "text": "피 학파의 집중 재료는 혈액 병이며 악을 주제로 합니다. 강령술, 시듦, 혈마법의 요소가 담겨 있고, 시전자를 강화하는 공격 주문이 중심입니다."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:emerald",
+      "title": "소환",
+      "text": "소환 학파의 집중 재료는 에메랄드입니다. 마법 속임수와 소환술을 주제로 하며, 공격, 방어, 유틸리티 주문의 폭이 가장 넓습니다."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:poisonous_potato",
+      "title": "자연",
+      "text": "자연 학파의 집중 재료는 독이 있는 감자입니다. 적에게 해로운 효과를 거는 데 중점을 두며, 마무리용 피해 주문도 있습니다."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:eldritch_manuscript",
+      "title": "엘드리치",
+      "text": "엘드리치 학파는 다른 학파와 다릅니다. 거의 잊혀 버린 강력한 고대의 마법이라, 처음부터 엘드리치 주문을 제작하거나 시전할 수는 없습니다. 하지만 고대 엘드리치 필사본 조각이 아직 세상 곳곳에 흩어져 있으며, 메아리 조각의 힘을 빌리면 다시 이어 붙일 수 있을지도 모릅니다."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:echo_shard",
+      "title": "엘드리치 (계속)",
+      "text": "복원한 필사본을 소모하면 엘드리치 주문 하나를 배워 제작하고 시전할 수 있습니다. 배운 뒤에는 메아리 조각이 집중 재료로 쓰입니다."
+    }
+  ]
+}

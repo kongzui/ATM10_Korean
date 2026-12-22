@@ -1,0 +1,12 @@
+{
+  "text.trender.name": "Trender",
+  "text.trender.tab.general_options": "설정",
+  "text.trender.style": "UI 스타일",
+  "text.trender.style.tooltip": "tr7zw가 만든 모든 모드의 UI 스타일을 바꿉니다.",
+  "text.trender.style.MODERN": "현대적",
+  "text.trender.style.MODERN_DARK": "현대적(어두움)",
+  "text.trender.style.VANILLA_OLD": "옛 바닐라",
+  "text.trender.style.VANILLA_MODERN": "최신 바닐라",
+  "text.trender.sendstacktraces": "오류 추적 정보 보내기",
+  "text.trender.sendstacktraces.tooltip": "켜면 로그나 게임 충돌 기록 중 tr7zw의 모드가 언급된 오류 추적 정보를 Sentry(Sentry.io)로 모드 제작자에게 보내 버그를 더 빨리 고치도록 돕습니다. 개인 정보는 수집하거나 보내지 않습니다. (켠 뒤 게임을 다시 시작하세요)"
+}

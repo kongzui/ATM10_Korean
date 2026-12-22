@@ -793,6 +793,27 @@
 | Machinist / Structural Engineer / Outfitter | 기계공 / 구조 공학자 / 의상 제작자 | 주민 직업 | Immersive Engineering과 퀘스트 | 확정 | |
 | Commando / Fusilier / Bulwark | 코만도 / 퓨질리어 / 불워크 | 몹 이름 | Immersive Engineering과 퀘스트 | 확정 | |
 
+### 번역 누락 보충 · 2026-12-22
+
+한국어가 없던 모드에 새로 정한 이름이다.
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Mega Torch / Dread Lamp / Feral Flare Lantern | 메가 횃불 / 공포의 램프 / 페럴 플레어 랜턴 | 블록 이름 | Torchmaster와 퀘스트 | 확정 | `거대 횃불` X |
+| Label Accessor | 라벨 접근기 | 아이템 이름 | Transfer Labels와 퀘스트 | 확정 | 모드명 Transfer Labels는 원문 유지 |
+| Time in a Bottle | 시간이 담긴 병 | 아이템 이름 | Time in a Bottle | 확정 | |
+| Personal Shrinking Device | 개인 축소 장치 | 아이템 이름 | Shrink | 확정 | |
+| Entangled Block / Entangled Binder | 얽힌 블록 / 얽힘 연결기 | 블록·아이템 이름 | Entangled | 확정 | |
+| ~ on a Stick | 휴대용 ~ | 이름 요소 | Crafting on a Stick | 확정 | 접미사 자리는 비워 둠 |
+| Shiny ~ | 반짝이는 ~ | 몹 이름 | Shiny Mobs | 확정 | |
+| Rail Ejector / Ray Receiver Controller | EM 레일 사출기 컨트롤러 / 광선 수신기 컨트롤러 | 기계명 | Dyson Cube Project | 확정 | |
+| Contingency / Subform / Anima | 조건부 발동 / 하위 형태 / 아니마 | 마법 용어 | Sauce(Ars Nouveau 연동) | 확정 | 주문 속성은 Ars Nouveau 표기를 따름 |
+| Chemical Conduit / Dense ME Conduit | 화학 물질 도관 / 조밀한 ME 도관 | 블록 이름 | Ender IO | 확정 | Mekanism `화학 물질`, AE2 `조밀한` 표기를 따름 |
+| Rights / Matrix / Frequency / Warp | 권한 / 매트릭스 / 주파수 / 통과 | UI 용어 | MFFS 화면과 위키 | 확정 | |
+| Honeyed Archer / Undead Knight / Withering Archer | 꿀범벅 궁수 / 언데드 기사 / 시듦의 궁수 | 몹 이름 | Apotheosis 정예 몹 | 확정 | |
+| Big Book of Bees / Big Book of Trees | 벌 대백과 / 나무 대백과 | 책 이름 | Productive Bees·Trees와 퀘스트 | 확정 | |
+| Message signing / Passphrase | 메시지 서명 / 암호 문구 | UI 용어 | No Chat Reports | 확정 | Chat은 바닐라처럼 `대화` |
+
 ### 보류 해소 · 2026-09-29
 
 바닐라 한국어 파일, 모드 JAR 내장 한국어, 한국어 Minecraft 위키·나무위키와 모드 설명을 확인해 정했다.

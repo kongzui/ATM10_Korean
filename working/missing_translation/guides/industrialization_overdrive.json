@@ -1,0 +1,18 @@
+{
+  "io_guide.md#1": "Industrialization Overdrive",
+  "io_guide.md#2": "# Industrialization Overdrive",
+  "io_guide.md#3": "Industrialization Overdrive는 Modern Industrialization의 애드온입니다.",
+  "io_guide.md#4": "모든 것을 자동화하는 여정에 쓸모 있을 새 기계를 추가합니다.",
+  "io_guide/multi_processing_array.md#1": "다중 처리 배열",
+  "io_guide/multi_processing_array.md#2": "# 다중 처리 배열",
+  "io_guide/multi_processing_array.md#3": "## 다중 처리 배열",
+  "io_guide/multi_processing_array.md#4": "다중 처리 배열은 거의 모든 멀티블록의 제작법을 일괄 처리할 수 있는 멀티블록 기계입니다. 일괄 처리량은 기계의 크기에 따라 달라집니다.",
+  "io_guide/multi_processing_array.md#5": "특히 처리에 오래 걸리는 큰 제작법의 생산 속도를 높이기에 아주 좋습니다. 여러 기계를 하나로 합쳐 공장 공간을 아낄 수도 있습니다.",
+  "io_guide/pyrolyse_oven.md#1": "열분해 오븐",
+  "io_guide/pyrolyse_oven.md#2": "# 열분해 오븐",
+  "io_guide/pyrolyse_oven.md#3": "## 열분해 오븐",
+  "io_guide/pyrolyse_oven.md#4": "열분해 오븐은 증기 대신 전기로 작동하는 [**코크스로**](../steam_age/coke_oven.md)의 상위 기계입니다.",
+  "io_guide/pyrolyse_oven.md#5": "코크스로와 같은 제작법을 처리하면서 오버클럭까지 할 수 있어 훨씬 빠르게 작동합니다.",
+  "io_guide/pyrolyse_oven.md#6": "그것으로도 모자라다면, 건설에 사용한 코일에 따라 같은 제작법을 한 번에 여러 개 처리(일괄 제작)할 수도 있습니다.",
+  "io_guide/pyrolyse_oven.md#7": "아, 그리고 나무를 4:5 비율로 숯으로 바꾸며 부산물로 크레오소트까지 나오니, 기분 좋은 덤이죠."
+}

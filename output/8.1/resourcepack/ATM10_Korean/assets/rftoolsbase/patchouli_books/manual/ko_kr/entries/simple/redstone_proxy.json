@@ -1,0 +1,28 @@
+{
+  "name": "레드스톤 프록시",
+  "icon": "xnet:redstone_proxy",
+  "category": "rftoolsbase:category_xnet_simple",
+  "extra_recipe_mappings": {
+    "xnet:redstone_proxy": 0,
+    "xnet:redstone_proxy_upd": 0
+  },
+  "sortnum": 50,
+  "pages": [
+    {
+      "type": "text",
+      "text": "레드스톤 프록시는 레드스톤 상호작용을 돕는 블록입니다. XNet 구성에서 레드스톤과 맞닿는 간단한 블록이 필요할 때 사용하세요."
+    },
+    {
+      "type": "text",
+      "text": "업데이트 버전은 주변에 블록 업데이트도 보냅니다. 근처의 레드스톤에 즉시 알려야 할 때 사용하세요."
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:redstone_proxy"
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:redstoneproxy_update"
+    }
+  ]
+}

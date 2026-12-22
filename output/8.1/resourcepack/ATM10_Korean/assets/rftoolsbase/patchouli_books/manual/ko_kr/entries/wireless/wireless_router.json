@@ -1,0 +1,23 @@
+{
+  "name": "무선 라우터",
+  "icon": "xnet:wireless_router",
+  "category": "rftoolsbase:category_xnet_wireless",
+  "extra_recipe_mappings": {
+    "xnet:wireless_router": 0
+  },
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "text",
+      "text": "무선 라우터는 서로 떨어진 제어기 네트워크 두 개를 연결할 수 있습니다.$(br2)라우터 위에 안테나를 설치하세요. 무선 범위는 안테나의 등급에 따라 정해집니다."
+    },
+    {
+      "type": "text",
+      "text": "무선 라우터는 라우팅 네트워크와 함께 작동합니다. 로컬 쪽에는 라우팅 케이블과 연결기를 사용한 다음, 라우터 GUI에서 채널을 게시하거나 가져다 쓰세요."
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:wireless_router"
+    }
+  ]
+}

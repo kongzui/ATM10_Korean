@@ -1,5 +1,7 @@
 # 기존 조사에서 별도 한국어 산출물이 없는 추가 후보
 
+**2026-12-22에 모두 처리했어요.** 결과는 [번역 누락 보충 보고서](missing_translation.md)에 있고, 아래는 조사 당시 기록이에요.
+
 정리일: 2026-09-09. 원본은 보존된 `../manifests/jar_language_files.csv`예요.
 기준은 8.1 최초 설치 조사이며 현재 설치 전체를 다시 읽은 결과가 아니에요.
 현재 `output/8.1/resourcepack/ATM10_Korean/assets/*/lang/ko_kr.json`과 비교해,

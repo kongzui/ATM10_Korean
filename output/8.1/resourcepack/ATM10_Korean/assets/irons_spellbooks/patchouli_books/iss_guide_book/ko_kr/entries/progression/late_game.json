@@ -1,0 +1,78 @@
+{
+  "name": "후반",
+  "icon": "irons_spellbooks:arcane_anvil",
+  "category": "irons_spellbooks:root",
+  "sortnum": -1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "비전 모루",
+      "text": "네더라이트와 막대한 양의 기본 자원을 확보하면 후반에 들어서며, 그 중심에는 비전 모루가 있습니다.$(br2)비전 모루는 가장 강력한 제작대입니다. 두루마리의 레벨을 올리고, 방어구와 주문서를 업그레이드하고, 무기에 주문을 주입합니다."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:arcane_anvil"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "더 많은 주문서",
+      "text": "제작할 수 있는 최고의 주문서들입니다. 망가진 책은 고대 도시에서 발견됩니다",
+      "recipe": "irons_spellbooks:netherite_spell_book"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:dragonskin_spell_book",
+      "text": "드래곤 가죽은 엔더 드래곤이 떨어뜨립니다"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:cryomancer_helmet",
+      "recipe2": "irons_spellbooks:pyromancer_helmet",
+      "title": "학파 방어구"
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "예: 냉기술사 방어구",
+      "entity": "minecraft:armor_stand{ArmorItems:[{id:'irons_spellbooks:cryomancer_boots',Count:1b},{id:'irons_spellbooks:cryomancer_leggings',Count:1b},{id:'irons_spellbooks:cryomancer_chestplate',Count:1b},{id:'irons_spellbooks:cryomancer_helmet',Count:1b}],NoBasePlate:1b}",
+      "text": "학파 방어구는 비전 천과 해당 학파의 룬으로 만들며, 다음 형식을 따릅니다"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:upgrade_orb",
+      "title": "업그레이드",
+      "text": "업그레이드는 성장의 마지막 단계입니다. 기본적으로 모든 방어구와 주문서를 업그레이드할 수 있습니다.$(br2)특정 속성의 업그레이드 구슬은 빈 업그레이드 구슬과 원하는 속성의 룬 8개로 만듭니다."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:upgrade_orb",
+      "recipe2": "irons_spellbooks:fire_upgrade_orb"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name": "업그레이드 제작 재료",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " D S ",
+            "DA0PF"
+          ]
+        ],
+        "mapping": {
+          "D": "minecraft:deepslate",
+          "A": "irons_spellbooks:deepslate_mithril_ore",
+          "P": "irons_spellbooks:armor_pile",
+          "S": "minecraft:soul_sand",
+          "F": "minecraft:soul_fire"
+        }
+      },
+      "text": "미스릴은 오버월드의 희귀 광석으로, y = -38 아래의 공기에 노출되지 않은 곳에 있습니다. 캐려면 네더라이트 곡괭이가 필요합니다."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "irons_spellbooks:citadel_keeper",
+      "text": "잿불 정수는 고대 기사가 떨어뜨립니다. 고대 기사는 네더에서 방어구 더미를 부수면 깨어납니다."
+    }
+  ]
+}

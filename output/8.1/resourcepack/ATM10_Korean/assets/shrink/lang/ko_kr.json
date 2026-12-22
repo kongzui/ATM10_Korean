@@ -1,0 +1,14 @@
+{
+  "item.mob_bottle.tooltip": "들어 있는 몹: %s",
+  "item.mob_bottle.tooltip_empty": "작아진 엔티티를 유리병으로 우클릭하면 담을 수 있습니다",
+  "item.mob_bottle.tooltip_with_name": "들어 있는 몹: %s (%s)",
+  "item.shrink.shrink_bottle": "유리병",
+  "item.shrink.shrinking_device": "개인 축소 장치",
+  "itemGroup.shrink": "Shrink",
+  "key.shrink.category": "Shrink",
+  "key.shrink.shrink": "작아지기 켜기/끄기",
+  "shrink.deny_shrink": "축소 금지 태그가 있어 엔티티를 줄일 수 없습니다",
+  "shrink.message.already_shrunk": "이미 작아진 상태에서는 열 수 없습니다",
+  "shrink.message.missing": "축소 속성이 없습니다",
+  "shrink.message.power": "에너지가 부족합니다"
+}

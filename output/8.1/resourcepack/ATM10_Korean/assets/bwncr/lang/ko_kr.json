@@ -1,0 +1,20 @@
+{
+  "badwithernocookiereloaded.general.tooltip": "끌 수 있는 전역 기본 소리와 이벤트입니다",
+  "badwithernocookiereloaded.xtra.tooltip": "추가로 끌 수 있는 주변 소리입니다",
+  "badwithernocookiereloaded.localized settings.silenceus": "예: entity.sheep.step - 다른 소리는 /listen으로 확인하세요",
+  "bwncr.configuration.general": "일반",
+  "bwncr.config.silenceUs": "지정한 소리 끄기",
+  "bwncr.config.silenceWither": "위더 소리 끄기",
+  "bwncr.config.debugMode": "디버그 모드",
+  "bwncr.config.silenceTrader": "떠돌이 상인 소리 끄기",
+  "bwncr.config.silenceLightning": "번개 소리 끄기",
+  "bwncr.config.silenceDragon": "드래곤 소리 끄기",
+  "text.autoconfig.bwncr.title": "Bad Wither No Cookie - Reloaded",
+  "text.autoconfig.bwncr.option.general": "일반",
+  "text.autoconfig.bwncr.option.general.silenceWither": "위더 소리 끄기",
+  "text.autoconfig.bwncr.option.general.silenceTrader": "떠돌이 상인 소리 끄기",
+  "text.autoconfig.bwncr.option.general.silenceDragon": "드래곤 소리 끄기",
+  "text.autoconfig.bwncr.option.general.silenceLightning": "번개 소리 끄기",
+  "text.autoconfig.bwncr.option.general.silenceUs": "지정한 소리 끄기",
+  "text.autoconfig.bwncr.option.general.debugMode": "디버그 모드"
+}

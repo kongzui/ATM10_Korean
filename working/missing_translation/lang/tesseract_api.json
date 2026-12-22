@@ -1,0 +1,6 @@
+{
+  "eu_cost_transformer.tesseract_api.percentage": "%d%%",
+  "text.tesseract_api.mi_machine_batcher_recipe": "%s 제작법을 일괄 처리할 수 있습니다.",
+  "text.tesseract_api.mi_machine_batcher_size_and_cost": "최대 %d개씩 일괄 처리하며, EU 비용은 %s배입니다.",
+  "text.tesseract_api.tooltips_shift_required": "[Shift]를 누르면 정보가 표시됩니다"
+}

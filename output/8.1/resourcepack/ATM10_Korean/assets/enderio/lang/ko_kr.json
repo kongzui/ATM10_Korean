@@ -603,5 +603,16 @@
   "tooltip.enderio.soul_bound": "귀속된 영혼: %s",
   "tooltip.enderio.tool.soul_vial.health": "체력: %s/%s",
   "tooltip.enderio.tool.void_vial.hint": "플레이어 대신 경험치 구슬을 모읍니다. 탱크에 경험치를 넣거나 플레이어가 마실 수 있습니다.",
-  "tooltip.enderio.tool.void_vial.stored_experience": "저장량: %s레벨 + 경험치 %s"
+  "tooltip.enderio.tool.void_vial.stored_experience": "저장량: %s레벨 + 경험치 %s",
+  "conduit.enderio.chemical": "화학 물질 도관",
+  "conduit.enderio.dense_me": "조밀한 ME 도관",
+  "conduit.enderio.ender_chemical": "엔더 화학 물질 도관",
+  "conduit.enderio.heat": "열 도관",
+  "conduit.enderio.me": "ME 도관",
+  "conduit.enderio.pressurized_chemical": "가압 화학 물질 도관",
+  "conduit.enderio.rs": "Refined Storage 도관",
+  "item.enderio.basic_chemical_filter": "기본 화학 물질 필터",
+  "tooltip.enderio.conduit.chemical.change_fluid1": "고정된 화학 물질:",
+  "tooltip.enderio.conduit.chemical.change_fluid2": "클릭하여 초기화하세요!",
+  "tooltip.enderio.conduit.chemical.change_fluid3": "화학 물질: %s"
 }

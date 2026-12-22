@@ -1,0 +1,7 @@
+{
+  "chat.ae2wtlib.NetworkNotPowered": "네트워크에 전원이 공급되지 않음",
+  "chat.ae2wtlib.SingularityNotPresent": "특이점이 없음",
+  "chat.ae2wtlib.NoQuantumBridgeCard": "양자 브리지 카드가 없음",
+  "chat.ae2wtlib.NoQuantumBridge": "양자 네트워크 브리지를 찾을 수 없습니다. 불러온 청크 안에 있나요?",
+  "chat.ae2wtlib.NetworkMismatch": "양자 브리지와 무선 액세스 포인트가 서로 다른 네트워크에 연결되어 있음"
+}

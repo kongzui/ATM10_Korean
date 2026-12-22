@@ -1,0 +1,33 @@
+{
+  "name": "안테나",
+  "icon": "xnet:antenna",
+  "category": "rftoolsbase:category_xnet_wireless",
+  "extra_recipe_mappings": {
+    "xnet:antenna": 0,
+    "xnet:antenna_base": 0,
+    "xnet:antenna_dish": 0
+  },
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "무선 라우터는 위에 안테나가 있어야 합니다. 일반 안테나는 범위가 짧고, 안테나 베이스를 쓰면 범위가 늘어나며, 안테나 접시를 쓰면 범위에 제한이 없습니다."
+    },
+    {
+      "type": "text",
+      "text": "안테나 등급이 높을수록 채널당 RF가 더 많이 듭니다. 설정된 범위와 RF/t 비용은 아이템 툴팁에서 확인하세요."
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:antenna"
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:antenna_base"
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:antenna_dish"
+    }
+  ]
+}

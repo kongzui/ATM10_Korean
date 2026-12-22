@@ -1,0 +1,23 @@
+{
+  "filter.type.exact_count": "정확한 개수 필터",
+  "filter.type.exact_count.tooltip": "필터에 정한 개수와 같을 때만 전송합니다",
+  "filter.type.mod": "모드 필터",
+  "filter.type.mod.tooltip": "필터에 정한 것과 모드 ID가 같을 때만 전송합니다",
+  "filter.type.normal": "일반 필터",
+  "filter.type.normal.tooltip": "필터와 같은 것만 전송합니다",
+  "filter.type.regulating": "수량 유지 필터",
+  "filter.type.regulating.tooltip": "도착지에 필터에 정한 수량이 유지되도록 전송합니다",
+  "filter.type.scroll": "*스크롤: 필터 종류 변경*",
+  "filter.type.tag": "태그 필터",
+  "filter.type.tag.tooltip": "필터에 정한 것과 태그가 같을 때만 전송합니다",
+  "item.transfer_labels.fluidstack_extract_transfer_label": "유체 추출 전송 라벨",
+  "item.transfer_labels.fluidstack_insert_transfer_label": "유체 투입 전송 라벨",
+  "item.transfer_labels.itemstack_extract_transfer_label": "아이템 추출 전송 라벨",
+  "item.transfer_labels.itemstack_insert_transfer_label": "아이템 투입 전송 라벨",
+  "item.transfer_labels.label_accessor": "라벨 접근기",
+  "itemGroup.transfer_labels": "Transfer Labels",
+  "tooltip.transfer_labels.blacklist": "차단 목록",
+  "tooltip.transfer_labels.slot.amount": "수량",
+  "tooltip.transfer_labels.slot.speed": "속도",
+  "tooltip.transfer_labels.whitelist": "허용 목록"
+}

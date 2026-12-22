@@ -1,0 +1,211 @@
+{
+  "accessories": {
+    "accessories.key.category.accessories": "공식 모드명"
+  },
+  "allthetweaks": {
+    "itemGroup.allthetweaks": "공식 모드명"
+  },
+  "balm": {
+    "config.jade.plugin_balm.jade": "공식 모드명"
+  },
+  "bookshelf": {
+    "units.bookshelf.nanosecond.abbreviated": "단위·약어",
+    "units.bookshelf.millisecond.abbreviated": "단위·약어"
+  },
+  "brandonscore": {
+    "mod_gui.brandonscore.energy_bar.op": "단위·약어",
+    "mod_gui.brandonscore.energy_bar.rf": "단위·약어",
+    "op.brandonscore.op": "단위·약어"
+  },
+  "bridgingmod": {
+    "key.categories.bridgingmod": "공식 모드명",
+    "config.bridgingmod.title": "공식 모드명"
+  },
+  "bwncr": {
+    "text.autoconfig.bwncr.title": "공식 모드명"
+  },
+  "charginggadgets": {
+    "itemGroup.charginggadgets": "공식 모드명"
+  },
+  "chromacarvings": {
+    "itemGroup.chromacarvings": "공식 모드명"
+  },
+  "cloth-config2": {
+    "modifier.cloth-config.alt": "키보드 키나 숫자만 있는 표시 형식",
+    "modifier.cloth-config.ctrl": "키보드 키나 숫자만 있는 표시 형식",
+    "modifier.cloth-config.shift": "키보드 키나 숫자만 있는 표시 형식"
+  },
+  "cloudglass": {
+    "itemGroup.cloudglass.tab": "공식 모드명"
+  },
+  "codechickenlib": {
+    "ccl.energy_bar.rf": "단위·약어",
+    "ccl.fluid_tank.mb": "단위·약어"
+  },
+  "colorfulhearts": {
+    "colorfulhearts.screen.configuration.title": "공식 모드명"
+  },
+  "comforts": {
+    "itemGroup.comforts": "공식 모드명",
+    "itemGroup.comforts.general": "공식 모드명"
+  },
+  "common_storage_lib": {
+    "misc.common_storage_lib.fluid": "키보드 키나 숫자만 있는 표시 형식"
+  },
+  "crafting_on_a_stick": {
+    "gui.crafting_on_a_stick.suffix": "한국어 어순에 맞춰 앞말(휴대용)로 옮겨 비워 둠"
+  },
+  "crashutilities": {
+    "crashutils.keycategory": "공식 모드명"
+  },
+  "crystalix": {
+    "itemGroup.crystalix.default": "공식 모드명",
+    "key.crystalix.category": "공식 모드명"
+  },
+  "cumulus_menus": {
+    "cumulus_menus.menu_title.minecraft": "게임 이름"
+  },
+  "cyclopscore": {
+    "itemGroup.cyclopscore": "공식 모드명"
+  },
+  "dummmmmmy": {
+    "message.dummmmmmy.dps": "단위·약어",
+    "message.dummmmmmy.hps": "단위·약어"
+  },
+  "dyenamicsandfriends": {
+    "resourcePack.dyenamicsandfriends.another_furniture": "공식 모드명",
+    "resourcePack.dyenamicsandfriends.botanypots": "공식 모드명",
+    "resourcePack.dyenamicsandfriends.chromacarvings": "공식 모드명",
+    "resourcePack.dyenamicsandfriends.clayworks": "공식 모드명",
+    "resourcePack.dyenamicsandfriends.comforts": "공식 모드명",
+    "resourcePack.dyenamicsandfriends.connectedglass": "공식 모드명",
+    "resourcePack.dyenamicsandfriends.cookingforblockheads": "공식 모드명",
+    "resourcePack.dyenamicsandfriends.create": "공식 모드명",
+    "resourcePack.dyenamicsandfriends.elevatorid": "공식 모드명",
+    "resourcePack.dyenamicsandfriends.furnish": "공식 모드명",
+    "resourcePack.dyenamicsandfriends.just_blahaj": "공식 모드명",
+    "resourcePack.dyenamicsandfriends.luminax": "공식 모드명",
+    "resourcePack.dyenamicsandfriends.productivebees": "공식 모드명",
+    "resourcePack.dyenamicsandfriends.regions_unexplored": "공식 모드명",
+    "resourcePack.dyenamicsandfriends.sleep_tight": "공식 모드명",
+    "resourcePack.dyenamicsandfriends.sophisticatedbackpacks": "공식 모드명"
+  },
+  "dysoncubeproject": {
+    "advancement.dysoncubeproject.root.title": "공식 모드명",
+    "itemGroup.dyson_cube_project": "공식 모드명"
+  },
+  "jupiter": {
+    "jupiter.config_source.cloth_config": "공식 모드명",
+    "jupiter.config_source.jupiter": "공식 모드명",
+    "jupiter.config_source.night_config": "공식 모드명"
+  },
+  "justzoom": {
+    "justzoom.keybinds.category": "공식 모드명"
+  },
+  "keybindbundles": {
+    "category.keybindbundles": "공식 모드명"
+  },
+  "kubejstweaks": {
+    "kubejstweaks.chat.mod_id": "공식 모드명"
+  },
+  "mcjtylib": {
+    "key.categories.mcjtylib": "공식 모드명"
+  },
+  "measurements": {
+    "text.autoconfig.measurements.title": "공식 모드명"
+  },
+  "modernfix": {
+    "key.modernfix": "공식 모드명"
+  },
+  "moogs_structures": {
+    "moogs_structures.config.title": "공식 모드명",
+    "moogs_structures.cloth_required.title": "공식 모드명"
+  },
+  "neo_auth": {
+    "gui.neo_auth.method.button.microsoft": "회사 이름",
+    "neo_auth.configuration.microsoft": "회사 이름"
+  },
+  "nochatreports": {
+    "key.nochatreports.ctrl": "키보드 키 이름",
+    "key.nochatreports.cmd": "키보드 키 이름",
+    "algorithm.nochatreports.aes_cfb8_base64.name": "알고리즘 이름",
+    "algorithm.nochatreports.aes_gcm_base64.name": "알고리즘 이름",
+    "algorithm.nochatreports.aes_ecb_base64.name": "알고리즘 이름",
+    "configuration.NoChatReports.config": "공식 모드명",
+    "configuration.NoChatReports.category.lan": "약어"
+  },
+  "observable": {
+    "category.observable.keybinds": "공식 모드명",
+    "text.observable.discord": "서비스 이름"
+  },
+  "oracle_index": {
+    "oracle_index.title.oracle_index": "공식 모드명",
+    "oracle_index.title.oracle-index": "공식 모드명",
+    "key.categories.oracle": "공식 모드명"
+  },
+  "owo": {
+    "text.owo.itemGroup.tab_template": "키보드 키나 숫자만 있는 표시 형식",
+    "text.owo.config.search.matches": "키보드 키나 숫자만 있는 표시 형식"
+  },
+  "placebo": {
+    "key.categories.placebo": "공식 모드명"
+  },
+  "polylib": {
+    "energy_bar.polylib.rf": "단위·약어",
+    "fluid_tank.polylib.mb": "단위·약어"
+  },
+  "ponder": {
+    "ponder.ponder.shared.ctrl_and": "키보드 키 이름"
+  },
+  "potionsmaster": {
+    "itemGroup.potionsmaster": "공식 모드명"
+  },
+  "rangedpumps": {
+    "itemGroup.rangedpumps": "공식 모드명",
+    "block.rangedpumps.pump.state": "단위와 숫자만 있는 표시 형식"
+  },
+  "restrictions": {
+    "itemGroup.restrictions": "공식 모드명"
+  },
+  "shrink": {
+    "itemGroup.shrink": "공식 모드명",
+    "key.shrink.category": "공식 모드명"
+  },
+  "simplebackups": {
+    "simplebackups.configuration.saveAll": "명령어 이름",
+    "simplebackups.configuration.mc2discord": "공식 모드명"
+  },
+  "solcarrot": {
+    "message.solcarrot.chat_wrapper": "공식 모드명"
+  },
+  "storagedelight": {
+    "itemGroup.storagedelight": "공식 모드명"
+  },
+  "toastcontrol": {
+    "key.toastcontrol.category": "공식 모드명"
+  },
+  "torchmaster": {
+    "itemGroup.torchmaster": "공식 모드명"
+  },
+  "transfer_labels": {
+    "itemGroup.transfer_labels": "공식 모드명"
+  },
+  "trashcans": {
+    "trashcans.gui.energy_trash_can.limit.change1": "키보드 키나 숫자만 있는 표시 형식",
+    "trashcans.gui.energy_trash_can.limit.change2": "키보드 키나 숫자만 있는 표시 형식",
+    "trashcans.gui.energy_trash_can.limit.change3": "키보드 키나 숫자만 있는 표시 형식"
+  },
+  "trender": {
+    "text.trender.name": "공식 모드명"
+  },
+  "untranslateditems": {
+    "config.jade.plugin_uti": "공식 모드명"
+  },
+  "utilityvest": {
+    "itemGroup.utilityvest": "공식 모드명",
+    "key.utilityvest.category": "공식 모드명"
+  },
+  "wirelesschargers": {
+    "wirelesschargers.item_group": "공식 모드명"
+  }
+}

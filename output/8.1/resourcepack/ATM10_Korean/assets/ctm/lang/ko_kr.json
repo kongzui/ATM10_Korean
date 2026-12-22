@@ -1,0 +1,9 @@
+{
+  "ctm.configuration.title": "CTM 설정",
+  "ctm.configuration.section.ctm.toml.title": "CTM 설정",
+  "ctm.configuration.section.ctm.toml": "CTM 설정",
+  "configuration.ctm.disable": "CTM 끄기",
+  "configuration.ctm.disable.tooltip": "텍스처 연결 기능을 완전히 끕니다",
+  "configuration.ctm.connect_inside": "CTM 안쪽 연결",
+  "configuration.ctm.connect_inside.tooltip": "CTM 블록의 안쪽 모서리를 연결하지 않고 끊을지 정합니다 - https://imgur.com/eUywLZ4"
+}

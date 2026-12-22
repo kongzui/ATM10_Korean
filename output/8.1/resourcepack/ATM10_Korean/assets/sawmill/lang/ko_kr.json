@@ -1,0 +1,10 @@
+{
+  "container.sawmill.sawmill": "제재기",
+  "block.sawmill.sawmill": "제재기",
+  "entity.minecraft.villager.sawmill.carpenter": "목수",
+  "entity.minecraft.villager.carpenter": "목수",
+  "subtitles.sawmill.entity.villager.work_carpenter": "목수가 일함",
+  "subtitles.sawmill.ui.sawmill.take_result": "제재기를 사용함",
+  "sawmill.category.wood_cutting": "목재 재단",
+  "tag.recipe_type.sawmill.whitelist": "허용 목록"
+}

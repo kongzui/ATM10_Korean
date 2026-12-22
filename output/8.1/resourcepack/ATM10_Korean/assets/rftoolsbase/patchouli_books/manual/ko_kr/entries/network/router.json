@@ -1,0 +1,23 @@
+{
+  "name": "라우터",
+  "icon": "xnet:router",
+  "category": "rftoolsbase:category_xnet_network",
+  "extra_recipe_mappings": {
+    "xnet:router": 0
+  },
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "text",
+      "text": "라우터는 여러 XNet 제어기 네트워크를 연결합니다. 라우팅 케이블 네트워크에 연결한 뒤, 연결된 제어기의 채널을 게시하거나 가져다 쓰세요."
+    },
+    {
+      "type": "text",
+      "text": "라우터 네트워크에는 라우팅 케이블과 라우팅 연결기를 사용하세요. 일반 색상 케이블은 제어기 네트워크 하나 안에서만 작동합니다."
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:router"
+    }
+  ]
+}

@@ -1,0 +1,923 @@
+{
+  "family": "번역 누락 보충",
+  "rank": null,
+  "status": "completed",
+  "baseline_commit": "643d341e",
+  "quest_files": [
+    "chapters/basic_logistics.snbt",
+    "chapters/productive_bees.snbt",
+    "chapters/xycraft.snbt"
+  ],
+  "language_namespaces": [
+    "accessories",
+    "actuallyadditions",
+    "additionalentityattributes",
+    "advancedperipherals",
+    "ae2addonlib",
+    "ae2wtlib_api",
+    "allthemodium",
+    "allthetweaks",
+    "almostunified",
+    "apollib",
+    "balm",
+    "bcc",
+    "bigreactors",
+    "bookshelf",
+    "borderless",
+    "brandonscore",
+    "bridgingmod",
+    "buildinggadgets2",
+    "bwncr",
+    "caelus",
+    "camol",
+    "charginggadgets",
+    "chromacarvings",
+    "cloth-config2",
+    "cloudglass",
+    "cobblegengalore",
+    "codechickenlib",
+    "colorfulhearts",
+    "colorwheel",
+    "comforts",
+    "common_storage_lib",
+    "commoncapabilities",
+    "cookingforblockheads",
+    "cosmeticarmorreworked",
+    "crafting_on_a_stick",
+    "crashutilities",
+    "cristellib",
+    "crystalix",
+    "ctm",
+    "ctov",
+    "cucumber",
+    "cumulus_menus",
+    "cyclopscore",
+    "darkmodeeverywhere",
+    "dimstorage",
+    "disenchanting_table",
+    "drippyloadingscreen",
+    "dummmmmmy",
+    "dyenamicsandfriends",
+    "dysoncubeproject",
+    "elevatorid",
+    "enderio",
+    "entangled",
+    "fastbench",
+    "fireproofboats",
+    "flywheel",
+    "formations",
+    "fusion",
+    "getittogetherdrops",
+    "hardenedarmadillos",
+    "imfast",
+    "industrialforegoing",
+    "invasiveopts",
+    "irons_spellbooks",
+    "jupiter",
+    "justdirethings",
+    "justenoughbreeding",
+    "justenoughprofessions",
+    "justzoom",
+    "keybindbundles",
+    "keybindspurger",
+    "kubejstweaks",
+    "laserbridges",
+    "laserio",
+    "lionfishapi",
+    "livingthings",
+    "mahoutsukai",
+    "mcjtylib",
+    "measurements",
+    "memorysettings",
+    "merrymaking",
+    "mffs",
+    "minecolonies",
+    "modernfix",
+    "modularbees",
+    "moogs_structures",
+    "moonlight",
+    "mostructures",
+    "multipiston",
+    "neo_auth",
+    "nitrogen_internals",
+    "nochatreports",
+    "notenoughanimations",
+    "nuggets",
+    "observable",
+    "olympus",
+    "oracle_index",
+    "owo",
+    "placebo",
+    "polylib",
+    "ponder",
+    "potionsmaster",
+    "productivebees",
+    "productivetrees",
+    "railcraft",
+    "rangedpumps",
+    "repeatable_trial_vaults",
+    "resourcefulconfig",
+    "restrictions",
+    "rftoolsbase",
+    "sauce",
+    "sawmill",
+    "searchables",
+    "shiny",
+    "shrink",
+    "simple_weather",
+    "simplebackups",
+    "smithingtemplateviewer",
+    "sodium",
+    "solcarrot",
+    "spectrelib",
+    "storagedelight",
+    "supermartijn642corelib",
+    "sushigocrafting",
+    "terrablender",
+    "tesseract_api",
+    "tiab",
+    "titanium",
+    "toastcontrol",
+    "torchmaster",
+    "transfer_labels",
+    "trashcans",
+    "treetap",
+    "trender",
+    "trophymanager",
+    "untranslateditems",
+    "utilitarian",
+    "utilityvest",
+    "wirelesschargers",
+    "wstweaks",
+    "yet_another_config_lib_v3"
+  ],
+  "new_language_namespaces": [
+    "accessories",
+    "additionalentityattributes",
+    "ae2addonlib",
+    "ae2wtlib_api",
+    "almostunified",
+    "apollib",
+    "balm",
+    "bcc",
+    "bookshelf",
+    "borderless",
+    "brandonscore",
+    "bridgingmod",
+    "bwncr",
+    "caelus",
+    "camol",
+    "charginggadgets",
+    "chromacarvings",
+    "cloth-config2",
+    "cloudglass",
+    "cobblegengalore",
+    "codechickenlib",
+    "colorfulhearts",
+    "colorwheel",
+    "comforts",
+    "common_storage_lib",
+    "commoncapabilities",
+    "cosmeticarmorreworked",
+    "crafting_on_a_stick",
+    "crashutilities",
+    "cristellib",
+    "crystalix",
+    "ctm",
+    "ctov",
+    "cucumber",
+    "cumulus_menus",
+    "cyclopscore",
+    "darkmodeeverywhere",
+    "dimstorage",
+    "disenchanting_table",
+    "drippyloadingscreen",
+    "dummmmmmy",
+    "dysoncubeproject",
+    "elevatorid",
+    "entangled",
+    "fastbench",
+    "fireproofboats",
+    "flywheel",
+    "formations",
+    "fusion",
+    "getittogetherdrops",
+    "hardenedarmadillos",
+    "imfast",
+    "invasiveopts",
+    "jupiter",
+    "justenoughbreeding",
+    "justenoughprofessions",
+    "justzoom",
+    "keybindbundles",
+    "keybindspurger",
+    "kubejstweaks",
+    "laserbridges",
+    "lionfishapi",
+    "mcjtylib",
+    "measurements",
+    "memorysettings",
+    "modernfix",
+    "moogs_structures",
+    "moonlight",
+    "mostructures",
+    "multipiston",
+    "neo_auth",
+    "nitrogen_internals",
+    "nochatreports",
+    "notenoughanimations",
+    "nuggets",
+    "observable",
+    "olympus",
+    "oracle_index",
+    "owo",
+    "placebo",
+    "polylib",
+    "ponder",
+    "potionsmaster",
+    "rangedpumps",
+    "repeatable_trial_vaults",
+    "resourcefulconfig",
+    "restrictions",
+    "sauce",
+    "sawmill",
+    "searchables",
+    "shiny",
+    "shrink",
+    "simple_weather",
+    "simplebackups",
+    "smithingtemplateviewer",
+    "sodium",
+    "solcarrot",
+    "spectrelib",
+    "storagedelight",
+    "supermartijn642corelib",
+    "terrablender",
+    "tesseract_api",
+    "tiab",
+    "titanium",
+    "toastcontrol",
+    "torchmaster",
+    "transfer_labels",
+    "trashcans",
+    "treetap",
+    "trender",
+    "trophymanager",
+    "untranslateditems",
+    "utilitarian",
+    "utilityvest",
+    "wirelesschargers",
+    "wstweaks",
+    "yet_another_config_lib_v3"
+  ],
+  "language_sources": {
+    "accessories": [
+      "working/missing_translation/lang/accessories.json"
+    ],
+    "actuallyadditions": [
+      "working/missing_translation/lang/actuallyadditions.json"
+    ],
+    "additionalentityattributes": [
+      "working/missing_translation/lang/additionalentityattributes.json"
+    ],
+    "advancedperipherals": [
+      "working/missing_translation/lang/advancedperipherals.json"
+    ],
+    "ae2addonlib": [
+      "working/missing_translation/lang/ae2addonlib.json"
+    ],
+    "ae2wtlib_api": [
+      "working/missing_translation/lang/ae2wtlib_api.json"
+    ],
+    "allthemodium": [
+      "working/missing_translation/lang/allthemodium.json"
+    ],
+    "allthetweaks": [
+      "working/missing_translation/lang/allthetweaks.json"
+    ],
+    "almostunified": [
+      "working/missing_translation/lang/almostunified.json"
+    ],
+    "apollib": [
+      "working/missing_translation/lang/apollib.json"
+    ],
+    "balm": [
+      "working/missing_translation/lang/balm.json"
+    ],
+    "bcc": [
+      "working/missing_translation/lang/bcc.json"
+    ],
+    "bigreactors": [
+      "working/missing_translation/lang/bigreactors.json"
+    ],
+    "bookshelf": [
+      "working/missing_translation/lang/bookshelf.json"
+    ],
+    "borderless": [
+      "working/missing_translation/lang/borderless.json"
+    ],
+    "brandonscore": [
+      "working/missing_translation/lang/brandonscore.json"
+    ],
+    "bridgingmod": [
+      "working/missing_translation/lang/bridgingmod.json"
+    ],
+    "buildinggadgets2": [
+      "working/missing_translation/lang/buildinggadgets2.json"
+    ],
+    "bwncr": [
+      "working/missing_translation/lang/bwncr.json"
+    ],
+    "caelus": [
+      "working/missing_translation/lang/caelus.json"
+    ],
+    "camol": [
+      "working/missing_translation/lang/camol.json"
+    ],
+    "charginggadgets": [
+      "working/missing_translation/lang/charginggadgets.json"
+    ],
+    "chromacarvings": [
+      "working/missing_translation/lang/chromacarvings.json"
+    ],
+    "cloth-config2": [
+      "working/missing_translation/lang/cloth-config2.json"
+    ],
+    "cloudglass": [
+      "working/missing_translation/lang/cloudglass.json"
+    ],
+    "cobblegengalore": [
+      "working/missing_translation/lang/cobblegengalore.json"
+    ],
+    "codechickenlib": [
+      "working/missing_translation/lang/codechickenlib.json"
+    ],
+    "colorfulhearts": [
+      "working/missing_translation/lang/colorfulhearts.json"
+    ],
+    "colorwheel": [
+      "working/missing_translation/lang/colorwheel.json"
+    ],
+    "comforts": [
+      "working/missing_translation/lang/comforts.json"
+    ],
+    "common_storage_lib": [
+      "working/missing_translation/lang/common_storage_lib.json"
+    ],
+    "commoncapabilities": [
+      "working/missing_translation/lang/commoncapabilities.json"
+    ],
+    "cookingforblockheads": [
+      "working/missing_translation/lang/cookingforblockheads.json"
+    ],
+    "cosmeticarmorreworked": [
+      "working/missing_translation/lang/cosmeticarmorreworked.json"
+    ],
+    "crafting_on_a_stick": [
+      "working/missing_translation/lang/crafting_on_a_stick.json"
+    ],
+    "crashutilities": [
+      "working/missing_translation/lang/crashutilities.json"
+    ],
+    "cristellib": [
+      "working/missing_translation/lang/cristellib.json"
+    ],
+    "crystalix": [
+      "working/missing_translation/lang/crystalix.json"
+    ],
+    "ctm": [
+      "working/missing_translation/lang/ctm.json"
+    ],
+    "ctov": [
+      "working/missing_translation/lang/ctov.json"
+    ],
+    "cucumber": [
+      "working/missing_translation/lang/cucumber.json"
+    ],
+    "cumulus_menus": [
+      "working/missing_translation/lang/cumulus_menus.json"
+    ],
+    "cyclopscore": [
+      "working/missing_translation/lang/cyclopscore.json"
+    ],
+    "darkmodeeverywhere": [
+      "working/missing_translation/lang/darkmodeeverywhere.json"
+    ],
+    "dimstorage": [
+      "working/missing_translation/lang/dimstorage.json"
+    ],
+    "disenchanting_table": [
+      "working/missing_translation/lang/disenchanting_table.json"
+    ],
+    "drippyloadingscreen": [
+      "working/missing_translation/lang/drippyloadingscreen.json"
+    ],
+    "dummmmmmy": [
+      "working/missing_translation/lang/dummmmmmy.json"
+    ],
+    "dyenamicsandfriends": [
+      "working/missing_translation/lang/dyenamicsandfriends.json"
+    ],
+    "dysoncubeproject": [
+      "working/missing_translation/lang/dysoncubeproject.json"
+    ],
+    "elevatorid": [
+      "working/missing_translation/lang/elevatorid.json"
+    ],
+    "enderio": [
+      "working/missing_translation/lang/enderio.json"
+    ],
+    "entangled": [
+      "working/missing_translation/lang/entangled.json"
+    ],
+    "fastbench": [
+      "working/missing_translation/lang/fastbench.json"
+    ],
+    "fireproofboats": [
+      "working/missing_translation/lang/fireproofboats.json"
+    ],
+    "flywheel": [
+      "working/missing_translation/lang/flywheel.json"
+    ],
+    "formations": [
+      "working/missing_translation/lang/formations.json"
+    ],
+    "fusion": [
+      "working/missing_translation/lang/fusion.json"
+    ],
+    "getittogetherdrops": [
+      "working/missing_translation/lang/getittogetherdrops.json"
+    ],
+    "hardenedarmadillos": [
+      "working/missing_translation/lang/hardenedarmadillos.json"
+    ],
+    "imfast": [
+      "working/missing_translation/lang/imfast.json"
+    ],
+    "industrialforegoing": [
+      "working/missing_translation/lang/industrialforegoing.json"
+    ],
+    "invasiveopts": [
+      "working/missing_translation/lang/invasiveopts.json"
+    ],
+    "irons_spellbooks": [
+      "working/missing_translation/lang/irons_spellbooks.json"
+    ],
+    "jupiter": [
+      "working/missing_translation/lang/jupiter.json"
+    ],
+    "justdirethings": [
+      "working/missing_translation/lang/justdirethings.json"
+    ],
+    "justenoughbreeding": [
+      "working/missing_translation/lang/justenoughbreeding.json"
+    ],
+    "justenoughprofessions": [
+      "working/missing_translation/lang/justenoughprofessions.json"
+    ],
+    "justzoom": [
+      "working/missing_translation/lang/justzoom.json"
+    ],
+    "keybindbundles": [
+      "working/missing_translation/lang/keybindbundles.json"
+    ],
+    "keybindspurger": [
+      "working/missing_translation/lang/keybindspurger.json"
+    ],
+    "kubejstweaks": [
+      "working/missing_translation/lang/kubejstweaks.json"
+    ],
+    "laserbridges": [
+      "working/missing_translation/lang/laserbridges.json"
+    ],
+    "laserio": [
+      "working/missing_translation/lang/laserio.json"
+    ],
+    "lionfishapi": [
+      "working/missing_translation/lang/lionfishapi.json"
+    ],
+    "livingthings": [
+      "working/missing_translation/lang/livingthings.json"
+    ],
+    "mahoutsukai": [
+      "working/missing_translation/lang/mahoutsukai.json"
+    ],
+    "mcjtylib": [
+      "working/missing_translation/lang/mcjtylib.json"
+    ],
+    "measurements": [
+      "working/missing_translation/lang/measurements.json"
+    ],
+    "memorysettings": [
+      "working/missing_translation/lang/memorysettings.json"
+    ],
+    "merrymaking": [
+      "working/missing_translation/lang/merrymaking.json"
+    ],
+    "mffs": [
+      "working/missing_translation/lang/mffs.json"
+    ],
+    "minecolonies": [
+      "working/missing_translation/lang/minecolonies.json"
+    ],
+    "modernfix": [
+      "working/missing_translation/lang/modernfix.json"
+    ],
+    "modularbees": [
+      "working/missing_translation/lang/modularbees.json"
+    ],
+    "moogs_structures": [
+      "working/missing_translation/lang/moogs_structures.json"
+    ],
+    "moonlight": [
+      "working/missing_translation/lang/moonlight.json"
+    ],
+    "mostructures": [
+      "working/missing_translation/lang/mostructures.json"
+    ],
+    "multipiston": [
+      "working/missing_translation/lang/multipiston.json"
+    ],
+    "neo_auth": [
+      "working/missing_translation/lang/neo_auth.json"
+    ],
+    "nitrogen_internals": [
+      "working/missing_translation/lang/nitrogen_internals.json"
+    ],
+    "nochatreports": [
+      "working/missing_translation/lang/nochatreports.json"
+    ],
+    "notenoughanimations": [
+      "working/missing_translation/lang/notenoughanimations.json"
+    ],
+    "nuggets": [
+      "working/missing_translation/lang/nuggets.json"
+    ],
+    "observable": [
+      "working/missing_translation/lang/observable.json"
+    ],
+    "olympus": [
+      "working/missing_translation/lang/olympus.json"
+    ],
+    "oracle_index": [
+      "working/missing_translation/lang/oracle_index.json"
+    ],
+    "owo": [
+      "working/missing_translation/lang/owo.json"
+    ],
+    "placebo": [
+      "working/missing_translation/lang/placebo.json"
+    ],
+    "polylib": [
+      "working/missing_translation/lang/polylib.json"
+    ],
+    "ponder": [
+      "working/missing_translation/lang/ponder.json"
+    ],
+    "potionsmaster": [
+      "working/missing_translation/lang/potionsmaster.json"
+    ],
+    "productivebees": [
+      "working/missing_translation/lang/productivebees.json"
+    ],
+    "productivetrees": [
+      "working/missing_translation/lang/productivetrees.json"
+    ],
+    "railcraft": [
+      "working/missing_translation/lang/railcraft.json"
+    ],
+    "rangedpumps": [
+      "working/missing_translation/lang/rangedpumps.json"
+    ],
+    "repeatable_trial_vaults": [
+      "working/missing_translation/lang/repeatable_trial_vaults.json"
+    ],
+    "resourcefulconfig": [
+      "working/missing_translation/lang/resourcefulconfig.json"
+    ],
+    "restrictions": [
+      "working/missing_translation/lang/restrictions.json"
+    ],
+    "rftoolsbase": [
+      "working/missing_translation/lang/rftoolsbase.json"
+    ],
+    "sauce": [
+      "working/missing_translation/lang/sauce.json"
+    ],
+    "sawmill": [
+      "working/missing_translation/lang/sawmill.json"
+    ],
+    "searchables": [
+      "working/missing_translation/lang/searchables.json"
+    ],
+    "shiny": [
+      "working/missing_translation/lang/shiny.json"
+    ],
+    "shrink": [
+      "working/missing_translation/lang/shrink.json"
+    ],
+    "simple_weather": [
+      "working/missing_translation/lang/simple_weather.json"
+    ],
+    "simplebackups": [
+      "working/missing_translation/lang/simplebackups.json"
+    ],
+    "smithingtemplateviewer": [
+      "working/missing_translation/lang/smithingtemplateviewer.json"
+    ],
+    "sodium": [
+      "working/missing_translation/lang/sodium.json"
+    ],
+    "solcarrot": [
+      "working/missing_translation/lang/solcarrot.json"
+    ],
+    "spectrelib": [
+      "working/missing_translation/lang/spectrelib.json"
+    ],
+    "storagedelight": [
+      "working/missing_translation/lang/storagedelight.json"
+    ],
+    "supermartijn642corelib": [
+      "working/missing_translation/lang/supermartijn642corelib.json"
+    ],
+    "sushigocrafting": [
+      "working/missing_translation/lang/sushigocrafting.json"
+    ],
+    "terrablender": [
+      "working/missing_translation/lang/terrablender.json"
+    ],
+    "tesseract_api": [
+      "working/missing_translation/lang/tesseract_api.json"
+    ],
+    "tiab": [
+      "working/missing_translation/lang/tiab.json"
+    ],
+    "titanium": [
+      "working/missing_translation/lang/titanium.json"
+    ],
+    "toastcontrol": [
+      "working/missing_translation/lang/toastcontrol.json"
+    ],
+    "torchmaster": [
+      "working/missing_translation/lang/torchmaster.json"
+    ],
+    "transfer_labels": [
+      "working/missing_translation/lang/transfer_labels.json"
+    ],
+    "trashcans": [
+      "working/missing_translation/lang/trashcans.json"
+    ],
+    "treetap": [
+      "working/missing_translation/lang/treetap.json"
+    ],
+    "trender": [
+      "working/missing_translation/lang/trender.json"
+    ],
+    "trophymanager": [
+      "working/missing_translation/lang/trophymanager.json"
+    ],
+    "untranslateditems": [
+      "working/missing_translation/lang/untranslateditems.json"
+    ],
+    "utilitarian": [
+      "working/missing_translation/lang/utilitarian.json"
+    ],
+    "utilityvest": [
+      "working/missing_translation/lang/utilityvest.json"
+    ],
+    "wirelesschargers": [
+      "working/missing_translation/lang/wirelesschargers.json"
+    ],
+    "wstweaks": [
+      "working/missing_translation/lang/wstweaks.json"
+    ],
+    "yet_another_config_lib_v3": [
+      "working/missing_translation/lang/yet_another_config_lib_v3.json"
+    ]
+  },
+  "kubejs_files": [],
+  "new_kubejs_files": {
+    "data/apotheosis/apothic_elites/overworld/honeyed_archer.json": {
+      "jar": "Apotheosis-1.21.1-*.jar",
+      "replacements": {
+        "\"name\": \"Honeyed Archer\"": "\"name\": \"꿀범벅 궁수\""
+      }
+    },
+    "data/apotheosis/apothic_elites/overworld/undead_knight.json": {
+      "jar": "Apotheosis-1.21.1-*.jar",
+      "replacements": {
+        "\"name\": \"Undead Knight\"": "\"name\": \"언데드 기사\""
+      }
+    },
+    "data/apotheosis/apothic_elites/the_nether/withering_archer.json": {
+      "jar": "Apotheosis-1.21.1-*.jar",
+      "replacements": {
+        "\"name\": \"Withering Archer\"": "\"name\": \"시듦의 궁수\""
+      }
+    },
+    "server_scripts/Tweaks/recipes.js": {
+      "replacements": {
+        "\"Invisible Item Frame\"": "\"투명 아이템 액자\"",
+        "\"Invisible Glow Item Frame\"": "\"투명 발광 아이템 액자\""
+      }
+    }
+  },
+  "guide_files": [],
+  "new_guide_files": [
+    "resourcepack/ATM10_Korean/assets/energymeter/guides/energymeter/guide/_ko_kr/index.md",
+    "resourcepack/ATM10_Korean/assets/energymeter/guides/energymeter/guide/_ko_kr/interface.md",
+    "resourcepack/ATM10_Korean/assets/extended_industrialization/guides/extended_industrialization/guide/_ko_kr/index.md",
+    "resourcepack/ATM10_Korean/assets/extended_industrialization/guides/extended_industrialization/guide/_ko_kr/machines.md",
+    "resourcepack/ATM10_Korean/assets/extended_industrialization/guides/extended_industrialization/guide/_ko_kr/machines/batching_multiblocks.md",
+    "resourcepack/ATM10_Korean/assets/extended_industrialization/guides/extended_industrialization/guide/_ko_kr/machines/beacon.md",
+    "resourcepack/ATM10_Korean/assets/extended_industrialization/guides/extended_industrialization/guide/_ko_kr/machines/brewery.md",
+    "resourcepack/ATM10_Korean/assets/extended_industrialization/guides/extended_industrialization/guide/_ko_kr/machines/farmer.md",
+    "resourcepack/ATM10_Korean/assets/extended_industrialization/guides/extended_industrialization/guide/_ko_kr/machines/machine_chainer.md",
+    "resourcepack/ATM10_Korean/assets/extended_industrialization/guides/extended_industrialization/guide/_ko_kr/machines/solar_energy.md",
+    "resourcepack/ATM10_Korean/assets/extended_industrialization/guides/extended_industrialization/guide/_ko_kr/machines/tesla.md",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/alchemy_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/alchemy_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/amphithere_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/amphithere_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/amphithere_2.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/cockatrice_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/cockatrice_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/cockatrice_2.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/cyclops_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/cyclops_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/cyclops_2.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/deathworm_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/deathworm_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/deathworm_2.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/deathworm_3.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/dragonforge_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/dragonforge_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/dragonforge_2.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/dragonforge_3.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/dread_mobs_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/dread_mobs_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/firedragon_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/firedragon_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/firedragon_2.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/firedragon_3.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/firedragon_4.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/firedragonegg_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/firedragonegg_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/ghost_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/ghost_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/gorgon_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/gorgon_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/hippocampus_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/hippocampus_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/hippocampus_2.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/hippogryph_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/hippogryph_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/hydra_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/hydra_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/hydra_2.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/icedragon_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/icedragon_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/icedragon_2.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/icedragon_3.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/icedragon_4.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/icedragonegg_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/icedragonegg_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/introduction_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/introduction_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/introduction_2.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/lightningdragon_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/lightningdragon_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/lightningdragon_2.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/lightningdragon_3.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/lightningdragon_4.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/lightningdragon_5.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/lightningdragonegg_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/lightningdragonegg_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/materials_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/materials_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/materials_2.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/pixie_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/pixie_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/seaserpent_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/seaserpent_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/seaserpent_2.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/siren_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/siren_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/siren_2.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/stymphalianbird_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/stymphalianbird_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/tameddragons_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/tameddragons_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/tameddragons_2.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/tameddragons_3.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/troll_0.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/troll_1.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/troll_2.txt",
+    "resourcepack/ATM10_Korean/assets/iceandfire/lang/bestiary/ko_kr_0/villagers_0.txt",
+    "resourcepack/ATM10_Korean/assets/irons_spellbooks/patchouli_books/iss_guide_book/ko_kr/categories/root.json",
+    "resourcepack/ATM10_Korean/assets/irons_spellbooks/patchouli_books/iss_guide_book/ko_kr/entries/progression/early_game.json",
+    "resourcepack/ATM10_Korean/assets/irons_spellbooks/patchouli_books/iss_guide_book/ko_kr/entries/progression/ink.json",
+    "resourcepack/ATM10_Korean/assets/irons_spellbooks/patchouli_books/iss_guide_book/ko_kr/entries/progression/late_game.json",
+    "resourcepack/ATM10_Korean/assets/irons_spellbooks/patchouli_books/iss_guide_book/ko_kr/entries/progression/mid_game.json",
+    "resourcepack/ATM10_Korean/assets/irons_spellbooks/patchouli_books/iss_guide_book/ko_kr/entries/schools.json",
+    "resourcepack/ATM10_Korean/assets/irons_spellbooks/patchouli_books/iss_guide_book/ko_kr/entries/spell_books/casting_implements.json",
+    "resourcepack/ATM10_Korean/assets/irons_spellbooks/patchouli_books/iss_guide_book/ko_kr/entries/spell_books/craftable_spell_books.json",
+    "resourcepack/ATM10_Korean/assets/irons_spellbooks/patchouli_books/iss_guide_book/ko_kr/entries/spell_books/scrolls.json",
+    "resourcepack/ATM10_Korean/assets/irons_spellbooks/patchouli_books/iss_guide_book/ko_kr/entries/spell_books/uncraftable_spell_books.json",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/floppy_disks.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/index.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic/and_gate.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic/calculator.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic/comparator.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic/introduction.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic/io.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic/nand_gate.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic/nor_gate.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic/not_gate.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic/or_gate.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic/pulse_throttler.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic/randomizer.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic/reader.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic/rs_nor_latch.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic/selector.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic/sequencer.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic/t_flip_flop.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic/tag.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic/xor_gate.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/logic_arrays.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/microchips.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/redstone_bits.md",
+    "resourcepack/ATM10_Korean/assets/little_big_redstone/guides/little_big_redstone/guide/_ko_kr/sticky_notes.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/io_guide.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/io_guide/multi_processing_array.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/io_guide/pyrolyse_oven.md",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/_meta.json",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/ingredients/focus_matrix.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/ingredients/steel_compound.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/ingredients/steel_ingot.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/interdiction_modules/_meta.json",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/interdiction_modules/anti_friendly_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/interdiction_modules/anti_hostile_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/interdiction_modules/anti_personnel_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/interdiction_modules/anti_spawn_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/interdiction_modules/block_access_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/interdiction_modules/block_alter_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/interdiction_modules/confiscation_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/interdiction_modules/warn_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/machines/_meta.json",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/machines/field/_meta.json",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/machines/field/coercion_deriver.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/machines/field/fortron_capacitor.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/machines/field/projector.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/machines/security/_meta.json",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/machines/security/biometric_identifier.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/machines/security/interdiction_matrix.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modes/_meta.json",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modes/cube_mode.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modes/custom_mode.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modes/cyllinder_mode.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modes/pyramid_mode.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modes/sphere_mode.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modes/tube_mode.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modules/_meta.json",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modules/camouflage_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modules/dome_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modules/fusion_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modules/glow_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modules/interaction/_meta.json",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modules/interaction/collection_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modules/interaction/disintegration_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modules/interaction/stabilization_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modules/inverter_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modules/rotation_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modules/shock_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modules/silence_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modules/sponge_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/projector_modules/translation_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/tools/_meta.json",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/tools/frequency_card.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/tools/id_card.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/tools/remote_controller.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/upgrade_modules/_meta.json",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/upgrade_modules/capacity_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/upgrade_modules/scale_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/.content/upgrade_modules/speed_module.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/_meta.json",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/fortron.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/gathering_resources.mdx",
+    "resourcepack/ATM10_Korean/assets/oracle_index/books/mffs/.translated/ko_kr/introduction.mdx",
+    "resourcepack/ATM10_Korean/assets/rftoolsbase/patchouli_books/manual/ko_kr/categories/category_xnet.json",
+    "resourcepack/ATM10_Korean/assets/rftoolsbase/patchouli_books/manual/ko_kr/categories/category_xnet_network.json",
+    "resourcepack/ATM10_Korean/assets/rftoolsbase/patchouli_books/manual/ko_kr/categories/category_xnet_simple.json",
+    "resourcepack/ATM10_Korean/assets/rftoolsbase/patchouli_books/manual/ko_kr/categories/category_xnet_wireless.json",
+    "resourcepack/ATM10_Korean/assets/rftoolsbase/patchouli_books/manual/ko_kr/entries/network/router.json",
+    "resourcepack/ATM10_Korean/assets/rftoolsbase/patchouli_books/manual/ko_kr/entries/simple/cables.json",
+    "resourcepack/ATM10_Korean/assets/rftoolsbase/patchouli_books/manual/ko_kr/entries/simple/connector.json",
+    "resourcepack/ATM10_Korean/assets/rftoolsbase/patchouli_books/manual/ko_kr/entries/simple/controller.json",
+    "resourcepack/ATM10_Korean/assets/rftoolsbase/patchouli_books/manual/ko_kr/entries/simple/facade.json",
+    "resourcepack/ATM10_Korean/assets/rftoolsbase/patchouli_books/manual/ko_kr/entries/simple/redstone_proxy.json",
+    "resourcepack/ATM10_Korean/assets/rftoolsbase/patchouli_books/manual/ko_kr/entries/wireless/antennas.json",
+    "resourcepack/ATM10_Korean/assets/rftoolsbase/patchouli_books/manual/ko_kr/entries/wireless/wireless_router.json"
+  ]
+}

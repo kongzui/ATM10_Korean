@@ -1,0 +1,23 @@
+{
+  "name": "위장판",
+  "icon": "xnet:facade",
+  "category": "rftoolsbase:category_xnet_simple",
+  "extra_recipe_mappings": {
+    "xnet:facade": 0
+  },
+  "sortnum": 40,
+  "pages": [
+    {
+      "type": "text",
+      "text": "위장판은 다른 블록의 모습을 본떠 XNet 케이블을 숨깁니다. 위장판 아이템을 블록에 사용해 모습을 복사한 뒤 XNet 케이블 위에 설치하세요."
+    },
+    {
+      "type": "text",
+      "text": "연결기도 위장판으로 숨길 수 있습니다. 위장판을 부수면 뒤에 있던 케이블 구성이 다시 드러납니다."
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:facade"
+    }
+  ]
+}

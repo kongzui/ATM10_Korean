@@ -1,0 +1,14 @@
+{
+  "block.restrictions.pusher": "밀어내기 블록",
+  "block.restrictions.attractor": "끌어당기기 블록",
+  "block.restrictions.oneway": "일방통행 블록",
+  "block.restrictions.oneway_wall": "일방통행 벽",
+  "item.restrictions.glassboots": "유리 부츠",
+  "itemGroup.restrictions": "Restrictions",
+  "message.restrictions.shiftmessage": "<Shift 누르기>",
+  "message.restrictions.glassboots.header": "이 부츠를 신으면 끌어당기기 블록, 밀어내기 블록, 일방통행 블록의 영향을 받지 않습니다",
+  "message.restrictions.attractor.header": "받은 레드스톤 신호 세기만큼 떨어진 거리에서 엔티티(아이템, 몹, 플레이어 등)를 끌어당깁니다",
+  "message.restrictions.pusher.header": "받은 레드스톤 신호 세기만큼 떨어진 거리에서 엔티티(아이템, 몹, 플레이어 등)를 밀어냅니다",
+  "message.restrictions.oneway.header": "엔티티(아이템, 몹, 플레이어 등)를 정해진 방향으로 강제로 이동시킵니다",
+  "message.restrictions.oneway_wall.header": "엔티티(아이템, 몹, 플레이어 등)가 정해진 방향으로만 지나갈 수 있습니다"
+}

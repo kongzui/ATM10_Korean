@@ -1,0 +1,7 @@
+{
+  "name": "다중 네트워크",
+  "description": "라우터로 여러 네트워크 연결",
+  "parent": "rftoolsbase:category_xnet",
+  "icon": "xnet:router",
+  "sortnum": 20
+}

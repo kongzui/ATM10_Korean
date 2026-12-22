@@ -1,0 +1,13 @@
+{
+  "gui.ae2addonlib.SetAmount": "수량 설정",
+  "gui.tooltips.ae2addonlib.ClearButton": "비우기",
+  "gui.tooltips.ae2addonlib.ClearFluidButtonHint": "기계에 남은 유체를 비웁니다.",
+  "gui.tooltips.ae2addonlib.ClearSidesButtonHint": "기계의 모든 면에서 출력을 끕니다.",
+  "gui.tooltips.ae2addonlib.DirectionalOutput": "출력 방향",
+  "gui.tooltips.ae2addonlib.DirectionalOutputHint": "자동 출력을 허용할 방향을 설정합니다",
+  "gui.tooltips.ae2addonlib.Disabled": "비활성화",
+  "gui.tooltips.ae2addonlib.Enabled": "활성화",
+  "gui.tooltips.ae2addonlib.InvalidHexInput": "잘못된 HEX 코드입니다",
+  "gui.tooltips.ae2addonlib.TankAmount": "%s / %s B",
+  "gui.tooltips.ae2addonlib.TankEmpty": "비어 있음"
+}

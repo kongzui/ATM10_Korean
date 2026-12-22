@@ -1,0 +1,19 @@
+{
+  "name": "두루마리",
+  "icon": "irons_spellbooks:scroll",
+  "category": "irons_spellbooks:root",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "두루마리",
+      "item": "irons_spellbooks:scroll",
+      "text": "두루마리는 상자에서 찾거나, 몹에게서 얻거나, 제작할 수 있습니다. 마법이 부여된 책처럼 두루마리마다 레벨이 있는 주문이 담겨 있습니다. 비전 모루에서 다음 레벨의 희귀도에 해당하는 잉크와 조합하면 두루마리를 업그레이드할 수 있습니다."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "두루마리는 그대로 사용해 담긴 주문을 시전할 수 있습니다. 마나 소모와 쿨타임이 없지만 두루마리는 사라집니다. 주로 주문서에 각인해 계속 쓰거나, 연금술사 가마솥에서 재활용해 더 쓸모 있는 주문으로 바꿉니다."
+    }
+  ]
+}
