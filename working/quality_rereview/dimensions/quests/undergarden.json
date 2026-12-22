@@ -1,0 +1,146 @@
+{
+  "quest.01B13BBB41BBB460.quest_desc": [
+    "&c우테리움 방어구&r는 네더라이트 방어구와 능력치가 같습니다!\\n\\n대장장이 형판도 필요하지 않습니다!"
+  ],
+  "quest.01B13BBB41BBB460.title": "&c우테리움&r 방어구",
+  "quest.050D8480EE9D8E62.quest_desc": [
+    "흔들나무 숲은 다른 모든 숲과 같습니다.\\n\\n다만 이 나무들은 제멋대로 뻗어 자라는 것을 좋아해요.",
+    "{image:atm:textures/questpics/undergarden/undergarden_wiggle.png width:200 height:100 align:center}"
+  ],
+  "quest.073BA8470EA37A00.quest_desc": [
+    "또 다른 바다지만, 이곳은 훨씬 춥습니다.",
+    "{image:atm:textures/questpics/undergarden/undergarden_icy.png width:200 height:100 align:center}"
+  ],
+  "quest.0A0A991BAC99092C.quest_desc": [
+    "쪽빛 버섯 습지는 핏빛 버섯 습지보다 훨씬 빽빽하게 채워져 있습니다. \\n\\n쪽빛 버섯은 물론, 작은 안개줄기 나무와 유독성 혼합물 연못도 있습니다. 저 액체에는 어떤 효과가 있을까요...",
+    "{image:atm:textures/questpics/undergarden/undergarden_indigo.png width:200 height:100 align:center}"
+  ],
+  "quest.0A1D6E233C0ECC8E.quest_desc": [
+    "&d나고일&r은 지하에서 스폰되는 고약한 적대적 몹입니다.\\n\\n체력은 하트 7개 반이며, 끈질기게 플레이어를 죽이려 듭니다.\\n\\n아무것도 떨어뜨리지 않아 평화롭게 채굴하려는 사람을 방해하기만 합니다.",
+    "{image:atm:textures/questpics/undergarden/undergarden_nargoyle.png width:100 height:100 align:center}"
+  ],
+  "quest.0C98503A2F20484D.quest_desc": [
+    "서리 들판 근처에서 서리 낀 안개줄기 숲을 발견할 수 있습니다.\\n\\n이곳은 안개줄기 나무가 있다는 점만 빼면 서리 들판과 똑같습니다!",
+    "{image:atm:textures/questpics/undergarden/undergarden_frostytrees.png width:200 height:100 align:center}"
+  ],
+  "quest.0C98503A2F20484D.title": "서리 낀 안개줄기 숲",
+  "quest.1190BB433EFA3945.quest_desc": [
+    "새총은 &2&lThe Undergarden&r에서 추가되는 재미있는 무기입니다. 탄약은 4종입니다.\\n\\n정원 민달팽이 점액 공은 맞은 몹에게 끈적임 효과를 줍니다.\\n\\n깊은돌 조약돌은 평범한 투사체입니다.\\n\\n썩은 발포 베리는 충돌하면 폭발합니다.\\n\\n&e그롱이&r는 피해를 주지 않고, 날아가며 소리만 냅니다!"
+  ],
+  "quest.119242549BD21764.quest_desc": [
+    "&e짐승&r은 몇몇 생물 군계에서 스폰되는 중립 몹입니다.\\n\\n한 마리를 때리면 주변의 짐승이 모두 공격해 옵니다. 늑대나 좀비화 피글린과 비슷합니다.\\n\\n죽으면 엄니를 떨어뜨리기도 하는데, 이 엄니는 뼈 대신 쓸 수 있습니다!",
+    "{image:atm:textures/questpics/undergarden/undergarden_brute.png width:100 height:100 align:center}"
+  ],
+  "quest.119242549BD21764.title": "&e짐승&r",
+  "quest.130577AD1A1A8222.quest_desc": [
+    "&7클로그룸&r 방어구는 철 방어구보다 능력치가 조금 낮지만, 재료가 나무에서 열리다시피 흔하니 그 정도면 공평하죠.\\n\\n클로그룸 부츠를 신으면 정원 민달팽이 점액도 쉽게 지나갈 수 있습니다!"
+  ],
+  "quest.130577AD1A1A8222.title": "&7클로그룸&r 방어구",
+  "quest.141681FE9E524FB0.quest_desc": [
+    "&7잊힌 자&r는 지하 묘지에서 나타나는 전사입니다.\\n\\n고대 방어구를 입고 클로그룸 도구를 들며, 이 장비는 처치했을 때 떨어질 수 있습니다.\\n\\n&c부패종&r도 적으로 여겨 공격합니다.",
+    "{image:atm:textures/questpics/undergarden/undergarden_forgotten.png width:100 height:200 align:center}"
+  ],
+  "quest.141681FE9E524FB0.title": "&7잊힌 자&r",
+  "quest.16A04B2FC3F0D902.quest_desc": [
+    "&7클로그룸&r 도구는 철 도구와 비슷하지만, 철보다는 진흙처럼 보입니다!\\n\\n다만 클로그룸 검의 공격력은 철 검보다 높습니다."
+  ],
+  "quest.17C2C8F64B4AE6EE.quest_desc": [
+    "&2토착종&r은 &2&lThe Undergarden&r의 소와 같은 동물입니다. \\n\\n온순하며 죽으면 가죽과 토착종 고기를 떨어뜨립니다. \\n\\n다행히 젖은 짤 수 없어요. &2토착종&r의 우유는 사양할게요.",
+    "{image:atm:textures/questpics/undergarden/undergarden_dweller.png width:100 height:100 align:center}"
+  ],
+  "quest.1A23BBF444D17A63.quest_desc": [
+    "&2거대 토착종&r은 Y 레벨 0 아래에서 스폰됩니다. 길을 막는 공포석을 캐려면 &a잊힌 곡괭이&r 또는 &6Allthemodium 곡괭이&r가 필요합니다. \\n\\n&2거대 토착종&r은 작은 친척들과 다르게 진화했습니다. 심층부는 위험하므로 더 크고 강해져야 했던 것이죠! \\n\\n몸집이 더 크고 하트가 100개입니다. 온순한 몹이 아니라 중립 몹이며, 좀비화 피글린처럼 한 마리를 공격하면 모두 달려듭니다.",
+    "{image:atm:textures/questpics/undergarden/undergarden_greater.png width:100 height:100 align:center}"
+  ],
+  "quest.1E13D7CE5A9EFF74.quest_desc": [
+    "서리 들판은 &2&lThe Undergarden&r의 추운 생물 군계입니다. 거대한 고드름과 가루눈, 얼어붙은 심층잔디를 보면 얼마나 추운지 알 수 있습니다! \\n\\n지하에는 평범한 깊은돌 대신 전율석이 있습니다.\\n\\n전율석은 돌보다 얼음에 가까워, 그 위에 서면 미끄럽습니다!",
+    "{image:atm:textures/questpics/undergarden/undergarden_frosty.png width:200 height:100 align:center}"
+  ],
+  "quest.22739522F0D33D7B.quest_desc": [
+    "우울호박은 호박처럼 자연적으로 자라며 재배할 수 있습니다.\\n\\n호박처럼 파이나 우울호박 랜턴으로 만들 수 있습니다!\\n\\n하지만 호박과 달리 폭발물로도 만들 수 있습니다..."
+  ],
+  "quest.2A2041098C069772.quest_desc": [
+    "&7거주민&r은 Y 레벨 0 아래의 심층부에서 스폰됩니다. 그곳을 캐고 내려가려면 &a잊힌 곡괭이&r 또는 같은 등급의 곡괭이가 필요합니다. \\n\\n&7거주민&r은 이상하리만큼 인간을 닮은 기괴한 모습에 신비한 가면을 쓰고, 창이나 나무 도끼를 듭니다. \\n\\n&7거주민&r은 키가 작고 둥근 체형과 키가 크고 마른 체형으로 나뉘지만, 모두 하트가 10개입니다. \\n\\n가끔 들고 있던 무기를 떨어뜨리는 것 외에는 전리품이 없습니다.",
+    "{image:atm:textures/questpics/undergarden/undergarden_denizens.png width:100 height:200 align:center}"
+  ],
+  "quest.2E596B5A4EA2ABF4.quest_desc": [
+    "저 안개 배출구가 움직이나요? 아니, 잠깐, 그냥 &3S'모그&r군요! &2모구&r의 가까운 사촌입니다! \\n\\n&2모구&r와 똑같이 행동하지만, 파란 모구이끼를 떨어뜨릴 수도 있습니다.",
+    "{image:atm:textures/questpics/undergarden/undergarden_smog.png width:100 height:100 align:center}"
+  ],
+  "quest.30D6924003C6E273.quest_desc": [
+    "&7거주민&r 야영지는 심층부에서 찾을 수 있습니다. Y 레벨 0 아래로 내려가 공포석 너머까지 캐야 합니다. \\n\\n공포석을 캐려면 &a잊힌 곡괭이&r가 필요합니다. 이는 &6Allthemodium 곡괭이&r와 같은 등급입니다. \\n\\n이곳에는 수많은 &7거주민&r이 스폰되고 신비한 토템과 상자도 있습니다! 드물게 상자에서 &7거주민&r이 쓰는 것과 같은 신비한 가면이 나오기도 합니다. \\n\\n&7거주민&r 근처에서 신비한 가면을 쓰는 것은 피글린 앞에서 &e금&r을 착용하는 것과 같습니다. 누군가를 공격하거나 화나게 하는 행동을 하지 않는 한 중립 상태를 유지합니다."
+  ],
+  "quest.353AEEC116A5DEEF.quest_desc": [
+    "고대 바다는 &2&lThe Undergarden&r에 있는 넓게 트인 바다입니다.\\n\\n어째서인지 오염 물질이 그렇게 많은데도 물은 마셔도 안전합니다.\\n\\n또한 물에는 &b정원메기&r와 &b작은 정원메기&r가 있습니다. 반짝이 켈프도 빼놓을 수 없죠!",
+    "{image:atm:textures/questpics/undergarden/undergarden_ancient.png width:200 height:100 align:center}"
+  ],
+  "quest.3AF7446592D19FA6.quest_desc": [
+    "&e레갈륨&r은 &2&lThe Undergarden&r에서 에메랄드와 같은 역할을 합니다.\\n\\n방어구나 도구로 만들 수는 없지만, &2돌인간&r과 다른 아이템을 거래할 때 사용합니다."
+  ],
+  "quest.4568C2F465EDB960.quest_desc": [
+    "늘어진열매는 거의 모든 생물 군계의 천장에서 자랍니다. 위를 보세요!\\n\\n발광 열매와 비슷하게 덩굴을 따라 자랍니다."
+  ],
+  "quest.46DCB235D3FEDA61.quest_desc": [
+    "철 도구와 유사하게, 이 도구들은 맞은 대상의 속도를 늦춥니다.\\n\\n괭이는 제외하고 말이죠. 하지만 단순한 괭이에 신경 쓰시나요?"
+  ],
+  "quest.4985F82E0D300C6D.quest_desc": [
+    "원래 차원문을 찾지 못했더라도 &2&l오버월드&r로 돌아갈 방법이 있으니 걱정하지 마세요! \\n\\n깊은돌 4개, &7클로그룸 주괴&r 4개, &a잊힌 조각&r 하나로 부서져 가는 촉매를 제작할 수 있습니다. \\n\\n부서져 가는 촉매는 일반 촉매와 똑같이 차원문을 활성화합니다. "
+  ],
+  "quest.49EB9FB2133E3219.quest_desc": [
+    "고대 방어구는 &7잊힌 자&r들이 입는 장비로, 잊힌 자에게서 얻을 수 있습니다.\\n\\n하지만 고대 부츠는 없습니다. &7잊힌 자&r들은 발이 없나 봐요."
+  ],
+  "quest.49EB9FB2133E3219.title": "고대 방어구",
+  "quest.4E3D548E5D8D7D26.quest_desc": [
+    "잊힌 평야는 &2&lThe Undergarden&r의 평원입니다. \\n\\n나무는 없지만 바위와 꽃, 몹이 가득합니다! \\n\\n다만 &7잊힌 자&r는 나타나지 않습니다. 기대를 꺾어서 미안해요.",
+    "{image:atm:textures/questpics/undergarden/undergarden_field.png width:200 height:100 align:center}"
+  ],
+  "quest.511144EF336BFAF5.quest_desc": [
+    "안개 첨탑은... 맞아요, 짐작하신 대로 안개가 솟아나는 곳입니다! 물론 &2모구&r와 &3S'모그&r의 몫도 빼놓을 수 없죠. \\n\\n이곳에는 발포 베리와 거친 깊은흙, 안개 배출구가 있습니다. 배출구에는 가까이 가지 않는 편이 좋습니다...",
+    "{image:atm:textures/questpics/undergarden/undergarden_smogspires.png width:200 height:100 align:center}"
+  ],
+  "quest.51C59FDF0BD11FDF.quest_desc": [
+    "제 생각에 흔들나무의 정의라고는 흔들나무 원목과 잎이 달렸다는 것뿐인 것 같아요. 방향도 크기도 모양도 제멋대로 자라는 듯해요.\\n\\n흔들나무 숲과 울창한 숲에서 찾을 수 있습니다.\\n\\n예쁜 분홍색 잎에, 가문비나무와 비슷한 갈색 원목을 지녔어요!"
+  ],
+  "quest.51E2728C5E35A152.quest_desc": [
+    "서리철은 서리 들판, 서리 낀 안개줄기 숲, 그리고 아마 빙해 같은 추운 생물 군계에서 생성됩니다.\\n\\n이 지역에서 깊은돌을 대신하는 전율석에 광석이 박혀 있습니다. 전율석은 얼음처럼 미끄러우며 이동 속도를 조금 늦춥니다.\\n\\n작귀의 배 속에서 서리철 조각을 찾을 수도 있습니다!"
+  ],
+  "quest.5AF0E903DB670D65.quest_desc": [
+    "공포석, &3로그도리움&r, &c우테릭 군집&r으로 주입기를 만들 수 있습니다! \\n\\n주입기는 특정 아이템을 제작하거나 주입하는 데 사용하는 블록입니다. 지금은 제작법이 많지 않지만 앞으로 더 생길지도 모릅니다! \\n\\n주된 용도는 &c우테리움 수정&r을 제작하고 방어구에 &3로그도리움&r을 주입하는 것입니다. \\n\\n방어구에 &3로그도리움&r을 주입하면 &c부패&r 감염을 막아 줍니다. "
+  ],
+  "quest.5B4B5C148D63ACA1.quest_desc": [
+    "&a잊힌 하수인&r은 자연적으로 나타나지 않으며 직접 만들어야 합니다. &a잊힌 금속 블록&r 위에 조각된 우울호박을 놓으세요.\\n\\n눈 골렘과 비슷하게 플레이어는 공격하지 않고 적대적인 몹을 향해 투사체를 쏩니다.\\n\\n체력은 하트 10개이고 죽어도 아무것도 떨어뜨리지 않습니다... 그런데 왜 죽이려는 건가요?",
+    "{image:atm:textures/questpics/undergarden/undergarden_minion.png width:125 height:100 align:center}"
+  ],
+  "quest.5FCA6F5FE97780B7.quest_desc": [
+    "&e그롱이&r는 엄밀히 말하면 몹이 아니라 블록이에요. 하지만 너무 좋아해서 넣지 않을 수 없었어요! \\n\\n그롱글 나무에 생겨나며 소리와 빛을 냅니다! 장식용으로 완벽합니다.",
+    "{image:atm:textures/questpics/undergarden/undergarden_gronglet.png width:100 height:100 align:center}"
+  ],
+  "quest.5FCA6F5FE97780B7.title": "&e그롱이&r",
+  "quest.647A87E800C703C3.quest_desc": [
+    "단연 제가 가장 좋아하는 생물 군계예요! \\n\\n거대한 그롱글 나무가 가득한 초록빛 정글입니다. \\n\\n나무 위에서는 &e그롱이&r를 찾을 수 있습니다!",
+    "{image:atm:textures/questpics/undergarden/undergarden_grongle.png width:200 height:100 align:center}"
+  ],
+  "quest.67A2347534269528.quest_desc": [
+    "&9스푸루지&r는 드물게 스폰되지만, 한번 나타나면 꼭 성가시게 굴어요.\\n\\n역겹게 빨아들이는 소리를 내며 침을 뱉지만, 때리면 아기 피글린처럼 도망갑니다.\\n\\n죽으면 깊은돌 조약돌만 떨어뜨립니다.",
+    "{image:atm:textures/questpics/undergarden/undergarden_sploogie.png width:125 height:100 align:center}"
+  ],
+  "quest.6C4B93FE64BD418D.quest_desc": [
+    "&2&lThe Undergarden&r에 가는 방법은 &c&l네더&r와 비슷합니다. 차원문을 만들어야 합니다.\\n\\n네더 차원문과 모양과 크기는 같지만, 흑요석 대신 석재 벽돌 계열이 필요합니다. 석재 벽돌, 이끼 낀 석재 벽돌, 심층암 벽돌을 쓸 수 있습니다.\\n\\n틀을 완성한 뒤 촉매를 사용하면 활성화됩니다."
+  ],
+  "quest.6E7C8537D8A28833.quest_desc": [
+    "Y 레벨 0 아래에는 생물 군계가 두 개 있으며, 심층부가 그중 하나입니다. \\n\\nY 레벨 0 아래로 내려가려면 공포석을 캐야 합니다. 공포석을 캐려면 잊힌 곡괭이 또는 Allthemodium 곡괭이가 필요합니다. \\n\\n이곳에는 거대 토착종, 거주민, 부패종이 스폰됩니다.",
+    "{image:atm:textures/questpics/undergarden/undergarden_depths.png width:200 height:100 align:center}"
+  ],
+  "quest.6F483B77D64F4EE2.quest_desc": [
+    "Y 레벨 0 아래에는 생물 군계가 두 개 있으며, 로그도리움 숲이 그중 하나입니다. \\n\\nY 레벨 0 아래로 내려가려면 공포석을 캐야 합니다. 공포석을 캐려면 잊힌 곡괭이 또는 Allthemodium 곡괭이가 필요합니다. \\n\\n심층부보다 훨씬 쾌적한 생물 군계입니다. 몬스터는 훨씬 적고 식물은 훨씬 많습니다! 게다가 안개줄기 나무와 수많은 꽃도 있습니다.",
+    "{image:atm:textures/questpics/undergarden/undergarden_rogdorium.png width:200 height:100 align:center}"
+  ],
+  "quest.7617737FC179EA1A.quest_desc": [
+    "&b서리철&r 방어구는 다이아몬드 방어구보다 조금 약하지만 밀침 저항을 크게 높여 줍니다.\\n\\n대신 이동 속도가 느려집니다. 이 방어구를 입으면 빠르게 움직이기는 어렵겠네요!"
+  ],
+  "quest.7617737FC179EA1A.title": "&b서리철&r 방어구",
+  "quest.76CDC18D7A208512.quest_desc": [
+    "&2&lThe Undergarden&r에서는 &c부패종&r인 &c부패귀&f, &c부패자&f, &c부패분출자&f, &c부패수&r가 플레이어를 &c우테리움&r에 감염시킬 수 있습니다. \\n\\n감염되면 배고픔 바 위에 빨간 막대가 표시됩니다. 막대가 4칸 차면 화면에 붉은 선이 나타납니다. 8칸에서는 상태가 악화되고 있다는 경고로 막대가 흔들리기 시작하고, 10칸에서는 막대 전체가 빛나며 피해를 받기 시작합니다. \\n\\n&c부패&r 수치는 가득 차지만 않았다면 서서히 저절로 감소합니다. 신비한 토템으로 정화 효과를 받거나 &3로그도리움&r을 먹어서 없앨 수도 있습니다. \\n\\n두 아이템은 모두 Y 레벨 0 아래에 생성되는 심층부에서 얻을 수 있습니다. 그곳에 도달하려면 &a잊힌 곡괭이&r 또는 &6Allthemodium&r처럼 같은 등급의 곡괭이가 필요합니다. \\n\\n&c부패&r를 예방하는 유일한 방법은 주입기를 사용해 방어구에 &3로그도리움&r을 주입하는 것입니다."
+  ],
+  "quest.4F5A2E2A5C7F4837.title": "&a잊힌 금속&r"
+}

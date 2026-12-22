@@ -9,7 +9,7 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
-1~23순위와 25순위가 끝났어요. 24순위 차원·보스 6종은 다른 세션에서 검토 도중 멈췄고, 새로 시작할 다음 계열은 26순위 Immersive Engineering이에요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+1~25순위가 끝났어요. 다음 계열은 26순위 Immersive Engineering이에요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
 
 ## 재검수 25순위 · Occultism
 
@@ -19,6 +19,15 @@
 - [ ] 다음 배포판(stable.22)에 포함.
 
 [재검수 보고](versions/8.1/reports/quality_rereview_occultism.md).
+
+## 재검수 24순위 · 차원·보스 6종
+
+- [x] 언어 6,621키 가운데 1,343키, 퀘스트 1,119키 가운데 393키, 연동 언어 160키와 다른 챕터 10키 수정.
+- [x] 바닐라 이름 형식과 옛 용어를 맞추고, 뜻이 안 통하던 음역과 뒤바뀐 문구를 고침.
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 17파일 선택 적용.
+- [ ] 다음 배포판(stable.22)에 포함.
+
+[재검수 보고](versions/8.1/reports/quality_rereview_dimensions.md).
 
 ## 재검수 23순위 · Ice and Fire
 
@@ -94,7 +103,7 @@
 - [x] 단계 C 21순위 Iron's Spells 계열 재검수(아래).
 - [x] 단계 C 22순위 The Twilight Forest 재검수(아래).
 - [x] 단계 C 23순위 Ice and Fire 재검수(아래).
-- [ ] 단계 C 24순위 차원·보스 6종(다른 세션에서 검토 도중 멈춤).
+- [x] 단계 C 24순위 차원·보스 6종 재검수(아래).
 - [x] 단계 C 25순위 Occultism 재검수(아래).
 
 [배포 안내](docs/releases/8.1-stable.21.md).

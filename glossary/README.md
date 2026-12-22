@@ -731,6 +731,27 @@
 | Hippocampus Slapper / Amphithere Macuahuitl | 히포캄푸스 철썩이 / 암피테레 마쿠아후이틀 | 아이템명 | Ice and Fire와 퀘스트 | 확정 | |
 | Gorgon Temple | 고르곤 신전 | 구조물 | Ice and Fire, 탐험가의 나침반 | 확정 | `고르곤 사원` X |
 
+### 품질 재검수 24순위 · 차원·보스 6종
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Torreya | 비자나무 | 나무 이름 | Eternal Starlight, BiblioWoods와 퀘스트 | 확정 | `개비자나무`, `토레야` X |
+| Lunar(나무) / Scarlet / Northland / Banyin / Jinglestem / Cradlewood | 달빛나무 / 진홍나무 / 북방나무 / 바닌나무 / 방울줄기 / 요람나무 | 나무 이름 | Eternal Starlight, BiblioWoods | 확정 | 나무가 아닌 Lunar는 `달빛 ~` |
+| Springstone / Thermal Springstone | 샘석 / 온천석 | 블록·재료 이름 | Eternal Starlight와 퀘스트 | 확정 | `스프링스톤` X |
+| Starfire / Deepsilver / Moonring | 별불꽃 / 심층 은 / 달고리 | 이름 | Eternal Starlight와 퀘스트 | 확정 | |
+| Golem Forge | 골렘 대장간 | 구조물 이름 | Eternal Starlight와 연동 문구 | 확정 | `골렘 제련소` X |
+| Shattered Sword / Shattered Blade | 부서진 검 / 부서진 칼날 | 이름 | Eternal Starlight와 연동 문구 | 확정 | `산산조각 ~` X |
+| Creteor / Tangled / Shimmer Lacewing / Soulit Spectator | 크리에터 / 뒤엉킨 자 / 반짝풀잠자리 / 영혼빛 관측기 | 이름 | Eternal Starlight와 퀘스트 | 확정 | |
+| Super Candle / Potion Candle | 대형 초 / 물약 초 | 블록 이름 | The Bumblezone과 퀘스트 | 확정 | `양초` X |
+| Sempiternal Sanctum / Bee House | 영원 성소 / 벌의 집 | 구조물 이름 | The Bumblezone과 퀘스트 | 확정 | 색은 `빨간색 ~` |
+| Shattered(몹) / Gloomslate / Echo 나무 / Bloom 나무 | 부서진 자 / 암흑석 / 메아리나무 / 개화목 | 이름 | Deeper and Darker와 퀘스트 | 확정 | `셰터드` X |
+| Forgotten(몹) / Forgotten(재료) | 잊힌 자 / 잊힌 금속 | 이름 | The Undergarden과 퀘스트 | 확정 | 도구는 `잊힌 ~` |
+| Catalyst / Frostfields / Froststeel | 촉매 / 서리 들판 / 서리철 | 이름 | The Undergarden과 퀘스트 | 확정 | `카탈리스트` X |
+| Ignited Revenant·Berserker | 불타는 레버넌트 / 불타는 광전사 | 몹 이름 | Cataclysm과 퀘스트 | 확정 | `이그나이티드 ~` X |
+| Tidal ~ / Chitin Claw | 해일 ~ / 키틴 발톱 | 장비 이름 | Cataclysm과 퀘스트 | 확정 | `타이달`, `클로` X |
+| Meat Shredder / The Immolator / Black Steel Targe | 고기 분쇄기 / 불사르는 자 / 흑강 원형 방패 | 장비 이름 | Cataclysm과 퀘스트 | 확정 | |
+| Coral Golem / Frosted Prison | 산호 골렘 / 서리 감옥 | 몹·구조물 이름 | Cataclysm과 퀘스트 | 확정 | |
+
 ### 품질 재검수 25순위 · Occultism
 
 | 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |

@@ -186,7 +186,7 @@
 	quest.3EA3A6414AB8A39C.title: "흐름 갑옷 장식"
 	quest.3F0CD2C03CD7D730.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_forge.png width:100 height:150 align:center}"]
 	quest.3F0CD2C03CD7D730.quest_subtitle: "별빛 골렘이 떨어뜨림"
-	quest.3F0CD2C03CD7D730.title: "제련소 갑옷 장식"
+	quest.3F0CD2C03CD7D730.title: "대장간 갑옷 장식"
 	quest.3FCEF8FF45E51608.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_quartz.png width:100 height:150 align:center}"]
 	quest.42AAEC41F2BC2474.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_glacite.png width:100 height:150 align:center}"]
 	quest.42AAEC41F2BC2474.title: "&b글라사이트&r"
@@ -216,9 +216,9 @@
 	quest.4DD66E31859EA593.title: "&3Vibranium 마법사 의상"
 	quest.4DF683461225690F.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_iron.png width:100 height:150 align:center}"]
 	quest.4DF683461225690F.title: "&7철&r"
-	quest.50429F57480F44DA.quest_desc: ["&c열기 스프링스톤&r은 &5&lEternal Starlight&r에서 드물게 발견되는 뜨거운 연못에 생성됩니다!"]
+	quest.50429F57480F44DA.quest_desc: ["&c온천석&r은 &5&lEternal Starlight&r에서 드물게 발견되는 뜨거운 연못에 생성됩니다!"]
 	quest.50429F57480F44DA.quest_subtitle: "16"
-	quest.50429F57480F44DA.title: "&c열기 스프링스톤 갑옷"
+	quest.50429F57480F44DA.title: "&c온천석 갑옷"
 	quest.5064D5F99E2C69C8.quest_desc: ["&9임퍼륨&r 방어구의 상위 등급입니다."]
 	quest.5064D5F99E2C69C8.quest_subtitle: "29"
 	quest.5064D5F99E2C69C8.title: "&4수프레뮴 갑옷"
@@ -286,7 +286,7 @@
 	quest.690DB8BEF80617E5.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_utherium.png width:100 height:150 align:center}"]
 	quest.690DB8BEF80617E5.title: "&c우테리움&r"
 	quest.6A21228B0511FF85.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_thermal.png width:100 height:150 align:center}"]
-	quest.6A21228B0511FF85.title: "&6열기 스프링스톤&r"
+	quest.6A21228B0511FF85.title: "&6온천석&r"
 	quest.6B671CB07D046BEC.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_diamond.png width:100 height:150 align:center}"]
 	quest.6B671CB07D046BEC.title: "&b다이아몬드&r"
 	quest.6C5F9D0D447EFB9C.quest_desc: ["&l&2바닐라&r 방어구가 전부라고 생각하셨나요? \\n\\n&6Allthemodium 방어구&r는 방어력과 방어 강도가 더 높고, 마법 피해 저항과 여러 강화 효과도 제공합니다. 자세한 내용은 &6&lAllthemodium&r 퀘스트 페이지에서 확인하세요! \\n\\n제작하려면 &c네더라이트&r가 필요합니다."]

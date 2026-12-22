@@ -1,0 +1,55 @@
+{
+  "family": "차원·보스 6종",
+  "rank": 24,
+  "status": "completed",
+  "baseline_commit": "4be8ad2b",
+  "quest_files": [
+    "chapters/aether.snbt",
+    "chapters/bumblezone.snbt",
+    "chapters/eternal_starlight.snbt",
+    "chapters/deeper_and_darker.snbt",
+    "chapters/undergarden.snbt",
+    "chapters/cataclysm.snbt",
+    "chapters/basic_armor.snbt",
+    "chapters/chapter_2_the_star.snbt",
+    "chapters/bounty_board.snbt"
+  ],
+  "language_namespaces": [
+    "aether",
+    "the_bumblezone",
+    "eternal_starlight",
+    "deeperdarker",
+    "undergarden",
+    "cataclysm",
+    "bibliowoods",
+    "hostilenetworks"
+  ],
+  "language_sources": {
+    "aether": [
+      "working/aether/aether/ko_kr.json"
+    ],
+    "the_bumblezone": [
+      "working/bumblezone/the_bumblezone/ko_kr.json"
+    ],
+    "eternal_starlight": [
+      "working/eternal_starlight/eternal_starlight/ko_kr.json"
+    ],
+    "deeperdarker": [
+      "working/deeper_and_darker/deeperdarker/ko_kr.json"
+    ],
+    "undergarden": [
+      "working/undergarden/undergarden/ko_kr.json"
+    ],
+    "cataclysm": [
+      "working/cataclysm/cataclysm/ko_kr.json"
+    ],
+    "bibliowoods": [
+      "working/bibliocraft_family/bibliowoods_ko_kr.json"
+    ],
+    "hostilenetworks": [
+      "working/hostile_neural_networks/hostilenetworks/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [],
+  "guide_files": []
+}

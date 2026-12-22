@@ -390,7 +390,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 후속 | 1·2순위 용어 교체 | 완료(stable.10). `솔라리움`만 Ender IO 계열 때 교체 |
 | 제보 | 사용자 제보 수정 | 완료(stable.19). 계열 순서와 별개 |
 | B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~17 완료(stable.21). AE2·Mekanism·Mystical Agriculture 퀘스트 재점검 완료(stable.21) |
-| C | 18~30 | 18~23·25 완료(배포 전), 24 진행 중, 26~30 미착수 |
+| C | 18~30 | 18~25 완료(배포 전), 26~30 미착수 |
 | D | 31~39 | 미착수 |
 | E | 40~41 | 미착수 |
 
@@ -434,6 +434,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 21 | Iron's Spells 계열 | 언어 4개 1,649키, 퀘스트 213키 | 언어 559, 퀘스트 114(+이름 맞춤 3) | 언어 1,090, 퀘스트 99 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_irons_spells.md) |
 | 22 | The Twilight Forest | 언어 2,061키, 퀘스트 123키 | 언어 589, 퀘스트 67(+이름 맞춤 17) | 언어 1,472, 퀘스트 56 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_twilight.md) |
 | 23 | Ice and Fire | 언어 1,744키, 퀘스트 173키, 가이드 4파일 | 언어 1,028, 퀘스트 115, 가이드 2 | 언어 716, 퀘스트 58, 가이드 2 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_ice_and_fire.md) |
+| 24 | 차원·보스 6종 | 언어 6개 6,621키, 퀘스트 1,119키 | 언어 1,343(+연동 160), 퀘스트 393(+이름 맞춤 10) | 언어 5,278, 퀘스트 726 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_dimensions.md) |
 | 25 | Occultism | 언어 3,588키, 퀘스트 164키, 연동 158키·가이드 2파일 | 언어 2,769, 퀘스트 125, 연동 158, 가이드 2 | 언어 819, 퀘스트 39 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_occultism.md) |
 | 의견 2 | 사용자 의견: 녹은 ~, 석류석, 나뭇잎 문장 | 언어 16개, 퀘스트 2개, 안내서 2파일 | 언어 352, 퀘스트 18(+숨김 라이선스 1), 안내서 2파일 | - | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_user_feedback_2.md) |
 
