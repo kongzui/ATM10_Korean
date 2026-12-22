@@ -1,0 +1,20 @@
+{
+  "advancement.integratedscripting.mendesite.desc": "Integrated Scripting의 기본 재료인 멘데사이트 블록을 만드세요.",
+  "advancement.integratedscripting.scripting_disk.desc": "스크립팅 데이터를 저장하는 스크립팅 디스크를 만드세요.",
+  "valuetype.integratedscripting.error.translation.list_infinite": "무한 목록은 스크립팅 언어로 변환할 수 없습니다.",
+  "valuetype.integratedscripting.error.translation.proxyobject_putMember": "키 \"%s\"은(는) 읽기 전용 %s에 추가할 수 없습니다.",
+  "script.integratedscripting.error.member_not_in_network": "ID가 %s인 디스크에 \"%s\" 멤버가 없습니다(스크립트 \"%s\").",
+  "script.integratedscripting.error.script_read": "\"%s\" 스크립트를 디스크 %s에서 불러오다가 오류가 발생했습니다: %s",
+  "script.integratedscripting.error.script_exec": "\"%s\" 멤버를 실행하는 중 오류가 발생했습니다(스크립트 \"%s\", 디스크 %s): %s",
+  "script.integratedscripting.error.invalid_type": "\"%s\" 멤버(스크립트 \"%s\", 디스크 %s)는 %s 자료형 변수를 제공해야 하지만 %s이(가) 발견되었습니다.",
+  "block.integratedscripting.scripting_drive.info": "스크립팅 디스크의 내용을 네트워크에 제공합니다.",
+  "info_book.integratedscripting.terminal.text1": "&l스크립팅 터미널&r은 &lIntegrated Dynamics&r 네트워크에 연결해, 그 네트워크의 &l스크립팅 디스크&r에 저장된 스크립트를 관리하는 부품입니다.",
+  "info_book.integratedscripting.terminal.text5": "화면 왼쪽의 스크립트 파일 목록에서 편집할 스크립트를 고릅니다. 스크립트를 클릭하면 화면 오른쪽에 편집할 수 있는 내용이 나타납니다.",
+  "info_book.integratedscripting.terminal.text6": "화면 오른쪽의 텍스트 입력란에서 스크립트 파일의 내용을 편집하며, 고칠 때마다 자동으로 저장됩니다.",
+  "info_book.integratedscripting.writing.methods.text3": "객체 메서드는 일반 함수와 같지만, 첫 번째 인수가 객체 값에 묶여 있습니다.",
+  "info_book.integratedscripting.advanced.transient_storage.text5": "다만 이런 변수의 상태는 일시적이라는 점에 주의해야 합니다. 네트워크에 변수 카드를 다시 넣거나 서버를 다시 시작하면 언제든 값이 초기화될 수 있습니다.",
+  "info_book.integratedscripting.advanced.external_editing.text3": "게임이 실행 중이어도 외부 편집기에서 이 스크립트 파일을 안전하게 수정할 수 있습니다. 외부에서 파일을 저장하면 게임에 자동으로 반영되고, 이를 참조하는 변수도 함께 갱신됩니다.",
+  "info_book.integratedscripting.advanced.logging.text1": "복잡한 스크립트는 외부 로그 파일에 임시로 내용을 기록하며 디버깅해야 할 때도 있습니다.",
+  "info_book.integratedscripting.advanced.typescript": "TypeScript",
+  "script.integratedscripting.error.script_missing": "\"%s\" 스크립트가 디스크 %s에 없습니다"
+}

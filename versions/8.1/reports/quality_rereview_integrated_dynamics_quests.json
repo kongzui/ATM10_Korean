@@ -1,0 +1,37 @@
+{
+  "family": "integrated_dynamics",
+  "files": {
+    "chapters/integrated_dynamics.snbt": {
+      "english_keys": 54,
+      "translated_keys": 54,
+      "revised": 18,
+      "kept": 36,
+      "revised_keys": [
+        "quest.1568CBFA09827137.quest_desc",
+        "quest.1B5C86AE05678420.quest_desc",
+        "quest.232A06C9FF0EE7B2.quest_desc",
+        "quest.2F37E284BB83BFF6.quest_desc",
+        "quest.3C9539083BCC145C.quest_desc",
+        "quest.437F4945AFBE0825.quest_desc",
+        "quest.44DA091B53473723.quest_desc",
+        "quest.450EDE68EC992A5A.quest_desc",
+        "quest.499CF9F39CED8899.quest_desc",
+        "quest.4D62C62B523C69EC.quest_desc",
+        "quest.56BF647EA84FFF7E.quest_desc",
+        "quest.60D9F04E91171D16.quest_desc",
+        "quest.62B4A37CFDECA679.quest_desc",
+        "quest.68498ADEF9765F81.quest_desc",
+        "quest.6ABDBE41880CFDA9.quest_desc",
+        "quest.72F57D77C3FB366D.quest_desc",
+        "quest.73EA326304C01C3B.quest_desc",
+        "task.5DD862CF56AF7BF9.title"
+      ]
+    }
+  },
+  "english_keys": 54,
+  "translated_keys": 54,
+  "revised": 18,
+  "kept": 36,
+  "remaining_style_signals": {},
+  "errors": []
+}

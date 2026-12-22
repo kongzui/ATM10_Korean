@@ -1,0 +1,46 @@
+{
+  "family": "Integrated Dynamics 계열",
+  "rank": 30,
+  "status": "completed",
+  "baseline_commit": "a73f8d28",
+  "quest_files": [
+    "chapters/integrated_dynamics.snbt"
+  ],
+  "language_namespaces": [
+    "integrateddynamics",
+    "integrateddynamicscompat",
+    "integratedterminals",
+    "integratedterminalscompat",
+    "integratedtunnels",
+    "integratedcrafting",
+    "integratedscripting",
+    "bibliowoods"
+  ],
+  "language_sources": {
+    "integrateddynamics": [
+      "working/integrated_dynamics/integrateddynamics/ko_kr.json"
+    ],
+    "integrateddynamicscompat": [
+      "working/integrated_dynamics/integrateddynamicscompat/ko_kr.json"
+    ],
+    "integratedterminals": [
+      "working/integrated_dynamics/integratedterminals/ko_kr.json"
+    ],
+    "integratedterminalscompat": [
+      "working/integrated_dynamics/integratedterminalscompat/ko_kr.json"
+    ],
+    "integratedtunnels": [
+      "working/integrated_dynamics/integratedtunnels/ko_kr.json"
+    ],
+    "integratedcrafting": [
+      "working/integrated_dynamics/integratedcrafting/ko_kr.json"
+    ],
+    "integratedscripting": [
+      "working/integrated_dynamics/integratedscripting/ko_kr.json"
+    ],
+    "bibliowoods": [
+      "working/bibliocraft_family/bibliowoods_ko_kr.json"
+    ]
+  },
+  "kubejs_files": []
+}

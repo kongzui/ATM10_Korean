@@ -1,0 +1,10 @@
+{
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.jeisync": "JEI 검색 동기화",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.jeisync.info": "검색창을 JEI와 동기화합니다.",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.emisync.info": "검색창을 EMI와 동기화합니다.",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.reisync.info": "검색창을 REI와 동기화합니다.",
+  "gui.integratedterminalscompat.terminal_storage.crafting_job.summary.title.mixed": "자동 제작 일부 실패",
+  "gui.integratedterminalscompat.terminal_storage.crafting_job.summary.started_only": "%s 자동 제작 시작",
+  "gui.integratedterminalscompat.terminal_storage.crafting_job.summary.failed_only": "%s 자동 제작 실패",
+  "gui.integratedterminalscompat.terminal_storage.crafting_job.summary.mixed": "%s 자동 제작은 시작했지만, %s 자동 제작은 실패했습니다."
+}
