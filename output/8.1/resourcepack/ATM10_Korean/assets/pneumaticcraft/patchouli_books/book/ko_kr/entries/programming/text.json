@@ -6,12 +6,12 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(thing)텍스트/$ 위젯은 다른 위젯의 매개변수로만 사용됩니다. 이는 이를 필요로 하는 위젯에 텍스트 데이터를 제공하는 데 사용됩니다. $(p)다음 페이지에는 이를 사용하는 위젯이 나열되어 있습니다."
+      "text": "$(thing)텍스트/$ 위젯은 다른 위젯의 매개변수로만 쓰며, 글자 데이터가 필요한 위젯에 그 값을 넘겨줍니다.$(p)다음 페이지에 이 위젯을 쓰는 위젯이 나옵니다."
     },
     {
       "type": "relations",
       "anchor": "entity_filter",
-      "title": "개체 필터로",
+      "title": "엔티티 필터로",
       "entries": [
         "pneumaticcraft:programming/entity_attack",
         "pneumaticcraft:programming/entity_right_click",
@@ -19,11 +19,11 @@
         "pneumaticcraft:programming/entity_export",
         "pneumaticcraft:programming/drone_condition_entity"
       ],
-      "text": "이러한 위젯의 $(italic)left/$에 $(thing)텍스트/$ 위젯을 배치하여 블랙리스트 필터를 생성할 수 있습니다."
+      "text": "이 위젯들의 $(italic)왼쪽/$에 $(thing)텍스트/$ 위젯을 놓으면 차단 목록 필터가 됩니다."
     },
     {
       "type": "relations",
-      "title": "기타 위젯용",
+      "title": "그 밖의 위젯",
       "entries": [
         "pneumaticcraft:programming/edit_sign",
         "pneumaticcraft:programming/rename",

@@ -6,11 +6,11 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(thing)Variables/$를 사용하면 드론 프로그램이 블록 위치(좌표라고도 함)를 저장하고 조작하여 고급 드론 기능을 제공할 수 있습니다. $(p)드론 프로그램 내에서 변수를 생성하거나 조작하려면 $(l:programming/coordinate_operator)좌표 Operator/$ 및 $(l:programming/coordinate)좌표/$ 위젯을 사용하고, 변수에 대한 테스트를 실행하려면 $(l:programming/condition_coordinate)조건을 사용하세요. 좌표/$ 위젯."
+      "text": "$(thing)변수/$를 쓰면 드론 프로그램이 블록 위치(좌표)를 저장하고 다룰 수 있어 여러 고급 기능을 구현할 수 있습니다.$(p)드론 프로그램에서 변수를 만들거나 다루려면 $(l:programming/coordinate_operator)좌표 연산자/$ 위젯과 $(l:programming/coordinate)좌표/$ 위젯을 사용하고, 변수 값을 검사하려면 $(l:programming/condition_coordinate)조건: 좌표/$ 위젯을 사용하세요."
     },
     {
       "type": "text",
-      "text": "$(l:programming/area)영역/$ 위젯에서는 GPS 좌표 대신 $(thing)변수/$이름을 사용할 수 있습니다. $(p)이러한 $(thing)변수/$는 월드 재로드 후에도 유지되므로 예를 들어 드론의 굴착 위치가 $(thing)변수/$에 의해 추적되는 무한 채광 프로그램을 작성하는 데 사용할 수 있습니다. $(p)(이전이지만 여전히 관련성이 있음) 자습서는 $(l:https://www.youtube.com/watch?v=FIjEdD_Yj9Y)MineMaarten/$의 YouTube 동영상을 참조하세요."
+      "text": "$(l:programming/area)영역/$ 위젯에서는 GPS 좌표 대신 $(thing)변수/$ 이름을 사용할 수 있습니다.$(p)$(thing)변수/$는 월드를 다시 불러와도 유지됩니다. 예를 들어 드론의 굴착 위치를 $(thing)변수/$에 기록하면 끝없이 채굴하는 프로그램을 만들 수 있습니다.$(p)오래되었지만 지금도 참고할 만한 강좌로는 $(l:https://www.youtube.com/watch?v=FIjEdD_Yj9Y)MineMaarten의 이 YouTube 영상/$이 있습니다."
     },
     {
       "type": "text",
@@ -19,12 +19,12 @@
     {
       "type": "text",
       "title": "아이템 변수",
-      "text": "이전 페이지에서 변수에는 좌표만 저장할 수 있다고 말했습니다. 글쎄, 그건 약간 거짓말이었다. $(thing)아이템 변수/$라는 것도 있으며, 이것은 (상상대로) 아이템의 값을 저장합니다. 이들은 $(l:programming/item_assign)아이템 할당/$ 위젯과 $(l:programming/for_each_item)아이템 루프/$ 위젯으로 작성되고 $(l:programming/item_filter)아이템 필터/$ 위젯에 의해 사용됩니다."
+      "text": "앞 페이지에서 변수에는 좌표만 저장할 수 있다고 했습니다. 사실 그건 작은 거짓말이었어요. $(thing)아이템 변수/$라는 것도 있거든요. (짐작하셨겠지만) 아이템 값을 저장합니다. $(l:programming/item_assign)아이템 할당/$ 위젯과 $(l:programming/for_each_item)각 아이템 반복/$ 위젯으로 만들고, $(l:programming/item_filter)아이템 필터/$ 위젯에서 사용합니다."
     },
     {
       "type": "text",
       "title": "변수 유형",
-      "text": "세 가지 유형의 변수가 있습니다: $(li)$(thing)Local 변수/$: 드론별로 저장되며 간단히 'varname'으로 참조됩니다. $(li)$(thing)Global 변수/$: 모든 드론에 전역 변수이며 데이터 공유에 사용할 수 있습니다. 이는 '#varname' 또는 '%varname'으로 참조됩니다(다음 페이지 참조). $(li)$(thing)특수 변수/$는 드론에 대한 일부 메타데이터를 검색하는 데 사용할 수 있으며 '$varname'으로 참조됩니다."
+      "text": "변수는 세 종류입니다:$(li)$(thing)지역 변수/$: 드론마다 따로 저장하며 'varname'처럼 이름만으로 참조합니다.$(li)$(thing)전역 변수/$: 모든 드론이 함께 쓰며 데이터를 공유할 때 사용합니다. '#varname' 또는 '%varname'으로 참조합니다(뒤 페이지 참조).$(li)$(thing)특수 변수/$: 드론의 몇 가지 정보를 가져올 때 사용하며 '$varname'으로 참조합니다."
     },
     {
       "type": "text",
@@ -40,40 +40,40 @@
     {
       "type": "text",
       "title": "변수 명령",
-      "text": "전역 변수를 조작하기 위한 여러 명령(모든 플레이어에서 사용 가능)이 있습니다:$(li)/pncr global_var set <varname> <x> <y> <z>$(li)/pncr global_var set <varname> <item-registry-id>$(li)/pncr global_var <varname>$(li)/pncr global_var 목록$(li)/pncr global_var 삭제 <varname>"
+      "text": "전역 변수를 다루는 명령어가 몇 가지 있습니다(모든 플레이어가 사용 가능):$(li)/pncr global_var set <varname> <x> <y> <z>$(li)/pncr global_var set <varname> <item-registry-id>$(li)/pncr global_var get <varname>$(li)/pncr global_var list$(li)/pncr global_var delete <varname>"
     },
     {
       "type": "text",
       "anchor": "special",
       "title": "특수 변수",
-      "text": "다음과 같은 특수 변수가 인식됩니다. $(li)$(thing)$owner_pos/$: $(l:tools/drone)드론/$을 소유한 플레이어의 (헤드) 블록 위치 또는 소유자가 오프라인인 경우 (0,0,0). $(li)$(thing)$drone_pos/$: 블록 위치 드론 자체.$(li)$(thing)$player_pos=<name>/$: 플레이어 '<name>'(대소문자 구분 안 함) 또는 유효하지 않거나 오프라인 플레이어 이름의 경우 (0,0,0)의 (헤드) 블록 위치입니다."
+      "text": "다음 특수 변수를 사용할 수 있습니다:$(li)$(thing)$owner_pos/$: $(l:tools/drone)드론/$ 소유자의 (머리) 블록 위치입니다. 소유자가 오프라인이면 (0,0,0)입니다.$(li)$(thing)$drone_pos/$: 드론 자체의 블록 위치입니다.$(li)$(thing)$player_pos=<name>/$: 플레이어 '<name>'의 (머리) 블록 위치입니다(대소문자 구분 안 함). 잘못된 이름이거나 오프라인이면 (0,0,0)입니다."
     },
     {
       "type": "text",
       "anchor": "special",
       "title": "특수 변수 (계속)",
-      "text": "$(li)$(thing)$owner_look/$: 각 축에서 소유 플레이어의 방향을 나타내는 벡터입니다. 각 값은 -1, 0 또는 1.$(li)$(thing)$controller_pos/$: 제어하는 $(l:programming/programmable_controller)프로그래밍 가능 제어기/$ 블록의 블록포스입니다. 또는 (0,0,0) 드론이 프로그래밍 가능한 컨트롤러가 아닌 실제 드론인 경우.$(li)$(thing)$deploy_pos/$: 드론이 배치된 블록포스입니다."
+      "text": "$(li)$(thing)$owner_look/$: 소유자가 바라보는 방향을 축별로 나타내는 벡터이며, 각 값은 -1, 0, 1 중 하나입니다.$(li)$(thing)$controller_pos/$: 드론을 제어하는 $(l:programming/programmable_controller)프로그래밍 제어기/$ 블록의 블록 위치입니다. 프로그래밍 제어기가 아닌 실제 드론이면 (0,0,0)입니다.$(li)$(thing)$deploy_pos/$: 드론을 배치한 블록 위치입니다."
     },
     {
       "type": "text",
       "anchor": "special",
       "title": "특수 변수 (계속)",
-      "text": "호환성 이유로 계속 사용할 수 있는 여러 이전 변수도 존재합니다(그러나 이전 페이지의 변수를 사용하는 것이 좋습니다): $(li)$(thing)$owner/$: $(thing)$owner_pos/$의 별칭.$(li)$(thing)$drone/$: 블록포스를 가져옵니다. $(italic)above/$는 역사적인 이유로 드론입니다.$(li)$(thing)$player=<name>/$: $(thing)$player_pos/$의 별칭입니다."
+      "text": "이전에 쓰던 변수 몇 가지도 호환성을 위해 남아 있습니다(하지만 앞 페이지의 변수를 권장합니다):$(li)$(thing)$owner/$: $(thing)$owner_pos/$의 별칭입니다.$(li)$(thing)$drone/$: 예전부터의 이유로 드론 $(italic)바로 위/$의 블록 위치를 가져옵니다.$(li)$(thing)$player=<name>/$: $(thing)$player_pos/$의 별칭입니다."
     },
     {
       "type": "text",
       "title": "디버깅",
-      "text": "디버깅 목적으로 변수 값을 표시하는 것이 유용한 경우가 있습니다. 다음과 같은 몇 가지 방법으로 변수 값을 표시할 수 있습니다. $(li)$(l:programming/rename)Rename/$ 위젯을 사용하여 변수를 드론의 명판으로 표시$(li)$(l:programming/edit_sign)로그인 편집/$ 위젯$(li)사용 $(l:tools/remote)리모컨/$의 $(l:tools/remote#label)레이블/$."
+      "text": "디버깅할 때 변수 값을 화면에 띄우면 편리합니다. 방법은 몇 가지가 있습니다:$(li)$(l:programming/rename)드론 이름 바꾸기/$ 위젯으로 드론의 이름표에 변수 표시$(li)$(l:programming/edit_sign)표지판 편집/$ 위젯으로 글 쓰기$(li)$(l:tools/remote)리모컨/$의 $(l:tools/remote#label)라벨/$ 사용"
     },
     {
       "type": "text",
-      "title": "디버그 (계속)",
-      "text": "위의 방법 중 하나로 표시되는 텍스트에 변수를 삽입하려면 구문 $(thing)${varname}/$를 사용하세요. $(p)여기서도 특별한 전역 변수 접두사가 적용됩니다. 따라서 드론의 위치를 보간하려면 $(thing)${$drone_pos}/$를 사용하여 전역 변수를 보간하려면 $(thing)${# globalvarname}/$ 또는 $(thing)${%globalvarname}/$를 사용합니다."
+      "title": "디버깅 (계속)",
+      "text": "위 방법으로 표시하는 글에 변수 값을 넣으려면 $(thing)${varname}/$ 형식을 사용하세요.$(p)특수 변수와 전역 변수의 접두사는 여기에도 그대로 적용됩니다. 드론의 위치를 넣으려면 $(thing)${$drone_pos}/$, 전역 변수를 넣으려면 $(thing)${#globalvarname}/$ 또는 $(thing)${%globalvarname}/$를 사용합니다."
     },
     {
       "type": "text",
-      "title": "디버그 (계속)",
-      "text": "변수 이름의 끝에 각각 $(thing).x/$, $(thing).y/$ 또는 $(thing).z/$를 추가하여 좌표의 X, Y 또는 Z 구성 요소 만 표시합니다. 예를 들어 드론 소유자의 Y 좌표를 보려면 $(thing)${$owner_pos.y}/$를 사용합니다. $(p)변수가 $(thing)아이템 변수/$인 경우 $(thing).id/$ 접미사는 아이템의 표시 이름(기본값)이 아닌 아이템의 레지스트리 ID를 가져옵니다. 이것은 $(l:machines/aphorism_tile#items)격언 타일/$에 아이템을 표시 할 때 특히 유용합니다."
+      "title": "디버깅 (계속)",
+      "text": "변수 이름 뒤에 $(thing).x/$, $(thing).y/$, $(thing).z/$를 붙이면 좌표의 X, Y, Z 값만 표시할 수 있습니다. 예를 들어 드론 소유자의 Y 좌표는 $(thing)${$owner_pos.y}/$로 표시합니다.$(p)$(thing)아이템 변수/$에 $(thing).id/$를 붙이면 기본값인 표시 이름 대신 아이템의 레지스트리 ID를 가져옵니다. $(l:machines/aphorism_tile#items)격언 타일/$에 아이템을 표시할 때 특히 유용합니다."
     }
   ]
 }

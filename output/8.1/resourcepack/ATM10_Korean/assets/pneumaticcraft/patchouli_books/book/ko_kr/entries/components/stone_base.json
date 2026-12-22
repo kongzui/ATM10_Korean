@@ -1,5 +1,5 @@
 {
-  "name": "돌 기반",
+  "name": "돌 베이스",
   "icon": "pneumaticcraft:stone_base",
   "category": "pneumaticcraft:components",
   "advancement": "pneumaticcraft:pressure_tube",
@@ -10,7 +10,7 @@
     },
     {
       "type": "crafting",
-      "text": "돌 기반 제작",
+      "text": "돌 베이스 제작",
       "recipe": "pneumaticcraft:stone_base"
     }
   ]

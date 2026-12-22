@@ -6,12 +6,12 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(thing)바이오디젤/$는 $(l:renewables/ethanol)에탄올/$ 및 $(l:renewables/vegetable_oil)식물성 기름/$를 사용하여 $(l:manufacturing/fluid_mixer)유체 혼합기/$에서 생산할 수 있습니다. 이는 일반 $(thing)디젤/$만큼 좋은 연료이지만 재생 가능하게 생산된다는 장점이 있습니다. $(p)바이오디젤은 또한 $(l:components/plastic)플라스틱/$ 및 $(thing)열공압 처리 공장/$의 $(l:components/lubricant)윤활유/$."
+      "text": "$(thing)바이오디젤/$은 $(l:manufacturing/fluid_mixer)유체 혼합기/$에서 $(l:renewables/ethanol)에탄올/$과 $(l:renewables/vegetable_oil)식물성 기름/$을 섞어 만듭니다. 연료 성능은 일반 $(thing)디젤/$ 못지않으면서 재생 가능한 방식으로 생산된다는 장점이 있습니다.$(p)바이오디젤은 $(thing)열공압 처리기/$에서 $(l:components/plastic)플라스틱/$과 $(l:components/lubricant)윤활유/$를 만드는 데도 쓰입니다."
     },
     {
       "type": "spotlight",
       "item": "pneumaticcraft:biodiesel_bucket",
-      "text": "음식에서 연료? 무엇을 좋아하지 않아?"
+      "text": "음식으로 연료를 만든다고요? 마다할 이유가 없죠!"
     }
   ]
 }

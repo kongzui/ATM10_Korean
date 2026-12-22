@@ -20,12 +20,12 @@
       "images": [
         "pneumaticcraft:textures/patchouli/oil_pumping.png"
       ],
-      "text": "$(italic)가스 리프트로 오일을 펌핑하여 상부에 유체 호퍼를 설치/$"
+      "text": "$(italic)위에 유체 호퍼를 설치하고 가스 리프트로 원유 퍼 올리기/$"
     },
     {
       "type": "text",
-      "title": "모드 통합",
-      "text": "물론 $(pncr)는 $(thing)원유/$를 추가하는 유일한 모드가 아닙니다. 다른 일부 모드도 마찬가지로 추가됩니다 (예 : $(thing)BuildCraft/$ 및 $(thing)Immersive Petroleum/$ 등). $(p)월드 생성 설정에 따라 $(pncr)원유를 사용할 수 없는 경우가 있습니다. 그러나 $(l:manufacturing/refinery)정유기/$는 다른 모드의 \"원유\"유체를 처리할 수 있습니다."
+      "title": "모드 연동",
+      "text": "물론 $(thing)원유/$를 추가하는 모드는 $(pncr)만이 아닙니다. $(thing)BuildCraft/$와 $(thing)Immersive Petroleum/$ 같은 다른 모드도 추가합니다.$(p)월드 생성 설정에 따라서는 $(pncr)의 원유가 없을 수도 있지만, $(l:manufacturing/refinery)정유기/$는 다른 모드의 \"oil\" 유체도 처리할 수 있습니다."
     }
   ]
 }

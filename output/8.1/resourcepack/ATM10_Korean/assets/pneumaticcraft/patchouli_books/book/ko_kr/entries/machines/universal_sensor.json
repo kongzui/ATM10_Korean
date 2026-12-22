@@ -11,17 +11,17 @@
     {
       "type": "spotlight",
       "item": "pneumaticcraft:universal_sensor",
-      "text": "현재 센서가 측정할 수 있는 조건은 15 종류 이상이며, 특정 좌표에 블록이 있는지, Twitcher의 스트리밍이 있는지를 확인할 수 있습니다. $(thing)범용 센서/$ GUI를 열고 사용 가능한 기능과 설명을 확인하세요."
+      "text": "현재 센서가 측정할 수 있는 조건은 15가지가 넘습니다. 특정 좌표에 블록이 있는지부터 어떤 Twitch 방송인이 방송 중인지까지 다양합니다. $(thing)범용 센서/$의 GUI를 열어 사용할 수 있는 항목과 설명을 확인하세요."
     },
     {
       "type": "text",
       "title": "업그레이드",
-      "text": "해당 센서 범주를 선택할 수 있도록 하려면 $(l:base_concepts/upgrades#entity_tracker)개체 추적기/$, $(l:base_concepts/upgrades#dispenser)발사기/$ 또는 $(l:base_concepts/upgrades#block_tracker)블록 추적기/$와 $(l:tools/gps_tool)GPS 도구/$를 삽입해야 합니다. 예: 범위 내의 개체 수를 계산하려면 $(item)개체 추적기 업그레이드/$를 설치해야 합니다."
+      "text": "센서 분류를 선택하려면 $(l:base_concepts/upgrades#entity_tracker)엔티티 추적기/$, $(l:base_concepts/upgrades#dispenser)발사기/$ 업그레이드 중 하나를 넣거나, $(l:base_concepts/upgrades#block_tracker)블록 추적기/$ 업그레이드와 $(l:tools/gps_tool)GPS 도구/$를 넣어야 합니다. 예를 들어 범위 안의 엔티티 수를 세려면 $(item)엔티티 추적기 업그레이드/$를 설치해야 합니다."
     },
     {
       "type": "text",
-      "title": "예: 개체 수 계산",
-      "text": "동물이 많이있는 울타리가 있고 충분한 수만큼 죽이고 싶습니다. $(p)$(l:base_concepts/upgrades#entity_tracker)개체 트래커 업그레이드/$ 및 인클로저의 크기를 커버하기에 충분한 $(l:base_concepts/upgrades#range)범위 업그레이드/$를 추가합니다. $(p)그런 다음 GUI에서 $(thing)개체/$ 버튼을 선택한 다음 $(thing)범위 내/$를 선택하고 마지막으로 동물 유형 (예 : 'cow')와 일치하는 $(l:base_concepts/entity_filter)개체 필터/$를 입력합니다."
+      "title": "예: 엔티티 수 계산",
+      "text": "동물이 가득한 우리가 있는데, 수가 충분할 때만 몇 마리를 잡고 싶다고 해 봅시다.$(p)$(l:base_concepts/upgrades#entity_tracker)엔티티 추적기 업그레이드/$와 우리 크기를 덮을 만큼의 $(l:base_concepts/upgrades#range)범위 업그레이드/$를 넣으세요.$(p)그런 다음 GUI에서 $(thing)Entity/$ 버튼과 $(thing)Within Range/$를 차례로 선택하고, 마지막으로 동물 종류를 지정하는 $(l:base_concepts/entity_filter)엔티티 필터/$(예: 'cow')를 입력합니다."
     },
     {
       "type": "crafting",

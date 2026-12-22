@@ -19,7 +19,7 @@
     {
       "type": "spotlight",
       "item": "pneumaticcraft:module_expansion_card",
-      "text": "$(l:tubes/module_expansion_card)모듈 확장 카드/$를 레귤레이터 모듈에 적용하면 임계값 레벨을 보다 세밀하게 제어할 수 있는 GUI가 잠금 해제됩니다. GUI에서 정확한 임계값을 설정하거나($(bold)고급 설정/$ 확인란을 사용하여) 레드스톤 신호를 기반으로 보간된 임계값 레벨을 구성할 수 있습니다. 이것은 $(l:tubes/safety_module)안전 모듈/$와 똑같이 작동합니다."
+      "text": "조절기 모듈에 $(l:tubes/module_expansion_card)모듈 확장 카드/$를 적용하면 임계값을 훨씬 세밀하게 제어하는 GUI가 열립니다. GUI에서 임계값을 정확히 정하거나, $(bold)고급 설정/$ 체크박스를 켜 레드스톤 신호에 따라 보간되는 임계값을 설정할 수 있습니다. $(l:tubes/safety_module)안전 모듈/$과 똑같이 작동합니다."
     },
     {
       "type": "crafting",

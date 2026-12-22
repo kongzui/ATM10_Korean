@@ -1,12 +1,12 @@
 {
-  "name": "가드 드론",
+  "name": "경비 드론",
   "icon": "pneumaticcraft:guard_drone[pneumaticcraft:air=120000]",
   "category": "pneumaticcraft:tools",
   "advancement": "pneumaticcraft:pressure_chamber",
   "pages": [
     {
       "type": "text",
-      "text": "$(item)가드 드론/$는 모든 인벤토리 블록에 대해 배포해야 하는 특수한 프로그램 불가능한 유형의 $(l:tools/drone)드론/$입니다. 무기로 사용할 아이템을 1개 가져오고 범위 내의 몹을 공격합니다."
+      "text": "$(item)경비 드론/$은 프로그래밍할 수 없는 특수 $(l:tools/drone)드론/$으로, 인벤토리 블록에 대고 배치합니다. 그 안에서 아이템 하나를 가져와 무기로 삼고, 범위 안의 몹을 공격합니다."
     },
     {
       "type": "spotlight",
@@ -17,19 +17,19 @@
     {
       "type": "text",
       "title": "범위",
-      "text": "$(thing)가드 드론/$는 배치 위치에서 수평 방향으로 16 블록, 위쪽으로 8 블록, 아래쪽으로 5 블록 이내의 적대적인 몹을 타겟으로 합니다. $(p)세로 범위가 좁은 이유는 동굴 깊숙이 있는 몹의 검출과 텔레포트를 최소화하기 때문입니다. 텔레포트하면 공기가 낭비되어 드론에 무슨 일이 있었는지 모르게 되어 버립니다."
+      "text": "$(thing)경비 드론/$은 배치 위치에서 수평으로 16블록, 위로 8블록, 아래로 5블록 안의 적대적 몹을 노립니다.$(p)세로 범위가 좁은 것은 땅속 깊은 동굴의 몹을 감지해 순간이동하는 일을 줄이기 위해서입니다. 그러면 공기만 낭비되고, 드론이 어디로 갔는지 어리둥절해지거든요."
     },
     {
       "type": "spotlight",
       "title": "무기",
       "item": "minecraft:netherite_sword",
-      "text": "$(thing)가드 드론/$는 인벤토리에 무엇이 포함되어 있는지 상관하지 않습니다. 그러므로 유용한 근접 무기를 거기에 넣으십시오. 무기가 부서지고 인벤토리에 대체 무기가 없으면 드론이 무장하지 않고 계속 싸우게되어 매우 비효율적입니다."
+      "text": "$(thing)경비 드론/$은 인벤토리에 뭐가 들었는지 따지지 않으니, 쓸 만한 근접 무기를 넣어 두세요. 무기가 부서졌는데 인벤토리에 여분이 없으면 드론은 맨손으로 계속 싸우며, 이때는 효과가 형편없습니다."
     },
     {
       "type": "spotlight",
       "title": "원거리 전투",
       "item": "pneumaticcraft:minigun_upgrade",
-      "text": "드론에는 대신 $(l:base_concepts/upgrades#minigun)미니건 업그레이드/$를 장착할 수도 있습니다. 이 경우 $(l:tools/minigun_ammo)미니건의 총탄/$를 인벤토리에 추가해야 합니다."
+      "text": "드론에 대신 $(l:base_concepts/upgrades#minigun)미니건 업그레이드/$를 장착할 수도 있습니다. 이 경우에는 인벤토리에 $(l:tools/minigun_ammo)미니건 탄약/$을 넣어야 합니다."
     },
     {
       "type": "entity",

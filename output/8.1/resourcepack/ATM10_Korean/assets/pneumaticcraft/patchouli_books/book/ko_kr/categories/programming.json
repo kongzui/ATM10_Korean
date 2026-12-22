@@ -1,6 +1,6 @@
 {
   "name": "드론 프로그래밍",
-  "description": "$(l:tools/drone)드론/$ 프로그래밍에 대한 모든 정보와 몇 가지 튜토리얼, 그리고 많은 프로그래밍 위젯 참조 가이드입니다.",
+  "description": "$(l:tools/drone)드론/$ 프로그래밍의 모든 것을 다룹니다. 튜토리얼 몇 가지와 여러 프로그래밍 퍼즐 조각의 참고 자료가 있습니다.",
   "icon": "pneumaticcraft:programmer",
   "sortnum": 10
 }

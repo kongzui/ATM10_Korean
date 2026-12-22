@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(thing)튜브 모듈/$은 $(l:tubes/pressure_tubes)압력 튜브/$의 옆면에 부착하거나 튜브와 $(thing)인라인/$으로 연결하는 부품입니다.$(p)부착한 모듈은 $(l:tools/pneumatic_wrench)공압 렌치/$로 $(thing)Shift+우클릭/$해 제거할 수 있습니다."
+      "text": "$(thing)튜브 모듈/$은 $(l:tubes/pressure_tubes)압력 튜브/$의 옆면에 부착하거나 튜브에 $(thing)인라인/$으로 끼우는 부품입니다.$(p)부착한 모듈은 $(l:tools/pneumatic_wrench)공압 렌치/$로 $(thing)웅크린 채 우클릭/$해 제거할 수 있습니다."
     },
     {
       "anchor": "inline",

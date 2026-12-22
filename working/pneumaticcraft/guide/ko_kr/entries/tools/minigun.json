@@ -6,12 +6,12 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(item)미니건/$는 $(l:base_concepts/pressure)압축 공기/$와 $(l:tools/minigun_ammo)탄약/$에서 작동하는 소지 무기입니다. 탄약은 $(l:tools/minigun_ammo#magazine)미니건의 매거진/$에 삽입해야 합니다. 플레이어의 인벤토리에서 소비되지 않습니다. $(p)미니건을 발사하려면 $(thing)오른쪽 클릭/$를 누르고 있습니다. 총신이 회전하기 시작하고 속도가 오르자마자 발사됩니다."
+      "text": "$(item)미니건/$은 $(l:base_concepts/pressure)압축 공기/$와 $(l:tools/minigun_ammo)미니건 탄약/$을 쓰는 휴대용 무기입니다. 탄약은 $(l:tools/minigun_ammo#magazine)미니건의 탄창/$에 넣어야 하며, 플레이어 인벤토리에서는 소모되지 않습니다.$(p)$(thing)우클릭/$을 누르고 있으면 발사합니다. 총열이 돌기 시작해 속도가 다 오르면 곧바로 사격합니다."
     },
     {
       "type": "text",
       "title": "업그레이드",
-      "text": "$(item)미니건/$의 많은 기능(스핀업 속도, 범위, 물약 발동 확률 등)은 $(l:machines/charging_station)충전 스테이션/$에서 업그레이드할 수 있습니다. $(p)각 업그레이드 및 그 효과에 대한 전체 문서는 충전 스테이션 업그레이드 GUI에서 참조할 수 있습니다."
+      "text": "$(item)미니건/$의 여러 성능(예열 속도, 사거리, 물약 발동 확률 등)은 $(l:machines/charging_station)충전소/$에서 업그레이드할 수 있습니다.$(p)업그레이드별 효과는 충전소의 업그레이드 GUI에 자세히 설명되어 있습니다."
     },
     {
       "type": "crafting",

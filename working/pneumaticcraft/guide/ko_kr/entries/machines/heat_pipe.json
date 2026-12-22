@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(item)열 파이프/$는 인접한 공기 또는 유체 블록과의 열 연결 없이 블록간에 열을 전달할 수 있는 압축 철 절연 코어입니다. 이것은 열을 전달하기 위해 $(thing)압축 철 블록/$를 사용하는 것보다 컴팩트하고 저렴한 비용의 대안입니다. $(p)열 파이프는 $(l:tools/camo_applicator)위장 도포기/$로 가장할 수 있습니다."
+      "text": "$(item)열 파이프/$는 단열재로 감싼 압축 철 심으로, 주변의 공기나 유체 블록과는 열을 주고받지 않고 블록 사이에 열을 전달합니다. $(thing)압축 철 블록/$으로 열을 옮기는 것보다 작고 저렴한 대안입니다.$(p)열 파이프는 $(l:tools/camo_applicator)위장 도포기/$로 숨길 수 있습니다."
     },
     {
       "type": "image",
@@ -14,7 +14,7 @@
         "pneumaticcraft:textures/patchouli/heat_sinks.png"
       ],
       "border": "true",
-      "text": "$(italic)TODO : 열 파이프 이미지로 교체/$"
+      "text": "$(italic)TODO: 열 파이프 이미지/$"
     },
     {
       "type": "crafting",

@@ -6,11 +6,11 @@
   "pages": [
     {
       "type": "text",
-      "text": "이것은 $(l:programming/conditions)조건/$ 위젯입니다. $(p)$(thing)조건: 아이템 필터/$ 위젯을 사용하면 $(l:programming/item_filter)아이템 필터/$를 비교할 수 있습니다. 이것은 아이템 필터를 $(l:programming/variables)변수/$와 함께 사용하는 경우 유용합니다. $(p)위젯은 맨 위 행의 오른쪽에 연결된 단일 $(l:programming/item_filter)아이템 필터/$ 위젯의 아이템을 검사합니다. 아이템이 2 행의 $(thing)아이템 필터/$에 지정된 필터와 일치하는지 확인합니다."
+      "text": "$(l:programming/conditions)조건/$ 위젯입니다.$(p)$(thing)조건: 아이템 필터/$ 위젯은 $(l:programming/item_filter)아이템 필터/$끼리 비교합니다. 주로 아이템 필터를 $(l:programming/variables)변수/$와 함께 쓸 때 유용합니다.$(p)이 위젯은 맨 윗줄 오른쪽에 연결한 $(l:programming/item_filter)아이템 필터/$ 위젯 하나의 아이템을 살펴, 두 번째 줄의 $(thing)아이템 필터/$에 지정한 조건과 일치하는지 확인합니다."
     },
     {
       "type": "text",
-      "text": "평소와 같이 오른쪽을 화이트리스트(아이템이 이 필터와 일치하는 것을 의미합니다)에 사용해, 왼쪽을 블랙리스트(이 아이템이 이 필터에 $(italic)일치하지 않는/$를 의미합니다)에 사용합니다. 일치하는 경우 조건은 $(thing)true/$로 평가됩니다. 그렇지 않으면 조건은 $(thing)false/$로 평가됩니다."
+      "text": "평소처럼 오른쪽은 허용 목록(아이템이 이 필터와 일치해야 함), 왼쪽은 차단 목록(아이템이 이 필터와 $(italic)일치하지 않아야/$ 함)입니다. 조건에 맞으면 $(thing)참/$, 그렇지 않으면 $(thing)거짓/$이 됩니다."
     },
     {
       "type": "text",

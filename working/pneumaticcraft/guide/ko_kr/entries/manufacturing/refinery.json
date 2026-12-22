@@ -6,11 +6,11 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(item)정유기/$는 $(l:base_concepts/heat)열/$로 $(l:base_concepts/oil)원유/$를 여러 연료로 정제하는 다중 블록 기계입니다. 100°C부터 작동하며 온도가 높을수록 빠르게 정제합니다. 생산 연료를 가벼운 순서대로 나열하면 다음과 같습니다:$(li)$(thing)LPG(액화 석유 가스)/$$(li)$(thing)휘발유/$$(li)$(thing)등유/$$(li)$(thing)디젤/$"
+      "text": "$(item)정유기/$는 $(l:base_concepts/heat)열/$로 $(l:base_concepts/oil)원유/$를 여러 연료로 정제하는 멀티블록 기계입니다. 100°C부터 작동하며 온도가 높을수록 빨리 정제합니다. 만들 수 있는 연료는 가벼운 순서대로 다음과 같습니다:$(li)$(thing)LPG(액화 석유 가스)/$$(li)$(thing)휘발유/$$(li)$(thing)등유/$$(li)$(thing)디젤/$"
     },
     {
       "type": "text",
-      "text": "$(thing)정유기/$는 다중 블록 구조입니다. $(item)정유기 제어기/$를 놓고, 그 위나 옆에 $(item)정유기 출력부/$를 2~4개 쌓으세요.$(p)구조의 크기에 따라 수율이 달라집니다. 원유 10mB를 넣을 때:$(p)$(bold)출력부 2개/$$(li)$(thing)LPG/$ 2mB$(li)$(thing)디젤/$ 4mB$(br)$(bold)출력부 3개/$$(li)$(thing)LPG/$ 2mB$(li)$(thing)등유/$ 3mB$(li)$(thing)디젤/$ 2mB"
+      "text": "$(thing)정유기/$는 멀티블록 구조물입니다. $(item)정유기 제어기/$를 놓고, 그 위나 옆에 $(item)정유기 출력부/$를 2~4개 쌓으세요.$(p)구조물의 크기에 따라 수율이 달라집니다. 원유 10mB를 넣을 때:$(p)$(bold)출력부 2개/$$(li)$(thing)LPG/$ 2mB$(li)$(thing)디젤/$ 4mB$(br)$(bold)출력부 3개/$$(li)$(thing)LPG/$ 2mB$(li)$(thing)등유/$ 3mB$(li)$(thing)디젤/$ 2mB"
     },
     {
       "type": "text",
@@ -18,7 +18,7 @@
     },
     {
       "type": "text",
-      "text": "생산된 모든 액체는 $(l:compressors/liquid_compressor)액체 압축기/$의 연료로 사용할 수 있으며, 가벼운 연료일수록 품질이 좋습니다.$(p)그 밖에도 중요한 용도가 두 가지 있습니다:$(li)$(thing)LPG/$는 액체 $(l:components/plastic)플라스틱/$을 만드는 데 사용합니다$(li)$(thing)디젤/$은 $(l:base_concepts/upgrades#speed)속도 업그레이드/$용 $(l:components/lubricant)윤활유/$를 만드는 데 사용합니다.$(p)두 과정 모두 $(l:manufacturing/thermopneumatic_processing_plant)열공압 처리 공장/$을 사용합니다."
+      "text": "생산한 액체는 모두 $(l:compressors/liquid_compressor)액체 압축기/$의 연료로 쓸 수 있으며, 가벼운 연료일수록 품질이 좋습니다.$(p)그 밖에도 중요한 용도가 두 가지 있습니다:$(li)$(thing)LPG/$는 액체 $(l:components/plastic)플라스틱/$의 재료입니다$(li)$(thing)디젤/$은 $(l:base_concepts/upgrades#speed)속도 업그레이드/$에 쓰는 $(l:components/lubricant)윤활유/$의 재료입니다.$(p)두 과정 모두 $(l:manufacturing/thermopneumatic_processing_plant)열공압 처리기/$를 사용합니다."
     },
     {
       "type": "text",
@@ -28,7 +28,7 @@
     {
       "type": "text",
       "title": "설정 팁",
-      "text": "$(item)정유기/$는 여러 면이 공기에 노출된 다중 블록이라 단열하지 않으면 $(l:base_concepts/heat)열/$을 빠르게 잃습니다. 효율을 높이려면 사용하지 않는 면을 모두 덮는 것이 좋습니다. $(item)반 블록/$이나 $(item)다락문/$ 같은 블록을 포함해 열이 통하지 않는 블록이면 무엇이든 사용할 수 있지만, 특히 $(l:machines/thermal_lagging)단열재/$를 권장합니다."
+      "text": "$(item)정유기/$는 여러 면이 공기에 노출된 멀티블록이라 단열하지 않으면 $(l:base_concepts/heat)열/$을 빠르게 잃습니다. 그러니 효율을 최대로 높이려면 사용하지 않는 면을 모두 덮어 두는 것이 좋습니다. 열이 통하지 않는 블록이면 $(item)반 블록/$이나 $(item)다락문/$처럼 반쪽짜리 블록이라도 상관없지만, 특히 $(l:machines/thermal_lagging)단열재/$를 권장합니다."
     },
     {
       "type": "text",
@@ -38,9 +38,9 @@
       "type": "link",
       "flag": "mod:crafttweaker",
       "title": "CraftTweaker",
-      "text": "$(item)정유기/$는 $(l:https://minecraft.curseforge.com/projects/crafttweaker)CraftTweaker/$를 지원합니다. 레시피를 추가하거나 삭제할 수 있습니다. 자세한 내용은 아래 링크를 참조하세요.",
+      "text": "$(item)정유기/$는 $(l:https://minecraft.curseforge.com/projects/crafttweaker)CraftTweaker/$를 지원하므로 제작법을 추가하거나 삭제할 수 있습니다. 자세한 내용은 아래 링크를 참조하세요.",
       "url": "https://docs.blamejared.com/1.16/en/mods/PneumaticCraft-Repressurized/Refinery",
-      "link_text": "CraftTweaker Docs"
+      "link_text": "CraftTweaker 문서"
     },
     {
       "type": "crafting",

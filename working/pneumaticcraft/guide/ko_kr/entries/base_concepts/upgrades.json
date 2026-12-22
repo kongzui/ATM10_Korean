@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(thing)업그레이드/$는 기계 및 일부 도구에 삽입하여 어떤 방식으로 기능을 향상시킬 수 있는 제작 가능한 아이템입니다. 도구에 업그레이드를 추가하려면 $(l:machines/charging_station)충전 스테이션/$가 필요합니다. $(p)각 업그레이드의 정확한 효과는 장치에 따라 다릅니다. 기계 GUI 또는 (아이템의 경우) 충전 스테이션 업그레이드 GUI에 나열되어 있습니다."
+      "text": "$(thing)업그레이드/$는 기계와 일부 도구에 넣어 기능을 향상시키는 제작 아이템입니다. 도구에 업그레이드를 넣으려면 $(l:machines/charging_station)충전소/$가 필요합니다.$(p)업그레이드의 정확한 효과는 장치마다 다릅니다. 기계 GUI나, 아이템이라면 충전소의 업그레이드 GUI에 설명되어 있습니다."
     },
     {
       "type": "crafting",
@@ -35,7 +35,7 @@
       "type": "crafting",
       "anchor": "entity_tracker",
       "recipe": "pneumaticcraft:entity_tracker_upgrade",
-      "text": "개체 추적기 업그레이드 제작"
+      "text": "엔티티 추적기 업그레이드 제작"
     },
     {
       "type": "crafting",
@@ -47,13 +47,13 @@
       "type": "crafting",
       "anchor": "speed",
       "recipe": "pneumaticcraft:speed_upgrade",
-      "text": "속도 업그레이드 만들기 $(p)$(bold)팁 :/$ $(l:machines/liquid_hopper)유체 호퍼/$(또는 기타 모드 탱크)및 $(l:components/lubricant)윤활유/$를 사용하여 한 번에 여러 업그레이드를 만들 수도 있습니다."
+      "text": "속도 업그레이드 제작$(p)$(bold)팁:/$ $(l:components/lubricant)윤활유/$를 담은 $(l:machines/liquid_hopper)유체 호퍼/$(또는 다른 모드의 탱크)를 쓰면 여러 개를 한 번에 만들 수 있습니다!"
     },
     {
       "type": "crafting",
       "anchor": "speed2",
       "recipe": "pneumaticcraft:speed_upgrade_from_glycerol",
-      "text": "$(l:renewables/glycerol)글리세롤/$에서 속도 업그레이드를 만듭니다."
+      "text": "$(l:renewables/glycerol)글리세롤/$로 속도 업그레이드 만들기"
     },
     {
       "type": "crafting",

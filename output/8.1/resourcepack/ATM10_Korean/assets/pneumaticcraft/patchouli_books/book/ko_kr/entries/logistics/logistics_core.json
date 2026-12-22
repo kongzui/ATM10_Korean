@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "이것은 모든 $(l:logistics/overview)물류/$ 관련 아이템 및 장치의 기본 생성 구성 요소입니다."
+      "text": "모든 $(l:logistics/overview)물류/$ 관련 아이템과 장치를 만드는 데 들어가는 기본 제작 부품입니다."
     },
     {
       "type": "relations",

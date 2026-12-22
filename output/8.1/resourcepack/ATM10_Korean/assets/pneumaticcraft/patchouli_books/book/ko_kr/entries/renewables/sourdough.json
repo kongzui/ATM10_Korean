@@ -6,12 +6,12 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(thing)사워두/$는 $(l:renewables/yeast_culture)효모 배양액/$와 $(thing)밀가루/$로 만들 수 있습니다. $(item)사워두의 빵/$로 요리할 수 있습니다. 이것은 지루한 오래된 바닐라의 $(item)빵/$보다 영양가 (와 맛!)이 우수합니다. 또한 $(item)연어 튀김/$를 만드는 데 사용할 수 있습니다."
+      "text": "$(thing)사워도우/$는 $(l:renewables/yeast_culture)효모 배양액/$과 $(thing)밀가루/$로 만듭니다. 구우면 $(item)사워도우 빵/$이 되는데, 따분한 바닐라 $(item)빵/$보다 영양(과 맛!)이 뛰어납니다. $(item)연어 튀김/$을 만드는 데도 쓸 수 있습니다."
     },
     {
       "type": "crafting",
       "recipe": "pneumaticcraft:sourdough",
-      "text": "$(italic)이것을 반영하는/$"
+      "text": "$(italic)이건 꼭 반죽해야 해요/$"
     },
     {
       "type": "pneumaticcraft:pressure_chamber",

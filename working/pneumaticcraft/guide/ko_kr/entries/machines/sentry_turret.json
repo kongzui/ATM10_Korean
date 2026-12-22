@@ -6,17 +6,17 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(thing)감시 포탑/$은 자동 방어 무기입니다. 내장된 $(l:tools/minigun)미니건/$과 직접 공급해야 하는 $(l:tools/minigun_ammo)총기 탄약/$으로 범위 안의 개체를 공격합니다. 기본 사거리는 16블록이며 $(l:base_concepts/upgrades#range)범위 업그레이드/$로 최대 32블록까지 늘릴 수 있습니다.$(p)감시 포탑은 $(l:base_concepts/pressure)압력/$ 없이 작동하지만 $(l:tools/minigun_ammo)탄약/$은 반드시 공급해야 합니다."
+      "text": "$(thing)감시 포탑/$은 자동 방어 무기입니다. 내장된 $(l:tools/minigun)미니건/$과 직접 공급해야 하는 $(l:tools/minigun_ammo)미니건 탄약/$으로 범위 안의 엔티티를 공격합니다. 기본 사거리는 16블록이며 $(l:base_concepts/upgrades#range)범위 업그레이드/$로 최대 32블록까지 늘릴 수 있습니다.$(p)감시 포탑은 $(l:base_concepts/pressure)압력/$ 없이 작동하지만 $(l:tools/minigun_ammo)탄약/$은 반드시 공급해야 합니다."
     },
     {
       "type": "spotlight",
       "item": "pneumaticcraft:sentry_turret",
-      "text": "$(thing)감시 포탑/$의 잠재적 타겟은 터렛 GUI에 $(l:base_concepts/entity_filter)개체 필터/$를 입력하여 필터링할 수 있습니다. 팝업 필터 도움말 페이지를 보려면 $(thing)F1/$를 길게 누릅니다. $(p)새로 설치된 터렛에는 $(thing)@mob/$의 기본 필터가 있지만 필터가 없는 터렛은 이를 설치한 플레이어를 공격하지 않습니다."
+      "text": "$(thing)감시 포탑/$의 GUI에 $(l:base_concepts/entity_filter)엔티티 필터/$를 입력하면 공격 대상을 거를 수 있습니다. $(thing)F1/$ 키를 길게 누르면 필터 도움말 창이 뜹니다.$(p)새로 설치한 포탑의 기본 필터는 $(thing)@mob/$입니다. 필터가 비어 있는 포탑도 자신을 설치한 플레이어는 공격하지 않습니다."
     },
     {
       "type": "spotlight",
       "item": "pneumaticcraft:security_station",
-      "text": "$(thing)감시 포탑/$이 하나 이상의 $(l:machines/security_station)보안 스테이션/$ 범위 안에 있으면, 개체 필터 설정과 관계없이 $(italic)모든/$ 보안 스테이션의 신뢰 목록에 등록된 플레이어는 절대 공격하지 않습니다."
+      "text": "$(thing)감시 포탑/$이 하나 이상의 $(l:machines/security_station)보안 스테이션/$ 범위 안에 있으면, 엔티티 필터 설정과 관계없이 $(italic)모든/$ 보안 스테이션의 신뢰 목록에 등록된 플레이어는 절대 공격하지 않습니다."
     },
     {
       "type": "image",

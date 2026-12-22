@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(item)등유 램프/$는 예상대로 $(l:manufacturing/refinery)등유/$에서 작동하는 강력한 광원입니다. 이것은 $(thing)Thaumcraft의 Arcane Lamp)/$와 같은 익숙한 장거리 광원과 유사합니다. $(p)$(italic)기술적으로 램프는 모든 연소 연료에서 작동하지만 이 램프에서는 등유가 다른 연료보다 효율적입니다. 심지어 LPG도 있습니다./$"
+      "text": "$(item)등유 램프/$는 짐작하셨겠지만 $(l:manufacturing/refinery)등유/$로 작동하는 강력한 광원입니다. $(thing)Thaumcraft의 Arcane Lamp/$처럼 먼 곳까지 비추는 광원과 비슷합니다.$(p)$(italic)사실 불에 타는 연료라면 무엇이든 쓸 수 있지만, 이 램프에서는 등유가 LPG를 포함한 다른 어떤 연료보다 효율적입니다./$"
     },
     {
       "type": "text",

@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(item)태양 전지/$는 $(l:compressors/solar_compressor)태양 압축기/$를 생성하고 수리하는 데 사용됩니다."
+      "text": "$(item)태양 전지/$는 $(l:compressors/solar_compressor)태양열 압축기/$를 제작하고 수리하는 데 씁니다."
     },
     {
       "type": "pneumaticcraft:assembly_system",

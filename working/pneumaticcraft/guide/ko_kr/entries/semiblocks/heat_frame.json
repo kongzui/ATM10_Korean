@@ -14,7 +14,7 @@
       "title": "CraftTweaker",
       "text": "$(thing)열 프레임/$은 냉각 제작법에 $(l:https://minecraft.curseforge.com/projects/crafttweaker)CraftTweaker/$를 지원합니다. 제련에는 일반 $(item)화로/$ 제작법을 사용합니다. 냉각 제작법은 추가하거나 제거할 수 있으며, 자세한 내용은 아래 링크를 확인하세요.",
       "url": "https://crafttweaker.readthedocs.io/en/latest/#Mods/PneumaticCraft_Repressurized/Heat_Frame_Cooling/",
-      "link_text": "CraftTweaker Docs"
+      "link_text": "CraftTweaker 문서"
     },
     {
       "type": "crafting",

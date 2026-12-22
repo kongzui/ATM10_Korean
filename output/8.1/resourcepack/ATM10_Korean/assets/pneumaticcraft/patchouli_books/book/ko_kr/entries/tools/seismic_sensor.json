@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "지진 센서는 $(l:base_concepts/oil)원유/$를 추적하는 데 사용되는 게임 초기 아이템입니다. 대부분의 도구와 달리 센서는 작동하기 위해 $(l:base_concepts/pressure)압력/$가 필요하지 않습니다. $(thing)오른쪽 클릭/$는 센서가 클릭된 블록 바로 아래의 어딘가에 원유가 발견되었는지 여부를 표시합니다."
+      "text": "지진 센서는 게임 초반에 $(l:base_concepts/oil)원유/$를 찾아내는 아이템입니다. 대부분의 도구와 달리 $(l:base_concepts/pressure)압력/$이 없어도 작동합니다. 블록을 $(thing)우클릭/$하면 그 블록 바로 아래 어딘가에 원유가 있는지 알려 줍니다."
     },
     {
       "type": "text",

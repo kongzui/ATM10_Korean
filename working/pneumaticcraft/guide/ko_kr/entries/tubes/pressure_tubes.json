@@ -12,7 +12,7 @@
     {
       "type": "image",
       "title": "튜브!",
-      "text": "$(italic)압력 튜브 두 개와 $(l:tubes/pressure_gauge_module)압력계/$ $(italic)로 $(l:compressors/air_compressor)공기 압축기/$ $(italic)및 $(l:machines/air_cannon)에어 캐논/$을 연결한 모습",
+      "text": "$(italic)압력 튜브 두 개와 $(l:tubes/pressure_gauge_module)압력계/$$(italic)를 사용해 $(l:compressors/air_compressor)공기 압축기/$ $(italic)와 $(l:machines/air_cannon)에어 캐논/$을 연결한 모습",
       "images": [
         "pneumaticcraft:textures/patchouli/pressure_tubes.png"
       ],

@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(thing)압력 챔버/$는 다양한 재료를 다른 재료로 압축하는 데 사용되는 멀티 블록 구조입니다. 공기 저장 용량이 크기 때문에 유용한 \"배터리\" 역할도 할 수 있습니다. $(p)다중 블록 구성에 다음 규칙이 적용됩니다. $(li)전체 다중 블록은 속이 빈 3x3x3, 4x4x4 또는 5x5x5 구조입니다."
+      "text": "$(thing)압력 챔버/$는 여러 재료를 압축해 다른 재료로 만드는 멀티블록 구조물입니다. 공기를 많이 저장할 수 있어 \"배터리\"로도 유용합니다.$(p)멀티블록은 다음 규칙에 따라 만듭니다.$(li)전체 구조는 속이 빈 3x3x3, 4x4x4 또는 5x5x5여야 합니다."
     },
     {
       "type": "text",
@@ -16,29 +16,29 @@
       "type": "multiblock",
       "name": "압력 챔버",
       "multiblock_id": "pneumaticcraft:pressure_chamber_3",
-      "text": "1 $(item)valve/$ 및 2 $(item)인터페이스/$를 갖춘 가능한 3x3x3 압력 챔버"
+      "text": "$(item)밸브/$ 1개와 $(item)인터페이스/$ 2개를 갖춘 3x3x3 압력 챔버 예시"
     },
     {
       "type": "multiblock",
       "name": "압력 챔버",
       "multiblock_id": "pneumaticcraft:pressure_chamber_4",
-      "text": "2 $(item)밸브/$ 및 2 $(item)인터페이스/$를 갖춘 가능한 4x4x4 압력 챔버"
+      "text": "$(item)밸브/$ 2개와 $(item)인터페이스/$ 2개를 갖춘 4x4x4 압력 챔버 예시"
     },
     {
       "type": "multiblock",
       "name": "압력 챔버",
       "multiblock_id": "pneumaticcraft:pressure_chamber_5",
-      "text": "4 $(item)밸브/$ 및 4 $(item)인터페이스/$를 갖춘 가능한 5x5x5 압력 챔버"
+      "text": "$(item)밸브/$ 4개와 $(item)인터페이스/$ 4개를 갖춘 5x5x5 압력 챔버 예시"
     },
     {
       "type": "spotlight",
       "anchor": "interface",
       "item": "pneumaticcraft:pressure_chamber_interface",
-      "text": "$(item)압력 챔버 인터페이스/$는 $(thing)압력 챔버/$에 대한 아이템 삽입 및 추출을 자동화하는 데 사용됩니다. $(italic)아이템은 $(item)Hoppers/$ 또는 기타 모드 배관 시스템을 통해/$를 배관해야 합니다. 최소한 두 개의 인터페이스가 있어야 합니다. 하나는 'I'가 바깥쪽을 향하고($(thing)input 인터페이스/$), 다른 하나는 'O'가 바깥쪽을 향하고 있습니다($(thing)output 인터페이스/$)."
+      "text": "$(item)압력 챔버 인터페이스/$는 $(thing)압력 챔버/$에 아이템을 넣고 빼는 작업을 자동화합니다. 아이템은 $(italic)반드시/$ $(item)호퍼/$나 다른 모드의 배관 시스템으로 넣어야 합니다. 인터페이스는 적어도 두 개 있어야 합니다. 하나는 'I'가 바깥을 향하게($(thing)입력 인터페이스/$), 다른 하나는 'O'가 바깥을 향하게($(thing)출력 인터페이스/$) 설치하세요."
     },
     {
       "type": "text",
-      "text": "입력 모드 인터페이스는 압력 챔버 레시피의 재료인 아이템만 허용합니다.  출력 모드 인터페이스는 기본적으로 제작된 아이템만 내보내지만, 필요한 경우 $(italic)all/$ 아이템을 내보낼 수 있는 버튼이 GUI에 있습니다.$(p)$(italic)이 동작은 1.12.2 이후로 변경되었으며 이제는 훨씬 더 사용자 친화적입니다./$"
+      "text": "입력 모드 인터페이스는 압력 챔버 제작법의 재료인 아이템만 받습니다. 출력 모드 인터페이스는 기본적으로 제작된 아이템만 내보내지만, 필요하면 GUI의 버튼으로 $(italic)모든/$ 아이템을 내보내게 할 수 있습니다.$(p)$(italic)이 동작은 1.12.2 시절과 달라졌으며, 이제 훨씬 사용하기 편합니다./$"
     },
     {
       "type": "text",
@@ -46,7 +46,7 @@
     },
     {
       "type": "text",
-      "text": "$(bold)Tips/$$(li)$(item)Iron/$를 압축할 때 Iron/$의 $(item)블록을 압축하세요. 아이템을 이동하는 데 공기의 1/9번째만 사용하기 때문입니다. $(li)큰 챔버에 신속하게 압력을 가해야 하는 경우 추가 밸브가 도움이 될 수 있습니다(필요한 공기를 생산하기에 충분한 압축기가 있다고 가정)."
+      "text": "$(bold)팁/$$(li)$(item)철/$을 압축할 때는 $(item)철 블록/$을 압축하세요. 아이템을 챔버에 넣고 빼는 데 드는 공기가 1/9로 줄어듭니다.$(li)큰 챔버를 빨리 가압해야 한다면 밸브를 더 다는 것이 도움이 됩니다(필요한 공기를 만들 압축기가 충분하다면요)."
     },
     {
       "type": "crafting",
@@ -70,13 +70,13 @@
       "type": "spotlight",
       "title": "강화 밸브",
       "item": "pneumaticcraft:reinforced_pressure_chamber_valve",
-      "text": "$(item)강화 압력 챔버 밸브/$는 압력 챔버의 최대 압력을 기본 5bar에서 20bar로 높이는 고급 블록입니다. 챔버에 공기를 네 배 저장할 수 있고 $(ttcolor)$(t:기본 압력 챔버 제조법에는 최대 5bar만 필요하지만 모드팩에서 바꿀 수 있습니다)새 제조법/$이 해금될 수도 있습니다."
+      "text": "$(item)강화 압력 챔버 밸브/$는 압력 챔버의 최대 압력을 기본 5bar에서 20bar로 높이는 고급 블록입니다. 챔버에 공기를 4배 저장할 수 있고 $(ttcolor)$(t:기본 압력 챔버 제작법에는 최대 5bar만 필요하지만 모드팩에서 바꿀 수 있습니다)새 제작법/$이 해금될 수도 있습니다."
     },
     {
       "type": "crafting",
-      "title": "조립되지 않은 보강재 판막",
+      "title": "미조립 강화 밸브",
       "recipe": "pneumaticcraft:unassembled_reinforced_pressure_chamber_valve",
-      "text": "$(item)인터페이스/$, $(item)walls/$ 또는 $(item)glass/$를 업그레이드할 필요가 없습니다."
+      "text": "$(item)인터페이스/$, $(item)벽/$, $(item)유리/$는 업그레이드하지 않아도 됩니다."
     },
     {
       "type": "pneumaticcraft:assembly_system",

@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "상위 등급 재료를 제작하려면 여러 $(thing)조립 기계/$로 이루어진 $(thing)조립 시스템/$이 필요합니다. 기계들은 수평으로 인접하면 서로 통신합니다. $(item)조립 IO 유닛/$을 제외한 각 종류의 기계는 하나씩만 둘 수 있습니다. 조립 라인은 $(l:base_concepts/pressure)압축 공기/$로 작동하지만, 전체 시스템에 동력을 공급할 때는 조립 제어기에만 공기를 공급하면 됩니다."
+      "text": "상위 등급 재료를 제작하려면 여러 $(thing)조립 기계/$로 이루어진 $(thing)조립 시스템/$이 필요합니다. 기계들은 수평으로 인접하면 서로 통신합니다. $(item)조립 입출력 장치/$를 제외한 각 종류의 기계는 하나씩만 둘 수 있습니다(아래 참조). 조립 라인은 $(l:base_concepts/pressure)압축 공기/$로 작동하지만, 조립 제어기에만 공기를 공급하면 전체 시스템이 작동합니다."
     },
     {
       "type": "spotlight",
@@ -16,17 +16,17 @@
     {
       "type": "spotlight",
       "item": "pneumaticcraft:assembly_io_unit_import",
-      "text": "$(item)IO 유닛/$은 인벤토리와 $(item)조립 플랫폼/$을 연결합니다. 이 로봇 팔은 대각선 방향에도 닿습니다.$(p)IO 유닛은 완성품을 내보내거나 제작 재료를 가져올 수 있습니다. 바닐라 $(item)상자/$나 모드가 추가한 인벤토리 블록을 포함해 모든 인벤토리를 사용할 수 있습니다."
+      "text": "$(item)입출력 장치/$는 인벤토리와 $(item)조립 플랫폼/$을 연결합니다. 이 로봇 팔은 대각선 방향에도 닿습니다.$(p)입출력 장치는 완성품을 내보내거나 제작 재료를 가져올 수 있습니다. 바닐라 $(item)상자/$나 모드가 추가한 인벤토리 블록을 포함해 모든 인벤토리를 사용할 수 있습니다."
     },
     {
       "type": "text",
-      "title": "조립 IO 유닛 (계속)",
-      "text": "$(thing)조립 시스템/$에는 $(italic)두 개/$의 $(item)IO 유닛/$, 즉 입력 유닛과 출력 유닛이 하나씩 필요합니다. $(6)주황색/$은 출력, $(9)파란색/$은 입력을 뜻합니다. $(item)IO 유닛/$이 작동하려면 $(item)조립 플랫폼/$과, 모드에 따라 아이템을 꺼내거나 보관할 인벤토리에 모두 닿아야 합니다."
+      "title": "조립 입출력 장치 (계속)",
+      "text": "$(thing)조립 시스템/$에는 $(item)입출력 장치/$가 $(italic)두 개/$, 즉 입력용과 출력용이 하나씩 필요합니다. $(6)주황색/$은 출력, $(9)파란색/$은 입력을 뜻합니다. $(item)입출력 장치/$가 작동하려면 $(item)조립 플랫폼/$과, 모드에 따라 아이템을 꺼내거나 보관할 인벤토리에 모두 닿아야 합니다."
     },
     {
       "type": "spotlight",
       "item": "pneumaticcraft:assembly_platform",
-      "text": "$(item)조립 플랫폼/$는 다른 $(thing)조립 기계/$ 작업대입니다. 드릴/레이저 가공 시 아이템을 제자리에 유지하는 데 사용됩니다. $(p)$(item)조립 플랫폼/$는 다른 모든 기계가 접근해야 하기 때문에 중앙에 배치하는 것이 가장 좋습니다."
+      "text": "$(item)조립 플랫폼/$은 다른 $(thing)조립 기계/$의 작업대입니다. 드릴이나 레이저로 가공하는 동안 아이템을 고정합니다.$(p)다른 모든 기계가 닿아야 하므로 $(item)조립 플랫폼/$은 가운데에 두는 것이 가장 좋습니다."
     },
     {
       "type": "spotlight",
@@ -47,9 +47,9 @@
       "type": "link",
       "flag": "mod:crafttweaker",
       "title": "CraftTweaker",
-      "text": "$(thing)조립 시스템/$는 $(l:https://minecraft.curseforge.com/projects/crafttweaker)CraftTweaker/$를 지원하므로 레시피를 추가하거나 삭제할 수 있습니다. 자세한 내용은 아래 링크를 참조하세요.",
+      "text": "$(thing)조립 시스템/$은 $(l:https://minecraft.curseforge.com/projects/crafttweaker)CraftTweaker/$를 지원하므로 제작법을 추가하거나 삭제할 수 있습니다. 자세한 내용은 아래 링크를 참조하세요.",
       "url": "https://docs.blamejared.com/1.16/en/mods/PneumaticCraft-Repressurized/AssemblySystem",
-      "link_text": "CraftTweaker Docs"
+      "link_text": "CraftTweaker 문서"
     },
     {
       "type": "crafting",

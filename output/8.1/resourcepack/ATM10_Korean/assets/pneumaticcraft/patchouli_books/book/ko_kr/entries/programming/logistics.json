@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "이 위젯은 $(l:tools/drone)드론/$를 $(l:logistics/logistics_drone)물류 드론/$처럼 작동하지만 기본 물류 드론 기능보다 유연성이 높습니다 : $(li)기타 위젯 예를 들어, 보다 효율적인 공중 사용을 위한 $(l:programming/standby)대기/$ 위젯 등입니다. $(li)사용자 정의 $(l:programming/area)영역/$를 정의 할 수 있습니다 (표준 물류 드론에는 드론을 중심으로 33x33x33의 영역이 있으며 변경할 수 없습니다)"
+      "text": "이 위젯은 $(l:tools/drone)드론/$이 $(l:logistics/logistics_drone)물류 드론/$처럼 움직이게 합니다. 기본 물류 드론보다 더 유연하게 쓸 수 있습니다.$(li)다른 위젯과 함께 쓸 수 있습니다. 예를 들어 $(l:programming/standby)대기 모드/$ 위젯을 쓰면 공기를 더 아낄 수 있습니다.$(li)$(l:programming/area)영역/$을 직접 정할 수 있습니다(일반 물류 드론의 영역은 드론을 중심으로 한 33x33x33이며 바꿀 수 없습니다)."
     },
     {
       "type": "image",

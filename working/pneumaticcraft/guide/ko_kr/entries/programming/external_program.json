@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "이 위젯은 지정된 $(l:programming/area)영역/$에서 인벤토리를 검색합니다. 모든 인벤토리에 대해 각 슬롯을 검사합니다. $(l:tools/drone)드론/$ 또는 $(l:components/network_components#network_api)네트워크 API/$가 발견되면 해당 아이템에 저장된 프로그램을 실행합니다. $(p)프로그램이 종료되면 $(item)드론/$는 다음 슬롯 및/또는 인벤토리로 이동합니다."
+      "text": "이 위젯은 지정한 $(l:programming/area)영역/$에서 인벤토리를 찾아, 인벤토리마다 모든 슬롯을 차례로 확인합니다. $(l:tools/drone)드론/$이나 $(l:components/network_components#network_api)네트워크 API/$를 발견하면 그 아이템에 저장된 프로그램을 실행합니다.$(p)프로그램이 끝나면 $(item)드론/$은 다음 슬롯이나 인벤토리로 넘어갑니다."
     },
     {
       "type": "text",
@@ -17,7 +17,7 @@
       "images": [
         "pneumaticcraft:textures/progwidgets/external_program_piece.png"
       ],
-      "text": "$(italic)프로그램 섹션/$"
+      "text": "$(italic)프로그램셉션/$"
     }
   ]
 }

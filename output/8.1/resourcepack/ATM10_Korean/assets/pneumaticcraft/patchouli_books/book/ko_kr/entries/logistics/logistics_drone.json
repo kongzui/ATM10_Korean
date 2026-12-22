@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(item)물류 드론/$은 $(l:tools/drone)드론/$의 특수한 하위 등급입니다. 프로그래밍할 수 없는 $(thing)하위 등급 드론/$이며 $(italic)물류 작업만/$ 수행합니다."
+      "text": "$(item)물류 드론/$은 특수한 $(l:tools/drone)드론/$입니다. 프로그래밍할 수 없고 $(italic)오직/$ 물류 작업만 수행하므로 $(thing)드론/$ 중에서는 낮은 등급입니다."
     },
     {
       "type": "spotlight",

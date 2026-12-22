@@ -14,12 +14,12 @@
         "pneumaticcraft:textures/patchouli/heat_sinks.png"
       ],
       "border": "true",
-      "text": "$(italic)$(l:compressors/advanced_liquid_compressor)고급 액체 압축기/$ $(italic)여러 방열판 포함/$"
+      "text": "$(italic)$(l:compressors/advanced_liquid_compressor)고급 액체 압축기/$$(italic)에 방열판 여러 개를 단 모습/$"
     },
     {
       "type": "text",
       "title": "능동 냉각",
-      "text": "$(item)방열판/$을 $(l:tubes/air_grate_module#active_cooling)에어 그레이트 모듈/$ 범위 안에 두면 방열 효과가 커집니다. 모듈을 $(l:tubes/pressure_tubes)압력 튜브/$에 부착하면 범위가 표시됩니다. 여러 에어 그레이트 모듈의 냉각 효과는 중첩됩니다."
+      "text": "$(item)방열판/$을 $(l:tubes/air_grate_module#active_cooling)송풍구 모듈/$ 범위 안에 두면 방열 효과가 커집니다. 모듈을 $(l:tubes/pressure_tubes)압력 튜브/$에 부착하면 범위가 표시됩니다. 여러 송풍구 모듈의 냉각 효과는 중첩됩니다."
     },
     {
       "type": "crafting",

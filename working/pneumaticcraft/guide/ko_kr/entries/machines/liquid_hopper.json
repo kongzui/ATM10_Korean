@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(item)유체 호퍼/$는 유체를 전달하는 데 사용할 수 있는 장치입니다. $(l:machines/omnidirectional_hopper)전방향 호퍼/$와 마찬가지로 입력과 출력은 모든 방향을 향할 수 있으며 동일한 배치 및 회전 규칙을 사용합니다. 전송 속도를 높이기 위해 $(l:base_concepts/upgrades#speed)속도 업그레이드/$를 추가할 수 있습니다."
+      "text": "$(item)유체 호퍼/$는 유체를 옮기는 장치입니다. $(l:machines/omnidirectional_hopper)전방향 호퍼/$처럼 입력과 출력이 어느 방향이든 향할 수 있고, 배치와 회전 규칙도 같습니다. $(l:base_concepts/upgrades#speed)속도 업그레이드/$를 넣으면 전송 속도가 빨라집니다."
     },
     {
       "type": "spotlight",
@@ -17,7 +17,7 @@
       "type": "text",
       "title": "발사기 업그레이드",
       "flag": "pneumaticcraft:liquidHopperDispenser",
-      "text": "$(l:base_concepts/upgrades#dispenser)발사기 업그레이드/$를 $(item)유체 호퍼/$에 설치하면 $(9)입력/$ 면의 유체 블록 1000mB를 빨아들이고, 저장한 유체 1000mB를 $(6)출력/$ 면에 배치합니다. 예를 들어 물 펌프로 사용할 수 있습니다."
+      "text": "$(l:base_concepts/upgrades#dispenser)발사기 업그레이드/$를 $(item)유체 호퍼/$에 설치하면 $(9)입력/$ 면의 유체 블록 1000mB를 빨아들이고, 저장한 유체 1000mB를 $(6)출력/$ 면에 배치합니다. 예를 들어 물 펌프로 사용할 수 있습니다.$(p)입력 면의 $(item)경험치 구슬/$도 흡수하여 $(l:base_concepts/memory_essence)기억의 정수/$로 바꿀 수 있습니다."
     },
     {
       "type": "crafting",

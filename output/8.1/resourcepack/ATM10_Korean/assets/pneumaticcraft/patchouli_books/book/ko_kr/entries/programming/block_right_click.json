@@ -1,12 +1,12 @@
 {
-  "name": "오른쪽 클릭 위젯",
+  "name": "우클릭 위젯",
   "icon": "pneumaticcraft:textures/progwidgets/block_right_click_piece.png",
   "category": "pneumaticcraft:widget_interact",
   "advancement": "pneumaticcraft:programmer",
   "pages": [
     {
       "type": "text",
-      "text": "드론은 연결된 $(l:programming/area)영역/$ 위젯의 모든 블록 위치에 대해 첫 번째 인벤토리 슬롯에 있는 아이템을 $(thing)오른쪽 클릭/$합니다. 이것은 땅을 갈고, 씨앗을 심고, 뼛가루를 뿌리고, 물약을 던지고, 드론을 배치하고, 렌치로 블록을 회전시키는 데 사용될 수 있습니다. 가능성은 무한합니다."
+      "text": "드론은 연결된 $(l:programming/area)영역/$ 위젯의 모든 블록 위치에서 인벤토리 첫 번째 슬롯의 아이템으로 $(thing)우클릭/$합니다. 땅 갈기, 씨앗 심기, 뼛가루 뿌리기, 물약 던지기, 드론 배치하기, 렌치로 블록 돌리기 등 쓰임새는 무궁무진합니다."
     },
     {
       "type": "text",
@@ -21,7 +21,7 @@
       "images": [
         "pneumaticcraft:textures/progwidgets/block_right_click_piece.png"
       ],
-      "text": "$(italic)오른쪽 클릭 위젯/$"
+      "text": "$(italic)우클릭 위젯/$"
     }
   ]
 }

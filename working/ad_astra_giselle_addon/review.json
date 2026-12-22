@@ -551,28 +551,28 @@
     {
       "key": "pneumaticcraft.gui.tab.info.item.armor.generic.ad_astra_giselle_addon.space_breathingUpgrade",
       "english": "Can breath in Ad Astra dimensions\nRequire 'Oxygen Can' in inventory",
-      "translation": "Ad Astra 차원에서 호흡할 수 있어요\n인벤토리에 '산소 캔'이 필요해요",
+      "translation": "Ad Astra 차원에서 숨을 쉴 수 있습니다\n인벤토리에 '산소 캔'이 필요합니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "pneumaticcraft.gui.tab.info.item.armor.generic.ad_astra_giselle_addon.space_fire_proofUpgrade",
       "english": "Don't set fire to player in Ad Astra dimensions",
-      "translation": "Ad Astra 차원에서 플레이어에게 불이 붙지 않아요",
+      "translation": "Ad Astra 차원에서 플레이어에게 불이 붙지 않습니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "pneumaticcraft.gui.tab.info.item.armor.generic.ad_astra_giselle_addon.acid_rain_proofUpgrade",
       "english": "Don't damage from acid rain in Ad Astra dimensions",
-      "translation": "Ad Astra 차원에서 산성비로 인한 피해를 입지 않아요",
+      "translation": "Ad Astra 차원에서 산성비로 인한 피해를 받지 않습니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "pneumaticcraft.gui.tab.info.item.armor.generic.ad_astra_giselle_addon.gravity_normalizingUpgrade",
       "english": "Normalize gravity like overworld in Ad Astra dimensions",
-      "translation": "Ad Astra 차원에서 중력을 오버월드처럼 정규화해요",
+      "translation": "Ad Astra 차원에서 중력을 오버월드와 같게 맞춥니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -1083,7 +1083,7 @@
     {
       "key": "config.ad_astra_giselle_addon.compats.pneumaticcraft.upgades",
       "english": "Pneumatic Armor Upgrades",
-      "translation": "공압 갑옷 업그레이드",
+      "translation": "공압 방어구 업그레이드",
       "reviewed": true,
       "origin": "jar_corrected"
     },

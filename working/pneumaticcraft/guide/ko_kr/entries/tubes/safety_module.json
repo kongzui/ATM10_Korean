@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "이 튜브 모듈은 튜브의 $(l:base_concepts/pressure)압력/$를 특정 값으로 제한하여 $(thing)폭발/$를 방지하는 데 사용됩니다. 과도한 압력은 대기 중에 확산되어 $(thing)에너지 손실/$를 의미합니다. 따라서 이 모듈은 레드스톤 신호를 전송하여 압축기를 끌 수 있는 $(l:tubes/pressure_gauge_module)압력계 모듈/$와 함께 사용하는 것이 가장 좋습니다."
+      "text": "이 튜브 모듈은 튜브의 $(l:base_concepts/pressure)압력/$을 정해진 값으로 제한해 $(thing)폭발/$을 막습니다. 넘치는 압력은 대기 중으로 빠지므로 $(thing)에너지 손실/$이 생깁니다. 그래서 레드스톤 신호로 압축기를 끌 수 있는 $(l:tubes/pressure_gauge_module)압력계 모듈/$과 함께 쓰는 것이 가장 좋습니다."
     },
     {
       "type": "text",
@@ -15,7 +15,7 @@
     {
       "type": "spotlight",
       "item": "pneumaticcraft:module_expansion_card",
-      "text": "$(l:tubes/module_expansion_card)모듈 확장 카드/$를 안전 모듈에 적용하면 모듈은 GUI(오른쪽 클릭)를 획득하여 임계값 레벨을 보다 세밀하게 제어할 수 있습니다. GUI에서 정확한 임계값을 설정하거나 $(bold)고급 설정/$ 확인란을 사용하여 신호에 따라 보간된 임계값 레벨을 설정할 수 있습니다. 이것은 $(l:tubes/pressure_gauge_module#img)압력계의 GUI/$와 매우 비슷하지만 반대로 작동합니다."
+      "text": "안전 모듈에 $(l:tubes/module_expansion_card)모듈 확장 카드/$를 적용하면 GUI(우클릭)가 생겨 임계값을 훨씬 세밀하게 제어할 수 있습니다. GUI에서 임계값을 정확히 정하거나, $(bold)고급 설정/$ 체크박스를 켜 신호에 따라 보간되는 임계값을 설정할 수 있습니다. $(l:tubes/pressure_gauge_module#img)압력계 GUI/$와 매우 비슷하지만 반대로 작동합니다."
     },
     {
       "type": "crafting",

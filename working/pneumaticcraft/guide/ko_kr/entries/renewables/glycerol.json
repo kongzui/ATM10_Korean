@@ -6,17 +6,17 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(thing)글리세롤/$는 $(l:renewables/biodiesel)바이오디젤/$를 생산할 때 부산물이지만, 그 자체가 상당히 유용한 물질임을 알 수 있습니다. 그 용도는 다음 페이지에서 자세히 설명합니다."
+      "text": "$(thing)글리세롤/$은 $(l:renewables/biodiesel)바이오디젤/$을 만들 때 나오는 부산물이지만, 알고 보면 그 자체로도 꽤 쓸모 있는 물질입니다. 용도는 다음 페이지에서 설명합니다."
     },
     {
       "type": "crafting",
       "recipe": "pneumaticcraft:bandage",
-      "text": "$(thing)반창고/$를 사용하면 하트 3칸의 체력을 빠르게 회복할 수 있습니다. 즉시 회복되는 것은 아니며, 우클릭을 2초 동안 눌러 반창고를 사용해야 합니다. 사용 후에는 8초의 재사용 대기시간이 적용됩니다."
+      "text": "$(thing)붕대/$를 사용하면 하트 3칸의 체력을 빠르게 회복할 수 있습니다. 빠르다고 해서 즉시는 아닙니다. 붕대를 감으려면 우클릭을 2초 동안 누르고 있어야 하며, 다시 사용하기까지 8초의 쿨타임이 있습니다."
     },
     {
       "type": "crafting",
       "recipe": "pneumaticcraft:speed_upgrade_from_glycerol",
-      "text": "$(thing)설탕/$를 사용하면 출력이 2 배가되지만 마음에 들지 않는 점이 있습니까? 이렇게 하면 귀중한 $(l:components/lubricant)윤활유/$를 절약할 수 있습니다."
+      "text": "$(thing)설탕/$을 쓸 때보다 생산량이 두 배라니, 마다할 이유가 없죠! 귀중한 $(l:components/lubricant)윤활유/$도 아낄 수 있습니다."
     },
     {
       "type": "spotlight",

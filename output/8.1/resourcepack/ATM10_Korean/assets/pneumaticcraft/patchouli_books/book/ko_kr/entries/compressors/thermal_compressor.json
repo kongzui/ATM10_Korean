@@ -14,7 +14,7 @@
         "pneumaticcraft:textures/patchouli/thermal_compressor.png"
       ],
       "border": "true",
-      "text": "$(italic)용암과 얼음 덩어리를 사용하여 온도 구배를 생성하는 열 압축기/$"
+      "text": "$(italic)용암과 꽁꽁 언 얼음으로 온도 차이를 만든 열 압축기/$"
     },
     {
       "type": "text",
@@ -33,7 +33,7 @@
     {
       "type": "text",
       "title": "활용법(계속)",
-      "text": "$(li)$(l:base_concepts/heat_sources)용암이나 다른 모드의 블록/$처럼 자연적으로 뜨겁거나 차가운 물질을 대량으로 얻을 수 있다면 압력 생산에 사용할 수 있습니다. 열원과 열을 다 쓴 자원을 놓고 치우는 작업도 자동화해야 할 수 있으며, $(l:tools/drone)드론/$이나 다른 모드의 장치로 처리할 수 있습니다."
+      "text": "$(li)$(l:base_concepts/heat_sources)용암이나 다른 모드의 블록/$처럼 원래부터 뜨겁거나 차가운 물질을 대량으로 구할 수 있다면, 이를 이용해 압력을 만들 수도 있습니다. 이때는 열원을 놓고 다 쓴 열원을 치우는 작업도 자동화해야 할 수 있습니다. $(l:tools/drone)드론/$이나 다른 여러 모드의 장치로 처리할 수 있습니다."
     },
     {
       "type": "text",

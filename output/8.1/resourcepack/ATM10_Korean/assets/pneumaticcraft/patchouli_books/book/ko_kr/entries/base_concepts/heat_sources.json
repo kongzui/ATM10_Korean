@@ -20,7 +20,7 @@
     {
       "type": "text",
       "title": "사용자 지정 열원 추가",
-      "text": "(모드팩 제작자용) 모든 블록의 열 특성은 데이터 팩에 정의됩니다. $(thing)data/<mod-id>/pneumaticcraft/block_heat_properties/$에 JSON 파일을 추가하여 새 정의를 만들거나 기본 정의를 덮어쓰거나 제거할 수 있습니다."
+      "text": "(모드팩 제작자용) 모든 블록의 열 특성은 데이터 팩에 정의됩니다. $(thing)data/<mod-id>/pneumaticcraft/block_heat_properties/$에 JSON 파일을 추가하면 직접 정의를 추가하거나, 기본 정의를 덮어쓰거나 제거할 수 있습니다."
     },
     {
       "type": "spotlight",

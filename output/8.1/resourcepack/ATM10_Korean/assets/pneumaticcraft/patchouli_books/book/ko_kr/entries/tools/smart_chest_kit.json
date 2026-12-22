@@ -6,11 +6,11 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(item)스마트 상자 업그레이드 키트/$는 내용물을 유지한 채 나무 상자나 $(l:machines/reinforced_chest)강화 상자/$를 $(l:machines/smart_chest)스마트 상자/$로 즉시 업그레이드합니다. 대상 상자에 키트를 들고 $(thing)Shift+우클릭/$하세요."
+      "text": "$(item)스마트 상자 업그레이드 키트/$는 내용물을 유지한 채 나무 상자나 $(l:machines/reinforced_chest)강화 상자/$를 $(l:machines/smart_chest)스마트 상자/$로 즉시 업그레이드합니다. 대상 상자에 키트를 들고 $(thing)웅크린 채 우클릭/$하세요."
     },
     {
       "type": "text",
-      "text": "$(p)참고: $(item)강화 상자/$에 사용하면 강화 상자가 아이템으로 떨어지고, $(item)나무 상자/$에 사용하면 해당 상자가 아이템으로 떨어집니다."
+      "text": "$(p)참고: $(item)강화 상자/$에 사용하면 강화 상자가 아이템으로 떨어지고, $(item)나무 상자/$에 사용하면 그 상자가 아이템으로 떨어집니다."
     },
     {
       "type": "crafting",

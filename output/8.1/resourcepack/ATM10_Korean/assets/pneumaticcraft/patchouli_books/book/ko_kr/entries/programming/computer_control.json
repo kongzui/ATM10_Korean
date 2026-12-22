@@ -7,14 +7,14 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(thing)Computer Control/$ 위젯을 사용하면 $(l:tools/drone)드론/$를 $(thing)ComputerCraft/$ 또는 $(thing)OpenComputers/$ 컴퓨터를 통해 제어할 수 있습니다. 이 작업을 수행하는 방법에 대한 자세한 내용은 $(l:machines/drone_interface)드론 인터페이스/$를 참조하세요."
+      "text": "$(thing)컴퓨터 제어/$ 위젯을 사용하면 $(thing)ComputerCraft/$나 $(thing)OpenComputers/$ 컴퓨터로 $(l:tools/drone)드론/$을 제어할 수 있습니다. 자세한 방법은 $(l:machines/drone_interface)드론 인터페이스/$를 참조하세요."
     },
     {
       "type": "image",
       "images": [
         "pneumaticcraft:textures/progwidgets/computer_control_piece.png"
       ],
-      "text": "$(italic)내 마음은 어디에 있는지/$"
+      "text": "$(italic)내 정신은 어디에/$"
     }
   ]
 }

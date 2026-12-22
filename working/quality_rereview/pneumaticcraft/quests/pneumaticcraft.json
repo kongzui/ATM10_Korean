@@ -1,0 +1,441 @@
+{
+  "quest.00075A5F9AC120ED.quest_desc": [
+    "입력 상자에서 아이템을 꺼냅니다."
+  ],
+  "quest.00075A5F9AC120ED.quest_subtitle": "항상 필요",
+  "quest.002163B909070CF8.quest_desc": [
+    "벽 너머에 있어도 특정 블록과 유체의 상세 정보를 볼 수 있습니다.\\n",
+    "{image:atm:textures/questpics/pneumaticcraft/block_tracker.png width:150 height:150 align:center}"
+  ],
+  "quest.00D7BCC68D971A53.quest_desc": [
+    "주변의 생물은 벽 너머에 있어도 자동으로 추적합니다. 공격적인 몹이 나를 노리면 경고가 뜹니다."
+  ],
+  "quest.02643BAD1AE747C6.quest_desc": [
+    "&3고급 액체 압축기&r는 액체 압축기와 똑같이 작동하지만 훨씬 좋습니다!"
+  ],
+  "quest.04BE9F63E6003475.quest_desc": [
+    "&3LPG&r로 녹은 플라스틱을 만들 수 있습니다."
+  ],
+  "quest.0672462DA3599484.quest_subtitle": "512,000mB",
+  "quest.09BA45CBBFB4AE26.quest_desc": [
+    "이 모드의 다음 단계에서는 &3조립 라인&r을 만들어야 합니다. &3조립 라인&r의 핵심은 &3조립 제어기&r입니다.\\n\\n압력은 이곳에 공급합니다."
+  ],
+  "quest.09BA45CBBFB4AE26.quest_subtitle": "항상 필요",
+  "quest.0A912B2E2BE34920.quest_desc": [
+    "원유는 지표에서도 찾을 수 있지만, 시추하면 많이 얻을 수 있습니다. 먼저 &3지진 센서&r로 발밑에 원유가 있는 곳을 찾은 다음, 드릴 파이프를 채운 &3가스 리프트&r로 시추하세요. (작동하려면 압력이 필요합니다.)\\n",
+    "{image:pneumaticcraft:textures/patchouli/oil_pumping.png width:200 height:200 align:right fit:true}"
+  ],
+  "quest.0AEAEA976ED0C470.quest_desc": [
+    "&3충전소&r는 압력으로 &aPneumaticCraft&r의 여러 도구와 장치를 충전합니다."
+  ],
+  "quest.0CC48C2AA553A314.quest_desc": [
+    "&3드릴 비트&r는 공압 착암기에 끼워 씁니다."
+  ],
+  "quest.0D2F5CC96269F9E3.quest_desc": [
+    "PCB를 만드는 다음 단계는 &3에칭 탱크&r와 에칭액을 사용하는 것입니다. 작동하려면 열이 필요합니다."
+  ],
+  "quest.0D31CD79BE6CC8D2.quest_desc": [
+    "일반 빵에는 왜 효모가 필요 없을까요?"
+  ],
+  "quest.0D31CD79BE6CC8D2.quest_subtitle": "모든 문제의 효모",
+  "quest.0D31CD79BE6CC8D2.title": "효모",
+  "quest.0D5015B8FF482D0A.quest_desc": [
+    "진행하려면 &3아마드론 태블릿&r으로 &3아마드론&r에서 몇 가지를 주문해야 합니다. 태블릿으로 상자와 유체 탱크를 Shift+우클릭한 다음, 연결한 보관함에 화폐(에메랄드 등)를 넣고 주문하세요. 아마드론 드론 한 대가 내려와 돈을 가져가고, 다른 한 대가 주문한 물건을 배달합니다.",
+    "",
+    "{image:atm:textures/questpics/pneumaticcraft/amadron_drone.png width:300 height:150 align:center}"
+  ],
+  "quest.0D50BDEFA0319EA1.quest_desc": [
+    "완성품을 출력 상자에 넣습니다."
+  ],
+  "quest.0D50BDEFA0319EA1.quest_subtitle": "항상 필요",
+  "quest.0D9560C8E247F9E7.quest_desc": [
+    "어딘가를 우클릭해 두면 그곳으로 돌아가는 길을 찾을 수 있습니다. 충분히 가깝고 곧바로 갈 수 있으면 경로가 표시됩니다."
+  ],
+  "quest.0F49E9167B5E97C9.quest_desc": [
+    "낙하 피해(방어구 무시)가 주변 몹에게도 똑같이 들어갑니다."
+  ],
+  "quest.0FF050EC1EA6EAED.quest_desc": [
+    "&3유체 호퍼&r는 액체용 호퍼입니다. 파이프를 대신하지는 못합니다."
+  ],
+  "quest.0FF050EC1EA6EAED.quest_subtitle": "파이프가 왜 필요해?",
+  "quest.122EDEC12C9A05D2.quest_desc": [
+    "뭐든 폭발할 수 있다는 말을 깜빡했나요? ...\\n\\n다행히 쉬운 해결책이 있어요! &3보안 업그레이드&r를 기계에 넣으면 폭발하지 않습니다. 넣을 수 있는 기계에는 모두 넣으세요."
+  ],
+  "quest.122EDEC12C9A05D2.quest_subtitle": "쉬운 해결책만 있다면...",
+  "quest.132DF9ECEFFB3B71.quest_desc": [
+    "&3모듈 확장 카드&r는 충전 모듈을 더 좋게 만듭니다."
+  ],
+  "quest.13F68CA518CD287C.quest_desc": [
+    "&3디젤&r로 등유를 더 만들거나 윤활유를 만들 수 있습니다."
+  ],
+  "quest.1427B3AB09510D20.quest_desc": [
+    "미조립 PCB를 축전기 2개, 트랜지스터 2개와 조합해 &3완성 PCB&r를 얻으세요."
+  ],
+  "quest.142C67218BD16867.quest_desc": [
+    "이 &3미니건 탄약&r을 미니건에 장전해 사용하세요."
+  ],
+  "quest.15007DCAF701B361.quest_desc": [
+    "흉갑에 저장된 공기로 인벤토리의 다른 가압 가능 아이템을 충전합니다."
+  ],
+  "quest.15D355EB164EBE68.quest_subtitle": "완성 PCB에 필요",
+  "quest.15D355EB164EBE68.title": "축전기",
+  "quest.187816477B732517.quest_desc": [
+    "&3전송 가젯&r은 블록 사이에 설치할 수 있는 호퍼처럼 작동합니다."
+  ],
+  "quest.21624A6500545C42.quest_desc": [
+    "&3작물 지지대&r를 작물에 설치하면 더 빨리 자랍니다.",
+    "",
+    "{image:atm:textures/questpics/pneumaticcraft/crop_support.png width:200 height:100 align:center}"
+  ],
+  "quest.22572456571C3F8D.quest_desc": [
+    "&3충전 모듈&r은 가리키는 보관함 안에 있는 모든 가압 가능 물건의 압력을 빼냅니다."
+  ],
+  "quest.230463E830D6FFEB.quest_desc": [
+    "플라스틱이 생겼으니 다음 단계는 완성 PCB를 만드는 것입니다. 먼저 압력 챔버에서 &3빈 PCB&r를 만드세요."
+  ],
+  "quest.230463E830D6FFEB.quest_subtitle": "PCB로 가는 길",
+  "quest.2338E5269CA23C91.quest_desc": [
+    "&3네더라이트 드릴 비트&r는 가장 좋은 드릴 비트로, 다이아몬드 드릴 비트보다도 좋습니다."
+  ],
+  "quest.2338E5269CA23C91.quest_subtitle": "이게 제일 좋은 비트예요",
+  "quest.23737103592776C2.quest_desc": [
+    "&3등유 램프&r는 연료로 빛을 내는 훌륭한 광원입니다. 연료로는 등유가 가장 좋습니다."
+  ],
+  "quest.23737103592776C2.quest_subtitle": "메가 횃불은 비교도 안 돼요!",
+  "quest.24042326B4632DD4.quest_desc": [
+    "물류를 시작하려면 &3물류 코어&r를 만드세요. 이 아이템들의 자세한 사용법은 PNC:R 설명서를 읽어 보는 것을 추천합니다."
+  ],
+  "quest.26BEA64C80ECE1A6.quest_desc": [
+    "&3물류 프레임&r은 종류마다 다른 방식의 자동화에 씁니다."
+  ],
+  "quest.2745297337E13E9E.quest_desc": [
+    "&3고급 공기 압축기&r는 공기 압축기와 똑같이 작동하지만 훨씬 좋습니다!"
+  ],
+  "quest.2801B7B6BF61E978.quest_desc": [
+    "&3등유&r는 휘발유를 만들거나 등유 램프의 연료로 쓸 수 있습니다."
+  ],
+  "quest.2801B7B6BF61E978.quest_subtitle": "이런 케로-씬, 본 적 있나요?",
+  "quest.2AED15E3AC0346FE.quest_desc": [
+    "아래는 이 모드 초반에 쓸 수 있는 &3업그레이드&r입니다. &3업그레이드&r에 마우스를 올리고 Shift를 누르면 어디에 쓸 수 있는지 보이고, 다른 아이템에 마우스를 올리고 Shift를 누르면 어떤 업그레이드를 넣을 수 있는지 보입니다.",
+    "",
+    "참고: 부제목은 그 &3업그레이드&r를 최대 몇 개까지 넣을 수 있는지 알려 줍니다."
+  ],
+  "quest.2C5D78630C7AD57F.quest_desc": [
+    "범위를 늘립니다. 어디에 넣느냐에 따라 효과가 다릅니다."
+  ],
+  "quest.2CC56A4F06E53307.quest_desc": [
+    "빈 PCB를 &3UV 라이트 박스&r에 넣어 충전하세요. 압력이 필요하고 햇빛이 닿아야 합니다.",
+    "{image:atm:textures/questpics/pneumaticcraft/uv_charging.png width:300 height:150 align:center}"
+  ],
+  "quest.2CC56A4F06E53307.quest_subtitle": "선글라스는 챙기셨죠?",
+  "quest.2DE7CC686B56881F.quest_desc": [
+    "Mekanism의 방사선을 막아 줍니다."
+  ],
+  "quest.2E8F851A4E98F741.quest_desc": [
+    "&3공압 방어구&r는 그 자체로도 좋지만, 끝내주게 만들려면 업그레이드를 장착해야 합니다. 업그레이드 GUI는 기본 키 'U'로 엽니다. 업그레이드에 따라 압력을 쓰는 것도 있고 쓰지 않는 것도 있습니다.",
+    "",
+    "PneumaticCraft의 다른 도구처럼 &3공압 방어구&r를 업그레이드할 때도 압력이 공급된 충전소가 필요합니다.",
+    "",
+    "참고: 부제목은 그 업그레이드를 최대 몇 개까지 넣을 수 있는지 알려 줍니다."
+  ],
+  "quest.30AD7B15682E4D0E.quest_desc": [
+    "글을 원하는 만큼 담아 표시하는 스마트 표지판입니다. 글자가 항상 타일 안에 들어가도록 크기가 조절됩니다.\\n\\n아무 염료나 들고 우클릭하면 타일 색이 바뀝니다. 테두리와 배경을 따로 칠할 수 있습니다."
+  ],
+  "quest.312331F6DB0CE5F4.quest_desc": [
+    "1단계보다 빠릅니다."
+  ],
+  "quest.31BCE63F5E016323.quest_desc": [
+    "&3태양열 압축기&r는 햇빛으로 압력을 만들며, 온도가 높을수록 압력을 더 많이 만듭니다.\\n\\n다만 너무 뜨거워지면 고장 나서 수리해야 하니 조심하세요."
+  ],
+  "quest.31BCE63F5E016323.quest_subtitle": "내 손바닥 안에...",
+  "quest.31BCE63F5E016323.title": "태양으로 만드는 압력",
+  "quest.32C3E14578D48E6C.quest_desc": [
+    "일반 &3압력 튜브&r와 같지만, 압력을 10 bar까지 견딥니다."
+  ],
+  "quest.3334D15766A47A46.quest_desc": [
+    "레이저 조립 프로그램을 쓰면 &3미조립 PCB&r를 더 빨리 생산할 수 있습니다. 입력 상자에 빈 PCB를 넣고 압력을 공급한 뒤 기다리면 됩니다."
+  ],
+  "quest.36D72D759C4E8823.quest_desc": [
+    "어쩌면 좀 너무 빠를지도 몰라요."
+  ],
+  "quest.371A34B297C8A8EF.quest_desc": [
+    "PneumaticCraft는 압력이 전부인 모드예요! 이 퀘스트가 모드의 모든 것을 다루지는 않지만, 그래도 많이 다룹니다! JEI를 확인하고, 툴팁과 PNC:R 설명서를 꼭 읽어 보세요. 모두 아주 유용합니다.\\n\\n시작하려면 &3압축 철 주괴&r를 만들어야 합니다! 가장 쉬운 방법은 땅에 구덩이를 파고 철 주괴(또는 블록)를 던져 넣은 다음 TNT로 터뜨리는 것입니다!\\n\\n몇 개는 폭발에 날아갈 수도 있지만, 그 정도 위험은 감수해야죠!"
+  ],
+  "quest.371A34B297C8A8EF.title": "PneumaticCraft: Repressurized",
+  "quest.39F142224D5210A9.quest_desc": [
+    "&3바이오디젤&r로 &3윤활유&r와 &3녹은 플라스틱&r을 만들 수 있습니다."
+  ],
+  "quest.3A9AC6AB4407DC32.quest_desc": [
+    "제작법마다 필요한 부품이 다르지만, &3조립 라인&r은 모든 부품을 갖춰 설치해 둘 수 있습니다. 아래 그림은 어디에나 쓸 수 있는 간단한 &3조립 라인&r 구성입니다. 각 부품의 중요한 정보는 각 퀘스트에서 확인하세요.\\n\\n속도 업그레이드를 넣으면 훨씬 빨라집니다!"
+  ],
+  "quest.3CFE522A4B7CC2EC.quest_desc": [
+    "&3강화 상자&r는 36칸짜리 방폭 상자입니다. 두 상자를 합쳐 큰 상자로 만들 수는 없으며, 셜커 상자처럼 내용물을 보존합니다.",
+    "{image:atm:textures/questpics/pneumaticcraft/reinforced_chest_ui.png width:200 height:100 align:center}"
+  ],
+  "quest.3CFE522A4B7CC2EC.quest_subtitle": "흔한 상자보다 좋아요",
+  "quest.3D819550074CA376.quest_desc": [
+    "아이템은 다시 집어 가기 전에 여기에 놓여야 합니다."
+  ],
+  "quest.3E16CF590C911129.quest_desc": [
+    "&3공기 압축기&r는 압력을 만드는 쉬운 방법입니다. 태울 수 있는 아이템을 넣고 마법 같은 일이 벌어지는 걸 지켜보세요! (처음에는 3개 이상 만드는 것을 추천합니다.)"
+  ],
+  "quest.3E16CF590C911129.title": "압력 만들기",
+  "quest.3F9CCCFEF4E84166.quest_desc": [
+    "열 생산량을 늘리려면 볼텍스 튜브의 차가운 쪽에 &3방열판&r을 설치하세요."
+  ],
+  "quest.3F9CCCFEF4E84166.quest_subtitle": "열을 더",
+  "quest.3F9CCCFEF4E84166.title": "열 생산 늘리기",
+  "quest.40924F0D64253A38.quest_desc": [
+    "아이템을 내보낼 수 있게 됩니다."
+  ],
+  "quest.40F634AC38F42B88.quest_desc": [
+    "압력을 옮기려면 &3압력 튜브&r가 필요합니다. 무슨 압력이냐고요? 퀘스트를 계속 진행하면 어디에 쓰는지 알게 됩니다."
+  ],
+  "quest.40F634AC38F42B88.title": "압력 옮기기",
+  "quest.423B8DA485C1308C.quest_desc": [
+    "&3휘발유&r로 LPG를 만들 수 있습니다."
+  ],
+  "quest.42951D14ADCD9332.quest_desc": [
+    "나리, 으깬 완두콩이랑 콩 올린 토스트도 곁들여 주시겠어요?"
+  ],
+  "quest.42951D14ADCD9332.quest_subtitle": "피시 앤 칩스 좀 드실래요?",
+  "quest.43CDC28DC56BB3E2.quest_subtitle": "128,000mB",
+  "quest.43EF5513A1C52A37.quest_desc": [
+    "&3열공압 처리기&r로 녹은 플라스틱을 만듭니다. LPG와 석탄, 열을 공급하기만 하면 됩니다."
+  ],
+  "quest.43EF5513A1C52A37.quest_subtitle": "이름은 길수록 좋죠",
+  "quest.440B1E1D4951F808.quest_desc": [
+    "&3스마트 상자&r는 72칸짜리 방폭 상자입니다. 모든 설정이 가능한 전방향 호퍼가 내장되어 있고 업그레이드 슬롯도 있습니다. 두 상자를 합쳐 큰 상자로 만들 수는 없으며, 셜커 상자처럼 내용물을 보존합니다.",
+    "{image:atm:textures/questpics/pneumaticcraft/smart_chest_ui.png width:200 height:100 align:center}"
+  ],
+  "quest.440B1E1D4951F808.quest_subtitle": "상자계의 모범생",
+  "quest.456B9DD108CF340F.quest_desc": [
+    "속도를 높입니다."
+  ],
+  "quest.456B9DD108CF340F.quest_subtitle": "빠르다, 빨라!",
+  "quest.461C8F1E88AA58D9.quest_desc": [
+    "PneumaticCraft 액체가 든 양동이를 쓰는 제작법에 이 탱크를 대신 쓸 수 있습니다.\\n\\n&3유체 탱크&r를 다른 &3유체 탱크&r 위에 놓고 렌치로 연결하면 하나의 큰 탱크가 됩니다.\\n",
+    "{image:pneumaticcraft:textures/patchouli/small_tanks.png width:250 height:250 align:center fit:true}"
+  ],
+  "quest.461C8F1E88AA58D9.quest_subtitle": "32,000mB",
+  "quest.46BE62C20C720D10.quest_desc": [
+    "조각된 호박을 쓴 것처럼 엔더맨이 화내지 않습니다."
+  ],
+  "quest.482E558BCFEE6B7E.quest_desc": [
+    "&3건축 벽돌&r은 멋진 건축 블록이지만, 밟으면 아프니 조심하세요. 다시 조합하면 매끈해집니다."
+  ],
+  "quest.482E558BCFEE6B7E.quest_subtitle": "이걸 밟았을 때보다 아픈 건 없어요",
+  "quest.495DCA49B4E80852.quest_desc": [
+    "&3미니건&r은 압력과 탄약이 있어야 작동하는 총입니다. 자세한 내용은 툴팁을 읽어 보세요."
+  ],
+  "quest.4B4F5341D6DBDD19.quest_desc": [
+    "물속에서도 숨이 유지됩니다. 공기 방울이 5개까지 줄어들면 다시 채워집니다! 물속에서 훨씬 잘 보이게도 해 줍니다!"
+  ],
+  "quest.4C0D00B5305117A1.quest_desc": [
+    "&3감시 포탑&r은 원하는 곳에 설치해, 범위에 들어온 몹이나 플레이어를 공격하도록 설정할 수 있습니다. 미니건 탄약만 있으면 됩니다.",
+    "",
+    "{image:pneumaticcraft:textures/patchouli/sentry_turret.png width:100 height:100 align:left fit:true}"
+  ],
+  "quest.4C0D00B5305117A1.quest_subtitle": "빵야 빵야 (손 안 대고)",
+  "quest.4CA17B0A80020B2F.quest_desc": [
+    "&3휴대용 압력계&r는 기계의 추가 정보를 보여 줍니다."
+  ],
+  "quest.4E1E31EDD544EE10.quest_subtitle": "64,000mB",
+  "quest.4F5348D0C83C3B0D.quest_desc": [
+    "&3태양 전지&r는 태양열 압축기를 만드는 데 씁니다."
+  ],
+  "quest.4F5348D0C83C3B0D.quest_subtitle": "태양의 전지",
+  "quest.4F5348D0C83C3B0D.title": "태양 전지",
+  "quest.4FCC20D9F8F87B2F.quest_desc": [
+    "&3공압 렌치&r는 기계와 튜브를 옮기거나 부술 때 씁니다."
+  ],
+  "quest.4FCC20D9F8F87B2F.quest_subtitle": "공구 얘기 좀 돌려 볼까요!",
+  "quest.520EFA7F446AFBF2.quest_desc": [
+    "&3윤활유&r는 드릴 비트를 만드는 데 씁니다."
+  ],
+  "quest.521656D425E2FDBA.quest_desc": [
+    "2단계보다도 더 빠릅니다."
+  ],
+  "quest.52D3697F1F5625C7.quest_desc": [
+    "&3에칭액&r은 압력 챔버에서 녹은 플라스틱과... 몇 가지 다른 재료로 만듭니다. 에칭 탱크에서 사용합니다."
+  ],
+  "quest.52D3697F1F5625C7.quest_subtitle": "묻지 마세요...",
+  "quest.5303509A1C2B1CCD.quest_desc": [
+    "&3공압 착암기&r는 압력으로 채굴합니다. 업그레이드하면 굉장해집니다!"
+  ],
+  "quest.53518D4ED99A242F.quest_desc": [
+    "&3위장 도포기&r로 PneumaticCraft 기계를 다른 블록처럼 위장할 수 있습니다."
+  ],
+  "quest.54169B69725C49DF.quest_desc": [
+    "녹은 플라스틱을 땅에 붓거나, 열 프레임을 붙인 상자에 담아 두면 &3플라스틱 시트&r가 됩니다!"
+  ],
+  "quest.5A0860631323B5E3.quest_desc": [
+    "&3밀가루&r로 만듭니다. 연어 튀김과 사워도우 빵의 재료입니다."
+  ],
+  "quest.5A0860631323B5E3.quest_subtitle": "반죽 좀 아시네요",
+  "quest.5A9D6672385D3D82.quest_desc": [
+    "업그레이드를 만들 때 청금석을 4개 대신 1개만 씁니다."
+  ],
+  "quest.5A9D6672385D3D82.quest_subtitle": "청금석 절약",
+  "quest.5AEE86EB39FD4087.quest_desc": [
+    "&3볼텍스 튜브&r는 압축 공기를 뜨거운 공기와 차가운 공기로 나눕니다. 차가운 공기는 파란색 쪽으로, 뜨거운 공기는 빨간색 쪽으로 갑니다."
+  ],
+  "quest.5B9F933ECD6B24FD.quest_desc": [
+    "2단계보다 더 높이 점프할 수 있습니다."
+  ],
+  "quest.5C7D9BCDF19B86BD.quest_desc": [
+    "폭발하지 않게 막아 줍니다."
+  ],
+  "quest.5C7D9BCDF19B86BD.quest_subtitle": "안전 확보!",
+  "quest.5D64250B940BC8FD.quest_desc": [
+    "압축 철로 &3압축 철 방어구&r를 만들 수 있습니다. 철 방어구와 같지만 방어 강도와 밀치기 저항이 더 높습니다.\\n\\n직접 만들 수도 있고, 전리품 상자에서도 흔히 나옵니다."
+  ],
+  "quest.5D7B34761E8FD212.quest_desc": [
+    "&3정전기 압축기&r는 벼락을 맞으면 압력을 대량으로 만듭니다.\\n\\n자세한 내용은 JEI의 \"정보\" 탭을 확인하세요.\\n",
+    "{image:pneumaticcraft:textures/patchouli/electrostatic_compressor.png width:100 height:100 align:left fit:true}"
+  ],
+  "quest.5D7B34761E8FD212.title": "번개로 만드는 압력",
+  "quest.5E71F8A046C60346.quest_desc": [
+    "PneumaticCraft로는 전력을 못 만든다고 누가 그러던가요?\\n\\n&3공압 다이너모&r는 압력을 FE로 바꿔 줍니다. 작동 방식은 툴팁이나 PNC:R 설명서를 읽어 확인하세요."
+  ],
+  "quest.5E71F8A046C60346.quest_subtitle": "압력 = 전력",
+  "quest.5E71F8A046C60346.title": "전력 생산",
+  "quest.602C3E88D96F8843.quest_desc": [
+    "충전된 빈 PCB를 에칭액이 든 에칭 탱크에 넣고 열을 가하면 &3미조립 PCB&r를 얻습니다."
+  ],
+  "quest.602C3E88D96F8843.quest_subtitle": "거의 다 왔어요!",
+  "quest.61AD2207E770CD7F.quest_desc": [
+    "더 먼 곳의 아이템과 경험치를 주울 수 있습니다."
+  ],
+  "quest.61B479079DC1C69C.quest_desc": [
+    "1단계보다 더 높이 점프할 수 있습니다."
+  ],
+  "quest.61BA2932EC86DA2E.quest_desc": [
+    "아주 높이 점프할 수 있습니다."
+  ],
+  "quest.63F6F4EBCEB914B0.quest_desc": [
+    "&3압력 챔버&r는 &3압력 챔버 벽&r으로 만드는 중요한 멀티블록 구조물입니다(면은 &3압력 챔버 유리&r로 바꿀 수 있습니다). 크기는 최소 3x3x3, 최대 5x5x5입니다. 이 퀘스트를 완료하려면 5x5x5에 필요한 만큼의 블록이 있어야 합니다.\\n\\n압력 챔버를 쓰려면 앞서 만든 &3압력 튜브&r로 &3압력 챔버 밸브&r에 압력을 공급해야 합니다. 압력 챔버 밸브에는 보안 업그레이드도 잊지 말고 넣으세요. &l제작법마다 필요한 압력이 다릅니다&r.\\n\\n압력 챔버에 아이템을 넣고 빼려면 &3압력 챔버 인터페이스&r가 필요합니다. 바깥쪽이 파란색이면 아이템 입력용이고, 금색이면 출력용입니다. 아무 면에나 하나씩 설치하세요."
+  ],
+  "quest.649167FC31EB916E.quest_desc": [
+    "&3식물성 기름&r은 작물이나 씨앗을 &3열공압 처리기&r에 넣어 만들 수 있습니다."
+  ],
+  "quest.649167FC31EB916E.quest_subtitle": "더 좋은 기름",
+  "quest.64D34A6C3487C5DF.quest_desc": [
+    "&3공중 인터페이스&r는 가압 가능한 물건에 압력을 다시 채워 줍니다. 이제 따로 충전하지 않고도 공압 방어구를 쓸 수 있어요!\\n\\n&6ATM의 별&r을 만들려면 이것이 하나 필요합니다."
+  ],
+  "quest.64E2E05B228EA53E.quest_desc": [
+    "&3고급 압력 튜브&r는 압력을 20 bar까지 견디는 최고의 압력 튜브입니다!\\n\\n그 자체로도 정말 멋지지만, 더 멋진 제작법의 재료로도 쓰입니다."
+  ],
+  "quest.64E2E05B228EA53E.quest_subtitle": "차원이 달라요!",
+  "quest.657DB994B029F61C.quest_desc": [
+    "특정 유체가 담긴 보관함에 &3열 프레임&r을 붙이고 충분히 차갑게 만들면 유체가 아이템으로 바뀝니다.",
+    "",
+    "녹은 플라스틱은 플라스틱이 됩니다.",
+    "물은 얼음이 됩니다.",
+    "용암은 흑요석이 됩니다."
+  ],
+  "quest.65E2AF881709C896.quest_desc": [
+    "가장 중요한 재료 중 하나는 &3강화석&r입니다. 압축 철과 일반 돌로 32개를 만드는 것부터 시작하세요."
+  ],
+  "quest.65E2AF881709C896.quest_subtitle": "아주 많이 필요할 거예요",
+  "quest.65E2AF881709C896.title": "강화석",
+  "quest.6674270897997BF7.quest_desc": [
+    "평소보다 높이 점프하고 몸이 통통 튀어 더 빨리 이동할 수 있습니다.\\n\\n이 업그레이드들은 레깅스에 한 번에 한 단계만 장착할 수 있습니다."
+  ],
+  "quest.681A3F31FB242555.quest_desc": [
+    "&3에탄올&r로 바이오디젤을 만들 수 있습니다."
+  ],
+  "quest.68F92455A9483AD6.quest_desc": [
+    "이 퀘스트는 제트 부츠를 써 본 사람에게만 보입니다.\\n\\n제트 부츠를 쓰면서 안 다치는 방법은 없어요. 시도조차 하지 마세요..."
+  ],
+  "quest.68F92455A9483AD6.quest_subtitle": "겉날개가 어려운 줄 알았나요?",
+  "quest.6B1C06C753C10E44.quest_desc": [
+    "&3물류 설정기&r로 물류 프레임과 전송 가젯을 설정합니다."
+  ],
+  "quest.6CA01DCE1F4A0EC3.quest_desc": [
+    "모드의 다음 단계로 가려면 &3원유&r를 모아야 합니다. 원유는 오버월드 지표에 자연적으로 생성됩니다."
+  ],
+  "quest.6D124ACF4AE80490.quest_desc": [
+    "마이크로미사일이 있으면 멀리서도 폭발을 일으킬 수 있어요! 이제 아무도 못 도망갑니다!\\n\\n&6ATM의 별&r을 만드는 데 필요합니다."
+  ],
+  "quest.6D124ACF4AE80490.quest_subtitle": "멀리서 폭발을 쏘세요!",
+  "quest.6EB53CDCB80D4B66.quest_desc": [
+    "&3공압 문&r은 자동문이며, 나에게만 열리도록 만들 수도 있습니다!",
+    "",
+    "{image:pneumaticcraft:textures/patchouli/pneumatic_door.png width:200 height:200 align:right fit:true}"
+  ],
+  "quest.7040CA41C0A3C2F2.quest_desc": [
+    "&3PCB 설계도&r, 에메랄드 8개에 지금 판매 중! (기간 한정)",
+    "{@pagebreak}",
+    "(새 페이지 자리표시자 텍스트)"
+  ],
+  "quest.7040CA41C0A3C2F2.title": "&9PCB 설계도",
+  "quest.715B86DC82EA636B.quest_desc": [
+    "&3액체 압축기&r는 특정 액체로 압력을 만듭니다. 양동이를 들고 기계를 우클릭하거나, 파이프로 유체를 주입하거나, GUI의 맨 위 슬롯에 양동이를 넣어 연료를 공급합니다.",
+    "",
+    "{image:pneumaticcraft:textures/gui/gui_liquid_compressor.png width:200 height:200 align:center fit:true}"
+  ],
+  "quest.715B86DC82EA636B.title": "액체로 만드는 압력",
+  "quest.7177E49BF9ECA5CF.quest_desc": [
+    "&3열 압축기&r는 열로 압력을 만듭니다! 한쪽에 뜨거운 것을, 다른 쪽에 차가운 것을 두면 압력이 생깁니다.",
+    "",
+    "{image:pneumaticcraft:textures/patchouli/thermal_compressor.png width:100 height:100 align:left fit:true}"
+  ],
+  "quest.7177E49BF9ECA5CF.title": "열로 만드는 압력",
+  "quest.718DABA6C9E5982A.quest_desc": [
+    "착용하면 야간 투시 효과를 얻습니다."
+  ],
+  "quest.72C09FD89C28B1EC.quest_desc": [
+    "이번에 만들 &3정유기&r는 &3정유기 제어기&r 1개(아래)와 &3정유기 출력부&r 네 개(위)로 이루어진 1x1x5 멀티블록입니다. 작동하려면 원유와 열을 공급해야 합니다. 디젤, 등유, 휘발유, LPG가 생산됩니다. 옆면에 &3단열재&r를 붙이면 온기를 유지하는 데 도움이 됩니다.",
+    "",
+    "{image:atm:textures/questpics/pneumaticcraft/oil_refinery.png width:300 height:150 align:center}"
+  ],
+  "quest.72C09FD89C28B1EC.quest_subtitle": "이제 좀 진전이 있네요",
+  "quest.7386A8433698946C.quest_desc": [
+    "아이템을 선택하면 이 업그레이드가 주변 상자나 바닥에서 그 아이템을 찾아 줍니다. 상자 안을 찾으려면 블록 추적기 업그레이드가, 바닥에서 찾으려면 엔티티 추적기 업그레이드가 필요합니다.\\n",
+    "{image:atm:textures/questpics/pneumaticcraft/item_search_upgrade.png width:200 height:200 align:center}"
+  ],
+  "quest.7395B41685F4BC1A.quest_desc": [
+    "&3플럭스 압축기&r는 전력으로 엄청난 압력을 만들 수 있습니다. FE를 공급하기만 하면 압력이 생깁니다. FE가 넉넉하다면 아마 가장 쉽게 압력을 만드는 방법입니다."
+  ],
+  "quest.7395B41685F4BC1A.quest_subtitle": "전력 = 압력",
+  "quest.7395B41685F4BC1A.title": "전력으로 만드는 압력",
+  "quest.74015945716FD10A.quest_desc": [
+    "이 &3전방향 호퍼&r는 어느 면으로든 아이템을 넣을 수 있고, 업그레이드하면 일반 호퍼보다 훨씬 빨라집니다! 파이프까지는 필요 없을 때 좋습니다."
+  ],
+  "quest.74AE214747A3DB1A.quest_desc": [
+    "물건이 담을 수 있는 압력을 늘립니다."
+  ],
+  "quest.74AE214747A3DB1A.quest_subtitle": "압력을 더 올려요!",
+  "quest.75D3F3C1D4A3EAA2.quest_desc": [
+    "볼텍스 튜브에서 만든 열을 옮기려면 &3열 파이프&r를 만드세요."
+  ],
+  "quest.75D3F3C1D4A3EAA2.quest_subtitle": "옮길 열이 생겼어요 :)",
+  "quest.75D3F3C1D4A3EAA2.title": "열 옮기기",
+  "quest.762B8309E1A31B99.quest_desc": [
+    "업그레이드 하나마다 방어 +0.5, 방어 강도 +1이 추가됩니다."
+  ],
+  "quest.7770F0D62457096D.quest_desc": [
+    "이 퀘스트에서는 드론을 다루지 않지만, 드론은 정말 굉장해요! 관심이 있다면 한번 써 보세요."
+  ],
+  "quest.795143471F31A64A.quest_subtitle": "레이저 제작법에 필요",
+  "quest.7953C87C488A2AF7.quest_desc": [
+    "아이언맨처럼 날 수 있습니다.\\n\\n이 업그레이드들은 부츠에 한 번에 한 단계만 장착할 수 있습니다. 단계가 높을수록 압력을 더 많이 씁니다.\\n\\n만들기만 하지 말고 꼭 써 보세요."
+  ],
+  "quest.7B2008977702D0C8.quest_desc": [
+    "공기 압축기가 만든 압력은 갈 곳이 없으면 그냥 사라집니다. 압력을 만들기 전에 압력이 갈 곳이 있는지 확인하세요."
+  ],
+  "quest.7BFC24607189B6D0.quest_desc": [
+    "수영 속도가 빨라집니다."
+  ],
+  "quest.7BFE7DAF18981843.quest_subtitle": "드릴 제작법에 필요",
+  "quest.7D6B4AEF806AF62E.quest_desc": [
+    "100% 너무 빨라요! 죽지 않게 조심하세요!"
+  ],
+  "quest.7D81F2381516204D.quest_subtitle": "완성 PCB에 필요",
+  "quest.7FB12EC3A5888123.quest_desc": [
+    "&3튜브 접합부&r를 쓰면 압력 튜브를 더 여러 방향으로 뻗을 수 있어, 압력이 가는 길을 더 자유롭게 조절할 수 있습니다."
+  ],
+  "quest.7FB12EC3A5888123.quest_subtitle": "아니, 이쪽이라니까요!",
+  "task.25FF884779D98BAD.title": "건축 벽돌™"
+}

@@ -1,7 +1,7 @@
 {
   "block.pneumaticcraft.plastic": "녹은 플라스틱",
   "fluid_type.pneumaticcraft.plastic": "녹은 플라스틱",
-  "gui.tooltip.block.pneumaticcraft.thermopneumatic_processing_plant": "열공압 처리 공장은 유체를 다른 유체로 가공합니다. LPG와 석탄으로 녹은 플라스틱을 만들 수 있으며, 무거운 연료를 가벼운 연료로 분해할 수도 있습니다. 디젤은 등유로, 등유는 휘발유로, 휘발유는 LPG로 바꿀 수 있습니다.",
+  "gui.tooltip.block.pneumaticcraft.thermopneumatic_processing_plant": "열공압 처리기는 유체를 다른 유체로 가공합니다. LPG와 석탄으로 녹은 플라스틱을 만들 수 있으며, 무거운 연료를 가벼운 연료로 분해할 수도 있습니다. 디젤은 등유로, 등유는 휘발유로, 휘발유는 LPG로 바꿀 수 있습니다.",
   "item.pneumaticcraft.plastic_bucket": "녹은 플라스틱 양동이",
-  "pneumaticcraft.advancement.plastic.desc": "TPP에 LPG와 석탄을 넣어 녹은 플라스틱을 만들어 세상에 쏟아 붓는다."
+  "pneumaticcraft.advancement.plastic.desc": "TPP에 LPG와 석탄을 넣어 녹은 플라스틱을 만든 다음 월드에 부으세요."
 }

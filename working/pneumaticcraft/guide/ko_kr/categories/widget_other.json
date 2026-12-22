@@ -1,6 +1,6 @@
 {
-  "name": "기타 위젯",
-  "description": "다른 카테고리 중 어느 것에도 적용되지 않는 위젯입니다.",
+  "name": "기타 퍼즐 조각",
+  "description": "다른 분류에 속하지 않는 퍼즐 조각입니다.",
   "icon": "pneumaticcraft:textures/progwidgets/comment_piece.png",
   "parent": "pneumaticcraft:programming",
   "sortnum": 4

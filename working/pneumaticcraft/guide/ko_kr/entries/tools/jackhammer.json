@@ -1,5 +1,5 @@
 {
-  "name": "공압식 착암기",
+  "name": "공압 착암기",
   "icon": "pneumaticcraft:jackhammer[pneumaticcraft:air=120000]",
   "category": "pneumaticcraft:tools",
   "advancement": "pneumaticcraft:plastic",
@@ -7,7 +7,7 @@
     {
       "type": "spotlight",
       "item": "pneumaticcraft:jackhammer",
-      "text": "$(item)공압식 착암기/$는 $(l:base_concepts/pressure)압력/$으로 모든 종류의 블록을 같은 효율로 부수는 다용도 채굴 도구입니다. $(l:machines/charging_station)충전소/$에서 $(l:base_concepts/upgrades#speed)속도 업그레이드/$로 채굴 속도를, $(l:base_concepts/upgrades#volume)용량 업그레이드/$로 공기 용량을 늘릴 수 있습니다."
+      "text": "$(item)공압 착암기/$는 $(l:base_concepts/pressure)압력/$으로 모든 종류의 블록을 같은 효율로 부수는 다용도 채굴 도구입니다. $(l:machines/charging_station)충전소/$에서 $(l:base_concepts/upgrades#speed)속도 업그레이드/$로 채굴 속도를, $(l:base_concepts/upgrades#volume)용량 업그레이드/$로 공기 용량을 늘릴 수 있습니다."
     },
     {
       "type": "text",
@@ -29,12 +29,12 @@
     {
       "type": "spotlight",
       "item": "minecraft:enchanted_book",
-      "title": "마법",
+      "title": "마법 부여",
       "text": "착암기는 $(thing)마법 부여대/$에서 일반적인 방법으로 마법을 부여할 수 없지만, GUI에서 $(thing)섬세한 손길/$이나 $(thing)행운/$ 마법이 붙은 책을 넣을 수 있습니다. 위쪽 가운데 책 슬롯에 넣은 책의 마법이 착암기에 적용됩니다."
     },
     {
       "type": "text",
-      "title": "마법 (계속)",
+      "title": "마법 부여(계속)",
       "text": "필요에 따라 섬세한 손길 책과 행운 책을 쉽게 바꿔 쓸 수 있습니다.$(p)원하는 책을 얻기 어렵다면 $(l:manufacturing/pressure_chamber)압력 챔버/$로 도구의 마법을 추출해 책에 옮길 수 있다는 점을 기억하세요."
     },
     {

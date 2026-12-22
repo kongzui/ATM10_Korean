@@ -6,12 +6,12 @@
   "pages": [
     {
       "type": "text",
-      "text": "이는 특수 구성 요소에서 $(l:machines/security_station)보안 스테이션/$를 해킹하려고 할 때만 사용됩니다. 이것은 만들 수 없으며, 던전의 전리품이나 (드물게) 마을 사람과의 거래에서만 발견됩니다."
+      "text": "$(l:machines/security_station)보안 스테이션/$을 해킹할 때만 쓰는 특수 부품입니다. 제작할 수 없으며, 던전 전리품으로 얻거나 (드물게) 주민과 거래해 얻습니다."
     },
     {
       "type": "spotlight",
       "item": "pneumaticcraft:stop_worm",
-      "text": "해킹 중에 $(thing)STOP! Worm/$를 적용하면 스테이션의 $(l:components/network_components#diagnostic)진단 서브 루틴/$가 일시적으로 정지하고 추적 할 수 없습니다."
+      "text": "해킹 중에 $(thing)STOP! 웜/$을 사용하면 스테이션의 $(l:components/network_components#diagnostic)진단 서브루틴/$이 잠시 멈춰 추적당하지 않습니다."
     }
   ]
 }

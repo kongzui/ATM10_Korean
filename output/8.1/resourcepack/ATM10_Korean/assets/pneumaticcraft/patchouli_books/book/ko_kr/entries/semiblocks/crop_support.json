@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(thing)crop/$를 사용하여 농지에 배치하면 해당 작물의 성장 속도가 향상됩니다. $(thing)녹색 입자/$는 $(item)자르기 지지대/$가 성장 속도를 높일 때 표시하기 위해 방출됩니다.$(p)$(item)자르기 지지대/$를 제거하려면 아래에 있는 블록을 부수거나 $(thing)sneak-right-click/$ $(l:tools/logistics_configurator)물류 설정기/$ 또는 다른 $(item)작물 지지대/$가 있는 블록."
+      "text": "$(thing)작물/$이 심긴 경작지에 설치하면 작물이 더 빨리 자랍니다. $(item)작물 지지대/$가 성장을 앞당길 때는 $(thing)초록색 입자/$가 나타납니다.$(p)$(item)작물 지지대/$를 제거하려면 아래 블록을 부수거나, $(l:tools/logistics_configurator)물류 설정기/$ 또는 다른 $(item)작물 지지대/$를 들고 $(thing)웅크린 채 우클릭/$하세요."
     },
     {
       "type": "crafting",
