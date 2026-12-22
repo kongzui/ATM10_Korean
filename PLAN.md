@@ -9,12 +9,22 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
+## 재검수 8순위 재점검 · Mekanism 계열 · 게임 적용 완료, 배포 대기
+
+- [x] 언어 5,216키 중 564키, 퀘스트 468키 중 138키, Ponder 9파일 중 5파일 14줄 수정.
+- [x] 딱딱해진 농담 말투, 뜻이 틀린 설명, 화면과 다른 이름, 설정 화면 문장 틀 정리.
+- [x] `중력 조작 기구`·`자력 기구`를 모드 내장 한국어로 되돌림.
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 13파일 선택 적용.
+- [ ] 1·9순위 퀘스트의 농담 말투를 다시 볼지, 8.1-stable.21을 만들지 사용자와 결정.
+
+[재검수 보고](versions/8.1/reports/quality_rereview_mekanism_2.md).
+
 ## 재검수 7순위 재점검 · Applied Energistics 2와 애드온 · 게임 적용 완료, 배포 대기
 
 - [x] 언어 2,099키 중 139키, 퀘스트 266키 중 45키, 가이드 223파일 중 86파일 209곳 수정.
 - [x] 딱딱해진 농담 말투, 빠진 문장, 깨져 보이던 수량 표시와 갈린 이름 정리.
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 95파일 선택 적용.
-- [ ] 단계 B의 마지막 일인 Mekanism 재점검.
+- [x] 단계 B의 마지막 일인 Mekanism 재점검 진행.
 
 [재검수 보고](versions/8.1/reports/quality_rereview_ae2_2.md).
 
@@ -23,7 +33,7 @@
 - [x] 언어 735키 중 261키, 퀘스트 254키 중 54키와 Apotheosis 퀘스트 1키 수정.
 - [x] `용검`·`원자로 안정기`처럼 갈린 이름과 뒤바뀐 수치·오역 정리.
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 3파일 선택 적용.
-- [x] 단계 B의 AE2 재점검 진행. Mekanism 재점검은 남음.
+- [x] 단계 B의 AE2·Mekanism 재점검 진행.
 
 [재검수 보고](versions/8.1/reports/quality_rereview_draconic.md).
 
@@ -113,7 +123,8 @@
 - [x] 언어 1,398키, 퀘스트 296키, KubeJS 1줄 수정. 기초 전력 퀘스트의 `에틸렌`을 `에텐`으로 연동.
 - [x] 워커끼리 갈린 용어(Fluid·모듈 이름·Injection 등)를 오케스트레이터가 정해 용어집에 16개 기록.
 - [x] 재검수·누적 전체 검증, stable.17 ZIP 두 개 생성, 게임 종료 상태에서 12파일 선택 적용.
-- [ ] Mekanism Ponder 스크립트 표기 정리, 보고서의 남은 확인 항목, 게임 화면 확인.
+- [x] 재점검에서 Mekanism Ponder 표기와 보고서의 남은 확인 항목 정리.
+- [ ] 게임 화면 확인.
 
 [재검수 보고](versions/8.1/reports/quality_rereview_mekanism.md). 다음 계열은 9순위 Mystical Agriculture였어요.
 

@@ -6,7 +6,7 @@ Ponder.registry((allthemods) => {
 	'mekanism:sps_casing',
 	'mekanism:sps_port',
 	'mekanism:supercharged_coil'])
-	.scene('sps','Mekanism: 초임계 위상 변환기(SPS)', 'kubejs:sps',
+	.scene('sps','Mekanism: 초임계 상전이 장치(SPS)', 'kubejs:sps',
 
 	(scene, util) => {
 

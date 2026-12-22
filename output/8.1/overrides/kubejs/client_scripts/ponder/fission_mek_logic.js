@@ -12,7 +12,7 @@ Ponder.registry((allthemods) => {
 			scene.world.setBlock([2, 3, 2], 'mekanismgenerators:reactor_glass', false);
             scene.idle(20);
 
-			scene.text(60, '로직 어댑터를 사용하면 레드스톤으로 반응기를 제어할 수 있습니다.', [2.5, 1.5, 2]).placeNearTarget().attachKeyFrame();
+			scene.text(60, '로직 어댑터를 사용하면 레드스톤으로 핵분열로를 제어할 수 있습니다.', [2.5, 1.5, 2]).placeNearTarget().attachKeyFrame();
 			scene.idle(80)
 
 
@@ -21,13 +21,13 @@ Ponder.registry((allthemods) => {
 			scene.idle(70);
 
 
-			scene.text(80, '두 개를 사용하면 특정 조건에서 반응기를 정지하는 안전장치를 구성할 수 있습니다.', [2.5, 3.5, 2]).placeNearTarget().attachKeyFrame();
+			scene.text(80, '두 개를 사용하면 특정 조건에서 핵분열로를 정지하는 안전장치를 만들 수 있습니다.', [2.5, 3.5, 2]).placeNearTarget().attachKeyFrame();
 			scene.world.setBlock([2, 3, 2], 'mekanismgenerators:fission_reactor_logic_adapter', true);
             scene.idle(90);
 
-			scene.text(60, '이 어댑터는 가동으로 설정하세요.', [2.5, 3.5, 2]).placeNearTarget().attachKeyFrame();
+			scene.text(60, '이 어댑터는 ‘활성화’로 설정하세요.', [2.5, 3.5, 2]).placeNearTarget().attachKeyFrame();
 			scene.idle(60);
-			scene.text(60, '이 어댑터는 심각한 피해로 설정하세요.', [2.5, 1.5, 2]).placeNearTarget().attachKeyFrame();
+			scene.text(60, '이 어댑터는 ‘손상 심각’으로 설정하세요.', [2.5, 1.5, 2]).placeNearTarget().attachKeyFrame();
 			scene.idle(70);
 
 			scene.world.showSection([2, 0, 0], Facing.down);
@@ -37,7 +37,7 @@ Ponder.registry((allthemods) => {
 			scene.world.showSection([2, 1, 1], Facing.down);
 			scene.idle(5);
 
-			scene.text(60, '반응기가 심각한 피해를 입으면 레드스톤 신호를 출력합니다.', [2.5, 1.5, 2]).placeNearTarget().attachKeyFrame();
+			scene.text(60, '핵분열로의 손상이 심각해지면 레드스톤 신호를 출력합니다.', [2.5, 1.5, 2]).placeNearTarget().attachKeyFrame();
 			scene.idle(10);
 			scene.idle(60);
 
@@ -47,7 +47,7 @@ Ponder.registry((allthemods) => {
 			scene.world.showSection([2, 3, 1], Facing.down);
 			scene.idle(20);
 
-			scene.text(80, '이 신호로 자갈이나 모래를 받친 피스톤을 움직여 관측기를 작동시킬 수 있습니다.', [2.5, 1.5, 1]).placeNearTarget().attachKeyFrame();
+			scene.text(80, '이 신호로 자갈이나 모래를 올린 피스톤을 움직여 관측기를 작동시킬 수 있습니다.', [2.5, 1.5, 1]).placeNearTarget().attachKeyFrame();
 			scene.idle(5);
 
 			scene.world.modifyBlock([2, 1, 1], (curState) => curState.with("power", "15"), false);
@@ -57,7 +57,7 @@ Ponder.registry((allthemods) => {
 			scene.world.modifyBlock([2, 2, 0], (curState) => curState.with("facing", "up"), false);
 			scene.idle(90);
 
-			scene.text(120, '관측기가 자갈을 향하도록 배치하세요. 자갈이 관측기를 작동시켜 반응기를 끕니다.', [2.5, 3.5, 2]).placeNearTarget().attachKeyFrame();
+			scene.text(120, '자갈을 향해 놓인 관측기입니다. 자갈이 움직이면 관측기가 작동해 핵분열로를 끕니다.', [2.5, 3.5, 2]).placeNearTarget().attachKeyFrame();
 			scene.idle(60);
 
 

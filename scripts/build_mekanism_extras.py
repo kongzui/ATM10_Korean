@@ -86,33 +86,33 @@ REPLACEMENTS = {
     ),
     "You will need a port for exporting power.": ("에너지를 출력할 포트가 필요합니다."),
     "The Laser Matrix is used to kickstart the reactor.": (
-        "레이저 초점 매트릭스로 반응기를 가동합니다."
+        "레이저 초점 매트릭스는 핵융합로를 가동할 때 사용합니다."
     ),
     "The Fusion Reactor Controller must be placed in the middle of the top face.": (
         "핵융합로 제어기는 윗면 중앙에 배치해야 합니다."
     ),
     "You will need two ports for inputting Deuterium": (
-        "중수소를 입력할 포트 두 개가 필요하고"
+        "입력용 포트가 두 개 필요합니다. 하나는 중수소,"
     ),
-    "and Tritium.": "삼중수소도 입력해야 합니다.",
+    "and Tritium.": "다른 하나는 삼중수소용입니다.",
     "Mekanism Fission Reactor: Logic Adapters": "Mekanism 핵분열로: 로직 어댑터",
     "Logic Adapters allow Redstone Control for Reactors.": (
-        "로직 어댑터를 사용하면 레드스톤으로 반응기를 제어할 수 있습니다."
+        "로직 어댑터를 사용하면 레드스톤으로 핵분열로를 제어할 수 있습니다."
     ),
     "Right Click to Open Configuration Settings": "우클릭해 설정 화면을 여세요.",
     "With two, you can set up a Fail Safe that can shut off the Reactor under certain conditions.": (
-        "두 개를 사용하면 특정 조건에서 반응기를 정지하는 안전장치를 구성할 수 있습니다."
+        "두 개를 사용하면 특정 조건에서 핵분열로를 정지하는 안전장치를 만들 수 있습니다."
     ),
-    "Set this one to Activation": "이 어댑터는 가동으로 설정하세요.",
-    "Set this one to Damage Critical.": "이 어댑터는 심각한 피해로 설정하세요.",
+    "Set this one to Activation": "이 어댑터는 ‘활성화’로 설정하세요.",
+    "Set this one to Damage Critical.": "이 어댑터는 ‘손상 심각’으로 설정하세요.",
     "When the Reactor has Critical Damage, it will give off a redstone signal.": (
-        "반응기가 심각한 피해를 입으면 레드스톤 신호를 출력합니다."
+        "핵분열로의 손상이 심각해지면 레드스톤 신호를 출력합니다."
     ),
     "We can use this to activate a piston with gravel or sand on it to activate an Observer.": (
-        "이 신호로 자갈이나 모래를 받친 피스톤을 움직여 관측기를 작동시킬 수 있습니다."
+        "이 신호로 자갈이나 모래를 올린 피스톤을 움직여 관측기를 작동시킬 수 있습니다."
     ),
     "This is an Oberserver facing towards the Gravel. The Gravel will activate it and turn off the reactor.": (
-        "관측기가 자갈을 향하도록 배치하세요. 자갈이 관측기를 작동시켜 반응기를 끕니다."
+        "자갈을 향해 놓인 관측기입니다. 자갈이 움직이면 관측기가 작동해 핵분열로를 끕니다."
     ),
     "Mekanism Fission Reactor: Fuel Assembly": "Mekanism 핵분열로: 연료 집합체",
     "Fuel Rods are created with several Fission Fuel Assembly blocks with a Control Rod Assembly on top.": (
@@ -126,14 +126,14 @@ REPLACEMENTS = {
         "연료봉이 여러 개라면 바둑판 모양으로 배치하는 것이 좋습니다."
     ),
     "Mekanism Fission Reactor: Ports": "Mekanism 핵분열로: 포트",
-    "A Reactor Needs At Least 4 Ports": "반응기에는 포트가 최소 4개 필요합니다.",
+    "A Reactor Needs At Least 4 Ports": "핵분열로에는 포트가 최소 4개 필요합니다.",
     "Required Ports:": "필요한 포트:",
     "Input Coolant": "냉각재 입력",
     "Input Fuel": "연료 입력",
     "Output Waste": "핵폐기물 출력",
     "Output Heated Coolant": "가열된 냉각재 출력",
     "Mekanism: Supercritical Phase Shifter (SPS)": (
-        "Mekanism: 초임계 위상 변환기(SPS)"
+        "Mekanism: 초임계 상전이 장치(SPS)"
     ),
     "The SPS converts Polonium into Antimatter Gas using a large amount of power": (
         "SPS는 막대한 에너지를 사용해 폴로늄을 반물질로 변환합니다."
@@ -198,11 +198,11 @@ REPLACEMENTS = {
     "The Laser Amplifier needs to have the Red face pointing towards the Matrix.": (
         "레이저 증폭기의 빨간 면이 매트릭스를 향하게 하세요."
     ),
-    "You will also need to give the Reactor fuel.": "반응기에 연료도 공급해야 합니다.",
+    "You will also need to give the Reactor fuel.": "핵융합로에 연료도 공급해야 합니다.",
     "For Deuterium": "중수소 입력",
     "For Tritium.": "삼중수소 입력",
     "The Reactor mixes the D-T fuel at a set rate when they are pumped in separately.": (
-        "중수소와 삼중수소를 따로 주입하면 반응기가 설정된 속도로 D-T 연료를 혼합합니다."
+        "중수소와 삼중수소를 따로 넣으면 핵융합로가 정해진 속도로 섞어 D-T 연료를 만듭니다."
     ),
 }
 

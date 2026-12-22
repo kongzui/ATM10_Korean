@@ -53,13 +53,13 @@ Ponder.registry((allthemods) => {
 
 			//fuel input
 
-			scene.overlay.showText(100).text("반응기에 연료도 공급해야 합니다.").independent(-50);
+			scene.overlay.showText(100).text("핵융합로에 연료도 공급해야 합니다.").independent(-50);
 			scene.text(50, '중수소 입력', [5.5, 2.5, 1]).placeNearTarget().attachKeyFrame();
 			scene.idle(60);
 			scene.text(50, '삼중수소 입력', [3.5, 2.5, 1]).placeNearTarget().attachKeyFrame();
 			scene.idle(60);
 
-			scene.text(80, '중수소와 삼중수소를 따로 주입하면 반응기가 설정된 속도로 D-T 연료를 혼합합니다.', [4.5, 2.5, 1]).placeNearTarget().attachKeyFrame();
+			scene.text(80, '중수소와 삼중수소를 따로 넣으면 핵융합로가 정해진 속도로 섞어 D-T 연료를 만듭니다.', [4.5, 2.5, 1]).placeNearTarget().attachKeyFrame();
 			scene.idle(80);
 
     });

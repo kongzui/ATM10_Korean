@@ -16,7 +16,7 @@ Ponder.registry((allthemods) => {
 			scene.world.modifyBlock([0, 1, 1], (curState) => curState.with("mode", "output_waste"), false);
 			scene.world.modifyBlock([0, 1, 3], (curState) => curState.with("mode", "output_coolant"), false);
 
-			scene.text(60, '반응기에는 포트가 최소 4개 필요합니다.', [0, 1.5, 3.5]).placeNearTarget();
+			scene.text(60, '핵분열로에는 포트가 최소 4개 필요합니다.', [0, 1.5, 3.5]).placeNearTarget();
 			scene.addKeyframe();
 			scene.idle(80)
 

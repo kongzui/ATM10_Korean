@@ -468,6 +468,14 @@
 | HDPE Sheet / HDPE Rod / PlaStick | HDPE 시트 / HDPE 막대기 / 플라스틱 막대기 | 재료명 | Mekanism | 확정 | `용지` X. Rod·Stick은 `막대기` |
 | Fission Fuel Assembly / Control Rod Assembly | 핵분열 연료 집합체 / 제어봉 집합체 | 블록명 | Mekanism: Generators와 퀘스트 | 확정 | `구성기`·`조립품`·`제어 축` X |
 | Injection Rate (핵융합로) | 주입 속도 | UI 용어 | Mekanism: Generators·JEI 멀티블록 | 확정 | `융합 속도` X |
+| Gravitational Modulating (Additional) Unit | 중력 조작 (부가) 기구 | 모듈명 | Mekanism·gmut | 확정 | 모드 내장 한국어. `중력 조절` X |
+| Magnetic Attraction Unit | 자력 기구 | 모듈명 | Mekanism | 확정 | 모드 내장 한국어. `자성 인력` X |
+| Unit (메카슈트·메카툴 모듈) | 기구 | 이름 요소 | Mekanism 계열 | 확정 | `유닛`·`장치` X |
+| Supercritical Phase Shifter (SPS) | 초임계 상전이 장치 | 구조물명 | Mekanism과 퀘스트·Ponder | 확정 | 모드 내장 한국어. `초임계 위상 변환기` X |
+| Damage / Damage Critical (원자로) | 손상도 / 손상 심각 | UI 용어 | Mekanism: Generators | 확정 | 기계가 망가진 정도이므로 `피해` X |
+| Push / Pull (전송기 연결 방식) | 투입 / 추출 | UI 용어 | Mekanism과 퀘스트 | 확정 | `밀기`·`당기기` X. 설정의 Pull Rate는 `추출 속도` |
+| Energy Storage (설정 화면) | 에너지 저장량 | UI 용어 | Mekanism 계열 설정 | 확정 | 저장 용량을 뜻할 때 `저장소` X |
+| Paxel | 팩셀 | 도구명 | Mekanism 계열과 퀘스트 | 확정 | 모드 내장 한국어. Just Dire Things의 `팍셀`은 그 계열을 검수할 때 맞춤 |
 
 ### 품질 재검수 9순위 · Mystical Agriculture
 

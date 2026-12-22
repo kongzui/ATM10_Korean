@@ -47,7 +47,7 @@ Ponder.registry((allthemods) => {
 			scene.idle(30);
 
 			//Laser
-			scene.text(60, '레이저 초점 매트릭스로 반응기를 가동합니다.', [0, 2.5, 2.5]).placeNearTarget().attachKeyFrame();
+			scene.text(60, '레이저 초점 매트릭스는 핵융합로를 가동할 때 사용합니다.', [0, 2.5, 2.5]).placeNearTarget().attachKeyFrame();
 			scene.idle(70);
 
 			//bottom face
@@ -68,9 +68,9 @@ Ponder.registry((allthemods) => {
 
 			//fuel input
 
-			scene.text(30, '중수소를 입력할 포트 두 개가 필요하고', [3.5, 2.5, 0]).placeNearTarget().attachKeyFrame();
+			scene.text(30, '입력용 포트가 두 개 필요합니다. 하나는 중수소,', [3.5, 2.5, 0]).placeNearTarget().attachKeyFrame();
 			scene.idle(40);
-			scene.text(40, '삼중수소도 입력해야 합니다.', [1.5, 2.5, 0]).placeNearTarget().attachKeyFrame();
+			scene.text(40, '다른 하나는 삼중수소용입니다.', [1.5, 2.5, 0]).placeNearTarget().attachKeyFrame();
 			scene.idle(50);
 
 

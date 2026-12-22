@@ -72,7 +72,6 @@ Mekanism 1,821키, Twilight Forest 1,764키, JourneyMap 1,371키, Mahou Tsukai 1
 | 7 | Applied Energistics 2와 애드온 | 2,099 | 266 | 4·5 | GPT, GuideME 대량, 공유 용어 기준 |
 | 8 | Mekanism 계열 | 5,216 | 468 | 4·5 | GPT, 퀘스트 신호 41, KubeJS 툴팁 |
 | 9 | Mystical Agriculture | 849 | 278 | 4·5 | GPT, 챕터명 `신비농업` 중복 표기 |
-| 제보 | 사용자 제보 수정 | 퀘스트 4개 467키, Hellish Trials 열쇠 전리품 2파일 | 퀘스트 14(+숨김 라이선스 1), 전리품 2 | 퀘스트 452 | 8.1-stable.19 | [보고](../versions/8.1/reports/quality_rereview_user_feedback.md) |
 | 10 | Apotheosis 계열·Gateways | 1,547 | 267 | 4·4 | GPT, 장비 어픽스 툴팁, 가이드 |
 | 11 | Artifacts·Relics | 1,568 | 234 | 3·4 | Relics GPT, 능력 설명 문장 |
 | 12 | Refined Storage 계열 | 1,490 | 126 | 3·4 | 내장 한국어 778키 재사용 |
@@ -81,7 +80,6 @@ Mekanism 1,821키, Twilight Forest 1,764키, JourneyMap 1,371키, Mahou Tsukai 1
 | 15 | 전력: Powah·Flux·Extreme Reactors·Ender IO | 1,540 | 110 | 3·4 | Powah·Flux·Ender IO GPT |
 | 16 | Modern Industrialization 계열 | 2,230 | 183 | 3·4 | 그룹명 음역, 가이드북 |
 | 17 | Draconic Evolution | 735 | 254 | 3·4 | 최종 장비·반응로 안내 |
-| 7 재점검 | Applied Energistics 2와 애드온 | 언어 17개 2,099키, 퀘스트 266키, 가이드 223파일 | 언어 139, 퀘스트 45, 가이드 86파일 209곳 | 언어 1,960, 퀘스트 221, 가이드 137파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_ae2_2.md) |
 
 ### 단계 C. 많이 선택하는 대형 콘텐츠
 
@@ -379,7 +377,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | A | 1~6 | 1 완료(stable.8), 2 완료(1부 stable.9, 2부 stable.11), 3 완료(stable.12), 4 완료(stable.13), 5 완료(stable.14), 6 완료(stable.15) |
 | 후속 | 1·2순위 용어 교체 | 완료(stable.10). `솔라리움`만 Ender IO 계열 때 교체 |
 | 제보 | 사용자 제보 수정 | 완료(stable.19). 계열 순서와 별개 |
-| B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~17 완료(게임 적용, 배포 대기). AE2 재점검 완료(게임 적용), Mekanism 재점검 남음 |
+| B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~17 완료(게임 적용, 배포 대기). AE2·Mekanism 재점검 완료(게임 적용, 배포 대기) |
 | C | 18~30 | 미착수 |
 | D | 31~39 | 미착수 |
 | E | 40~41 | 미착수 |
@@ -400,6 +398,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 7 | Applied Energistics 2와 애드온 | 언어 17개 2,099키, 퀘스트 266키, 가이드 223파일 | 언어 42(+압축 27), 퀘스트 24, 가이드 129파일 263곳 | 언어 2,057, 퀘스트 242, 가이드 94파일 | 8.1-stable.16 | [보고](../versions/8.1/reports/quality_rereview_ae2.md) |
 | 8 | Mekanism 계열 | 언어 8개 5,216키, 퀘스트 468키, KubeJS 1파일 | 언어 1,398, 퀘스트 296(+기초 전력 1), KubeJS 1줄 | 언어 3,818, 퀘스트 172 | 8.1-stable.17 | [보고](../versions/8.1/reports/quality_rereview_mekanism.md) |
 | 9 | Mystical Agriculture | 언어 2개 849키, 퀘스트 277키, 작물 설정 13파일 | 언어 60, 퀘스트 140(+ATM의 별 1), 작물 설정 3 | 언어 789, 퀘스트 137 | 8.1-stable.18 | [보고](../versions/8.1/reports/quality_rereview_mystical.md) |
+| 제보 | 사용자 제보 수정 | 퀘스트 4개 467키, Hellish Trials 열쇠 전리품 2파일 | 퀘스트 14(+숨김 라이선스 1), 전리품 2 | 퀘스트 452 | 8.1-stable.19 | [보고](../versions/8.1/reports/quality_rereview_user_feedback.md) |
 | 10 | Apotheosis 계열·Gateways | 언어 5개 1,547키, 퀘스트 267키, 가이드 126파일 | 언어 154, 퀘스트 92, 가이드 21파일 69곳 | 언어 1,393, 퀘스트 175, 가이드 105파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_10_12.md) |
 | 11 | Artifacts·Relics | 언어 3개 1,568키, 퀘스트 234키 | 언어 556, 퀘스트 37 | 언어 1,012, 퀘스트 197 | 대기 | [보고](../versions/8.1/reports/quality_rereview_10_12.md) |
 | 12 | Refined Storage 계열 | 언어 12개 1,490키, 퀘스트 126키 | 언어 82, 퀘스트 6 | 언어 1,408, 퀘스트 120 | 대기 | [보고](../versions/8.1/reports/quality_rereview_10_12.md) |
@@ -408,14 +407,16 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 15 | 전력 | 언어 6개 1,540키, 퀘스트 110키, 가이드 121파일 | 언어 104, 퀘스트 18, 가이드 40파일 80곳 | 언어 1,436, 퀘스트 92, 가이드 81파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_power.md) |
 | 16 | Modern Industrialization 계열 | 언어 3개 2,230키, 퀘스트 183키, 가이드 39파일 | 언어 238, 퀘스트 28, 가이드 34파일 138곳 | 언어 1,992, 퀘스트 155, 가이드 5파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_modern_industrialization.md) |
 | 17 | Draconic Evolution | 언어 1개 735키, 퀘스트 254키 | 언어 261, 퀘스트 54(+Apotheosis 1) | 언어 474, 퀘스트 200 | 대기 | [보고](../versions/8.1/reports/quality_rereview_draconic.md) |
+| 7 재점검 | Applied Energistics 2와 애드온 | 언어 17개 2,099키, 퀘스트 266키, 가이드 223파일 | 언어 139, 퀘스트 45, 가이드 86파일 209곳 | 언어 1,960, 퀘스트 221, 가이드 137파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_ae2_2.md) |
+| 8 재점검 | Mekanism 계열 | 언어 8개 5,216키, 퀘스트 468키, KubeJS 10파일 | 언어 564, 퀘스트 138, Ponder 5파일 14줄 | 언어 4,652, 퀘스트 330 | 대기 | [보고](../versions/8.1/reports/quality_rereview_mekanism_2.md) |
 
 ### 단계 B에 남은 일
 
-17순위까지 새 검수는 끝났고 작업 트리에 남은 초안은 없어요.
+17순위까지 새 검수와 AE2(7순위)·Mekanism(8순위) 재점검이 끝났고 작업 트리에 남은 초안은 없어요.
 
-- AE2(7순위) 재점검은 끝났고, 남은 마지막 일은 Mekanism(8순위) 재점검이에요.
-- 1·8·9순위 퀘스트는 농담 말투 기준을 정하기 전에 합쇼체로 통일했어요. 합쇼체로 바뀌어 딱딱해진 농담이
-  있는지 8순위 재점검 때 함께 확인해요.
+- 1·9순위 퀘스트는 농담 말투 기준을 정하기 전에 합쇼체로 통일했어요. 8순위 재점검에서 딱딱해진 농담이 많이 나왔으니,
+  1·9순위도 같은 방법으로 다시 볼지 사용자와 정해요.
+- 10~17순위와 두 재점검은 게임에만 적용했어요. 화면을 확인한 뒤 8.1-stable.21로 묶을지 정해요.
 
 계열 작업 자료는 `working/quality_rereview/<계열>/`에 두고, 퀘스트 수정본은
 `scripts/quality_rereview_quests.py <계열> --write-output`으로 산출물과 8.1 수동 검수 목록에
