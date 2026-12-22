@@ -35,6 +35,19 @@ ADDED_ENGLISH = "added_english.json"
 PLACEHOLDER_RE = re.compile(r"%(?:\d+\$)?[a-zA-Z%]|\{\d+\}")
 FORMAT_RE = re.compile(r"[&§][0-9a-fk-or]", re.IGNORECASE)
 PATCHOULI_TAG_RE = re.compile(r"\$\([^)]*\)")
+PATCHOULI_TOOLTIP_RE = re.compile(r"\$\(t:[^)]*\)")
+PATCHOULI_MARK_RE = re.compile(r"\$\([^)]*\)|/\$")
+# 설치된 JAR 원문과 비교하는 가이드에서 번역할 수 있는 JSON 필드예요. 나머지는 원문과 같아야 해요.
+GUIDE_TEXT_FIELDS = {"name", "text", "title", "description", "header", "link_text"}
+MDX_PATTERNS = (
+    ("링크", re.compile(r"\]\(([^)]+)\)")),
+    ("태그", re.compile(r"</?[A-Za-z][^>]*>")),
+    ("제목 단계", re.compile(r"(?m)^(#{1,6})\s")),
+    ("인라인 코드", re.compile(r"`[^`\n]*`")),
+    ("목록", re.compile(r"(?m)^\s*([-*]|\d+\.)\s")),
+    ("굵은 글씨", re.compile(r"\*\*")),
+)
+MDX_FRONT_MATTER_RE = re.compile(r"\A---\n(.*?)\n---", re.DOTALL)
 NUMBER_RE = re.compile(r"\d+(?:[.,]\d+)*")
 # Immersive Engineering 설명서의 링크·설정 태그에서 화면에 보이는 글만 떼어 낼 때 써요.
 MANUAL_VISIBLE_RE = re.compile(r"^(<link;[^;>]*;)[^;>]*|^(<config;b;[^;>]*)[^>]*")
@@ -268,9 +281,122 @@ def expected_guide_numbers(scope: dict, relative: str) -> list[str] | None:
     return None if exception is None else exception["numbers"]
 
 
-def verify_guides(scope: dict, record) -> int:
+def english_guide_errors(
+    new: object, english: object, where: str, translatable: bool
+) -> list[str]:
+    """가이드 JSON이 영어 원문과 구조가 같고, 번역하는 필드 밖의 값과 서식 태그가 같은지 봐요."""
+    if type(new) is not type(english):
+        return [f"{where}: 가이드 값 자료형이 원문과 달라요"]
+    if isinstance(english, dict):
+        if list(new) != list(english):
+            return [f"{where}: 가이드 필드 구성이 원문과 달라요"]
+        return [
+            error
+            for key in english
+            for error in english_guide_errors(
+                new[key],
+                english[key],
+                f"{where}.{key}",
+                translatable or key in GUIDE_TEXT_FIELDS,
+            )
+        ]
+    if isinstance(english, list):
+        if len(new) != len(english):
+            return [f"{where}: 가이드 목록 길이가 원문과 달라요"]
+        return [
+            error
+            for index, (child, source) in enumerate(zip(new, english))
+            for error in english_guide_errors(
+                child, source, f"{where}[{index}]", translatable
+            )
+        ]
+    if not isinstance(english, str) or not translatable:
+        return [] if new == english else [f"{where}: 번역하지 않는 값이 바뀌었어요"]
+    # 툴팁 태그 안의 글은 화면에 보이므로 번역하고, 태그 순서는 어순에 따라 바뀔 수 있어요.
+    marks = [
+        sorted(PATCHOULI_MARK_RE.findall(PATCHOULI_TOOLTIP_RE.sub("$(t:)", text)))
+        for text in (new, english)
+    ]
+    return [] if marks[0] == marks[1] else [f"{where}: 서식 태그가 원문과 달라요"]
+
+
+def mdx_guide_errors(new: str, english: str, where: str) -> list[str]:
+    """mdx 가이드는 영어 원문과 링크·태그·제목·목록·코드·숫자·문서 정보가 같아야 해요."""
+    new = new.replace("\r\n", "\n")
+    english = english.replace("\r\n", "\n")
+    errors = [
+        f"{where}: {label}가 원문과 달라요"
+        for label, pattern in (*MDX_PATTERNS, ("숫자", NUMBER_RE))
+        if sorted(pattern.findall(new)) != sorted(pattern.findall(english))
+    ]
+    metas = [MDX_FRONT_MATTER_RE.match(text) for text in (new, english)]
+    if bool(metas[0]) != bool(metas[1]):
+        errors.append(f"{where}: front matter가 없어졌거나 새로 생겼어요")
+    elif metas[1]:
+        # 정보 상자(custom)의 항목 이름과 값은 화면에 보이므로 번역하고, 줄 수만 확인해요.
+        kept = [
+            [
+                "" if line.startswith(("title:", "    ")) else line
+                for line in meta.group(1).split("\n")
+            ]
+            for meta in metas
+        ]
+        if kept[0] != kept[1]:
+            errors.append(f"{where}: 제목 밖의 front matter가 원문과 달라요")
+    return errors
+
+
+def jar_guide_files() -> set[str]:
+    """영어 원문과 직접 비교하는 가이드예요. 앞선 계열도 기준 커밋과의 비교를 여기에 맡겨요."""
+    return {
+        relative
+        for _, scope in families()
+        for root in scope.get("guide_roots", {}).values()
+        if "jar" in root
+        for relative in scope["guide_files"]
+        if relative.startswith(f"{root['output']}/")
+    }
+
+
+def verify_jar_guides(scope: dict, instance: Path, record) -> None:
+    """범위에 JAR 이름을 적은 가이드는 기준 커밋 대신 설치된 영어 원문과 비교해요."""
+    for root in scope.get("guide_roots", {}).values():
+        if "jar" not in root:
+            continue
+        jars = sorted((instance / "mods").glob(root["jar"]))
+        if len(jars) != 1:
+            raise ValueError(f"{root['jar']}: 원본 JAR {len(jars)}개")
+        errors = []
+        with zipfile.ZipFile(jars[0]) as archive:
+            for relative in scope["guide_files"]:
+                if not relative.startswith(f"{root['output']}/"):
+                    continue
+                inner = relative.removeprefix(f"{root['output']}/")
+                english = archive.read(f"{root['english']}/{inner}").decode("utf-8-sig")
+                path = OUTPUT / relative
+                text = path.read_text(encoding="utf-8")
+                if relative.endswith(".mdx"):
+                    errors += mdx_guide_errors(text, english, relative)
+                else:
+                    errors += english_guide_errors(
+                        json.loads(text),
+                        json.loads(english),
+                        relative,
+                        inner.endswith("_meta.json"),
+                    )
+                record(path, OUTPUT, "output")
+        if errors:
+            raise ValueError("\n".join(errors))
+
+
+def verify_guides(scope: dict, instance: Path, record) -> int:
+    verify_jar_guides(scope, instance, record)
+    jar_checked = jar_guide_files()
     files = 0
     for relative in scope.get("guide_files", []):
+        if relative in jar_checked:
+            files += 1
+            continue
         path = OUTPUT / relative
         text = path.read_text(encoding="utf-8")
         baseline = git_text(scope["baseline_commit"], relative)
@@ -376,7 +502,7 @@ def verify(*, evidence_hash=None):
             language_keys = verify_languages(scope, record)
             kubejs_files = verify_kubejs(scope, record)
             kubejs_files += verify_new_kubejs(scope, instance, record)
-            guide_files = verify_guides(scope, record)
+            guide_files = verify_guides(scope, instance, record)
             guide_files += verify_new_guides(scope, instance, record)
             record(REREVIEW_ROOT / name / "scope.json", PROJECT_ROOT, "project")
             counts[f"quality_rereview_{name}"] = {

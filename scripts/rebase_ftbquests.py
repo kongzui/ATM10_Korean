@@ -70,6 +70,13 @@ VALIDATION_ERROR_EXCEPTIONS = {
     "quest.686B25F2E9D8CC97.quest_desc": {"숫자 불일치"},
     # AE2 가속 카드의 one second를 1초로 옮긴다.
     "quest.1F7DFA5AA65F2812.quest_desc": {"숫자 불일치"},
+    # Integrated Dynamics 입력기의 2 billion을 한국어 단위 20억으로 옮긴다.
+    "quest.73EA326304C01C3B.quest_desc": {"숫자 불일치"},
+    # PneumaticCraft 업그레이드 이름의 Tier I·II를 아이템 이름처럼 1·2단계로 옮긴다.
+    "quest.312331F6DB0CE5F4.quest_desc": {"숫자 불일치"},
+    "quest.521656D425E2FDBA.quest_desc": {"숫자 불일치"},
+    "quest.5B9F933ECD6B24FD.quest_desc": {"숫자 불일치"},
+    "quest.61B479079DC1C69C.quest_desc": {"숫자 불일치"},
 }
 
 
