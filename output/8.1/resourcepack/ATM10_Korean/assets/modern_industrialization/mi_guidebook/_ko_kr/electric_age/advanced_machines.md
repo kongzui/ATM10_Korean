@@ -18,17 +18,17 @@ item_ids:
 
 <ItemImage id="modern_industrialization:aluminum_ingot" />
 
-알루미늄은 훨씬 고급 기계들을 만드는데 사용되는 재료입니다. 다른 전기 기계들처럼, 새로운 기계들은 LV 전선에만 연결됩니다. 보크사이트 가루를 전기 용광로에서 구우면 알루미늄 조각을 얻을 수 있습니다.
+알루미늄은 더 발전된 기계를 만드는 데 사용되는 재료입니다. 다른 전기 기계처럼 이 새 기계들도 LV 케이블에만 연결됩니다. 보크사이트 가루를 전기 용광로에서 구우면 알루미늄 조각을 얻을 수 있습니다.
 
 원심분리기는 고속으로 회전하면서 아이템들을 분해합니다. 탄소 가루를 만들 수 있고, 강철과 실리콘의 더 좋은 제작법에도 활용됩니다.
 
 <Recipe id="modern_industrialization:electric_age/machine/centrifuge_asbl" />
 
-화학 반응로는 아이템과 액체를 반응시킵니다.
+화학 반응기는 아이템과 유체를 반응시킵니다.
 
 <Recipe id="modern_industrialization:electric_age/machine/chemical_reactor_asbl" />
 
-증류소는 여러 종류의 액체들을 증류해서, 더 가벼운 액체로 바꿀 수 있습니다. 석유 처리에 적합합니다.
+증류기는 여러 종류의 유체들을 증류해서, 더 가벼운 유체로 바꿀 수 있습니다. 석유 처리에 적합합니다.
 
 <Recipe id="modern_industrialization:electric_age/machine/distillery_asbl" />
 

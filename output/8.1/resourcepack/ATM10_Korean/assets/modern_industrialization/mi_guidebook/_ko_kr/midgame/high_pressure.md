@@ -21,7 +21,7 @@ item_ids:
     <MultiblockShape controller="pressurizer" />
 </GameScene>
 
-가압기는 물을 고압수로, 혹은 증기를 고압 증기로 바꿀 수 있습니다. 물론 다른 것도 가능합니다.
+가압기는 티타늄으로 만드는 새로운 멀티블록으로, 물을 고압수로, 증기를 고압 증기로 바꾸며 그 반대도 가능합니다.
 
 <Recipe id="modern_industrialization:electric_age/machine/pressurizer_asbl" />
 
@@ -31,9 +31,9 @@ item_ids:
     <MultiblockShape controller="high_pressure_large_steam_boiler" />
 </GameScene>
 
-고압 물을 만들었다면, 고압 대형 증기 보일러를 활용해 고압 증기를 만들 수 있습니다.
+고압수를 얻을 수 있게 되면, 고압 대형 증기 보일러를 활용해 고압 증기를 만들 수 있습니다.
 
-고압 증기 1밀리버킷은 일반 증기 8 mb, 즉 8 EU에 해당합니다.
+고압 증기 1밀리버킷은 일반 증기 8 mB, 즉 8 EU에 해당합니다.
 
 <Recipe id="modern_industrialization:electric_age/machine/high_pressure_large_steam_boiler_asbl" />
 
@@ -51,7 +51,7 @@ item_ids:
     <MultiblockShape controller="large_steam_turbine" />
 </GameScene>
 
-대형 증기 터빈은 증기나 고압 증기 둘 다 전력으로 변환할 수 있습니다. 최대 발전량은 16384 EU/t 입니다.**하지만, 고압 증기를 넣는다고 해서 고압 물을 다시 되돌려받지는 못합니다.**
+대형 증기 터빈은 일반 증기와 고압 증기를 모두 EU로 변환하며, 최대 16384 EU/t를 생산합니다! **하지만 일반 물이나 고압수는 돌려주지 않습니다.**
 
 <Recipe id="modern_industrialization:electric_age/machine/large_steam_turbine_asbl" />
 
@@ -61,7 +61,7 @@ item_ids:
     <MultiblockShape controller="heat_exchanger" />
 </GameScene>
 
-물을 압축하는건 엄청난 에너지가 소모되지만, 터빈에서 고압 물을 회수할 수는 없습니다. 열 교환기를 사용해 고압 물을 순환시킬 수 있습니다.
+물을 고압수로 만드는 데는 에너지가 많이 들지만, 터빈은 고압수를 돌려주지 않습니다! 열교환기를 사용하면 고압수를 회수해 다시 순환시킬 수 있습니다.
 
 <Recipe id="modern_industrialization:electric_age/machine/heat_exchanger_asbl" />
 

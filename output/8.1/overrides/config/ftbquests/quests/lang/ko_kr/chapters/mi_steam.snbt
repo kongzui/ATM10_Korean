@@ -39,13 +39,13 @@
 	quest.21A4FE1741E4E78C.quest_subtitle: "무한 자원"
 	quest.23708582B1064C9D.quest_desc: ["&#46DBBB회로&r가 작동하려면 이 기본 부품들이 필요합니다. 나중을 위해 일부 부품을 자동화해 두면 좋습니다."]
 	quest.23708582B1064C9D.title: "정전 용량과 저항"
-	quest.24285F25F9563B02.quest_desc: ["&#467FDB&n아날로그 회로&r를 드디어 만들었군요! 보통은 절반쯤 걸리지만, 늦었다고 뭐라고 하지는 않을게요..."]
+	quest.24285F25F9563B02.quest_desc: ["&#467FDB&n아날로그 회로&r, 아! 드디어 만들었군요. 다른 사람들은 보통 절반 시간이면 끝내던데, 그걸로 뭐라고 하진 않을게요..."]
 	quest.24285F25F9563B02.quest_subtitle: "전자 공학의 기초"
 	quest.253822C64BBBB1EB.quest_desc: ["&#6E6D6D단조 망치&r를 사용하면 &#9AD5ED주석&r 주괴나 광석을 쉽게 가루로 만들 수 있습니다."]
 	quest.357DDE894EB512F7.quest_desc: ["&#65C2A6선재 압연기&r는 정확한 힘을 가해 &#53E67B전선&r을 만듭니다. 짜릿하죠!!"]
 	quest.3AA4D1B60E4E71A5.quest_desc: ["모든 &c멀티블록&r의 등급은 내부의 &e해치&r로 정해집니다. &c멀티블록&r의 &e해치&r를 업그레이드하면 기계 전체가 업그레이드됩니다."]
 	quest.41877F44CD3D1EDB.quest_desc: ["&#E3BC19청동 화로&r는 일반 화로처럼 작동하지만 증기를 사용하며 속도가 두 배 빠릅니다."]
-	quest.458BFDB636F8B495.quest_desc: ["코크스 가루와 철을 혼합하면 생강철 가루가 됩니다. 증기 용광로에서 구우면 이후 진행에 필요한 강철 주괴를 얻을 수 있습니다."]
+	quest.458BFDB636F8B495.quest_desc: ["코크스 가루와 철을 혼합하면 굽지 않은 강철 가루가 됩니다. 증기 용광로에서 구우면 이후 진행에 필요한 강철 주괴를 얻을 수 있습니다."]
 	quest.478C1AF86610A8B7.quest_desc: ["&#EDD653&n압축기&r는 &#53EDAA판&r, &#53EDAA곡면 판&r과 &#53EDAA고리&r를 만드는 데 사용합니다."]
 	quest.48F77A0BE1F33B29.quest_desc: ["새로 만든 &#65C2A6선재 압연기&r로 &#53E67B전선&r과 &#53E67B가는 전선&r을 만들면 전기 시대로 나아갈 수 있습니다."]
 	quest.48F77A0BE1F33B29.title: "전선이 절실해"
@@ -61,7 +61,7 @@
 	quest.5CCF92238B23EDC9.quest_desc: [
 			"&#A0DE45&nModern Industrialization&r은 성격상 &#D93D3DIC2&r 및 &#D93D3DGregTech&r와 비슷하지만, 진행 방식은 이 2개 모드와 다릅니다."
 			""
-			"이 퀘스트에서는 &#E8C843AllTheMods Star&r와 이후의 &#43E898Infinity Armor&r에 필요한 부품을 만드는 과정을 안내합니다."
+			"이 퀘스트에서는 &#E8C843ATM의 별&r과 이후의 &#43E898Infinity Armor&r에 필요한 부품을 만드는 과정을 안내합니다."
 		]
 	quest.5CCF92238B23EDC9.quest_subtitle: "읽으면 도움이 됩니다"
 	quest.5CCF92238B23EDC9.title: "&#A0DE45Modern Industrialization에 오신 것을 환영합니다"
@@ -69,7 +69,7 @@
 	quest.68EAB0248989FC97.quest_desc: [
 			"&#EDD653&n증기 용광로&r를 만들면 새로운 진행 단계가 열립니다. 앞으로도 중요한 멀티블록입니다."
 			""
-			"이 멀티블록은 &7강철 주괴&r를 만들 뿐 아니라 &#696E60원료 합성유&r를 &#494D43합성유&r로 처리합니다. 합성유는 나중에 &#36472A고무&r 등을 만드는 데 사용합니다."
+			"이 멀티블록은 &7강철 주괴&r를 만들 뿐 아니라 &#696E60합성유 원액&r을 &#494D43합성유&r로 처리합니다. 합성유는 나중에 &#36472A고무&r 등을 만드는 데 사용합니다."
 		]
 	quest.7282DCB1547CEB63.quest_desc: ["&#ED9553청동&r은 &7&n증기 시대&r의 기반 재료입니다. 이 가루를 구우면 이후에 사용할 &#ED9553청동 주괴&r가 됩니다."]
 	quest.7282DCB1547CEB63.title: "&#EDD653청동"

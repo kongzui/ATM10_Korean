@@ -1,0 +1,146 @@
+{
+  "family": "modern_industrialization",
+  "guide_files": 39,
+  "revised_files": 34,
+  "edits": 139,
+  "files": {
+    "modern_industrialization/electric_age/advanced_machines.md": {
+      "edits": 6,
+      "style_signals": []
+    },
+    "modern_industrialization/electric_age/basic_machines.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "modern_industrialization/electric_age/config_card.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "modern_industrialization/electric_age/ebf.md": {
+      "edits": 4,
+      "style_signals": []
+    },
+    "modern_industrialization/electric_age/electric_quarry.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "modern_industrialization/electric_age/electricity.md": {
+      "edits": 9,
+      "style_signals": []
+    },
+    "modern_industrialization/electric_age/jetpack.md": {
+      "edits": 4,
+      "style_signals": []
+    },
+    "modern_industrialization/electric_age/large_steam_boiler.md": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "modern_industrialization/electric_age/large_tank.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "modern_industrialization/electric_age/making_cables.md": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "modern_industrialization/electric_age/oil_processing.md": {
+      "edits": 6,
+      "style_signals": []
+    },
+    "modern_industrialization/endgame.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "modern_industrialization/lategame/gravichestplate.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "modern_industrialization/lategame/quantum_tier.md": {
+      "edits": 4,
+      "style_signals": []
+    },
+    "modern_industrialization/lategame/replicator.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "modern_industrialization/midgame.md": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "modern_industrialization/midgame/diesel.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "modern_industrialization/midgame/fluid_transfer.md": {
+      "edits": 5,
+      "style_signals": []
+    },
+    "modern_industrialization/midgame/high_pressure.md": {
+      "edits": 5,
+      "style_signals": []
+    },
+    "modern_industrialization/midgame/implosion_compressor.md": {
+      "edits": 6,
+      "style_signals": []
+    },
+    "modern_industrialization/midgame/nuclear_reactor.md": {
+      "edits": 14,
+      "style_signals": []
+    },
+    "modern_industrialization/midgame/stainless_steel.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "modern_industrialization/midgame/upgrades.md": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "modern_industrialization/steam_age.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "modern_industrialization/steam_age/bronze_boiler.md": {
+      "edits": 4,
+      "style_signals": []
+    },
+    "modern_industrialization/steam_age/coke_oven.md": {
+      "edits": 7,
+      "style_signals": []
+    },
+    "modern_industrialization/steam_age/forge_hammer.md": {
+      "edits": 4,
+      "style_signals": []
+    },
+    "modern_industrialization/steam_age/pipes.md": {
+      "edits": 7,
+      "style_signals": []
+    },
+    "modern_industrialization/steam_age/quarry.md": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "modern_industrialization/steam_age/steam_machines.md": {
+      "edits": 7,
+      "style_signals": []
+    },
+    "modern_industrialization/steam_age/steel.md": {
+      "edits": 4,
+      "style_signals": []
+    },
+    "modern_industrialization/steam_age/steel_machines.md": {
+      "edits": 7,
+      "style_signals": []
+    },
+    "modern_industrialization/steam_age/tanks.md": {
+      "edits": 7,
+      "style_signals": []
+    },
+    "modern_industrialization/steam_age/water_pump.md": {
+      "edits": 2,
+      "style_signals": []
+    }
+  },
+  "remaining_style_signals": {},
+  "errors": []
+}

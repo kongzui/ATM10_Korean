@@ -3,7 +3,7 @@
   "block.modern_industrialization.deepslate_iridium_ore": "심층암 이리듐 광석",
   "block.modern_industrialization.ev_runic_transformer": "EV→룬 변압기",
   "block.modern_industrialization.runic_crucible": "룬 도가니",
-  "block.modern_industrialization.runic_enchanter": "룬 인챈터",
+  "block.modern_industrialization.runic_enchanter": "룬 마법 부여기",
   "block.modern_industrialization.runic_energy_input_hatch": "룬 에너지 입력 해치",
   "block.modern_industrialization.runic_energy_output_hatch": "룬 에너지 출력 해치",
   "block.modern_industrialization.runic_ev_transformer": "룬→EV 변압기",
@@ -21,6 +21,6 @@
   "machine_casing.modern_industrialization.runic": "룬",
   "rei_categories.modern_industrialization.auto_forge": "자동 헤파이스토스 대장간",
   "rei_categories.modern_industrialization.runic_crucible": "룬 도가니",
-  "rei_categories.modern_industrialization.runic_enchanter": "룬 인챈터",
+  "rei_categories.modern_industrialization.runic_enchanter": "룬 마법 부여기",
   "rei_categories.modern_industrialization.star_altar": "룬 별 제단"
 }

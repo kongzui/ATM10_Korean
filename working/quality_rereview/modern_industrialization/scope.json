@@ -1,0 +1,89 @@
+{
+  "family": "Modern Industrialization 계열",
+  "rank": 16,
+  "status": "completed",
+  "baseline_commit": "9691905",
+  "quest_files": [
+    "chapters/mi_steam.snbt",
+    "chapters/mi_electric.snbt",
+    "chapters/mi_digital.snbt",
+    "chapters/mi_endgame.snbt"
+  ],
+  "language_namespaces": [
+    "modern_industrialization",
+    "extended_industrialization",
+    "industrialization_overdrive"
+  ],
+  "language_sources": {
+    "modern_industrialization": [
+      "working/modern_industrialization/modern_industrialization/ko_kr.json",
+      "working/modern_industrialization/kubejs_extra_ko_kr.json"
+    ],
+    "extended_industrialization": [
+      "working/common_ui/curios_effects/slot_integrations.json",
+      "working/modern_industrialization/extended_industrialization/ko_kr.json"
+    ],
+    "industrialization_overdrive": [
+      "working/modern_industrialization/industrialization_overdrive/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [
+    "startup_scripts/Modern-Industrialization/atm_stuff.js"
+  ],
+  "guide_roots": {
+    "modern_industrialization": {
+      "output": "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr",
+      "working": "working/modern_industrialization/guides/ko_kr",
+      "english": "assets/modern_industrialization/mi_guidebook"
+    }
+  },
+  "guide_files": [
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/electric_age/advanced_machines.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/electric_age/basic_machines.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/electric_age/config_card.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/electric_age/ebf.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/electric_age/electric_quarry.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/electric_age/electricity.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/electric_age/jetpack.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/electric_age/large_steam_boiler.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/electric_age/large_tank.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/electric_age/making_cables.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/electric_age/oil_processing.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/electric_age/portable_storage_unit.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/electric_age.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/endgame.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/index.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/lategame/fusion_reactor.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/lategame/gravichestplate.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/lategame/quantum_tier.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/lategame/replicator.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/midgame/diesel.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/midgame/fluid_transfer.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/midgame/high_pressure.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/midgame/implosion_compressor.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/midgame/nuclear_reactor.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/midgame/stainless_steel.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/midgame/upgrades.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/midgame.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/steam_age/bronze_boiler.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/steam_age/coke_oven.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/steam_age/forge_hammer.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/steam_age/making_bronze.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/steam_age/pipes.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/steam_age/quarry.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/steam_age/steam_machines.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/steam_age/steel.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/steam_age/steel_machines.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/steam_age/tanks.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/steam_age/water_pump.md",
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/steam_age.md"
+  ],
+  "guide_number_exceptions": {
+    "resourcepack/ATM10_Korean/assets/modern_industrialization/mi_guidebook/_ko_kr/midgame/upgrades.md": {
+      "numbers": [
+        "200"
+      ],
+      "reason": "기준 한국어 본문이 영어 원문과 다른 글(32·128 EU/t 설명, 노출된 (br2))이라 원문대로 다시 옮김. 숫자는 Modern-Industrialization 2.5.6 영어 원문과 같음"
+    }
+  }
+}

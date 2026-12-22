@@ -183,8 +183,14 @@ def same_guide_shape(new: object, old: object, where: str) -> None:
         raise ValueError(f"{where}: 문자열이 아닌 가이드 값이 바뀌었어요")
 
 
-def markdown_guide_errors(new: str, old: str, where: str) -> list[str]:
-    """GuideME 가이드는 문장만 바뀌고 태그·코드·링크·제목·숫자·front matter는 그대로여야 해요."""
+def markdown_guide_errors(
+    new: str, old: str, where: str, expected_numbers: list[str] | None = None
+) -> list[str]:
+    """GuideME 가이드는 문장만 바뀌고 태그·코드·링크·제목·숫자·front matter는 그대로여야 해요.
+
+    기준 한국어의 본문이 영어 원문과 다른 글이었던 파일은 범위의 `guide_number_exceptions`에
+    영어 원문의 숫자 목록을 적어 두고, 기준 대신 그 목록과 같은지 확인해요.
+    """
     new = new.replace("\r\n", "\n")
     old = old.replace("\r\n", "\n")
     errors = []
@@ -205,11 +211,20 @@ def markdown_guide_errors(new: str, old: str, where: str) -> list[str]:
     ):
         if pattern.findall(new) != pattern.findall(old):
             errors.append(f"{where}: {label}가 기준과 달라요")
-    if sorted(NUMBER_RE.findall(new)) != sorted(NUMBER_RE.findall(old)):
+    numbers = (
+        NUMBER_RE.findall(old) if expected_numbers is None else list(expected_numbers)
+    )
+    if sorted(NUMBER_RE.findall(new)) != sorted(numbers):
         errors.append(f"{where}: 숫자가 기준과 달라요")
     if new.count("\n---\n") != old.count("\n---\n"):
         errors.append(f"{where}: 수평선 개수가 기준과 달라요")
     return errors
+
+
+def expected_guide_numbers(scope: dict, relative: str) -> list[str] | None:
+    """영어 원문의 숫자로 확인할 가이드면 그 목록을, 아니면 None을 돌려줘요."""
+    exception = scope.get("guide_number_exceptions", {}).get(relative)
+    return None if exception is None else exception["numbers"]
 
 
 def verify_guides(scope: dict, record) -> int:
@@ -219,7 +234,9 @@ def verify_guides(scope: dict, record) -> int:
         text = path.read_text(encoding="utf-8")
         baseline = git_text(scope["baseline_commit"], relative)
         if relative.endswith(".md"):
-            errors = markdown_guide_errors(text, baseline, relative)
+            errors = markdown_guide_errors(
+                text, baseline, relative, expected_guide_numbers(scope, relative)
+            )
             if errors:
                 raise ValueError("\n".join(errors))
         else:

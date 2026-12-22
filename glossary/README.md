@@ -548,7 +548,17 @@
 | Implosion Compressor | 내파 압축기 | 기계명 | Modern Industrialization | 확정 | 안쪽으로 터지는 내파. `폭발 압축기`, `내폭발 압축기` X |
 | Blastproof | 방폭 | 이름 요소 | Modern Industrialization | 확정 | `폭발내성` X |
 | Distillery / Distillation Tower | 증류기 / 증류탑 | 기계명 | Modern Industrialization | 확정 | Distillery는 기계 한 대라 `증류소` X |
-| Chainsaw | 체인톱 | 도구명 | 전체 프로젝트 | 확정 | `전기 전기톱`, `증기 전기톱` 같은 겹침을 피함 |
+| Chainsaw | 체인톱 | 도구명 | 전체 프로젝트 | 확정 | `전기 전기톱`, `증기 전기톱` 같은 겹침을 피함. 영화 제목 `텍사스 전기톱 연쇄살인사건`은 예외 |
+| Annealed Copper / Superconductor (재료) | 열처리 구리 / 초전도 ~ | 재료명 | Modern Industrialization 계열 | 확정 | `어닐링 구리` X. 부품은 `초전도 주괴`, 전압·등급 이름은 `초전도체` |
+| Curved Plate / Circuit Board | 곡면 판 / 회로 기판 | 부품명 | Modern Industrialization과 ATM10 추가 아이템 | 확정 | `곡선 판`, `회로 판` X |
+| Capacitor / Hammer / Solar Panel | 축전기 / 망치 / 태양광 패널 | 부품·도구·블록명 | Modern Industrialization 계열 | 확정 | 다른 모드와 같은 표기. `커패시터`, `해머`, `태양 전지판` X |
+| Coke / Plant Oil | 코크스 / 식물성 기름 | 재료·유체명 | 전체 프로젝트 | 확정 | `코크`, `식물성 오일` X |
+| Sulfuric ~ (원유·연료) | 황 함유 ~ | 유체명 | Modern Industrialization | 확정 | 황을 제거하기 전 연료. 산이 아니므로 `황산 중유` X. Sulfuric Acid는 `황산`, ~ Sulfuric Solution은 `~ 황산 용액` |
+| Raw Biodiesel / Raw Synthetic Oil | 바이오디젤 원액 / 합성유 원액 | 유체명 | Modern Industrialization | 확정 | `원료 합성유` X |
+| Uncooked Steel Dust | 굽지 않은 강철 가루 | 아이템명 | Modern Industrialization | 확정 | 다른 재료인 `선철` X |
+| Lock / Slot-Locking (슬롯) | 잠금 / 슬롯 잠금 | UI 용어 | Modern Industrialization 계열 | 확정 | 슬롯에 넣을 아이템을 정해 두는 기능. `고정` X |
+| Tesla Top Load | 테슬라 상단 전극 | 부품명 | Extended Industrialization | 확정 | 전기 부하가 아니라 코일 꼭대기 부품. `상단 부하` X |
+| Runic Enchanter / Crucible / Star Altar | 룬 마법 부여기 / 룬 도가니 / 룬 별 제단 | 기계명 | ATM10 추가 기계와 퀘스트 | 확정 | `룬 인챈터` X |
 
 ### 품질 재검수 17순위 · Draconic Evolution
 

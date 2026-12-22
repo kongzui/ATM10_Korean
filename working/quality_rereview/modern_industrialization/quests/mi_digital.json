@@ -1,0 +1,45 @@
+{
+  "quest.267A357B28228694.quest_desc": [
+    "&#4DB85E램&r은 &#5EC7E6화학 반응기&r에서 &#A1A1A1스티렌-부타디엔 고무&r, &#D15EE6아르곤&r, &7안티모니 가루&r, &#5ED2E6알루미늄 가루&r와 &#5D76C2실리콘 웨이퍼&r로 만듭니다."
+  ],
+  "quest.35FDC436DE07635F.quest_desc": [
+    "&#DB62DE내파 압축기&r는 폭발물의 힘으로 자원을 결합합니다. &#8762DE혼합 방폭 주괴&r를 더 효율적으로 만드는 등 여러 유용한 자원을 생산합니다."
+  ],
+  "quest.3B1CDC2DD05CAE80.quest_desc": [
+    "&#F36EF5폴리염화비닐&r, &#6EBAF5백금 판, &#C4C362카드뮴 배터리&r, &#F7BB57열처리 구리 케이블&r과 &#57BFF7디지털 회로 기판&r을 조합하면 &#EBE56E처리 유닛 기판&r이 됩니다."
+  ],
+  "quest.58F7C11C241DD7A4.quest_desc": [
+    "&#6AADD9증류탑&r은 &#A3D2F0증류기&r를 업그레이드한 형태입니다. 같은 입력에서 여러 산출물을 얻는 것이 가장 큰 장점입니다.",
+    "",
+    "구조물을 만들려면 &#6AADD9증류탑&r 제어기 GUI에서 높이를 선택하세요. 필요한 산출물 수에 따라 높이가 달라집니다. &#76759E원유&r를 처리하려면 높이가 3블록이어야 합니다."
+  ],
+  "quest.09BE81548CD81068.quest_desc": [
+    "드디어 &#FFEB6EATM의 별&r에 필요한 부품까지 왔네요!!"
+  ],
+  "quest.3003598CE8B1FAAA.title": "더욱 발전한 부품",
+  "quest.3CB05026BC4C5577.quest_desc": [
+    "현재는 &#3946E3혼합 방폭 주괴&r를 &#6F93C7전기 압축기&r에서 처리하여 &#986FC7방폭 합금 판&r을 매우 비효율적으로 만들 수 있습니다."
+  ],
+  "quest.3FE489E6B1FAC24B.quest_subtitle": "열화 연료봉 재활용",
+  "quest.50F97171D25CD2EE.quest_desc": [
+    "&#6EDDFF초고급 업그레이드&r는 개당 최대 사용량을 &#FFEB6E512EU/t&r만큼 늘립니다."
+  ],
+  "quest.56A4F5D301BC1E93.quest_desc": [
+    "&#6EDDFF터보 업그레이드&r는 개당 최대 사용량을 &#FFEB6E64EU/t&r만큼 늘립니다."
+  ],
+  "quest.66E78F599CD50579.quest_desc": [
+    "&#49C472원자로&r에서는 고급 자원을 처리할 수 있습니다. 여기서는 &#8F49C4중수소&r와 &#EB5266삼중수소&r를 생산합니다.",
+    "",
+    "이 자원 목록은 \"대형\" 원자로를 만드는 데 도움이 됩니다. 더 작은 원자로는 속도와 효율이 낮아 권장하지 않습니다.",
+    "{@pagebreak}",
+    "효율적인 원자로를 만드는 방법은 여기서 모두 설명하기에는 너무 복잡합니다. 대신 가능한 한 가장 좋은 설계를 소개합니다.",
+    "",
+    "다음은 &#49C472대형 원자로&r에서 &#8F49C4중수소&r를 생산하는 설계입니다.",
+    "{image:atm:textures/questpics/modernindustrialization/large_reactor.png width:100 height:100 align:center}",
+    "",
+    "다음은 &#EB5266삼중수소&r를 생산하는 &#49C472극대형 원자로&r 설계입니다.",
+    "",
+    "{image:atm:textures/questpics/modernindustrialization/largest_reactor.png width:100 height:100 align:center}"
+  ],
+  "quest.6F3974CAAA555FD0.quest_subtitle": "램 관리하기"
+}

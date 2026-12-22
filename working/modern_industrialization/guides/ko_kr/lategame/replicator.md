@@ -16,4 +16,4 @@ navigation:
 
 100 mB의 UU 물질로, 복제기는 거의 대부분의 아이템을 복사할 수 있습니다.
 
-축하합니다! 이제 이 세계는 온전히 당신만의 것입니다. Modern Industrialization을 즐겨주셔서 감사합니다.
+축하합니다! 이제는 Minecraft가 아니라 Yourcraft네요. Modern Industrialization을 플레이해 주셔서 감사합니다.

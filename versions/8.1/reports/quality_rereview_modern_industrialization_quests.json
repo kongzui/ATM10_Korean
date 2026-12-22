@@ -1,0 +1,70 @@
+{
+  "family": "modern_industrialization",
+  "files": {
+    "chapters/mi_steam.snbt": {
+      "english_keys": 39,
+      "translated_keys": 39,
+      "revised": 4,
+      "kept": 35,
+      "revised_keys": [
+        "quest.24285F25F9563B02.quest_desc",
+        "quest.458BFDB636F8B495.quest_desc",
+        "quest.5CCF92238B23EDC9.quest_desc",
+        "quest.68EAB0248989FC97.quest_desc"
+      ]
+    },
+    "chapters/mi_electric.snbt": {
+      "english_keys": 73,
+      "translated_keys": 73,
+      "revised": 9,
+      "kept": 64,
+      "revised_keys": [
+        "quest.08C870DC50CA49FC.quest_desc",
+        "quest.0A9ADDE68342B987.quest_desc",
+        "quest.162807D14C173CB4.quest_desc",
+        "quest.4A5A143A79809BB6.quest_desc",
+        "quest.532BCAB3FBF91B1D.quest_desc",
+        "quest.54CE9493B63620C4.quest_desc",
+        "quest.6256612D46C88C0C.quest_desc",
+        "quest.6A25ED4059E224D2.quest_desc",
+        "quest.7E3B19796870C2B1.quest_desc"
+      ]
+    },
+    "chapters/mi_digital.snbt": {
+      "english_keys": 60,
+      "translated_keys": 60,
+      "revised": 12,
+      "kept": 48,
+      "revised_keys": [
+        "quest.09BE81548CD81068.quest_desc",
+        "quest.267A357B28228694.quest_desc",
+        "quest.3003598CE8B1FAAA.title",
+        "quest.35FDC436DE07635F.quest_desc",
+        "quest.3B1CDC2DD05CAE80.quest_desc",
+        "quest.3CB05026BC4C5577.quest_desc",
+        "quest.3FE489E6B1FAC24B.quest_subtitle",
+        "quest.50F97171D25CD2EE.quest_desc",
+        "quest.56A4F5D301BC1E93.quest_desc",
+        "quest.58F7C11C241DD7A4.quest_desc",
+        "quest.66E78F599CD50579.quest_desc",
+        "quest.6F3974CAAA555FD0.quest_subtitle"
+      ]
+    },
+    "chapters/mi_endgame.snbt": {
+      "english_keys": 11,
+      "translated_keys": 11,
+      "revised": 2,
+      "kept": 9,
+      "revised_keys": [
+        "quest.27826D74ADC73556.quest_desc",
+        "quest.53C167AF34694F8F.quest_desc"
+      ]
+    }
+  },
+  "english_keys": 183,
+  "translated_keys": 183,
+  "revised": 27,
+  "kept": 156,
+  "remaining_style_signals": {},
+  "errors": []
+}

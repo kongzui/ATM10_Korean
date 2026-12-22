@@ -9,6 +9,16 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
+## 재검수 16순위 · Modern Industrialization 계열 · 게임 적용 완료, 배포 대기
+
+- [x] 언어 2,230키 중 246키, 퀘스트 183키 중 27키, 가이드 39파일 중 34파일 139곳 수정.
+- [x] 두 이름으로 갈린 기계와 뜻이 틀린 재료 이름을 정리하고 `chapter_2_the_star`의 `방폭 케이싱`까지 통일.
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 42파일 선택 적용.
+- [ ] 사용자가 게임 화면을 확인한 뒤 8.1-stable.21 제작 여부 결정.
+- [ ] 17순위 Draconic Evolution부터 이어서 진행.
+
+[재검수 보고](versions/8.1/reports/quality_rereview_modern_industrialization.md).
+
 ## 재검수 15순위 · 전력(Powah·Flux·Extreme Reactors·Ender IO) · 게임 적용 완료, 배포 대기
 
 - [x] 언어 1,540키 중 104키, 퀘스트 110키 중 18키, 가이드 121파일 중 40파일 80곳 수정.
@@ -16,7 +26,6 @@
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 52파일 선택 적용.
 - [ ] 사용자가 게임 화면을 확인한 뒤 8.1-stable.21 제작 여부 결정.
 - [x] 사용자 판단으로 Vibrant 표기를 `활기찬`으로 되돌림, 동작 문자열·고유명사 병기 지침 추가.
-- [ ] 16순위 Modern Industrialization 계열부터 이어서 진행.
 
 [재검수 보고](versions/8.1/reports/quality_rereview_power.md).
 

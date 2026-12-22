@@ -14,9 +14,9 @@ item_ids:
 
 # 디젤 제트팩과 도구
 
-제트팩이 부릉부릉. 연료가 좋을수록, 제트팩은 빨라집니다. 고무 장화와 고무 투구를 쓰시는걸 추천드립니다...
+제트팩이 부릉부릉. 연료가 좋을수록, 제트팩은 빨라집니다. 고무 장화와 고무 투구를 쓰시는 걸 추천드립니다...
 
-*비행 활성화* 키를 눌러 제트팩을 켜세요!
+*비행 전환* 단축키를 눌러 제트팩을 켜는 것을 잊지 마세요!
 
 <Recipe id="modern_industrialization:armor/diesel_jetpack" />
 
@@ -28,10 +28,10 @@ item_ids:
 
 디젤 채굴 드릴이 있으면, 더 이상 삽과 곡괭이는 필요 없습니다. 강력한 연료로 구동시켜서 속도를 최대한 높이세요!
 
-웅크리고 우클릭해서 섬세한 손길 혹은 행운 3으로 사용할 수 있습니다.
+Shift + 우클릭으로 섬세한 손길과 행운 3을 전환합니다.
 
 <Recipe id="modern_industrialization:tools/diesel_mining_drill" />
 
-나무를 빠르게 벨 수 있습니다.
+나무를 멋지게 베어 보세요!
 
 <Recipe id="modern_industrialization:tools/diesel_chainsaw" />

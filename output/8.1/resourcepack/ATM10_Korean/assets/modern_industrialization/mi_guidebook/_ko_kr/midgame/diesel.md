@@ -13,7 +13,7 @@ item_ids:
 
 ## HV 디젤 발전기
 
-터보 디젤 발전기는 소규모의 HV 전력 생산용 발전기입니다. 최대 1024 EU/t 의 에너지를 생산할 수 있으며, REI를 통해 각 연료들의 에너지를 확인할 수 있습니다.
+HV 디젤 발전기를 사용하면 작은 공간에서 HV 전력을 생산할 수 있습니다. 최대 1024 EU/t를 생산하며, REI에서 각 연료에 담긴 에너지를 확인할 수 있습니다.
 
 <Recipe id="modern_industrialization:electric_age/machine/hv_diesel_generator_asbl" />
 

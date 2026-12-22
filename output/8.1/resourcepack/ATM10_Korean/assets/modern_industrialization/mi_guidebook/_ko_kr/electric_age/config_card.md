@@ -10,7 +10,7 @@ item_ids:
 
 # 고급 파이프 설정
 
-설정 카드는 파이프를 위장하고 아이템 파이프의 설정을 복사하는 데 사용합니다.
+파이프 설정 카드는 파이프를 위장하고 아이템 파이프의 설정을 복사하는 데 사용합니다.
 
 <Recipe id="modern_industrialization:tools/config_card" />
 
