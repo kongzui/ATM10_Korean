@@ -1,7 +1,7 @@
 {
-  "accelerator_controller.mdx": "가속기 컨트롤러",
-  "accelerator_motor.mdx": "가속기 모터",
-  "accelerator_ring.mdx": "가속기 가이드 링",
-  "accelerator_sensor.mdx": "가속기 속도 센서",
-  "particle_collector_block.mdx": "타키온 수집가"
+  "accelerator_controller.mdx": "입자 가속기 제어기",
+  "accelerator_motor.mdx": "입자 가속기 선형 모터",
+  "accelerator_ring.mdx": "입자 가속기 유도 고리",
+  "accelerator_sensor.mdx": "입자 가속기 감지기",
+  "particle_collector_block.mdx": "타키온 흡수기"
 }

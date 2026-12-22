@@ -1,0 +1,67 @@
+{
+  "family": "oritech",
+  "files": {
+    "chapters/oritech.snbt": {
+      "english_keys": 85,
+      "translated_keys": 85,
+      "revised": 25,
+      "kept": 60,
+      "revised_keys": [
+        "quest.01C0DC225CB25A0C.quest_subtitle",
+        "quest.114EACA9B32B32FB.quest_subtitle",
+        "quest.175509632CBF8631.quest_desc",
+        "quest.1831B35A3239B583.quest_subtitle",
+        "quest.24310BEACE75749D.quest_desc",
+        "quest.290C1416EA2B5DF2.quest_subtitle",
+        "quest.310FA9380CB3E0BB.quest_subtitle",
+        "quest.3DD27DED791C6A0B.quest_desc",
+        "quest.3DD27DED791C6A0B.quest_subtitle",
+        "quest.418E0A23EC74F320.quest_subtitle",
+        "quest.46EFCAE81C09368A.quest_desc",
+        "quest.46EFCAE81C09368A.quest_subtitle",
+        "quest.46EFCAE81C09368A.title",
+        "quest.4EAD06B0B3AD7D6E.quest_subtitle",
+        "quest.50243E5CF1B156ED.quest_desc",
+        "quest.5189D72ED3808DC6.quest_desc",
+        "quest.53880926982968FD.quest_subtitle",
+        "quest.58819CE09A648A43.quest_subtitle",
+        "quest.6134991F25B25B42.quest_desc",
+        "quest.6539582429A70EE8.quest_subtitle",
+        "quest.6FFD0301AC8C83ED.quest_subtitle",
+        "quest.7032AC2B9066CC39.quest_desc",
+        "quest.7CBAD1047B087803.quest_desc",
+        "quest.7CBAD1047B087803.quest_subtitle",
+        "quest.7CBAD1047B087803.title"
+      ]
+    },
+    "chapters/chapter_2_the_star.snbt": {
+      "english_keys": 246,
+      "translated_keys": 245,
+      "revised": 1,
+      "kept": 244,
+      "revised_keys": [
+        "quest.486B5A605D79EA10.quest_desc"
+      ]
+    },
+    "chapters/productive_bees.snbt": {
+      "english_keys": 564,
+      "translated_keys": 536,
+      "revised": 2,
+      "kept": 534,
+      "revised_keys": [
+        "quest.065196033249A0AA.quest_subtitle",
+        "quest.2F2597122C6202EF.title"
+      ]
+    }
+  },
+  "english_keys": 895,
+  "translated_keys": 866,
+  "revised": 28,
+  "kept": 838,
+  "remaining_style_signals": {
+    "chapters/chapter_2_the_star.snbt:quest.21AB14A8553896E9.quest_desc": [
+      "여러분"
+    ]
+  },
+  "errors": []
+}

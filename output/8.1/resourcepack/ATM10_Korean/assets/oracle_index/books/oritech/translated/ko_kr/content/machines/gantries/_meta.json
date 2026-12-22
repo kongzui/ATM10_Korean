@@ -1,6 +1,6 @@
 {
-  "destroyer_block.mdx": "파괴자 블록",
-  "fertilizer_block.mdx": "비료 블록",
-  "placer_block.mdx": "배치 블록",
+  "destroyer_block.mdx": "블록 파괴기",
+  "fertilizer_block.mdx": "비료 살포기",
+  "placer_block.mdx": "블록 배치기",
   "machine_frame_block.mdx": "기계 프레임"
 }

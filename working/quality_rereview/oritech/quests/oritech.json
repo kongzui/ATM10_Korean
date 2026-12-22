@@ -1,0 +1,62 @@
+{
+  "quest.01C0DC225CB25A0C.quest_subtitle": "사냥 애드온을 장착하면 레이저가 몹을 표적으로 삼습니다",
+  "quest.114EACA9B32B32FB.quest_subtitle": "뭐, 아시잖아요...",
+  "quest.175509632CBF8631.quest_desc": [
+    "모든 분쇄 제작법의 수확량을 늘립니다."
+  ],
+  "quest.1831B35A3239B583.quest_subtitle": "여러 제작법을 한 번에 처리합니다",
+  "quest.24310BEACE75749D.quest_desc": [
+    "애드온은 &5Oritech&r 기계의 업그레이드이자 모듈로 작동합니다. ",
+    "",
+    "애드온은 플러그처럼 생긴 슬롯에 장착합니다. 장착할 수 있는 애드온 수는 사용 중인 기계 코어에 따라 달라집니다.",
+    "",
+    "",
+    "{image:atm:textures/questpics/oritech/ori-addon-slot.png width:50 height:100 align:left}",
+    "",
+    "애드온은 기계에 추가 기능도 부여합니다. 일부 제작법을 작동시키려면 특정 애드온을 장착해야 합니다."
+  ],
+  "quest.290C1416EA2B5DF2.quest_subtitle": "좀 말라 보이네요",
+  "quest.310FA9380CB3E0BB.quest_subtitle": "원심분리기에 유체를 넣을 수 있습니다",
+  "quest.3DD27DED791C6A0B.quest_desc": [
+    "&5Oritech&r에서 광석을 처리하려면 &6유체 애드온&r을 장착한 &a원심분리기&r와 &a분쇄기&r 또는 &6파편 단조기&r가 필요합니다."
+  ],
+  "quest.3DD27DED791C6A0B.quest_subtitle": "최대 생산량",
+  "quest.418E0A23EC74F320.quest_subtitle": "머리가 빙글빙글 돌아요...",
+  "quest.46EFCAE81C09368A.quest_desc": [
+    "기계 코어는 &9Oritech&r 기계의 기반입니다. 기계에 기계 코어를 들고 우클릭하여 건설하세요.",
+    "",
+    "기계의 속도나 효율에는 직접 영향을 주지 않고, 장착 가능한 애드온 수만 결정합니다."
+  ],
+  "quest.46EFCAE81C09368A.quest_subtitle": "모든 기계에는 기계 코어가 들어갑니다",
+  "quest.46EFCAE81C09368A.title": "기계 코어",
+  "quest.4EAD06B0B3AD7D6E.quest_subtitle": "광석 원석을 잘게 부숩니다",
+  "quest.50243E5CF1B156ED.quest_desc": [
+    "&5플루토늄 가루&r를 얻으려면 파편 단조기에서 &a우라늄 원석&r을 분해해 &5작은 플루토늄 가루&r를 얻거나, &a우라나이트 수정&r에 &5엔더릭 레이저&r를 발사해야 합니다."
+  ],
+  "quest.5189D72ED3808DC6.quest_desc": [
+    "자수정 군집에 표적 지정기를 &aShift + 우클릭&r한 다음, 레이저를 &aShift + 우클릭&r하여 표적을 설정하세요.",
+    "",
+    "이 작은 수정은 보기만 좋은 게 아닙니다. 에너지를 저장하고 더 복잡한 기계를 만드는 데도 씁니다."
+  ],
+  "quest.53880926982968FD.quest_subtitle": "내 이름을 말해 봐",
+  "quest.58819CE09A648A43.quest_subtitle": "대부분의 기계를 만들 때 씁니다",
+  "quest.6134991F25B25B42.quest_desc": [
+    "&l조립기&r는 &a새로운 아이템&r을 만들 뿐 아니라 일부 아이템은 더 많이 만들어 줍니다."
+  ],
+  "quest.6539582429A70EE8.quest_subtitle": "Oritech은 이 팩의 거의 모든 발전기에서 만든 전력을 쓸 수 있습니다",
+  "quest.6FFD0301AC8C83ED.quest_subtitle": "에너지 덜 쓰기",
+  "quest.7032AC2B9066CC39.quest_desc": [
+    "애드온 슬롯에 설치하면 애드온을 놓을 공간이 늘어납니다."
+  ],
+  "quest.7CBAD1047B087803.quest_desc": [
+    "이제 &e덩어리&r를 얻었습니다. 원심분리기에 유체 애드온을 장착하면 &a황산&r을 넣을 수 있습니다. &e덩어리&r를 황산으로 처리하면 보석을 얻습니다.",
+    "",
+    "생산량이 줄어도 괜찮다면 &9물&r을 대신 사용할 수 있습니다.",
+    "",
+    "&l&o&n참고&r",
+    "",
+    "현재 가루나 조각이 나오는 일부 제작법은 제대로 작동하지 않습니다."
+  ],
+  "quest.7CBAD1047B087803.quest_subtitle": "덩어리를 원심분리하면 보석이 나온다고요....?",
+  "quest.7CBAD1047B087803.title": "돌려서 보석 만들기"
+}

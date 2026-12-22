@@ -38,7 +38,7 @@
 	quest.05F8458AB4A6950B.title: "셀레스티젬(Celestigem) 벌"
 	quest.06044B4452A6B720.quest_desc: ["모래 둥지를 사막 생물 군계에 설치하면 초콜릿 채굴 벌이나 잿빛 채굴 벌을 유인합니다."]
 	quest.06044B4452A6B720.quest_subtitle: "사막 생물 군계에서 벌을 유인합니다"
-	quest.065196033249A0AA.quest_subtitle: "철 벌 생성 알을 가공 전 바이오폴리머와 합금하세요"
+	quest.065196033249A0AA.quest_subtitle: "철 벌 생성 알을 바이오폴리머 원료와 합금하세요"
 	quest.065196033249A0AA.title: "바이오스틸(Biosteel) 벌"
 	quest.0691BDE968724213.quest_subtitle: "합금 제련기에서 제작"
 	quest.0691BDE968724213.title: "활기찬 합금(Vibrant Alloy) 벌"
@@ -263,7 +263,7 @@
 	quest.2E51F09F6D9E5EF8.quest_desc: ["교배를 담당하는 벌입니다."]
 	quest.2E51F09F6D9E5EF8.quest_subtitle: "농부 + 목장주"
 	quest.2F2597122C6202EF.quest_subtitle: "원자 단조기에서 제작"
-	quest.2F2597122C6202EF.title: "프로메테움(Prometheum) 벌"
+	quest.2F2597122C6202EF.title: "프로메튬(Prometheum) 벌"
 	quest.2FE088899C1AF39B.quest_subtitle: "합금 제련기에서 제작"
 	quest.2FE088899C1AF39B.title: "다크 스틸(Dark Steel) 벌"
 	quest.3054D016D2EF25FF.quest_subtitle: "금/은 벌 생성 알 위에 녹은 일렉트럼을 부으세요"
