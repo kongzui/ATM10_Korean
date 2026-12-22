@@ -1,0 +1,37 @@
+{
+  "family": "Silent Gear 계열",
+  "rank": 18,
+  "status": "completed",
+  "baseline_commit": "13da9041",
+  "quest_files": [
+    "chapters/silent_gear.snbt"
+  ],
+  "language_namespaces": [
+    "silentgear",
+    "silentlib",
+    "silentgems",
+    "sgearmetalworks"
+  ],
+  "language_sources": {
+    "silentgear": [
+      "working/silentgear/silentgear/ko_kr.json"
+    ],
+    "silentlib": [
+      "working/silentgear/silentlib/ko_kr.json"
+    ],
+    "silentgems": [
+      "working/silentgear/silentgems/ko_kr.json"
+    ],
+    "sgearmetalworks": [
+      "working/silentgear/sgearmetalworks/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [],
+  "guide_roots": {},
+  "guide_files": [
+    "overrides/kubejs/data/silentgear/silentgear_traits/advanced_aquatic.json",
+    "overrides/kubejs/data/silentgear/silentgear_traits/advanced_flame_ward.json",
+    "overrides/kubejs/data/silentgear/silentgear_traits/cure_levitation.json",
+    "overrides/kubejs/data/silentgear/silentgear_traits/cure_nausea.json"
+  ]
+}

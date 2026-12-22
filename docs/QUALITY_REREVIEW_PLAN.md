@@ -386,7 +386,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 후속 | 1·2순위 용어 교체 | 완료(stable.10). `솔라리움`만 Ender IO 계열 때 교체 |
 | 제보 | 사용자 제보 수정 | 완료(stable.19). 계열 순서와 별개 |
 | B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~17 완료(stable.21). AE2·Mekanism·Mystical Agriculture 퀘스트 재점검 완료(stable.21) |
-| C | 18~30 | 미착수 |
+| C | 18~30 | 18 완료(배포 전), 19~30 미착수 |
 | D | 31~39 | 미착수 |
 | E | 40~41 | 미착수 |
 
@@ -424,6 +424,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 5 재점검 | 초반 기반 도구·기계·물류 | 언어 20개 1,769키 | 언어 123, 퀘스트 3(이름 맞춤) | 언어 1,646 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_early_infra_2.md) |
 | 6 재점검 | Allthemodium·ATM 광물 | 언어 5개 2,662키, 안내서 47필드 | 언어 90, 안내서 3, 퀘스트 22(이름 맞춤) | 언어 2,572, 안내서 44 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_atm_ores_2.md) |
 | 9 재점검 | Mystical Agriculture 퀘스트 | 퀘스트 277키 | 퀘스트 30, 언어 4(이름 맞춤) | 퀘스트 247 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_mystical_2.md) |
+| 18 | Silent Gear 계열 | 언어 4개 1,453키, 퀘스트 80키, KubeJS 특성 4파일 | 언어 243, 퀘스트 29, KubeJS 2줄 | 언어 1,210, 퀘스트 51 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_silentgear.md) |
 
 ### 단계 B에 남은 일
 
@@ -432,7 +433,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 17순위까지 새 검수와 AE2(7순위)·Mekanism(8순위) 재점검이 끝났고 작업 트리에 남은 초안은 없어요.
 
 - 사용자가 다시 검수하기로 한 1~6순위는 재점검을 모두 마쳤어요.
-- 9순위 퀘스트의 농담 말투도 다시 봤어요. 단계 B에서 더 볼 계열은 없고 다음은 단계 C의 18순위예요.
+- 9순위 퀘스트의 농담 말투도 다시 봤어요. 단계 B에서 더 볼 계열은 없고 단계 C를 진행하고 있어요.
 - 10~17순위와 아홉 재점검(1~9순위)은 8.1-stable.21로 묶어 배포했어요.
 
 계열 작업 자료는 `working/quality_rereview/<계열>/`에 두고, 퀘스트 수정본은

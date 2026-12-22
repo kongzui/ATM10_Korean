@@ -9,14 +9,24 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
-1~9순위 재점검이 모두 끝났어요. 다음 작업은 단계 C의 첫 계열인 18순위 Silent Gear예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+1~18순위가 끝났어요. 다음 작업은 19순위 Just Dire Things예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+
+## 재검수 18순위 · Silent Gear 계열
+
+- [x] 언어 4개 1,453키 가운데 243키, 퀘스트 80키 가운데 29키, KubeJS 특성 2줄 수정.
+- [x] 재료 이름(일렉트럼·용융·가넷·막대기)을 다른 모드와 통일하고 틀린 능력치·특성 설명을 바로잡음.
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 7파일 선택 적용.
+- [ ] 다음 배포판(stable.22)에 포함.
+
+[재검수 보고](versions/8.1/reports/quality_rereview_silentgear.md).
 
 ## 품질 개선 묶음 배포 · 8.1-stable.21
 
 - [x] 10~17순위 재검수와 1~9순위 재점검을 stable.21로 묶음. 언어 99개 모드 5,176키, 퀘스트 38개 파일 1,160키, 가이드북 문장과 KubeJS 문구 수정.
 - [x] 배포 안내는 내부 순위 대신 "자주 쓰는 모드의 어색한 문장·이름 정상화"로 설명.
 - [x] 누적 전체 검증, ZIP 두 개 생성, 게임에 버전 표시 적용.
-- [ ] 단계 C 18순위 Silent Gear 계열 재검수.
+- [x] 단계 C 18순위 Silent Gear 계열 재검수(아래).
+- [ ] 단계 C 19순위 Just Dire Things 재검수.
 
 [배포 안내](docs/releases/8.1-stable.21.md).
 

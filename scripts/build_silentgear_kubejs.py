@@ -18,7 +18,7 @@ TRAITS = {
         "name": ("Advanced Aquatic", "고급 수생"),
         "description": (
             "Advanced Aquatic gives waterbreathing without a full set",
-            "고급 수생 특성은 방어구 풀세트가 아니어도 수중 호흡을 부여합니다",
+            "방어구 풀세트가 아니어도 수중 호흡을 부여합니다",
         ),
     },
     "advanced_flame_ward.json": {
@@ -29,7 +29,7 @@ TRAITS = {
         ),
         "extra_wiki_lines": (
             "  - The item cannot be destroyed by fire or lava",
-            "  - 아이템은 불이나 용암에 의해 파괴되지 않습니다",
+            "  - 아이템이 불이나 용암에 파괴되지 않습니다",
         ),
     },
     "cure_levitation.json": {

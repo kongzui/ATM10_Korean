@@ -122,7 +122,7 @@ KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고
 | 28 | Industrial Foregoing 퀘스트의 `반응기`(`basic_power`에도 있음) |
 | 30 | Integrated Dynamics `크레에이티브 에너지 배터리`(오타) |
 | 31 | XyCraft의 모드명 음역 `메카니즘` |
-| 32 | Theurgy `소울샌드`, `엔드 스톤`, `다크 오크` |
+| 32 | Theurgy `아주르 실버`→`하늘빛 은`, `크림슨 아이언`→`진홍빛 철`, `촉매제`→`촉매`, `소울샌드`, `엔드 스톤`, `다크 오크` |
 | 33 | Forbidden Arcanus `Quantum 주입기`, 퀘스트의 `영혼 나무 통나무`→`Soul Tree 원목`, `5등급 대장간`→`5티어 대장간`(모드 화면이 `%s티어`) |
 | 36 | Cooking for Blockheads `주방 모서리` 6개의 색이 서로 바뀜(자홍색↔하늘색, 연두색↔분홍색, 회색↔회백색) |
 | 37 | RFTools `기계 기반`(Machine Base), Railcraft `창의적인 기관차`, 블록 이름의 `벽` 32개→`담장` |

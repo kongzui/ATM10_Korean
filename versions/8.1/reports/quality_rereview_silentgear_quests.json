@@ -1,0 +1,52 @@
+{
+  "family": "silentgear",
+  "files": {
+    "chapters/silent_gear.snbt": {
+      "english_keys": 80,
+      "translated_keys": 80,
+      "revised": 29,
+      "kept": 51,
+      "revised_keys": [
+        "quest.002D65E4D7E8F62B.title",
+        "quest.083ABBA1C45FF960.quest_subtitle",
+        "quest.0947B4ED95B0267E.quest_subtitle",
+        "quest.0D26E5EF6CFCFDBF.quest_desc",
+        "quest.0DF4B01CC5B49E4E.quest_desc",
+        "quest.0FEAD3CA2CC4A8B1.title",
+        "quest.11B0B93D725ABE43.quest_desc",
+        "quest.158B24939A269D83.quest_desc",
+        "quest.222D08F43B995FED.quest_subtitle",
+        "quest.26F9DB31A835B69C.quest_desc",
+        "quest.2BF119DD5D977409.title",
+        "quest.3722B43822F80470.quest_desc",
+        "quest.3930404D5C8B44EB.quest_desc",
+        "quest.39B85DB54B1037FE.quest_desc",
+        "quest.3AC03D1FA5C341A7.quest_desc",
+        "quest.3D2C6FF462B17205.quest_desc",
+        "quest.3D2C6FF462B17205.quest_subtitle",
+        "quest.405DCD3E36232EEA.quest_desc",
+        "quest.45899579D9B92D91.quest_desc",
+        "quest.48D358470A019E7A.title",
+        "quest.67216EC5274F08B9.quest_subtitle",
+        "quest.6A393C7A24899E3E.quest_desc",
+        "quest.6B78378BC8036227.title",
+        "quest.6BFD7854F078BF16.quest_subtitle",
+        "quest.711826BBCA832EE2.quest_desc",
+        "quest.769D5DE66D13B256.quest_desc",
+        "quest.7C3D763CF22D167A.quest_desc",
+        "quest.7C3D763CF22D167A.quest_subtitle",
+        "quest.7D690A7D0FF6E328.title"
+      ]
+    }
+  },
+  "english_keys": 80,
+  "translated_keys": 80,
+  "revised": 29,
+  "kept": 51,
+  "remaining_style_signals": {
+    "chapters/silent_gear.snbt:quest.061A51A0EC13CA0F.quest_desc": [
+      "것입니다"
+    ]
+  },
+  "errors": []
+}

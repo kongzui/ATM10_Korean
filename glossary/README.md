@@ -634,6 +634,20 @@
 | Rotor (반응로 안정기) | 회전자 | 부품명 | Draconic Evolution | 확정 | `로터`와 섞지 않음 |
 | Dislocator | 전위기 | 아이템명 | Draconic Evolution과 퀘스트 | 확정 | 동작은 `순간이동`, 아이템 전위기의 끌어당기는 동작은 문맥에 맞게 풀어 씀 |
 
+### 품질 재검수 18순위 · Silent Gear 계열
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Electrum / Signalum | 일렉트럼 / 시그널륨 | 재료명 | 전체 프로젝트 | 확정 | 프로젝트 다수 표기. Azure Electrum은 `하늘빛 일렉트럼`. `호박금`, `시그날륨` X |
+| Molten ~ | 용융 ~ | 유체명 | 전체 프로젝트 | 확정 | All The Ores·Productive Metalworks와 같은 표기. `녹은 ~` X |
+| Garnet / Rose Quartz | 가넷 / 장밋빛 석영 | 보석명 | Silent's Gems, 주조 연동, Create, Productive Bees | 확정 | `석류석`, `장미 석영` X |
+| Azure Silver / Crimson Iron / Crimson Steel | 하늘빛 은 / 진홍빛 철 / 진홍빛 강철 | 재료명 | Silent Gear와 연동 콘텐츠 | 확정 | 모드 내장 한국어. `아주르 실버`, `크림슨 아이언` X |
+| Grader / Starlight Charger Catalyst, Tier | 등급기 촉매 / 별빛 충전기 촉매, 단계 | 기술 용어 | Silent Gear와 퀘스트 | 확정 | 재료 Grade가 `등급`이라 Tier는 `단계`. `촉매제` X |
+| Crude / Super / Paint Mixer | 조잡한 / 슈퍼 / 페인트 혼합기 | 블록명 | Silent Gear | 확정 | `믹서` X |
+| Harvest Tools (장비 유형) | 채굴 도구 | UI 용어 | Silent Gear | 확정 | 곡괭이·삽·도끼 묶음. `수확 도구` X |
+| Tool Rod / Binding / Lining | 도구 자루 / 결속재 / 안감 | 부품명 | Silent Gear와 주조 연동 | 확정 | 재료 막대인 `철 막대기`와 구분 |
+| at the cost of durability | 내구도를 소모해 | 설명 표현 | 특성·업그레이드 설명 | 확정 | `사용하여` X |
+
 ### 보류 해소 · 2026-09-29
 
 바닐라 한국어 파일, 모드 JAR 내장 한국어, 한국어 Minecraft 위키·나무위키와 모드 설명을 확인해 정했다.

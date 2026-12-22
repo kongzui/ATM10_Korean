@@ -1,0 +1,4 @@
+{
+  "command.silentlib.nbt.noItemInHand": "주 손에 아이템이 없습니다",
+  "command.silentlib.nbt.notBlockEntity": "%s은(는) 블록 엔티티가 아닙니다"
+}
