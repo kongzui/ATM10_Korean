@@ -32,6 +32,10 @@ screenshots/
 simplebackups/
 # Simple Backups 모드의 번역 파일은 배포 대상이다
 !output/*/resourcepack/ATM10_Korean/assets/simplebackups/
+# 안내서의 world 분류 폴더도 배포 대상이다(Oritech, Sushi Go Crafting)
+!output/7.1/resourcepack/ATM10_Korean/assets/**/world/
+!output/8.1/resourcepack/ATM10_Korean/assets/**/world/
+!working/*/guide/**/world/
 
 # 편집기/운영체제 파일
 .idea/

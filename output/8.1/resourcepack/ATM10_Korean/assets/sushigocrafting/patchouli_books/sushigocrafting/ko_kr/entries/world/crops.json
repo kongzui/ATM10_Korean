@@ -1,0 +1,13 @@
+{
+  "name": "작물",
+  "icon": "sushigocrafting:wasabi_root",
+  "category": "sushigocrafting:world",
+  "sortnum": 3,
+  "read_by_default": false,
+  "pages": [
+    {
+      "type": "text",
+      "text": "풀을 부수면 씨앗을 얻을 수 있습니다. $(br2)대부분은 일반 작물처럼 자라지만, 쌀은 물속의 흙에서 재배해야 합니다."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "날치알",
+  "icon": "sushigocrafting:tobiko",
+  "category": "sushigocrafting:world",
+  "sortnum": 2,
+  "read_by_default": false,
+  "pages": [
+    {
+      "type": "text",
+      "text": "물고기를 처치하면 날치알을 얻을 수 있습니다."
+    }
+  ]
+}
