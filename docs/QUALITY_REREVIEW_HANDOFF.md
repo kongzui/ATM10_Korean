@@ -1,50 +1,48 @@
 # 품질 재검수 인수인계서
 
-작성일: 2026-12-22. 마지막 작업은 5순위 재점검. 새 세션이 6순위 재점검부터 이어서 할 수 있게 지금 상태와 문서에 흩어져 있던
+작성일: 2026-12-22. 마지막 작업은 6순위 재점검. 새 세션이 9순위 퀘스트 말투부터 이어서 할 수 있게 지금 상태와 문서에 흩어져 있던
 요령을 모았어요. 규칙은 `AGENTS.md`, 순서와 절차는 [재검수 계획](QUALITY_REREVIEW_PLAN.md)이 원본이고, 다르면 그쪽을 따라요.
 
 ## 1. 새 세션에서 할 말
 
-> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 6순위 Allthemodium·ATM 광물 재점검 시작해줘. 끝나면 게임에 적용하고 바뀐 부분 예시도 보여줘.
+> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 9순위 Mystical Agriculture 퀘스트의 농담 말투 다시 봐줘. 끝나면 게임에 적용하고 바뀐 부분 예시도 보여줘.
 
 다음 순위도 숫자와 이름만 바꿔 쓰면 돼요.
 
 ## 2. 지금 상태
 
-- 단계 B(7~17순위) 검수와 1·2·3·4·5·7·8순위 재점검이 끝났고, 모두 게임에 적용했어요. 남은 초안이나 적용 대기 파일은 없어요.
-- 배포판은 아직 8.1-stable.20(1~9순위)이에요. 10~17순위와 일곱 재점검은 게임에만 들어 있어요. stable.21은 사용자가 만들자고 할 때만
+- 단계 B(7~17순위) 검수와 1~8순위 재점검이 끝났고, 모두 게임에 적용했어요. 남은 초안이나 적용 대기 파일은 없어요.
+- 배포판은 아직 8.1-stable.20(1~9순위)이에요. 10~17순위와 여덟 재점검은 게임에만 들어 있어요. stable.21은 사용자가 만들자고 할 때만
   만들어요.
-- 6순위 재점검은 **시작하지 않았어요.** 범위 파일도 만들지 않았어요.
+- 9순위 퀘스트 말투와 단계 C는 **시작하지 않았어요.** 범위 파일도 만들지 않았어요.
 - 사용자가 게임 화면에서 확인할 곳: 인벤토리 왼쪽 위 톱니바퀴(FTB Library), 탐험가의 나침반 구조물 이름, Mekanism Ponder 화면,
   Sophisticated Storage 장식 테이블의 부위 이름, Tempad 지식 투사기 설명, Lootr 발전 과제,
-  Pipez 반전 필터의 `제외:`, XNet의 `중지 조건` 설명.
+  Pipez 반전 필터의 `제외:`, XNet의 `중지 조건` 설명, 텔레포트 패드 이동 대상의 `디 비욘드`.
 - 사용자에게 의견을 물어 둔 이름: 지도의 `환경 생물`(Ambient), `무너진 The Aether 차원문`, 배낭의
   `재입고 업그레이드`(Restock), Tombstone의 `은밀함`(Discretion)·`교란`(Diversion)·`마력이 스며든 다이아몬드`(Impregnated
-  Diamond), Functional Storage의 `가져오기`·`내보내기 업그레이드`와 `설정 도구`, `채석기 플러스`, Building Gadgets 2의 `찌그러뜨리기`.
+  Diamond), Functional Storage의 `가져오기`·`내보내기 업그레이드`와 `설정 도구`, `채석기 플러스`, Building Gadgets 2의 `찌그러뜨리기`,
+  Allthemodium의 `디 비욘드`(The Beyond).
   답이 오면 되돌리거나 유지해요.
 
 ## 3. 다음 할 일
 
 | 차례 | 계열 | 분량 | 참고 |
 |---:|---|---|---|
-| 1 | 6 재점검 Allthemodium·ATM 광물 | 언어 5개 2,662키, 안내서 47필드 | 아래 4장. 압축 블록 이름은 규칙 검사로 대조 |
-| 2 | 9순위 퀘스트의 농담 말투 | 퀘스트 277키 | 말투 기준 전에 `~니다`로 통일했음. `기계 업그레이드 기반재`→`베이스`도 정하기 |
-| 3 | 단계 C(18순위부터) | 재검수 계획 3장 | 한 계열씩, 사용자가 시작을 말할 때 |
+| 1 | 9순위 퀘스트의 농담 말투 | 퀘스트 277키 | 말투 기준 전에 `~니다`로 통일했음. `기계 업그레이드 기반재`→`베이스`도 정하기 |
+| 2 | 단계 C(18순위부터) | 재검수 계획 3장 | 한 계열씩, 사용자가 시작을 말할 때 |
 
 한 번에 한 계열만 하고 보고한 뒤 멈춰요. 사용자가 계열마다 결과를 보고 고칠 곳을 정해요.
 
-## 4. 6순위를 시작할 때 알아 둘 것
+## 4. 9순위 농담 말투를 볼 때 알아 둘 것
 
-- 네임스페이스 5개(allthemodium 306, allthearcanistgear 28, allthewizardgear 16, alltheores 516, allthecompressed 1,796)와 안내서 19파일의
-  경로는 지난 범위 파일 `working/quality_rereview/atm_ores/scope.json`에서 그대로 가져와요. allthearcanistgear와 allthecompressed는
-  작업 원본이 두 곳씩이에요.
-- 새 계열 폴더는 `working/quality_rereview/atm_ores_2/`로 만들고 기준 커밋은 시작할 때의 HEAD로 적어요.
-- 압축 블록 1,796키는 기본 이름 199개에 `1x`~`9x`를 붙인 것이라 모두 읽지 않아요. 기본 이름이 원래 블록의 지금 이름과 같은지
-  프로그램으로 대조해요. 지난번 뒤에 AE2·Mekanism 등에서 바뀐 이름이 있으면 9단계를 함께 고쳐요.
-- 모드 내장 한국어와 지금 값이 같은 키는 alltheores 292, allthecompressed 819개예요. 나머지 3개 모드에는 내장 한국어가 없어요.
-- 안내서 47필드는 `scripts/build_atmgear_guide.py`의 번역 사전을 고친 뒤 같은 스크립트로 다시 만들고 `verify_atmgear_guide.py`로 확인해요.
-- 지난번에 남긴 것: `allthemodium_source_jar`의 영어가 `Unobtainium Source Jar`로 잘못 적힌 것, `The Beyond`를 영문으로 둘지 정하는 것.
-- 압축 블록을 빼면 866키라 워커 하나면 돼요.
+- 대상은 `chapters/elmystical_agriculturerr.snbt` 277키예요. 범위 정보는 `working/quality_rereview/mystical/scope.json`에 있어요.
+  언어 849키와 작물 설정은 지난번에 검수했으니 이번에는 퀘스트만 봐요.
+- 말투 기준이 생기기 전에 모두 `~니다`로 통일했어요. 농담·혼잣말·플레이어에게 건네는 말만 `~요`로 바꾸고, 기능·조건·수치·얻는 방법은
+  `~니다/~하세요`로 둬요. 말하는 양·소의 대사는 인물 말투라 반말을 유지해요.
+- `~ Base`의 이름을 함께 정해요. `번영 씨앗 기반재`, `소울륨 씨앗 기반재`, `기계 업그레이드 기반재`(Mystical Agriculture)와 Ender IO `레드스톤 필터
+  기반재`가 `기반재`예요. `베이스`로 바꾸면 언어 4키와 퀘스트 3키(`1E0F92F07FDD162E`)를 함께 고쳐요.
+- 새 계열 폴더는 `working/quality_rereview/mystical_2/`로 만들고 기준 커밋은 시작할 때의 HEAD로 적어요. 퀘스트 문장은 `current`와 원문을
+  나란히 읽어야 하니 워커 하나에게 맡기고 고친 문장을 전부 확인해요.
 
 ## 5. 사용자가 정한 기준
 
@@ -99,7 +97,7 @@ KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고
 | `ui_keep.py <모드,모드>` | 유지한 키의 번역투 검사와 무작위 표본. 안의 계열 이름을 바꿔 씀 |
 | `pp_pre.py`, `pp_paths.txt` | 적용 전 게임 파일 확인과 적용 경로 목록 |
 | `diag.py`, `de_refresh.py` | 전체 검증 진단, 합쳐진 퀘스트 파일 확인 |
-| `fastgit.py` | 검증기가 옛 파일을 읽는 속도를 높임. `import fastgit` 뒤에 검증기를 돌리면 같은 검사를 더 빨리 끝냄 |
+| `fastverify.py`, `fastgit.py` | 6장 2번의 검증 세 가지를 같은 검사 그대로 더 빨리 돌림. `fastverify.py cumulative`, `stable`, `diag`를 동시에 실행 |
 | `early_infra_2/ORCHESTRATOR_NOTE.md`, `early_infra_2/orch.py`, `early_infra_2/diff.py`, `early_infra_2/show.py` | 재점검 때 워커에게 준 공통 지시, 보정 스크립트, 수정 비교(`diff.py <모드>`), 원문과 한국어를 짧게 나란히 보기(`show.py <모드>`)의 최신 예. 계열에 맞게 고쳐 씀 |
 
 ## 8. 다른 순위로 넘긴 표기
@@ -114,6 +112,7 @@ KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고
 | 20 | Ars Nouveau `크리에이티브 유리 단지`(Source Jar), Ars Additions `마법 조명 랜턴`과 Ars Nouveau `마법 불빛`(둘 다 Magelight), Ars Elemental `흙점술사` |
 | 21 | Iron's Spells `그림자 행인` |
 | 22 | Twilight Forest 발전 과제의 `리치 성`→`리치 탑` |
+| 23 | Ice and Fire 퀘스트 전체의 번역투. 차원·생물 군계 이름은 `디 아더`로 고쳤지만 `해골 두개골`, `마젠타색`, `갑옷`, `발사체` 같은 말이 남아 있음 |
 | 24 | Aether `흑요석 각반`→`레깅스`, Eternal Starlight 블록 이름의 `벽` 50개→`담장`, Undergarden `벽` 6개 |
 | 25 | Occultism 블록 이름의 `벽` 6개→`담장`, `이스늄`과 `이에스늄`, `안정한 웜홀`, `엔드 스톤` |
 | 27 | PneumaticCraft 주민 직업 `압력 기계`, 모드명 음역 `메카니즘` |

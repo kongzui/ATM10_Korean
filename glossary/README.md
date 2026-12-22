@@ -459,6 +459,9 @@
 |---|---|---|---|---|---|
 | Allthemodium / Vibranium / Unobtainium | 원문 유지 | 재료명 | 전체 프로젝트 | 확정 | 이름 짓기 순서 6단계. 퀘스트·툴팁·압축 블록 모두 영문 유지 |
 | The Other / Mining Dimension | 디 아더 / 채굴 차원 | 차원명 | Allthemodium·All The Ores 및 퀘스트 | 확정 | 광석 이름 앞의 `Other`는 차원을 뜻하므로 `디 아더 ~ 광석`(`기타` X). 생물 군계는 `디 아더: 사막`처럼 쌍점 접두 |
+| The Beyond | 디 비욘드 | 차원·생물 군계명 | Allthemodium 및 퀘스트 | 확정 | `디 아더`와 짝을 맞춤. 영문 유지에서 2026-12-22 변경 |
+| The Other의 생물 군계 | 디 아더: 사막, 디 아더: 영혼 모래 골짜기 등 | 생물 군계명 | Allthemodium과 Ice and Fire 퀘스트 | 확정 | 뒤쪽은 바닐라 공식 이름. `다른 사막`처럼 `다른`으로 옮기지 않음 |
+| Allthemodium Alloy Blade | Allthemodium 합금 검 | 아이템명 | Allthemodium | 확정 | 검 아이템이라 `칼날` X |
 | Rod (재료 막대) | 막대기 | 재료 형태명 | 전체 프로젝트 | 확정 | 바닐라 `블레이즈 막대기`·`엔드 막대기`와 맞춤. Fuel Rod(`연료봉`), Fishing Rod(`낚싯대`)처럼 굳은 이름은 제외 |
 | Gear (재료 부품) | 기어 | 재료 형태명 | 전체 프로젝트 | 확정 | 프로젝트 다수 표기. Create의 Cogwheel은 별개 이름인 `톱니바퀴` |
 | Deep Dark / End Highlands | 깊은 어둠 / 엔드 고지 | Minecraft 생물 군계명 | 전체 프로젝트 | 확정 | 바닐라 공식 이름. `딥 다크`, `엔드 고지대`로 쓰지 않음 |

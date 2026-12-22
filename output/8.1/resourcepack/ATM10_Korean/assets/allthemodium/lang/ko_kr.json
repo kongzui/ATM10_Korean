@@ -52,7 +52,7 @@
   "allthemodium.mine": "플레이어만 채굴할 수 있으며 채석기로 캘 수 없습니다",
   "entity.allthemodium.piglich": "피글리치",
   "biome.allthemodium.mining": "ATM 채굴 차원",
-  "biome.allthemodium.the_beyond": "The Beyond",
+  "biome.allthemodium.the_beyond": "디 비욘드",
   "material.allthemodium.allthemodium": "Allthemodium",
   "material.silentgear.allthemodium": "Allthemodium",
   "tetra.material.allthemodium": "Allthemodium",
@@ -210,7 +210,7 @@
   "item.allthemodium.unobtainium_boots": "Unobtainium 부츠",
   "item.allthemodium.alloy_axe": "Allthemodium 합금 도끼",
   "item.allthemodium.alloy_pick": "Allthemodium 합금 곡괭이",
-  "item.allthemodium.alloy_sword": "Allthemodium 합금 칼날",
+  "item.allthemodium.alloy_sword": "Allthemodium 합금 검",
   "item.allthemodium.alloy_shovel": "Allthemodium 합금 삽",
   "item.allthemodium.alloy_paxel": "Allthemodium 합금 팩셀",
   "item.allthemodium.vibranium_nugget": "Vibranium 조각",
@@ -302,7 +302,7 @@
   "dimension.allthemodium.unknown": "알 수 없는 차원",
   "dimension.allthemodium.mining": "채굴 차원",
   "dimension.allthemodium.the_other": "디 아더",
-  "dimension.allthemodium.the_beyond": "The Beyond",
+  "dimension.allthemodium.the_beyond": "디 비욘드",
   "tooltip.allthemodium.teleport_pad": "양손을 비우고 웅크린 채 우클릭하면 순간이동합니다",
   "entity.allthemodium.alloy_trident": "Allthemodium 합금 삼지창"
 }

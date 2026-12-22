@@ -1,0 +1,241 @@
+{
+  "family": "atm_ores_2",
+  "files": {
+    "chapters/allthemodium.snbt": {
+      "english_keys": 116,
+      "translated_keys": 116,
+      "revised": 5,
+      "kept": 111,
+      "revised_keys": [
+        "quest.11E957CDEFA0CAAB.quest_desc",
+        "quest.11E957CDEFA0CAAB.title",
+        "quest.2EDE91023F7924FB.quest_desc",
+        "quest.4A079D40C0AF6BC3.quest_desc",
+        "task.6514595CBD4DE6C6.title"
+      ]
+    },
+    "chapters/ice__fire.snbt": {
+      "english_keys": 173,
+      "translated_keys": 173,
+      "revised": 18,
+      "kept": 155,
+      "revised_keys": [
+        "quest.02DEAB3F1198BFBE.quest_desc",
+        "quest.02DEAB3F1198BFBE.title",
+        "quest.10CA52D15EAB71A3.quest_desc",
+        "quest.10CA52D15EAB71A3.title",
+        "quest.121DE9824813D558.quest_desc",
+        "quest.136C40D8350651DC.quest_desc",
+        "quest.2D71532A99C167AA.quest_desc",
+        "quest.3D88FEFA4C63CB20.quest_desc",
+        "quest.435890CE1A1B3C04.quest_desc",
+        "quest.48B1BD7D86CAC4A0.quest_desc",
+        "quest.48B1BD7D86CAC4A0.title",
+        "quest.59D91C5E11F67FC3.quest_desc",
+        "quest.5D6A4E574823446F.quest_desc",
+        "quest.661114AFCBBD5F28.quest_desc",
+        "quest.6ECB27052FCB874E.quest_desc",
+        "quest.703790CCCE440946.quest_desc",
+        "quest.703790CCCE440946.title",
+        "quest.7B21D2FAD5F3246A.quest_desc"
+      ]
+    }
+  },
+  "english_keys": 289,
+  "translated_keys": 289,
+  "revised": 23,
+  "kept": 266,
+  "remaining_style_signals": {
+    "chapters/ice__fire.snbt:quest.03326C2FF16F64C3.quest_desc": [
+      "당신",
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.06ECF443FBCC12FC.quest_desc": [
+      "당신",
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.0B3AC4E923332AC6.quest_desc": [
+      "당신"
+    ],
+    "chapters/ice__fire.snbt:quest.0C176F04D32B75DD.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.0DABAD0803DCEA1E.quest_desc": [
+      "당신",
+      "그것을",
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.131164DA08BB87B3.quest_desc": [
+      "그것을",
+      "것입니다",
+      "에 의해"
+    ],
+    "chapters/ice__fire.snbt:quest.14CF23064A6035CD.quest_desc": [
+      "당신",
+      "것입니다",
+      "를 가지고 있"
+    ],
+    "chapters/ice__fire.snbt:quest.1713E5D74658F095.quest_desc": [
+      "당신",
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.176D31AF1B0925AA.quest_desc": [
+      "그것이",
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.210542B036255FBF.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.2738184B6A688D2C.quest_desc": [
+      "그것을",
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.2B84A4377688B189.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.2D71532A99C167AA.quest_desc": [
+      "당신",
+      "것입니다",
+      "을 가지고 있",
+      "를 가지고 있"
+    ],
+    "chapters/ice__fire.snbt:quest.3166CA00032C18F7.quest_desc": [
+      "당신",
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.32992E3534B86521.quest_desc": [
+      "당신",
+      "것입니다",
+      "을 가지고 있"
+    ],
+    "chapters/ice__fire.snbt:quest.32C45C6C811FB5F9.quest_desc": [
+      "당신",
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.3804364077F4BAD4.quest_desc": [
+      "당신",
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.38CAB3EF0D89B8F4.quest_desc": [
+      "당신",
+      "그것을",
+      "것입니다",
+      "를 가지고 있"
+    ],
+    "chapters/ice__fire.snbt:quest.3C0671BE5E94730E.quest_desc": [
+      "당신",
+      "그것은",
+      "것입니다",
+      "를 가지고 있"
+    ],
+    "chapters/ice__fire.snbt:quest.406433F7FF3B0E7B.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.41C7DEAB41F4B700.quest_desc": [
+      "당신",
+      "것입니다",
+      "을 가지고 있",
+      "를 가지고 있"
+    ],
+    "chapters/ice__fire.snbt:quest.43630EF0B85AE7E1.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.43922DB543DC05C0.quest_desc": [
+      "당신",
+      "그것을",
+      "그것이",
+      "것입니다",
+      "하십시오"
+    ],
+    "chapters/ice__fire.snbt:quest.445DB66B81146E91.quest_desc": [
+      "그것은",
+      "것입니다",
+      "에 의해"
+    ],
+    "chapters/ice__fire.snbt:quest.45084D3A3E5DB63B.quest_desc": [
+      "에 의해"
+    ],
+    "chapters/ice__fire.snbt:quest.46AADB01BBD156D2.quest_desc": [
+      "당신",
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.47A7F4972D58A7D5.quest_desc": [
+      "그것을",
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.47E4BA6643A4BA85.quest_desc": [
+      "당신",
+      "그것은",
+      "그것이",
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.4A84C8578C2F7F71.quest_desc": [
+      "당신",
+      "그것이",
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.4B65720872B062F8.quest_desc": [
+      "당신",
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.4ED6B18DF7D51E13.quest_desc": [
+      "당신",
+      "그것을",
+      "것입니다",
+      "를 가지고 있"
+    ],
+    "chapters/ice__fire.snbt:quest.5D6A4E574823446F.quest_desc": [
+      "당신",
+      "것입니다",
+      "을 가지고 있",
+      "를 가지고 있"
+    ],
+    "chapters/ice__fire.snbt:quest.5E45C9C2D72EDBCC.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.6009E239E2E15236.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.617C6D6C35B4917D.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.65E98FCE27B552F4.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.666FFDFDB7C869F5.quest_desc": [
+      "당신",
+      "그것은",
+      "을 가지고 있",
+      "를 가지고 있"
+    ],
+    "chapters/ice__fire.snbt:quest.69211D34F8182976.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.72FB345F3A7E7288.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.74C648FC8733310B.quest_desc": [
+      "당신",
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.760864EE43FB33AC.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.765CD913CC3896B2.quest_desc": [
+      "당신",
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.77793642678CB886.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/ice__fire.snbt:quest.7C5FC2015F1E6DB1.quest_desc": [
+      "당신",
+      "그것을"
+    ],
+    "chapters/ice__fire.snbt:quest.7CBF22CCCF599F26.quest_desc": [
+      "당신",
+      "것입니다"
+    ]
+  },
+  "errors": []
+}

@@ -13,8 +13,8 @@
 			"{image:atm:textures/questpics/allthemodium/all_city.png width:200 height:100 align:center}"
 		]
 	quest.111E4ACF7D570EE8.title: "고대 도시"
-	quest.11E957CDEFA0CAAB.quest_desc: ["&5&lThe Beyond&r에 오신 것을 환영합니다! \\n\\n이곳에는 아무것도 없어요! \\n\\n천사 블록이 필요할지도 몰라요."]
-	quest.11E957CDEFA0CAAB.title: "&5&lThe Beyond"
+	quest.11E957CDEFA0CAAB.quest_desc: ["&5&l디 비욘드&r에 오신 것을 환영합니다! \\n\\n이곳에는 아무것도 없어요! \\n\\n천사 블록이 필요할지도 몰라요."]
+	quest.11E957CDEFA0CAAB.title: "&5&l디 비욘드"
 	quest.144BB025516E0994.quest_desc: [
 			"&3Vibranium&r은 &6Allthemodium&r 다음 광물이므로 &6Allthemodium 곡괭이&r나 같은 채굴 등급의 도구가 있어야 캘 수 있습니다.\\n\\n&c&l네더&r에서는 희귀하게, &b&l디 아더&r에서는 풍부하게 발견됩니다.\\n\\n더 많이 얻으려면 광석 가공을 권합니다.\\n\\n멋진 색상의 ATM 광석이지만 아쉽게도 아이템 활용처는 가장 적습니다."
 			"{image:atm:textures/questpics/allthemodium/all_2.png width:100 height:100 align:center}"
@@ -67,7 +67,7 @@
 	quest.2CF6EA138B53CE1B.title: "&5Unobtainium&r-&3Vibranium&r 합금 주괴"
 	quest.2D8026E10FBA7A72.quest_desc: ["매우 빠른 곡괭이입니다."]
 	quest.2D8026E10FBA7A72.title: "&6Allthemodium &5합금 &3곡괭이"
-	quest.2EDE91023F7924FB.quest_desc: ["&d&l엔드&r에 텔레포트 패드를 설치하면 &5&lThe Beyond&r로 이동합니다."]
+	quest.2EDE91023F7924FB.quest_desc: ["&d&l엔드&r에 텔레포트 패드를 설치하면 &5&l디 비욘드&r로 이동합니다."]
 	quest.2EDE91023F7924FB.title: "&d&l엔드"
 	quest.39B6D9FD21419776.quest_desc: ["{image:atm:textures/questpics/allthemodium/all_armor_vibmage.png width:100 height:175 align:center}"]
 	quest.39B6D9FD21419776.title: "&3Vibranium 마법사 방어구"
@@ -80,7 +80,7 @@
 	quest.44D5EDB8711EC7A0.title: "&6Allthemodium 철퇴"
 	quest.47F734CDD5793F26.title: "&5Unobtainium 쇠뇌"
 	quest.4A079D40C0AF6BC3.quest_desc: [
-			"아니요, &5&lThe Beyond&r에는 없어요. \\n\\n&5Unobtainium 광석&r은 엔드 고지 생물 군계에서 매우 드물게 발견됩니다. 보통 엔드 도시도 이곳에 생성됩니다! \\n\\n광석을 캐려면 &3Vibranium 곡괭이&r나 같은 등급의 도구가 필요합니다. \\n\\n광석 가공을 권한다는 말은 이제 안 해도 되겠죠?"
+			"아니요, &5&l디 비욘드&r에는 없어요. \\n\\n&5Unobtainium 광석&r은 엔드 고지 생물 군계에서 매우 드물게 발견됩니다. 보통 엔드 도시도 이곳에 생성됩니다! \\n\\n광석을 캐려면 &3Vibranium 곡괭이&r나 같은 등급의 도구가 필요합니다. \\n\\n광석 가공을 권한다는 말은 이제 안 해도 되겠죠?"
 			"{image:atm:textures/questpics/allthemodium/all_3.png width:100 height:100 align:center}"
 		]
 	quest.4A079D40C0AF6BC3.title: "&5Unobtainium 주괴&r"
@@ -159,7 +159,7 @@
 	task.614C3310C61487CB.title: "Unobtainium 비전술사 방어구"
 	task.61E3800DF5D25567.title: "Allthemodium 비전술사 방어구"
 	task.6304FF8A9E8957FE.title: "Unobtainium 도구"
-	task.6514595CBD4DE6C6.title: "The Beyond 방문하기"
+	task.6514595CBD4DE6C6.title: "디 비욘드 방문하기"
 	task.681CB7DF06F2F506.title: "채굴 차원 방문하기"
 	task.6AE0DA6AB109A840.title: "채석기 사용"
 	task.6C974DF242CFDB8E.title: "고대 피라미드 찾기"
