@@ -1,0 +1,66 @@
+{
+  "family": "Ars Nouveau 계열",
+  "rank": 20,
+  "status": "completed",
+  "baseline_commit": "a9034e4d",
+  "quest_files": [
+    "chapters/ars_nouveau.snbt",
+    "chapters/basic_armor.snbt",
+    "chapters/building_tips.snbt",
+    "chapters/occultism.snbt"
+  ],
+  "language_namespaces": [
+    "ars_nouveau",
+    "ars_additions",
+    "ars_elemancy",
+    "ars_elemental",
+    "ars_creo",
+    "ars_controle",
+    "ars_technica",
+    "ars_ocultas",
+    "ars_unification",
+    "not_enough_glyphs",
+    "starbunclemania"
+  ],
+  "language_sources": {
+    "ars_nouveau": [
+      "working/ars_nouveau/ars_nouveau/ko_kr.json"
+    ],
+    "ars_additions": [
+      "working/ars_nouveau/ars_additions/ko_kr.json"
+    ],
+    "ars_elemancy": [
+      "working/ars_nouveau/ars_elemancy/ko_kr.json"
+    ],
+    "ars_elemental": [
+      "working/ars_nouveau/ars_elemental/ko_kr.json"
+    ],
+    "ars_creo": [
+      "working/ars_nouveau/ars_creo/ko_kr.json"
+    ],
+    "ars_controle": [
+      "working/ars_nouveau/ars_controle/ko_kr.json"
+    ],
+    "ars_technica": [
+      "working/ars_nouveau/ars_technica/ko_kr.json"
+    ],
+    "ars_ocultas": [
+      "working/ars_nouveau/ars_ocultas/ko_kr.json"
+    ],
+    "ars_unification": [
+      "working/ars_nouveau/ars_unification/ko_kr.json"
+    ],
+    "not_enough_glyphs": [
+      "working/ars_nouveau/not_enough_glyphs/ko_kr.json"
+    ],
+    "starbunclemania": [
+      "working/ars_nouveau/starbunclemania/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [],
+  "guide_files": [
+    "resourcepack/ATM10_Korean/assets/ars_nouveau/patchouli_books/worn_notebook/ko_kr/categories/ars_ocultas.json",
+    "resourcepack/ATM10_Korean/assets/ars_nouveau/patchouli_books/worn_notebook/ko_kr/entries/gem.json",
+    "resourcepack/ATM10_Korean/assets/ars_nouveau/patchouli_books/worn_notebook/ko_kr/entries/spirit_jar.json"
+  ]
+}

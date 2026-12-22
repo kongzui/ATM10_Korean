@@ -9,7 +9,16 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
-1~19순위가 끝났어요. 다음 작업은 20순위 Ars Nouveau 계열이에요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+1~20순위가 끝났어요. 다음 작업은 21순위 Iron's Spells 계열이에요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+
+## 재검수 20순위 · Ars Nouveau 계열
+
+- [x] 언어 11개 4,274키 가운데 1,576키, 퀘스트 75키 가운데 28키(+다른 퀘스트 5키), 안내서 3파일 수정.
+- [x] 뜻이 틀린 문양 설명을 바로잡고 마나 돌·유리 단지·포탑·워프·등급·마법사 이름을 하나로 통일.
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 17파일 선택 적용.
+- [ ] 다음 배포판(stable.22)에 포함.
+
+[재검수 보고](versions/8.1/reports/quality_rereview_ars_nouveau.md).
 
 ## 재검수 19순위 · Just Dire Things
 
@@ -36,6 +45,7 @@
 - [x] 누적 전체 검증, ZIP 두 개 생성, 게임에 버전 표시 적용.
 - [x] 단계 C 18순위 Silent Gear 계열 재검수(아래).
 - [x] 단계 C 19순위 Just Dire Things 재검수(아래).
+- [x] 단계 C 20순위 Ars Nouveau 계열 재검수(아래).
 
 [배포 안내](docs/releases/8.1-stable.21.md).
 

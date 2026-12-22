@@ -1,0 +1,23 @@
+{
+  "ars_controle.config.enhanced_spellbook_controls": "향상된 마도서 조작",
+  "ars_controle.glyph_desc.glyph_filter_random": "기본 발동 확률은 50%입니다. 전체적으로 증폭하면 확률이 (100% - 50% / (2 ^ 증폭))이 되고, 전체적으로 약화하면 (50% / (2 ^ 약화))이 됩니다.",
+  "ars_controle.glyph_name.glyph_filter_level": "필터: 같은 높이",
+  "ars_controle.portable_brazier_relay.blacklisted_ritual": "%s 의식은 휴대용으로 전달할 수 없습니다.",
+  "ars_controle.remote.error.no_target": "리모컨에 저장된 대상이 없습니다.",
+  "ars_controle.remote.lock_mode.set": "잠금 모드를 %s(으)로 설정했습니다.",
+  "ars_controle.remote.selection_mode.set": "선택 모드를 %s(으)로 설정했습니다.",
+  "ars_controle.remote.set_target": "리모컨 대상을 %s(으)로 설정했습니다(차원: %s).",
+  "ars_controle.target.get.entity": "대상 엔티티: %s, 차원: %s.",
+  "ars_controle.target.set.entity": "%s(차원: %s)을(를) 대상으로 설정했습니다.",
+  "ars_nouveau.page1.block.ars_controle.scroll_holder": "워프 두루마리 거치대를 사용하면 원하는 목적지로 향하는 워프 차원문을 쉽게 열고 닫을 수 있습니다. 차원문 틀의 블록 하나를 알맞은 방향의 워프 두루마리 거치대로 바꾸고, 10블록 안에 마나가 있는 상태에서 워프 두루마리를 넣으세요.",
+  "ars_nouveau.page1.block.ars_controle.scryers_linkage": "점술사의 연결 장치는 다른 블록과 연결되어, 멀리 떨어진 기계도 연결한 블록과 상호 작용할 수 있게 합니다. 아이템, 유체, 에너지, 레드스톤 등 여러 요소를 전달할 수 있습니다. 설정하려면 먼저 연결할 블록에 도미니언 완드를 사용한 뒤 이 연결 장치에 사용하세요.",
+  "ars_nouveau.page1.item.ars_controle.remote": "리모컨은 도미니언 완드로 설정할 수 있는 블록과 엔티티를 멀리서 설정합니다.\nShift를 누르면 연결의 첫 번째 또는 두 번째 끝을 잠그는 메뉴가, 누르지 않으면 단일 또는 다중 선택 메뉴가 열립니다.\n먼저 웅크린 상태로 설정할 대상에 사용하세요.",
+  "ars_nouveau.page2.item.ars_controle.remote": "그런 다음 설정 중인 대상이 허용하는 다른 블록이나 엔티티에 다시 사용하세요.\n예를 들어 '마지막 잠금'으로 저장고 열람대를 선택하면 보관함을 쉽게 연결할 수 있습니다.\n'첫 번째 잠금'으로 별다람쥐를 선택하면 아이템을 넣을 여러 보관함을 지정할 수 있습니다.\n설정이 끝나면 허공을 좌클릭해 리모컨의 대상을 지우세요.",
+  "ars_nouveau.spell.validation.adding.binary_filters.no_chaining": "%s은(는) 다른 적응형 필터에 포함될 수 없습니다.",
+  "ars_nouveau.spell.validation.adding.unary_filters.no_chaining": "%s은(는) 다른 적응형 필터를 적용할 수 없습니다.",
+  "ars_nouveau.spell.validation.exists.binary_filters.no_chaining": "%s은(는) 다른 적응형 필터에 포함될 수 없습니다.",
+  "ars_nouveau.spell.validation.exists.unary_filters.no_chaining": "%s은(는) 다른 적응형 필터를 적용할 수 없습니다.",
+  "block.ars_controle.scryers_linkage": "점술사의 연결 장치",
+  "item.ars_controle.portable_brazier_relay.with_ritual": "휴대용 화로 전달체 (%s)",
+  "item.ars_controle.remote.with_target": "리모컨(%s)"
+}

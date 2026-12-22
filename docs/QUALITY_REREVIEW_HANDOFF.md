@@ -1,51 +1,53 @@
 # 품질 재검수 인수인계서
 
-작성일: 2026-12-22. 마지막 작업은 19순위 Just Dire Things. 새 세션이 20순위부터 이어서 할 수 있게 지금 상태와 문서에 흩어져 있던
+작성일: 2026-12-22. 마지막 작업은 20순위 Ars Nouveau 계열. 새 세션이 21순위부터 이어서 할 수 있게 지금 상태와 문서에 흩어져 있던
 요령을 모았어요. 규칙은 `AGENTS.md`, 순서와 절차는 [재검수 계획](QUALITY_REREVIEW_PLAN.md)이 원본이고, 다르면 그쪽을 따라요.
 
 ## 1. 새 세션에서 할 말
 
-> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 20순위 Ars Nouveau 계열 재검수 시작해줘. 끝나면 게임에 적용하고 바뀐 부분 예시도 보여줘.
+> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 21순위 Iron's Spells 계열 재검수 이어서 해줘. 끝나면 게임에 적용하고 바뀐 부분 예시도 보여줘.
 
 다음 순위도 숫자와 이름만 바꿔 쓰면 돼요.
 
 ## 2. 지금 상태
 
-- 단계 B(7~17순위) 검수, 1~9순위 재점검, 단계 C의 18순위 Silent Gear와 19순위 Just Dire Things가 끝났고 모두 게임에 적용했어요.
-  남은 초안이나 적용 대기 파일은 없어요.
-- 최신 배포판은 8.1-stable.21이에요. 17순위와 재점검까지 들어 있고, **18·19순위는 아직 배포 전**이에요.
+- 단계 B(7~17순위) 검수, 1~9순위 재점검, 단계 C의 18순위 Silent Gear, 19순위 Just Dire Things, 20순위 Ars Nouveau 계열이 끝났고 모두 게임에 적용했어요.
+  적용 대기 파일은 없어요.
+- 최신 배포판은 8.1-stable.21이에요. 17순위와 재점검까지 들어 있고, **18~20순위는 아직 배포 전**이에요.
   다음 배포판(stable.22)은 사용자가 만들자고 할 때만 만들어요.
-- 20순위부터는 **시작하지 않았어요.** 범위 파일도 만들지 않았어요.
+- 21순위 Iron's Spells는 워커 초안까지만 만들고 사용자 요청으로 멈췄어요. 산출물에 반영하지 않았고, 게임 적용과 커밋도 하지 않았어요(4장).
 - 사용자가 게임 화면에서 확인할 곳: 인벤토리 왼쪽 위 톱니바퀴(FTB Library), 탐험가의 나침반 구조물 이름, Mekanism Ponder 화면,
   Sophisticated Storage 장식 테이블의 부위 이름, Tempad 지식 투사기 설명, Lootr 발전 과제,
   Pipez 반전 필터의 `제외:`, XNet의 `중지 조건` 설명, 텔레포트 패드 이동 대상의 `더 비욘드`,
-  Silent Gear 장비 툴팁과 특성 설명, Just Dire Things 안내서의 시간 지팡이 페이지(깨져 있던 `#text`를 고침).
+  Silent Gear 장비 툴팁과 특성 설명, Just Dire Things 안내서의 시간 지팡이 페이지(깨져 있던 `#text`를 고침),
+  Ars Nouveau 마도서의 문양 설명, 낡은 공책, 방어구 세트와 포탑 이름.
 - 사용자에게 의견을 물어 둔 이름: 지도의 `환경 생물`(Ambient), `무너진 The Aether 차원문`, 배낭의
   `재입고 업그레이드`(Restock), Tombstone의 `은밀함`(Discretion)·`교란`(Diversion)·`마력이 스며든 다이아몬드`(Impregnated
   Diamond), Functional Storage의 `가져오기`·`내보내기 업그레이드`와 `설정 도구`, `채석기 플러스`, Building Gadgets 2의 `찌그러뜨리기`,
-  Silent Gear의 `가죽 자투리`·`낚시 릴과 바늘`·`반지 몸통`, Just Dire Things의 `점액`(Goo)·`벌목`·`전리품 텔레포트`·`업그레이드: 비어 있음`.
+  Silent Gear의 `가죽 자투리`·`낚시 릴과 바늘`·`반지 몸통`, Just Dire Things의 `점액`(Goo)·`벌목`·`전리품 텔레포트`·`업그레이드: 비어 있음`,
+  Ars Nouveau 계열의 `등급`(Tier), `~ 수호자`(~guard), `대지술사`, `잿불술사`, `공급형`(Depositor), `카리아의 원진`, `워롤로`, `소환 후유증`,
+  `바구니 무늬`(Basketweave).
   답이 오면 되돌리거나 유지해요.
 
 ## 3. 다음 할 일
 
 | 차례 | 계열 | 분량 | 참고 |
 |---:|---|---|---|
-| 1 | 20순위 Ars Nouveau 계열 | 언어 4,274키(계획 기준), 퀘스트 76키, 안내서 | 아래 4장 |
-| 2 | 단계 C의 나머지(21순위부터) | 재검수 계획 3장 | 한 계열씩, 사용자가 시작을 말할 때 |
+| 1 | 21순위 Iron's Spells 계열 | 언어 1,649키, 퀘스트 213키 | 아래 4장 |
+| 2 | 단계 C의 나머지(22순위부터) | 재검수 계획 3장 | 한 계열씩, 사용자가 시작을 말할 때 |
 
 한 번에 한 계열만 하고 보고한 뒤 멈춰요. 사용자가 계열마다 결과를 보고 고칠 곳을 정해요.
 
-## 4. 20순위를 시작할 때 알아 둘 것
+## 4. 21순위를 이어서 할 때 알아 둘 것
 
-- 재점검이 아니라 **첫 재검수**예요. 범위 파일과 대조 자료부터 만들어요. 기준 커밋은 시작할 때의 HEAD로 적어요.
-- 언어는 `ars_nouveau` 2,488키가 가장 크고 `ars_elemental` 666, `not_enough_glyphs` 249, `ars_additions` 235, `ars_elemancy` 203,
-  `ars_technica` 169, `starbunclemania` 151, `ars_controle` 83, `ars_creo` 18, `ars_unification` 11, `ars_ocultas` 1이에요.
-  `arseng` 17은 7순위(AE2), `allthearcanistgear` 28은 6순위(ATM 광물)에서 이미 봤어요.
-- `ars_nouveau`는 모드 내장 한국어 2,382키 가운데 2,218키가 지금 산출물과 같아요. 봐주지 않고 심사해요.
-- 퀘스트는 `chapters/ars_nouveau.snbt`, 안내서는 `ars_nouveau/patchouli_books/worn_notebook/ko_kr`의 4파일이에요. 안내서 문장 대부분은
-  언어 파일에 있어요.
-- 양이 많으니 문양(글리프) 이름, Source 관련 이름, 마법 부여와 생물 이름을 먼저 용어집으로 정한 뒤 워커에게 나눠 맡겨요.
-- 8장의 20순위 줄과 `마을 주민`, `개체`, `재사용 대기 시간`도 함께 고쳐요.
+- 초안은 **이 컴퓨터에만** 있고 커밋하지 않았어요: `working/quality_rereview/irons_spells/`(범위 파일과 워커 수정본),
+  `versions/8.1/reports/quality_rereview_irons_spells_{lang,quests}.json`. 다른 컴퓨터라면 처음부터 시작해요.
+- 워커 수정량은 `irons_spellbooks` 1,315키 중 506, `irons_jewelry` 262키 중 50, `irons_lib` 70키 중 2, `irons_patreon_lib` 2키 중 0,
+  퀘스트 213키 중 113이에요. 고친 문구는 한 번 읽었지만 보정·병합·유지 키 점검·검증은 하지 않았어요.
+- 확정 이름은 `temp/rereview/irons_spells/ORCHESTRATOR_NOTE.md`에 있어요.
+- 남은 순서: `irons_spellbooks__01`·`__02` 병합 → 옛 이름·조사 검사 → 범위 파일의 `baseline_commit`을 지금 HEAD로 변경 → 반영 → 검증 → 적용.
+- 다른 파일의 이름 맞춤: `basic_armor` 퀘스트의 `그림자 행인 의상`→`그림자 보행자 의상`, `네더라이트 전투 마법사 의상`→`네더라이트 배틀메이지 의상`,
+  Productive Bees의 `신비한 잔해 벌`→`비전 잔해 벌`.
 
 ## 5. 사용자가 정한 기준
 
@@ -109,6 +111,7 @@ KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고
 | `verify_all.sh <이름>` | 검증 세 가지를 동시에 돌리고 결과만 요약(약 80초) |
 | `apply_family.sh <이름>` | 자바 확인, `pp_paths.txt` 적용, 바이트 비교, 감사 갱신을 한 번에 함 |
 | `fam_diff.py <계열> <모드>`, `fam_qdiff.py <계열> <챕터>`, `fam_keep.py <계열> <모드>` | `ui_diff.py`·`ui_keep.py`를 계열 이름을 받게 고친 것(언어·퀘스트 수정 비교, 유지 키 점검) |
+| `fam3.py <계열> <모드> <__NN 또는 ->`, `josa.py <계열>` | 원문·기존·수정을 짧게 보기, 수정본의 조사 오류 검사 |
 | `early_infra_2/ORCHESTRATOR_NOTE.md`, `early_infra_2/orch.py`, `early_infra_2/diff.py`, `early_infra_2/show.py` | 재점검 때 워커에게 준 공통 지시, 보정 스크립트, 수정 비교(`diff.py <모드>`), 원문과 한국어를 짧게 나란히 보기(`show.py <모드>`)의 최신 예. 계열에 맞게 고쳐 씀 |
 
 ## 8. 다른 순위로 넘긴 표기
@@ -119,7 +122,6 @@ KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고
 |---:|---|
 | 12 | Refined Storage 퀘스트의 `처리 패턴` |
 | 14 | Productive Bees `업그레이드 기반`→`업그레이드 베이스`(발전 과제와 퀘스트), `엔드 스톤`(바닐라 `엔드 돌`), `패트릭(Patrick) 벌`과 ATM의 `뚱이 별` |
-| 20 | Ars Nouveau `크리에이티브 유리 단지`(Source Jar), Ars Additions `마법 조명 랜턴`과 Ars Nouveau `마법 불빛`(둘 다 Magelight), Ars Elemental `흙점술사` |
 | 21 | Iron's Spells `그림자 행인` |
 | 22 | Twilight Forest 발전 과제의 `리치 성`→`리치 탑` |
 | 23 | Ice and Fire 퀘스트 전체의 번역투. 차원·생물 군계 이름은 `디 아더`로 고쳤지만 `해골 두개골`, `마젠타색`, `갑옷`, `발사체` 같은 말이 남아 있음 |
@@ -136,9 +138,9 @@ KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고
 | 38 | SecurityCraft `슬래브` 5개→`반 블록`, `벽`→`담장`, `다크 오크`, `엔드 스톤`, `렌더링 거리`, `true로 설정` |
 | 39 | Dungeons Arise `감염된 사원`(Infested Temple), Illager를 `약탈자`로 옮긴 이름, 나침반과 다른 `채굴 시설`·`불타버린 광산` |
 
-`마을 주민`(바닐라 이름은 `주민`)은 Ars Nouveau, Ice and Fire, Iron's Spells, Mahou Tsukai, Reliquary에 한 곳씩 남아 있어요.
+`마을 주민`(바닐라 이름은 `주민`)은 Ice and Fire, Iron's Spells, Mahou Tsukai, Reliquary에 한 곳씩 남아 있어요.
 
-`개체`, `재사용 대기 시간` 같은 옛 용어는 Ars Nouveau, PneumaticCraft, Mahou Tsukai, Bumblezone 등 아직 검수하지 않은 모드에
+`개체`, `재사용 대기 시간` 같은 옛 용어는 PneumaticCraft, Mahou Tsukai, Bumblezone 등 아직 검수하지 않은 모드에
 많이 남아 있어요. 그 순위에서 용어집대로 바꿔요.
 
 한국어가 아예 없는 모드의 새 번역은 재검수와 별개예요. 목록은

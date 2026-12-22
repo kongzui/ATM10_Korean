@@ -1,0 +1,103 @@
+{
+  "family": "ars_nouveau",
+  "files": {
+    "chapters/ars_nouveau.snbt": {
+      "english_keys": 76,
+      "translated_keys": 75,
+      "revised": 29,
+      "kept": 46,
+      "revised_keys": [
+        "quest.088FCB5267CB7A89.quest_desc",
+        "quest.0A1ABE9CF7740AAA.title",
+        "quest.0D330FAD6C993DBC.quest_desc",
+        "quest.111649D7E16D869F.quest_desc",
+        "quest.14DB8A515CA50932.quest_desc",
+        "quest.151648179684B088.quest_desc",
+        "quest.17D7D34F519F7E5F.quest_desc",
+        "quest.19D02325579F2AA8.quest_desc",
+        "quest.1D86B2E553503E53.quest_desc",
+        "quest.3142A40E1EAEBAA3.quest_desc",
+        "quest.3182E8AF755104E4.quest_desc",
+        "quest.36CDA39C23D3AA2B.quest_desc",
+        "quest.3D4D88B8BE881351.quest_desc",
+        "quest.3FD702B5AB006402.quest_desc",
+        "quest.441C0659ED28D935.quest_desc",
+        "quest.457DE8C154641437.quest_desc",
+        "quest.5766C8B9E850C186.quest_desc",
+        "quest.5C3FF43CF16BCF30.quest_desc",
+        "quest.5C3FF43CF16BCF30.title",
+        "quest.5CFBA24B3E0CDEDD.quest_desc",
+        "quest.63DD7F5A4441ACE7.quest_desc",
+        "quest.64D0E66CB4FBEC82.quest_desc",
+        "quest.6DAA82B5F94AF9F8.quest_desc",
+        "quest.6F3602F5600A6221.quest_desc",
+        "quest.77145113CD5B26FB.quest_desc",
+        "task.15C6E9C02D1FBEC0.title",
+        "task.1CC556A6921208B8.title",
+        "task.2BC0F5A88E2F03C3.title",
+        "task.65D68BEEB36FC805.title"
+      ]
+    },
+    "chapters/basic_armor.snbt": {
+      "english_keys": 347,
+      "translated_keys": 347,
+      "revised": 1,
+      "kept": 346,
+      "revised_keys": [
+        "quest.2E0F82F7E1B74033.title"
+      ]
+    },
+    "chapters/building_tips.snbt": {
+      "english_keys": 255,
+      "translated_keys": 254,
+      "revised": 2,
+      "kept": 252,
+      "revised_keys": [
+        "quest.2BA0E5D48E234FE9.quest_desc",
+        "quest.7E49C985A0433B20.title"
+      ]
+    },
+    "chapters/occultism.snbt": {
+      "english_keys": 164,
+      "translated_keys": 164,
+      "revised": 3,
+      "kept": 161,
+      "revised_keys": [
+        "quest.06B9D8973E9C6A2C.quest_subtitle",
+        "quest.4ABACE222E647E2C.quest_desc",
+        "quest.6CCDEEDA2C99DA66.quest_desc"
+      ]
+    }
+  },
+  "english_keys": 842,
+  "translated_keys": 840,
+  "revised": 35,
+  "kept": 805,
+  "remaining_style_signals": {
+    "chapters/basic_armor.snbt:quest.34D14B807A2DAC0F.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/occultism.snbt:quest.29C83B00AC4AFC23.quest_desc": [
+      "을 위한"
+    ],
+    "chapters/occultism.snbt:quest.33106E24A3B5DDD8.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/occultism.snbt:quest.39647A2473F6F7D7.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/occultism.snbt:quest.47358ADC1470C82A.quest_desc": [
+      "여러분"
+    ],
+    "chapters/occultism.snbt:quest.54378277B8D28B1D.quest_desc": [
+      "를 위한"
+    ],
+    "chapters/occultism.snbt:quest.56EC79AF11B0869E.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/occultism.snbt:quest.6CC5FE34778F0DFA.quest_desc": [
+      "당신"
+    ]
+  },
+  "errors": []
+}

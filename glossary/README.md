@@ -658,6 +658,28 @@
 | Drops Teleporter / Tree Feller / Step Assist | 전리품 텔레포트 / 벌목 / 자동 오르기 | 능력명 | Just Dire Things와 퀘스트 | 확정 | 동작 문장은 `순간이동합니다` |
 | Portal Gun / Portal Fluid | 포털 건 / 포털 유체 | 아이템·유체명 | Just Dire Things와 퀘스트 | 확정 | 바닐라 `차원문`과 다른 모드 고유 포털 |
 
+### 품질 재검수 20순위 · Ars Nouveau 계열
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Source / Sourcestone / Source Jar | 마나 / 마나 돌 / 마나 단지 | 기술 용어·블록명 | Ars Nouveau 계열 | 확정 | Mana와 함께 나오면 `자신의 마나`로 구분. `마력석` X |
+| Containment Jar / Fluid Jar | 유리 단지 / 유체 단지 | 블록명 | Ars Nouveau 계열과 퀘스트 | 확정 | `격리 단지` X |
+| Relay: Collector / Depositor / Splitter / Warper | 전달체: 수집형 / 공급형 / 분배형 / 워프형 | 블록명 | Ars Nouveau 계열 | 확정 | `릴레이`, `살포형` X |
+| Turret | 포탑 | 블록명 | Ars Nouveau 계열 | 확정 | `마법 포탑`. `터렛` X |
+| Warp Portal / Nexus / Scroll | 워프 차원문 / 워프 넥서스 / 워프 두루마리 | 블록·아이템명 | Ars Nouveau 계열 | 확정 | `차원 연결체` X |
+| Magelight | 마법 불빛 | 블록명 | Ars Nouveau 계열과 퀘스트 | 확정 | `마법 조명` X |
+| Dominion Wand | 도미니언 완드 | 아이템명 | Ars Nouveau 계열 | 확정 | `지배의 지팡이` X |
+| Spell Book / Caster Tome | 마도서 / 주문서 | 아이템명 | Ars Nouveau 계열 | 확정 | Iron's Spells의 Spell Book은 `주문서` |
+| Glyph / Augment / Form / Effect | 문양 / 보강 / 형태 / 효과 | 기술 용어 | Ars Nouveau 계열 | 확정 | `증강` X |
+| Tier (문양·마도서) | 등급 | 기술 용어 | Ars Nouveau 계열과 퀘스트 | 확정 | `1등급 문양`. `티어` X |
+| Focus of X | X 포커스 | 아이템명 | Ars Nouveau 계열 | 확정 | `블록 조형 포커스`, `하급 화염 포커스` |
+| Essence | 정수 | 아이템명 | Ars Nouveau 계열 | 확정 | `에센스` X |
+| Geomancer / Cindermancer / Technomancer | 대지술사 / 잿불술사 / 테크노맨서 | 이름 | Ars Elemental·Elemancy·Technica | 확정 | `흙점술사` X. 나머지 원소는 `~술사` |
+| ~guard | ~ 수호자 | 세트 이름 | Ars Elemancy | 확정 | `네더 수호자의 투구` |
+| Summoning Sickness | 소환 후유증 | 효과명 | Ars Nouveau 계열 | 확정 | `소환 질병` X |
+| Archwood Log | 아크우드 원목 | 블록명 | Ars Nouveau 계열 | 확정 | `통나무` X |
+| Carian Phalanx / Wololo | 카리아의 원진 / 워롤로 | 문양·주문명 | Ars·Iron's Spells 계열 | 확정 | 게임 인용 |
+
 ### 보류 해소 · 2026-09-29
 
 바닐라 한국어 파일, 모드 JAR 내장 한국어, 한국어 Minecraft 위키·나무위키와 모드 설명을 확인해 정했다.

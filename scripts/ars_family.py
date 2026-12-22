@@ -2272,7 +2272,7 @@ GUIDE_EXTRA_KOREAN = {
     "ars_nouveau.page.upgrades": "업그레이드",
     "ars_nouveau.page.world_generation": "월드 생성",
     "ars_nouveau.page1.apparatus_crafting": (
-        "마법 부여 장치는 Ars Nouveau 진행에 필요한 특수 기계, Curios 장신구와 "
+        "마법 부여 장치는 Ars Nouveau 진행에 필요한 특수 기계, Curios 장신구, "
         "장비를 제작합니다. 제작 구조에는 아케인 받침대 최대 8개, 아케인 코어와 마법 "
         "부여 장치가 필요합니다. 구조를 완성했다면 첫 마법꽃 씨앗을 제작하세요."
     ),
@@ -2295,18 +2295,18 @@ GUIDE_EXTRA_KOREAN = {
         "작업대 항목을 확인하세요."
     ),
     "ars_nouveau.page1.starting_automation": (
-        "주문 포탑으로 주문을 자동화에 사용할 수 있습니다. 자동 수확기, 나무 "
-        "농장, 채석장, 케이크 농장, 유리 공장 등을 만들어 보세요! 아이템 운송, "
+        "마법 포탑으로 주문을 자동화에 사용할 수 있습니다. 자동 수확기, 나무 "
+        "농장, 채석기, 케이크 농장, 유리 공장 등을 만들어 보세요! 아이템 운송, "
         "자동 제작이나 자원 생산에는 부적으로 소환할 수 있는 여러 마법 생물을 "
         "활용하세요."
     ),
     "ars_nouveau.page1.trinkets": (
         "아이템과 Curios 장신구는 주문 능력을 넓히고 고유한 강화 효과를 줍니다. "
         "주문 능력을 높이려면 할인의 반지나 마나 재생의 부적을, 이동에는 공중 "
-        "부양의 벨트를 사용하세요. 공허의 단지로 채굴 효율을 높일 수도 있습니다."
+        "부양의 허리띠를 사용하세요. 제거의 단지로 채굴 효율을 높일 수도 있습니다."
     ),
     "ars_nouveau.page1.upgrades": (
-        "2티어와 3티어 문양에는 각각 마법사와 대마법사의 마도서가 필요합니다. 높은 "
+        "2등급과 3등급 문양에는 각각 마법사와 대마법사의 마도서가 필요합니다. 높은 "
         "등급의 마도서는 높은 등급 주문을 시전하고 자동화에 사용할 수 있게 하며, "
         "최대 마나와 마나 재생량도 늘립니다. 마도서를 업그레이드할 수 있게 되면 "
         "로브도 다음 등급으로 올려 주문 능력을 더 강화하세요."
@@ -2314,7 +2314,7 @@ GUIDE_EXTRA_KOREAN = {
     "ars_nouveau.page1.world_generation": (
         "월드에는 저마다 마법 속성을 지닌 여러 자원이 생성됩니다. 아크우드 나무는 "
         "여러 장식 변형이 있으며 시전자의 지팡이 제작에도 사용합니다. 타이가에서 "
-        "발견되는 마나 열매는 마나 재생 물약의 핵심 재료입니다."
+        "발견되는 마나 열매는 마나 재생의 물약의 핵심 재료입니다."
     ),
     "ars_nouveau.page2.spell_casting": (
         "다음으로 원하는 만큼 $(bold)효과$()를 연결하세요. 효과는 주문이 "
@@ -2385,9 +2385,9 @@ OCULTAS_GUIDE_TRANSLATIONS = {
     "You can convert surplus amounts of silver into gold and vice-vera!": (
         "남는 은을 금으로, 금을 은으로 변환할 수 있습니다!"
     ),
-    "Spirit Attuned Gem": "영혼 조율 보석",
+    "Spirit Attuned Gem": "영혼과 조화된 보석",
     "Alternate recipe when diamonds are scarce.": (
-        "다이아몬드가 부족할 때 사용할 수 있는 대체 조합입니다."
+        "다이아몬드가 부족할 때 쓸 수 있는 대체 제작법입니다."
     ),
     "Spirit Jars": "영혼 단지",
     (
@@ -2398,11 +2398,11 @@ OCULTAS_GUIDE_TRANSLATIONS = {
         "spirit's filter (for crushing spirits, it will automatically pickup any "
         "ore that it can process)."
     ): (
-        "Occultism 영혼은 $(l:machines/mob_jar)격리 단지$(/l) 안에서 일할 수 "
-        "있습니다. 원래 행동을 유지하면서 $(thing)소멸하지 않기$() 때문에 자동화에 "
-        "아주 알맞습니다! $(br2)영혼 단지는 중심으로부터 7x7 범위에서 영혼의 필터와 "
-        "일치하는 아이템을 자동으로 줍습니다. 분쇄 영혼은 처리할 수 있는 광석을 "
-        "자동으로 줍습니다."
+        "Occultism 영혼은 $(l:machines/mob_jar)유리 단지$(/l) "
+        "안에서도 일할 수 있습니다. 원래 하던 행동을 그대로 하면서 "
+        "$(thing)소멸하지도 않으니$() 자동화하기에 아주 좋습니다! $(br2)영혼 "
+        "단지는 단지를 중심으로 7x7 범위에서 영혼의 필터와 일치하는 아이템을 자동으로 "
+        "줍습니다. 분쇄기 영혼은 처리할 수 있는 광석을 모두 자동으로 줍습니다."
     ),
     (
         "Items can also be pushed into the containment jar using a hopper or "
@@ -2411,10 +2411,10 @@ OCULTAS_GUIDE_TRANSLATIONS = {
         "behaviour, this means that a $(thing)Crusher Spirit$() will automatically "
         "process and fling the output in one of directions"
     ): (
-        "호퍼나 별다람쥐로 격리 단지에 아이템을 넣을 수 있으며 어떤 파이프든 "
-        "작동합니다. 플레이어가 아이템을 들고 단지를 직접 우클릭해도 됩니다. "
-        "$(br2)단지 속 영혼은 원래 행동을 하므로 $(thing)분쇄기 영혼$()은 아이템을 "
-        "자동으로 처리하고 결과물을 한 방향으로 던집니다."
+        "호퍼나 별다람쥐로 유리 단지에 아이템을 넣을 수도 있습니다(어떤 파이프든 "
+        "됩니다!). 플레이어가 아이템을 들고 단지를 우클릭해도 됩니다. $(br2)단지 "
+        "속 영혼은 원래 행동을 하므로 $(thing)분쇄기 영혼$()은 아이템을 자동으로 "
+        "처리하고 결과물을 한 방향으로 던집니다."
     ),
     "Janitor Spirits": "관리인 영혼",
     (
@@ -2430,8 +2430,9 @@ OCULTAS_GUIDE_TRANSLATIONS = {
         "interoperability between $(thing)Occultism$() and $(thing)Ars Nouveau$() "
         "and many QoL changes."
     ): (
-        "Ars Nouveau용 Occultism 연동입니다. $(thing)Occultism$()과 $(thing)Ars "
-        "Nouveau$() 사이의 호환성과 상호 운용 기능, 여러 편의 기능을 추가합니다."
+        "Ars Nouveau와 Occultism을 연동합니다. "
+        "$(thing)Occultism$()과 $(thing)Ars Nouveau$()가 "
+        "서로 잘 맞물리도록 호환 기능과 여러 편의 기능을 추가합니다."
     ),
 }
 PROTECTED = re.compile(

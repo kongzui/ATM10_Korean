@@ -1,0 +1,11 @@
+{
+  "ars_nouveau.augment_desc.glyph_cut_glyph_pierce": "자르기가 처리할 아이템 개수를 늘립니다.",
+  "ars_nouveau.augment_desc.glyph_cut_glyph_sensitive": "자르기가 근처의 아이템을 처리하려고 시도합니다.",
+  "ars_nouveau.augment_desc.glyph_flatten_glyph_pierce": "평탄화가 처리할 아이템 개수를 늘립니다.",
+  "ars_nouveau.augment_desc.glyph_flatten_glyph_sensitive": "평탄화가 근처의 아이템을 처리하려고 시도합니다.",
+  "ars_unification.augment_with": "이 제작법을 사용하려면 이 문양을 %s(으)로 보강하세요.",
+  "ars_unification.cut_recipe": "자르기 문양",
+  "ars_unification.press_recipe": "평탄화 문양",
+  "emi.category.ars_unification.cut": "자르기 문양",
+  "emi.category.ars_unification.press": "평탄화 문양"
+}

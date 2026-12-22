@@ -1,5 +1,5 @@
 {
-  "name": "영혼 조율 보석",
+  "name": "영혼과 조화된 보석",
   "icon": "occultism:spirit_attuned_gem",
   "category": "ars_nouveau:ars_ocultas",
   "pages": [
@@ -8,7 +8,7 @@
       "item": {
         "item": "occultism:spirit_attuned_gem"
       },
-      "text": "다이아몬드가 부족할 때 사용할 수 있는 대체 조합입니다."
+      "text": "다이아몬드가 부족할 때 쓸 수 있는 대체 제작법입니다."
     },
     {
       "type": "ars_nouveau:apparatus_recipe",

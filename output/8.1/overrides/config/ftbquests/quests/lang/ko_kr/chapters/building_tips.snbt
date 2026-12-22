@@ -70,7 +70,7 @@
 	quest.2B4801CD3E90BD40.title: "&l&3Handcrafted&r"
 	quest.2B864D741F7C7549.quest_desc: ["&lProductive Trees&r는 나무를 교배해 더 많은 나무를 만드는 모드입니다.\\n\\n그러니 &2&lMinecraft&r에 새 목재 종류가 늘어난다는 것도 짐작하시겠죠!\\n\\n심지어 특별한 목재까지 있답니다!"]
 	quest.2B864D741F7C7549.title: "&lProductive Trees"
-	quest.2BA0E5D48E234FE9.quest_desc: ["&d&lArs Nouveau&r의 마법 세계에서 마법 불빛이 찾아왔습니다! 순수한 마법으로 된 광원이죠! \\n\\n주문으로 설치하거나, 마법 조명 랜턴을 제작해 대신 놓을 수도 있습니다."]
+	quest.2BA0E5D48E234FE9.quest_desc: ["&d&lArs Nouveau&r의 마법 세계에서 마법 불빛이 찾아왔습니다! 순수한 마법으로 된 광원이죠! \\n\\n주문으로 설치하거나, 마법 불빛 랜턴을 제작해 대신 놓을 수도 있습니다."]
 	quest.2BA0E5D48E234FE9.title: "&d&lArs Nouveau&r 조명"
 	quest.30B3BC91460C9B19.quest_desc: ["&bMacaw Sketch&r는 장식 모드로 잘 알려진 인기 모드 개발자입니다. \\n창문부터 길, 서랍까지 거의 모든 것을 만듭니다. \\n\\n전부 제작할 수 있을까요?"]
 	quest.30B3BC91460C9B19.title: "&bMacaw's Mods"
@@ -179,7 +179,7 @@
 	quest.7DABD82393713B5A.quest_desc: ["&c&lLuminax&r는 아주 단순한 모드입니다. 색색의 조명을 좋아하세요? 그럼 색색의 조명을 가지면 되죠. \\n\\n모든 조명은 질감이 없는 단색이며, 계단, 반 블록, 심지어 압력판 같은 여러 모양으로 만들 수 있습니다! \\n\\n&l&cDy&6en&ea&ami&bcs&r 색상과도 연동됩니다!"]
 	quest.7DABD82393713B5A.title: "&l&cLuminax"
 	quest.7E49C985A0433B20.quest_desc: ["&d&lArs Nouveau&r는 아주 재미있는 마법 모드이며, 전용 나무도 함께 추가합니다! \\n\\n아크우드는 5가지 색의 나무로, 대부분의 생물 군계에서 자라지만 주로 전용 생물 군계인 아크우드 숲에서 볼 수 있습니다!"]
-	quest.7E49C985A0433B20.title: "&d&lArs Nouveau&r 통나무"
+	quest.7E49C985A0433B20.title: "&d&lArs Nouveau&r 원목"
 	task.00A904FBEDE80712.title: "Macaw's Roofs"
 	task.0138936FB4DD8A88.title: "Chipped 작업대"
 	task.022D9FAD58AEE2C8.title: "Luminax 블록"

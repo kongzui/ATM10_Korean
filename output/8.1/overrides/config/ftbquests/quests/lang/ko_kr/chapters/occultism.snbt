@@ -4,7 +4,7 @@
 	quest.03250A0202C25E80.quest_desc: ["&4Tibira's Attraction&r으로 소환한 &9속박되지 않은 마리드&r를 처치하면 &9마리드 정수&r를 얻습니다. 이 정수로 가장 높은 등급의 유색 분필인 파란색 분필을 만들 수 있습니다."]
 	quest.03250A0202C25E80.title: "&9파란색 분필"
 	quest.06B9D8973E9C6A2C.quest_desc: ["Occultism 챕터에 Ars Nouveau 아이템이 있어 의아할 수 있습니다. 두 모드를 이어 주는 Ars Ocultas가 있기 때문입니다. 폴리오트 분쇄기 같은 영혼은 이 단지 안에서 작업할 수 있습니다. 영혼이 처리할 아이템을 파이프로 넣으면 인접한 보관함으로 결과를 내보냅니다. 단지 아래쪽이 가장 안정적인 출력 면이며, 보관함으로 내보낼 수 없으면 월드에 아이템을 떨어뜨립니다."]
-	quest.06B9D8973E9C6A2C.quest_subtitle: "영혼이 격리 단지 안에서 작업합니다"
+	quest.06B9D8973E9C6A2C.quest_subtitle: "영혼이 유리 단지 안에서 작업합니다"
 	quest.06B9D8973E9C6A2C.title: "Ars Ocultas: 영혼 단지"
 	quest.08697EB269B011FD.quest_desc: [
 			"&dRonaza's Contact&r으로 &b이에스늄 의식 그릇&r을 엘드리치 성배로 업그레이드할 수 있습니다. 의식에 사용하면 완료 시간을... 완전히 없애 줍니다."
@@ -202,7 +202,7 @@
 		]
 	quest.47358ADC1470C82A.quest_subtitle: "여행 준비하기"
 	quest.47358ADC1470C82A.title: "&c악마의 열매"
-	quest.4ABACE222E647E2C.quest_desc: ["희생 제단은 Ars Ocultas가 제공하는 또 다른 도구로, 희생 의식을 자동화합니다.\\n\\n중앙 그릇 아래에 제단을 놓으세요. 희생물이 든 격리 단지와 마나 단지가 근처에 있으면 희생물 대신 마나를 사용할 수 있습니다."]
+	quest.4ABACE222E647E2C.quest_desc: ["희생 제단은 Ars Ocultas가 제공하는 또 다른 도구로, 희생 의식을 자동화합니다.\\n\\n중앙 그릇 아래에 제단을 놓으세요. 희생물이 든 유리 단지와 마나 단지가 근처에 있으면 희생물 대신 마나를 사용할 수 있습니다."]
 	quest.4ABACE222E647E2C.quest_subtitle: "마나로 희생물 대체"
 	quest.4C873491F6F0FFAF.quest_desc: [
 			"&d정령불&r로 여러 오버월드 재료를 이계 변종으로 바꿀 수 있습니다. &b제3의 눈&r 효과를 받은 채 탐험하면 월드에서도 이계 재료를 찾을 수 있습니다. 기본 재료는 &d정령불&r에 던져 직접 변환할 수도 있습니다."
@@ -354,7 +354,7 @@
 			"NBT 데이터가 있는 아이템을 구분하기 어렵다면 저장소 퀘스트라인의 \"NBT와 당신\" 퀘스트를 확인하세요!"
 		]
 	quest.6CC5FE34778F0DFA.title: "&c&m악마의&r &d마법 저장소&r!"
-	quest.6CCDEEDA2C99DA66.quest_desc: ["이 퀘스트는 AllTheMods 모드팩에 사용하기 위해 &6AllTheMods 스태프&r 또는 &2커뮤니티 기여자&r가 작성했습니다.\\n\\n모든 &6AllTheMods&r 팩은 &eAll Rights Reserved&r로 배포되므로, 명시적인 허가 없이 &6AllTheMods 팀&r이 출시하지 않은 공개 팩에서 이 퀘스트를 사용할 수 없습니다.\\n\\n이 퀘스트는 의도적으로 숨겨져 있습니다. 보인다면 편집 모드에 있는 것입니다."]
+	quest.6CCDEEDA2C99DA66.quest_desc: ["이 퀘스트는 AllTheMods 모드팩에 쓰기 위해 &6AllTheMods 스태프&r 또는 &2커뮤니티 기여자&r가 작성했습니다.\\n\\n모든 &6AllTheMods&r 모드팩은 &eAll Rights Reserved&r 라이선스를 따르므로, &6AllTheMods 팀&r이 배포하지 않은 공개 모드팩에서는 명시적인 허가 없이 이 퀘스트를 사용할 수 없습니다.\\n\\n이 퀘스트는 일부러 숨겨 두었습니다. 이 메시지가 보인다면 편집 모드인 상태입니다."]
 	quest.6FEED25FFAC4101F.quest_desc: ["&aStrigeor's Higher Binding&r으로 회색 반죽을 만들 수 있습니다. 불순한 흰색 분필에 바르면 회색 분필이 됩니다."]
 	quest.6FEED25FFAC4101F.title: "&8회색 분필"
 	quest.6FFFAE334DFAAAAB.quest_desc: [
