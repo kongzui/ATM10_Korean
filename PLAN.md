@@ -9,7 +9,16 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
-1~20순위가 끝났어요. 다음 작업은 21순위 Iron's Spells 계열이에요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+1~21순위가 끝났어요. 다음 작업은 22순위 The Twilight Forest예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+
+## 재검수 21순위 · Iron's Spells 계열
+
+- [x] 언어 4개 1,649키 가운데 559키, 퀘스트 213키 가운데 114키(+다른 퀘스트 2키, Productive Bees 1키) 수정.
+- [x] 원문과 다르던 주문 설명과 사망 메시지를 다시 쓰고 비전·잿불·파이리움·구조물 이름을 통일.
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 6파일 선택 적용.
+- [ ] 다음 배포판(stable.22)에 포함.
+
+[재검수 보고](versions/8.1/reports/quality_rereview_irons_spells.md).
 
 ## 재검수 20순위 · Ars Nouveau 계열
 
@@ -46,6 +55,7 @@
 - [x] 단계 C 18순위 Silent Gear 계열 재검수(아래).
 - [x] 단계 C 19순위 Just Dire Things 재검수(아래).
 - [x] 단계 C 20순위 Ars Nouveau 계열 재검수(아래).
+- [x] 단계 C 21순위 Iron's Spells 계열 재검수(아래).
 
 [배포 안내](docs/releases/8.1-stable.21.md).
 

@@ -680,6 +680,20 @@
 | Archwood Log | 아크우드 원목 | 블록명 | Ars Nouveau 계열 | 확정 | `통나무` X |
 | Carian Phalanx / Wololo | 카리아의 원진 / 워롤로 | 문양·주문명 | Ars·Iron's Spells 계열 | 확정 | 게임 인용 |
 
+### 품질 재검수 21순위 · Iron's Spells 계열
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Arcane ~ | 비전 ~ | 이름 요소 | Iron's Spells 계열과 연동 | 확정 | Arcane Debris `비전 잔해`, Arcane Salvage `비전 회수품`. `신비한` X. Ars Nouveau 계열은 `아케인` |
+| Cinder / Cinderous | 잿불 | 이름 요소 | Iron's Spells 계열과 퀘스트 | 확정 | `재의`, `잿빛` X |
+| Pyrium / Decrepit ~ | 파이리움 / 낡은 ~ | 재료·이름 요소 | Iron's Spells 계열과 퀘스트 | 확정 | `낡은 플람베르주`, `낡은 대낫`, `낡은 열쇠` |
+| Catacombs / Citadel / Evoker Fort | 지하 묘지 / 성채 / 소환사 요새 | 구조물명 | Iron's Spells 계열과 퀘스트 | 확정 | `카타콤`, `시타델` X |
+| Apothecarist / Conjurer / Archevoker | 약제사 / 소환술사 / 대소환사 | 몹·이름 | Iron's Spells 계열과 퀘스트 | 확정 | Evoker `소환사`, Alchemist `연금술사`와 구분 |
+| Shadow-Walker / Netherite Battlemage | 그림자 보행자 / 네더라이트 배틀메이지 | 세트 이름 | Iron's Spells 계열과 퀘스트 | 확정 | `그림자 행인`, `전투 마법사` X |
+| Oakskin / Rend / Recall | 참나무 피부 / 방어력 감소 / 귀환 | 주문·효과명 | Iron's Spells 계열 | 확정 | `오크 가죽` X |
+| Class (주문) / Focus Material | 학파 / 집중 재료 | 기술 용어 | Iron's Spells 퀘스트 | 확정 | `클래스` X |
+| Pocket Dimension / Portal Frame | 주머니 차원 / 차원문 틀 | 이름 | Iron's Spells 계열 | 확정 | |
+
 ### 보류 해소 · 2026-09-29
 
 바닐라 한국어 파일, 모드 JAR 내장 한국어, 한국어 Minecraft 위키·나무위키와 모드 설명을 확인해 정했다.

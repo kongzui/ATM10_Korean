@@ -556,5 +556,6 @@
   "entity.productivebees.phil_bee": "Philbee 벌",
   "item.productivebees.honeycomb_configurable": "%s집 조각",
   "item.productivebees.spawn_egg_creeper_bee": "CreeBee 벌 생성 알",
-  "item.productivebees.spawn_egg_cupid_bee": "CuBee 벌 생성 알"
+  "item.productivebees.spawn_egg_cupid_bee": "CuBee 벌 생성 알",
+  "entity.productivebees.arcane_debris_bee": "비전 잔해 벌"
 }

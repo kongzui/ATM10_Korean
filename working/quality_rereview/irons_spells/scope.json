@@ -1,0 +1,32 @@
+{
+  "family": "Iron's Spells 계열",
+  "rank": 21,
+  "status": "completed",
+  "baseline_commit": "92e4d128",
+  "quest_files": [
+    "chapters/iron_spells_and_spellbooks.snbt",
+    "chapters/basic_armor.snbt"
+  ],
+  "language_namespaces": [
+    "irons_spellbooks",
+    "irons_jewelry",
+    "irons_lib",
+    "irons_patreon_lib"
+  ],
+  "language_sources": {
+    "irons_spellbooks": [
+      "working/irons_spells/irons_spellbooks/ko_kr.json"
+    ],
+    "irons_jewelry": [
+      "working/irons_spells/irons_jewelry/ko_kr.json"
+    ],
+    "irons_lib": [
+      "working/irons_spells/irons_lib/ko_kr.json"
+    ],
+    "irons_patreon_lib": [
+      "working/irons_spells/irons_patreon_lib/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [],
+  "guide_files": []
+}

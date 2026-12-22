@@ -390,7 +390,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 후속 | 1·2순위 용어 교체 | 완료(stable.10). `솔라리움`만 Ender IO 계열 때 교체 |
 | 제보 | 사용자 제보 수정 | 완료(stable.19). 계열 순서와 별개 |
 | B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~17 완료(stable.21). AE2·Mekanism·Mystical Agriculture 퀘스트 재점검 완료(stable.21) |
-| C | 18~30 | 18~20 완료(배포 전), 21~30 미착수 |
+| C | 18~30 | 18~21 완료(배포 전), 22~30 미착수 |
 | D | 31~39 | 미착수 |
 | E | 40~41 | 미착수 |
 
@@ -431,6 +431,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 18 | Silent Gear 계열 | 언어 4개 1,453키, 퀘스트 80키, KubeJS 특성 4파일 | 언어 243, 퀘스트 29, KubeJS 2줄 | 언어 1,210, 퀘스트 51 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_silentgear.md) |
 | 19 | Just Dire Things | 언어 1개 488키, 퀘스트 165키, 안내서 165파일 | 언어 74, 퀘스트 57(+이름 맞춤 5), 안내서 121파일 171곳 | 언어 414, 퀘스트 108, 안내서 44파일 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_justdirethings.md) |
 | 20 | Ars Nouveau 계열 | 언어 11개 4,274키, 퀘스트 75키, 안내서 4파일 | 언어 1,576, 퀘스트 28(+이름 맞춤 5), 안내서 3파일 | 언어 2,698, 퀘스트 47, 안내서 1파일 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_ars_nouveau.md) |
+| 21 | Iron's Spells 계열 | 언어 4개 1,649키, 퀘스트 213키 | 언어 559, 퀘스트 114(+이름 맞춤 3) | 언어 1,090, 퀘스트 99 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_irons_spells.md) |
 
 ### 단계 B에 남은 일
 

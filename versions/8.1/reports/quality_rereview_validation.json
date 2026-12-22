@@ -97,6 +97,12 @@
       "kubejs_files": 0,
       "guide_files": 0
     },
+    "quality_rereview_irons_spells": {
+      "language_keys": 1649,
+      "quest_keys": 560,
+      "kubejs_files": 0,
+      "guide_files": 0
+    },
     "quality_rereview_justdirethings": {
       "language_keys": 488,
       "quest_keys": 946,
@@ -587,7 +593,7 @@
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/ars_nouveau.snbt": "168a378939e6ea9f6241e012dff4ac459fb404229f0f200006eb08b9bc83b964",
     "project/working/quality_rereview/ars_nouveau/quests/basic_armor.json": "fb31c0e38868e52f4a7d0403f29ef158bef8029ce3cc254c9af963ca61ff7591",
     "instance/config/ftbquests/quests/lang/en_us/chapters/basic_armor.snbt_merged": "e4224ecc5c5fd3891b49c60cbdb0f6b49394246825b1a1d98d93a24cabda7d42",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/basic_armor.snbt": "25413eb78731041c4ae7ebbcd15c4ef8217ab49c030d4e33d7230a74d54bc2b2",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/basic_armor.snbt": "a27fbfc0a5e1478ec1d286bb41e4a2c163778b95920739a2e3049764be5797c9",
     "project/working/quality_rereview/ars_nouveau/quests/building_tips.json": "b9038b11f07838b89001f75ad1f81e9a1ca789516347f37551da6021adf977c6",
     "instance/config/ftbquests/quests/lang/en_us/chapters/building_tips.snbt_merged": "29e12c23a4ea29ffd2e0191f1e3c309ccc0aefccc86899d8855bd44be5c26e87",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/building_tips.snbt": "09db68b1be90f28c8fac1ab26edcbc57e1680de76dbde5fcf46ea30620baf7c0",
@@ -732,6 +738,15 @@
     "output/resourcepack/ATM10_Korean/assets/jearchaeology/lang/ko_kr.json": "1d9080d833d1634d42588f36d6e68a447f5fcfeca04ee1aea2479284f3263bb0",
     "project/working/quality_rereview/info_ui/scope.json": "afe850db40975576e7b07ef78f08997a6b22d3d5a56805c06d11128e315b5554",
     "project/working/quality_rereview/info_ui_2/scope.json": "841baa03ee00a6170ecf23b9581a4747c3b272f71051fa4e19d6575e654fd75e",
+    "project/working/quality_rereview/irons_spells/quests/iron_spells_and_spellbooks.json": "b46ac4f244a16432b106a6e7917c0fc390a3305f341e5fc41728eb29dde4ad2c",
+    "instance/config/ftbquests/quests/lang/en_us/chapters/iron_spells_and_spellbooks.snbt_merged": "011b7273166c0ae7b9e249d4ff4c5583dee6a5b9a1aa5511ffc4102ceb937cdb",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/iron_spells_and_spellbooks.snbt": "d8eb18206b3b9ce6b67fdeac56ff7de55a076d4c7d6948dfe1cdbc38c4d4082b",
+    "project/working/quality_rereview/irons_spells/quests/basic_armor.json": "f83e0ef294872fc7b8d75cf337c2e0911e36489aefe86a690855b20efa314240",
+    "output/resourcepack/ATM10_Korean/assets/irons_spellbooks/lang/ko_kr.json": "12662bd116d5cbff15b5b42fe3d01536fb98631565ccfb978b44faba63aad60e",
+    "output/resourcepack/ATM10_Korean/assets/irons_jewelry/lang/ko_kr.json": "de0da19d2e0b4d9b2171eff50b93bf6643b3dc6e6a24d8e79239371bab933d1d",
+    "output/resourcepack/ATM10_Korean/assets/irons_lib/lang/ko_kr.json": "35eda7b8ea4c07a22d4b088f22d113174d6e78c34771a0af07bc24735d830602",
+    "output/resourcepack/ATM10_Korean/assets/irons_patreon_lib/lang/ko_kr.json": "8ebdeb331958f300ed68e850f4f4571b40565fc8c35bca6cc872b32abdc20f7a",
+    "project/working/quality_rereview/irons_spells/scope.json": "06a09b1068de1e05aca62164b30cd7c6b088b107f9209aabeda7b850f1c4faa6",
     "project/working/quality_rereview/justdirethings/quests/justdirethings.json": "847f15f361e1b829c4321373d7d803563d147eaeb6f87b94a96a7ed6a1851e12",
     "instance/config/ftbquests/quests/lang/en_us/chapters/justdirethings.snbt_merged": "b25b90c83b3f9fa88bd38a6cb3d0072c2531d3820ed78ff048ec003af85bcdba",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/justdirethings.snbt": "eaccfad364f6b545ca059bacefc3794008e22ee05db3e80301e04187f0602844",
@@ -1065,7 +1080,7 @@
     "project/working/quality_rereview/pack_progress_2/quests/building_tips.json": "095f758843d23c94489e386b2c4d6d00d0f56432a07e440978fb4655d5fc3049",
     "project/working/quality_rereview/pack_progress_2/quests/bounty_board.json": "c9dbd1b5f1e2fb1f474c425d292527e0fcd6ec2b972cb489392bcc8bfb37192c",
     "project/working/quality_rereview/pack_progress_2/quests/basic_tools.json": "dc7b5c5814af056c0bcb94e16591feaa00bb7e123f70d5cd6844cc31cc525694",
-    "project/working/quality_rereview/pack_progress_2/quests/basic_armor.json": "7c41c7595095b8d4b91a4c729947d0037eada04da98ee5f14e6d2f4c3dfb714b",
+    "project/working/quality_rereview/pack_progress_2/quests/basic_armor.json": "93c49055d644aeac9e536dc1b4899dfe9068f214c0d39e90b501c10d003f8996",
     "project/working/quality_rereview/pack_progress_2/quests/basic_power.json": "6ffc3ee9617c233302ac6dc35132a592eec5054f62f29732d199cbf1be3d57ca",
     "project/working/quality_rereview/pack_progress_2/quests/basic_logistics.json": "e51f895a7bfe15e04d93a27b7ebe19d5fb4597e19647ee891c7fd9b8dd80d734",
     "project/working/quality_rereview/pack_progress_2/quests/storage.json": "9c388407ae4db541983f903009dd571ea3ffe73257ce9fe633570562271112b5",
@@ -1217,7 +1232,7 @@
     "project/working/quality_rereview/productive/quests/productive_trees.json": "6cf1afebb07fbe40f8d8b11448978cf903251eee230c9ed55fd3963a4f6b5779",
     "instance/config/ftbquests/quests/lang/en_us/chapters/productive_trees.snbt_merged": "078374ae05c5b6bd9c5e9787830802d5024b61e2f0722d07d624b5192ccb4a26",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/productive_trees.snbt": "31c1c6c8c4e79e086d0fffd658fe09c54cdf8e7794a3eb5466e34a5dc8b4d8d4",
-    "output/resourcepack/ATM10_Korean/assets/productivebees/lang/ko_kr.json": "b6e2933360604125b4b1cfaa711539942894fd99f1beb54a701e1032741141b5",
+    "output/resourcepack/ATM10_Korean/assets/productivebees/lang/ko_kr.json": "db75f40bfe73d38e2c4103ee02db97b38e2baedd7087552ead1d5db2b1bf39d8",
     "output/resourcepack/ATM10_Korean/assets/modularbees/lang/ko_kr.json": "a9b4d50c089f4e80e84d32456ded2e2f2f8c22d07d99219a2f3825e75f6200df",
     "output/resourcepack/ATM10_Korean/assets/productivetrees/lang/ko_kr.json": "1d727bb4ddd22c18eba143ef1fc03fb977325883b4341a547632756c53c99a59",
     "output/resourcepack/ATM10_Korean/assets/sgearmetalworks/lang/ko_kr.json": "05acd7cb33adf88dbd32d6c0c3beb2c249f8bf5cfe1af942f50e5ef6e702e3c6",
@@ -1379,6 +1394,6 @@
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/industrial_foregoing.snbt": "8037f36e6d0a5e0ce3f164a17660c34e5f22239c6e96b7768044e5e48dfa572e",
     "project/working/quality_rereview/user_feedback/quests/allthemodium.json": "919078cac26aeafb7cac986b224c546901884ea19cbb56f33c667c58b94e0da9",
     "project/working/quality_rereview/user_feedback/scope.json": "78286f3352fd97aefe150e64ec06b06a797838b638e32cb30c11da6177cb8bca",
-    "project/working/ftbquests/8.1_overrides.json": "d85c6418f58430b1c90905b28ff13aab3db2494de0f85cb75d0d00e8d10a7580"
+    "project/working/ftbquests/8.1_overrides.json": "18f58b92d523b01dcff66a055fe11fe088093ef6324158646a27dd5ac69beb12"
   }
 }
