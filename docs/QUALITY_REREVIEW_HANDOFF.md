@@ -12,8 +12,7 @@
 ## 2. 지금 상태
 
 - 단계 B(7~17순위) 검수와 1~9순위 재점검이 끝났고, 모두 게임에 적용했어요. 남은 초안이나 적용 대기 파일은 없어요.
-- 배포판은 아직 8.1-stable.20(1~9순위)이에요. 10~17순위와 아홉 재점검은 게임에만 들어 있어요. stable.21은 사용자가 만들자고 할 때만
-  만들어요.
+- 최신 배포판은 8.1-stable.21이에요. 지금까지 고친 내용이 모두 들어 있어요. 다음 배포판(stable.22)은 사용자가 만들자고 할 때만 만들어요.
 - 단계 C(18순위부터)는 **시작하지 않았어요.** 범위 파일도 만들지 않았어요.
 - 사용자가 게임 화면에서 확인할 곳: 인벤토리 왼쪽 위 톱니바퀴(FTB Library), 탐험가의 나침반 구조물 이름, Mekanism Ponder 화면,
   Sophisticated Storage 장식 테이블의 부위 이름, Tempad 지식 투사기 설명, Lootr 발전 과제,
@@ -79,6 +78,11 @@
 7. 적용 결과 JSON을 파일로 저장해 `python scripts/refresh_route_audits.py <파일>`을 돌리고, 저장소와 게임 파일을 바이트로 비교한 뒤
    2번 검증을 다시 돌려요.
 8. 보고서, 재검수 계획의 진행 현황과 계열별 기록, `PLAN.md`, 용어집을 갱신하고 커밋해요. push는 하지 않아요.
+
+배포판을 만들 때는 `scripts/verify_stage1_translation.py`의 배포 목록 5곳과 `scripts/verify_stable_release.py`의 목록, `release.json`,
+`pack.mcmeta`를 새 번호로 바꾸고, `docs/releases/`에 안내를 쓴 뒤 지난 안내는 `docs/archive/releases/`로 옮겨요(안의 상대 링크도 한 단계 깊게).
+그다음 `fastverify.py release`와 `cumulative`, 이어서 `fastverify.py package`로 ZIP을 만들어요. 안내에는 내부 순위를 쓰지 않고
+"자주 쓰는 모드의 어색한 문장 정상화"처럼 쉬운 말로 적어요.
 
 KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고쳐요: Ponder와 Mekanism 툴팁은 `scripts/build_mekanism_extras.py`,
 `tooltips.js`·`RecipeViewer.js`·`CustomAdditions.js`는 `scripts/build_atmgear_kubejs.py`. Ponder는 언어 파일

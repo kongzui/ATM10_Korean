@@ -11,17 +11,25 @@
 
 1~9순위 재점검이 모두 끝났어요. 다음 작업은 단계 C의 첫 계열인 18순위 Silent Gear예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
 
-## 재검수 9순위 재점검 · Mystical Agriculture 퀘스트 · 게임 적용 완료, 배포 대기
+## 품질 개선 묶음 배포 · 8.1-stable.21
+
+- [x] 10~17순위 재검수와 1~9순위 재점검을 stable.21로 묶음. 언어 99개 모드 5,176키, 퀘스트 38개 파일 1,160키, 가이드북 문장과 KubeJS 문구 수정.
+- [x] 배포 안내는 내부 순위 대신 "자주 쓰는 모드의 어색한 문장·이름 정상화"로 설명.
+- [x] 누적 전체 검증, ZIP 두 개 생성, 게임에 버전 표시 적용.
+- [ ] 단계 C 18순위 Silent Gear 계열 재검수.
+
+[배포 안내](docs/releases/8.1-stable.21.md).
+
+## 재검수 9순위 재점검 · Mystical Agriculture 퀘스트 · 8.1-stable.21
 
 - [x] 퀘스트 277키를 다시 읽고 30키 수정. 딱딱해진 농담 3개, 옛 효과 이름 `신속` 5개, 빠진 뜻 3개와 번역투·용어 통일.
 - [x] `기반재`를 `베이스`로 통일(Mystical Agriculture 3개, Ender IO 1개).
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 3파일 선택 적용.
-- [ ] 단계 C 18순위 Silent Gear 계열 재검수.
-- [ ] 8.1-stable.21을 만들지 사용자와 결정.
+- [x] 8.1-stable.21에 포함.
 
 [재검수 보고](versions/8.1/reports/quality_rereview_mystical_2.md).
 
-## 재검수 6순위 재점검 · Allthemodium·ATM 광물 · 게임 적용 완료, 배포 대기
+## 재검수 6순위 재점검 · Allthemodium·ATM 광물 · 8.1-stable.21
 
 - [x] 언어 5개 2,662키 중 90키, 안내서 47필드 중 3필드 수정. 압축 블록 기본 이름 199개는 원래 블록 이름과 다시 대조해 고칠 곳 없음.
 - [x] 차원 The Other를 `다른 ~`으로 옮긴 Ice and Fire 퀘스트 17곳을 `디 아더`로 교정, The Beyond를 `더 비욘드`로 통일(언어 2, 퀘스트 5).
@@ -30,7 +38,7 @@
 
 [재검수 보고](versions/8.1/reports/quality_rereview_atm_ores_2.md).
 
-## 재검수 5순위 재점검 · 초반 기반 도구·기계·물류 · 게임 적용 완료, 배포 대기
+## 재검수 5순위 재점검 · 초반 기반 도구·기계·물류 · 8.1-stable.21
 
 - [x] 언어 20개 1,769키 중 123키와 `storage` 퀘스트 설명 3곳 수정. 모드 내장 한국어와 같던 348키도 다시 심사해 26키 수정.
 - [x] 방향이 거꾸로 읽히던 서랍 업그레이드 이름, 이어 붙이면 이상하던 필터·모드 문장, 모드마다 달랐던 업그레이드 이름 형식 정리.
@@ -39,7 +47,7 @@
 
 [재검수 보고](versions/8.1/reports/quality_rereview_early_infra_2.md).
 
-## 재검수 4순위 재점검 · 인벤토리·정보·가이드 UI · 게임 적용 완료, 배포 대기
+## 재검수 4순위 재점검 · 인벤토리·정보·가이드 UI · 8.1-stable.21
 
 - [x] 언어 20개 2,443키 중 197키 수정. 모드 내장 한국어와 같던 111키도 다시 심사해 18키 수정.
 - [x] 피해 공식·확률이 틀린 설명, 받침이 안 맞는 조사 5곳, 화면에 남던 영어 `s` 2곳 교정.
@@ -48,7 +56,7 @@
 
 [재검수 보고](versions/8.1/reports/quality_rereview_info_ui_2.md).
 
-## 재검수 3순위 재점검 · Sophisticated 계열 · 게임 적용 완료, 배포 대기
+## 재검수 3순위 재점검 · Sophisticated 계열 · 8.1-stable.21
 
 - [x] 언어 4개 1,137키 중 188키와 `storage` 퀘스트 설명 1곳 수정. 모드 내장 한국어와 같던 291키도 다시 심사해 45키 수정.
 - [x] 정반대로 번역된 압축 버튼 1개 교정, 헷갈리던 블록 이름과 통·상자 부위 이름 정리.
@@ -57,7 +65,7 @@
 
 [재검수 보고](versions/8.1/reports/quality_rereview_sophisticated_2.md).
 
-## 재검수 2순위 재점검 · 항상 보는 공통 UI · 게임 적용 완료, 배포 대기
+## 재검수 2순위 재점검 · 항상 보는 공통 UI · 8.1-stable.21
 
 - [x] 언어 13개 4,841키 중 291키 수정.
 - [x] 인벤토리 왼쪽 위 톱니바퀴(FTB Library)가 영어로 나오던 문제를 확인하고 113키 새로 번역.
@@ -67,7 +75,7 @@
 
 [재검수 보고](versions/8.1/reports/quality_rereview_common_ui_recheck.md).
 
-## 재검수 1순위 재점검 · 팩 공통 진행 퀘스트 · 게임 적용 완료, 배포 대기
+## 재검수 1순위 재점검 · 팩 공통 진행 퀘스트 · 8.1-stable.21
 
 - [x] 모드 내장 한국어도 같은 기준으로 심사하는 규칙을 지침·워커 지시문·용어집에 반영.
 - [x] 퀘스트 2,023키 중 283키, KubeJS 6파일 중 3파일 10줄 수정, 영어로 보이던 언어 키 154개 새로 번역.
@@ -77,7 +85,7 @@
 
 [재검수 보고](versions/8.1/reports/quality_rereview_pack_progress_2.md).
 
-## 재검수 8순위 재점검 · Mekanism 계열 · 게임 적용 완료, 배포 대기
+## 재검수 8순위 재점검 · Mekanism 계열 · 8.1-stable.21
 
 - [x] 언어 5,216키 중 573키, 퀘스트 468키 중 143키, Ponder 9파일 중 5파일 14줄 수정.
 - [x] 딱딱해진 농담 말투, 뜻이 틀린 설명, 화면과 다른 이름, 설정 화면 문장 틀 정리.
@@ -88,7 +96,7 @@
 
 [재검수 보고](versions/8.1/reports/quality_rereview_mekanism_2.md).
 
-## 재검수 7순위 재점검 · Applied Energistics 2와 애드온 · 게임 적용 완료, 배포 대기
+## 재검수 7순위 재점검 · Applied Energistics 2와 애드온 · 8.1-stable.21
 
 - [x] 언어 2,099키 중 139키, 퀘스트 266키 중 45키, 가이드 223파일 중 86파일 209곳 수정.
 - [x] 딱딱해진 농담 말투, 빠진 문장, 깨져 보이던 수량 표시와 갈린 이름 정리.
@@ -97,7 +105,7 @@
 
 [재검수 보고](versions/8.1/reports/quality_rereview_ae2_2.md).
 
-## 재검수 17순위 · Draconic Evolution · 게임 적용 완료, 배포 대기
+## 재검수 17순위 · Draconic Evolution · 8.1-stable.21
 
 - [x] 언어 735키 중 261키, 퀘스트 254키 중 54키와 Apotheosis 퀘스트 1키 수정.
 - [x] `용검`·`원자로 안정기`처럼 갈린 이름과 뒤바뀐 수치·오역 정리.
@@ -106,52 +114,52 @@
 
 [재검수 보고](versions/8.1/reports/quality_rereview_draconic.md).
 
-## 재검수 16순위 · Modern Industrialization 계열 · 게임 적용 완료, 배포 대기
+## 재검수 16순위 · Modern Industrialization 계열 · 8.1-stable.21
 
 - [x] 언어 2,230키 중 238키, 퀘스트 183키 중 28키, 가이드 39파일 중 34파일 138곳 수정.
 - [x] 두 이름으로 갈린 기계와 뜻이 틀린 재료 이름을 정리.
 - [x] 사용자 판단으로 `폭발내성`과 `국가가 허락한 유일한 복제`를 되돌리고 워커 지시문에 판단 기준 추가.
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 42파일 선택 적용.
-- [ ] 사용자가 게임 화면을 확인한 뒤 8.1-stable.21 제작 여부 결정.
+- [x] 8.1-stable.21에 포함.
 - [x] 17순위 Draconic Evolution 진행.
 
 [재검수 보고](versions/8.1/reports/quality_rereview_modern_industrialization.md).
 
-## 재검수 15순위 · 전력(Powah·Flux·Extreme Reactors·Ender IO) · 게임 적용 완료, 배포 대기
+## 재검수 15순위 · 전력(Powah·Flux·Extreme Reactors·Ender IO) · 8.1-stable.21
 
 - [x] 언어 1,540키 중 104키, 퀘스트 110키 중 18키, 가이드 121파일 중 40파일 80곳 수정.
 - [x] `소울라리움`·`몬스터 생성기`·`압력판`·`옐로륨 원석`을 Productive Bees·압축 블록·다른 퀘스트까지 통일.
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 52파일 선택 적용.
-- [ ] 사용자가 게임 화면을 확인한 뒤 8.1-stable.21 제작 여부 결정.
+- [x] 8.1-stable.21에 포함.
 - [x] 사용자 판단으로 Vibrant 표기를 `활기찬`으로 되돌림, 동작 문자열·고유명사 병기 지침 추가.
 
 [재검수 보고](versions/8.1/reports/quality_rereview_power.md).
 
-## 재검수 14순위 · Productive Bees·Trees · 게임 적용 완료, 배포 대기
+## 재검수 14순위 · Productive Bees·Trees · 8.1-stable.21
 
 - [x] 언어 5,326키 중 1,991키, 퀘스트 721키 중 247키, 가이드 112파일 중 63파일 수정.
 - [x] 번역이 빠져 있던 `productivelib` 업그레이드 이름·안내 27키 추가.
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 71파일 선택 적용.
-- [ ] 사용자가 게임 화면을 확인한 뒤 8.1-stable.21 제작 여부 결정.
+- [x] 8.1-stable.21에 포함.
 
 [재검수 보고](versions/8.1/reports/quality_rereview_productive.md).
 
-## 재검수 13순위 · Create 계열 · 게임 적용 완료, 배포 대기
+## 재검수 13순위 · Create 계열 · 8.1-stable.21
 
 - [x] 워커 초안 전체 검토와 보정. 언어 4,987키 중 713키, 퀘스트 189키 중 28키 수정.
 - [x] 설명·발전 과제·퀘스트 속 이름을 실제 아이템 이름과 대조해 통일.
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 7파일 선택 적용.
-- [ ] 사용자가 게임 화면을 확인한 뒤 8.1-stable.21 제작 여부 결정.
+- [x] 8.1-stable.21에 포함.
 
 [재검수 보고](versions/8.1/reports/quality_rereview_create.md).
 
-## 재검수 10~12순위 · Apotheosis, Artifacts·Relics, Refined Storage · 게임 적용 완료, 배포 대기
+## 재검수 10~12순위 · Apotheosis, Artifacts·Relics, Refined Storage · 8.1-stable.21
 
 - [x] 언어 4,605키, 퀘스트 627키, 가이드 126파일 검토. 언어 792키, 퀘스트 135키, 가이드 21파일 수정.
 - [x] 사용자 의견에 따라 퀘스트 농담 문장 51개를 해요체로 되돌리고 말투 지침을 `AGENTS.md`에 추가.
 - [x] 계열별 검증과 `verify_quality_rereview.py` 통과, 표시 경로 감사와 Step Crafter 검수 기록 갱신.
 - [x] 게임을 끈 뒤 `verify_stable_release.py --version 8.1 --no-write` 통과와 41파일 선택 적용.
-- [ ] 사용자가 게임 화면을 확인한 뒤 8.1-stable.21 제작 여부 결정.
+- [x] 8.1-stable.21에 포함.
 
 [재검수 보고](versions/8.1/reports/quality_rereview_10_12.md).
 

@@ -382,10 +382,10 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 
 | 단계 | 계열 순위 | 상태 |
 |---|---|---|
-| A | 1~6 | 1 완료(stable.8), 2 완료(1부 stable.9, 2부 stable.11), 3 완료(stable.12), 4 완료(stable.13), 5 완료(stable.14), 6 완료(stable.15). 1~6 재점검 완료(게임 적용, 배포 대기) |
+| A | 1~6 | 1 완료(stable.8), 2 완료(1부 stable.9, 2부 stable.11), 3 완료(stable.12), 4 완료(stable.13), 5 완료(stable.14), 6 완료(stable.15). 1~6 재점검 완료(stable.21) |
 | 후속 | 1·2순위 용어 교체 | 완료(stable.10). `솔라리움`만 Ender IO 계열 때 교체 |
 | 제보 | 사용자 제보 수정 | 완료(stable.19). 계열 순서와 별개 |
-| B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~17 완료(게임 적용, 배포 대기). AE2·Mekanism·Mystical Agriculture 퀘스트 재점검 완료(게임 적용, 배포 대기) |
+| B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~17 완료(stable.21). AE2·Mekanism·Mystical Agriculture 퀘스트 재점검 완료(stable.21) |
 | C | 18~30 | 미착수 |
 | D | 31~39 | 미착수 |
 | E | 40~41 | 미착수 |
@@ -407,23 +407,23 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 8 | Mekanism 계열 | 언어 8개 5,216키, 퀘스트 468키, KubeJS 1파일 | 언어 1,398, 퀘스트 296(+기초 전력 1), KubeJS 1줄 | 언어 3,818, 퀘스트 172 | 8.1-stable.17 | [보고](../versions/8.1/reports/quality_rereview_mekanism.md) |
 | 9 | Mystical Agriculture | 언어 2개 849키, 퀘스트 277키, 작물 설정 13파일 | 언어 60, 퀘스트 140(+ATM의 별 1), 작물 설정 3 | 언어 789, 퀘스트 137 | 8.1-stable.18 | [보고](../versions/8.1/reports/quality_rereview_mystical.md) |
 | 제보 | 사용자 제보 수정 | 퀘스트 4개 467키, Hellish Trials 열쇠 전리품 2파일 | 퀘스트 14(+숨김 라이선스 1), 전리품 2 | 퀘스트 452 | 8.1-stable.19 | [보고](../versions/8.1/reports/quality_rereview_user_feedback.md) |
-| 10 | Apotheosis 계열·Gateways | 언어 5개 1,547키, 퀘스트 267키, 가이드 126파일 | 언어 154, 퀘스트 92, 가이드 21파일 69곳 | 언어 1,393, 퀘스트 175, 가이드 105파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_10_12.md) |
-| 11 | Artifacts·Relics | 언어 3개 1,568키, 퀘스트 234키 | 언어 556, 퀘스트 37 | 언어 1,012, 퀘스트 197 | 대기 | [보고](../versions/8.1/reports/quality_rereview_10_12.md) |
-| 12 | Refined Storage 계열 | 언어 12개 1,490키, 퀘스트 126키 | 언어 82, 퀘스트 6 | 언어 1,408, 퀘스트 120 | 대기 | [보고](../versions/8.1/reports/quality_rereview_10_12.md) |
-| 13 | Create 계열 | 언어 7개 4,987키, 퀘스트 189키 | 언어 713, 퀘스트 28 | 언어 4,274, 퀘스트 161 | 대기 | [보고](../versions/8.1/reports/quality_rereview_create.md) |
-| 14 | Productive Bees·Trees | 언어 3개 5,326키, 퀘스트 721키, 가이드 112파일 | 언어 1,991(+새 번역 27), 퀘스트 247, 가이드 63파일 94곳 | 언어 3,335, 퀘스트 474, 가이드 49파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_productive.md) |
-| 15 | 전력 | 언어 6개 1,540키, 퀘스트 110키, 가이드 121파일 | 언어 104, 퀘스트 18, 가이드 40파일 80곳 | 언어 1,436, 퀘스트 92, 가이드 81파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_power.md) |
-| 16 | Modern Industrialization 계열 | 언어 3개 2,230키, 퀘스트 183키, 가이드 39파일 | 언어 238, 퀘스트 28, 가이드 34파일 138곳 | 언어 1,992, 퀘스트 155, 가이드 5파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_modern_industrialization.md) |
-| 17 | Draconic Evolution | 언어 1개 735키, 퀘스트 254키 | 언어 261, 퀘스트 54(+Apotheosis 1) | 언어 474, 퀘스트 200 | 대기 | [보고](../versions/8.1/reports/quality_rereview_draconic.md) |
-| 7 재점검 | Applied Energistics 2와 애드온 | 언어 17개 2,099키, 퀘스트 266키, 가이드 223파일 | 언어 139, 퀘스트 45, 가이드 86파일 209곳 | 언어 1,960, 퀘스트 221, 가이드 137파일 | 대기 | [보고](../versions/8.1/reports/quality_rereview_ae2_2.md) |
-| 8 재점검 | Mekanism 계열 | 언어 8개 5,216키, 퀘스트 468키, KubeJS 10파일 | 언어 573, 퀘스트 143, Ponder 5파일 14줄 | 언어 4,643, 퀘스트 325 | 대기 | [보고](../versions/8.1/reports/quality_rereview_mekanism_2.md) |
-| 1 재점검 | 팩 공통 진행 퀘스트 | 퀘스트 2,023키, 언어 5개 67키, KubeJS 6파일 | 퀘스트 283, 언어 새 번역 154, KubeJS 3파일 10줄 | 퀘스트 1,740, 언어 67 | 대기 | [보고](../versions/8.1/reports/quality_rereview_pack_progress_2.md) |
-| 2 재점검 | 항상 보는 공통 UI | 언어 13개 4,841키 | 언어 291(+새 번역 135, 이름 맞춤 4) | 언어 4,550 | 대기 | [보고](../versions/8.1/reports/quality_rereview_common_ui_recheck.md) |
-| 3 재점검 | Sophisticated 계열 | 언어 4개 1,137키 | 언어 188, 퀘스트 1(이름 맞춤) | 언어 949 | 대기 | [보고](../versions/8.1/reports/quality_rereview_sophisticated_2.md) |
-| 4 재점검 | 인벤토리·정보·가이드 UI | 언어 20개 2,443키 | 언어 197 | 언어 2,246 | 대기 | [보고](../versions/8.1/reports/quality_rereview_info_ui_2.md) |
-| 5 재점검 | 초반 기반 도구·기계·물류 | 언어 20개 1,769키 | 언어 123, 퀘스트 3(이름 맞춤) | 언어 1,646 | 대기 | [보고](../versions/8.1/reports/quality_rereview_early_infra_2.md) |
-| 6 재점검 | Allthemodium·ATM 광물 | 언어 5개 2,662키, 안내서 47필드 | 언어 90, 안내서 3, 퀘스트 22(이름 맞춤) | 언어 2,572, 안내서 44 | 대기 | [보고](../versions/8.1/reports/quality_rereview_atm_ores_2.md) |
-| 9 재점검 | Mystical Agriculture 퀘스트 | 퀘스트 277키 | 퀘스트 30, 언어 4(이름 맞춤) | 퀘스트 247 | 대기 | [보고](../versions/8.1/reports/quality_rereview_mystical_2.md) |
+| 10 | Apotheosis 계열·Gateways | 언어 5개 1,547키, 퀘스트 267키, 가이드 126파일 | 언어 154, 퀘스트 92, 가이드 21파일 69곳 | 언어 1,393, 퀘스트 175, 가이드 105파일 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_10_12.md) |
+| 11 | Artifacts·Relics | 언어 3개 1,568키, 퀘스트 234키 | 언어 556, 퀘스트 37 | 언어 1,012, 퀘스트 197 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_10_12.md) |
+| 12 | Refined Storage 계열 | 언어 12개 1,490키, 퀘스트 126키 | 언어 82, 퀘스트 6 | 언어 1,408, 퀘스트 120 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_10_12.md) |
+| 13 | Create 계열 | 언어 7개 4,987키, 퀘스트 189키 | 언어 713, 퀘스트 28 | 언어 4,274, 퀘스트 161 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_create.md) |
+| 14 | Productive Bees·Trees | 언어 3개 5,326키, 퀘스트 721키, 가이드 112파일 | 언어 1,991(+새 번역 27), 퀘스트 247, 가이드 63파일 94곳 | 언어 3,335, 퀘스트 474, 가이드 49파일 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_productive.md) |
+| 15 | 전력 | 언어 6개 1,540키, 퀘스트 110키, 가이드 121파일 | 언어 104, 퀘스트 18, 가이드 40파일 80곳 | 언어 1,436, 퀘스트 92, 가이드 81파일 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_power.md) |
+| 16 | Modern Industrialization 계열 | 언어 3개 2,230키, 퀘스트 183키, 가이드 39파일 | 언어 238, 퀘스트 28, 가이드 34파일 138곳 | 언어 1,992, 퀘스트 155, 가이드 5파일 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_modern_industrialization.md) |
+| 17 | Draconic Evolution | 언어 1개 735키, 퀘스트 254키 | 언어 261, 퀘스트 54(+Apotheosis 1) | 언어 474, 퀘스트 200 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_draconic.md) |
+| 7 재점검 | Applied Energistics 2와 애드온 | 언어 17개 2,099키, 퀘스트 266키, 가이드 223파일 | 언어 139, 퀘스트 45, 가이드 86파일 209곳 | 언어 1,960, 퀘스트 221, 가이드 137파일 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_ae2_2.md) |
+| 8 재점검 | Mekanism 계열 | 언어 8개 5,216키, 퀘스트 468키, KubeJS 10파일 | 언어 573, 퀘스트 143, Ponder 5파일 14줄 | 언어 4,643, 퀘스트 325 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_mekanism_2.md) |
+| 1 재점검 | 팩 공통 진행 퀘스트 | 퀘스트 2,023키, 언어 5개 67키, KubeJS 6파일 | 퀘스트 283, 언어 새 번역 154, KubeJS 3파일 10줄 | 퀘스트 1,740, 언어 67 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_pack_progress_2.md) |
+| 2 재점검 | 항상 보는 공통 UI | 언어 13개 4,841키 | 언어 291(+새 번역 135, 이름 맞춤 4) | 언어 4,550 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_common_ui_recheck.md) |
+| 3 재점검 | Sophisticated 계열 | 언어 4개 1,137키 | 언어 188, 퀘스트 1(이름 맞춤) | 언어 949 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_sophisticated_2.md) |
+| 4 재점검 | 인벤토리·정보·가이드 UI | 언어 20개 2,443키 | 언어 197 | 언어 2,246 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_info_ui_2.md) |
+| 5 재점검 | 초반 기반 도구·기계·물류 | 언어 20개 1,769키 | 언어 123, 퀘스트 3(이름 맞춤) | 언어 1,646 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_early_infra_2.md) |
+| 6 재점검 | Allthemodium·ATM 광물 | 언어 5개 2,662키, 안내서 47필드 | 언어 90, 안내서 3, 퀘스트 22(이름 맞춤) | 언어 2,572, 안내서 44 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_atm_ores_2.md) |
+| 9 재점검 | Mystical Agriculture 퀘스트 | 퀘스트 277키 | 퀘스트 30, 언어 4(이름 맞춤) | 퀘스트 247 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_mystical_2.md) |
 
 ### 단계 B에 남은 일
 
@@ -433,7 +433,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 
 - 사용자가 다시 검수하기로 한 1~6순위는 재점검을 모두 마쳤어요.
 - 9순위 퀘스트의 농담 말투도 다시 봤어요. 단계 B에서 더 볼 계열은 없고 다음은 단계 C의 18순위예요.
-- 10~17순위와 아홉 재점검(1~9순위)은 게임에만 적용했어요. 화면을 확인한 뒤 8.1-stable.21로 묶을지 정해요.
+- 10~17순위와 아홉 재점검(1~9순위)은 8.1-stable.21로 묶어 배포했어요.
 
 계열 작업 자료는 `working/quality_rereview/<계열>/`에 두고, 퀘스트 수정본은
 `scripts/quality_rereview_quests.py <계열> --write-output`으로 산출물과 8.1 수동 검수 목록에

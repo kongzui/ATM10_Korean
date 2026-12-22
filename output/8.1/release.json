@@ -7,6 +7,6 @@
   "status": "compatibility_ready",
   "full_apply_allowed": true,
   "baseline_commit": "5011ad5",
-  "note": "8.1-stable.20: 한글 글꼴 자글거림을 줄이는 글자 셰이더 추가. 번역 내용은 stable.19와 같으며 사용자 제보(Hellish Trials 금고 열쇠, 퀘스트 & 표기, Forbidden & Arcanus 이름) 수정과 품질 재검수 1~9순위(팩 공통 진행 퀘스트, 항상 보는 공통 UI, Sophisticated, 인벤토리·정보·가이드 UI, 초반 기반 도구·기계·물류, Allthemodium·ATM 광물, Applied Energistics 2와 애드온, Mekanism 계열, Mystical Agriculture)와 보류 용어 확정 반영. 이전 번역과 보조 번역 실행 코드 제외 방침 유지. 파일 검증과 실제 게임 화면 검증은 구분하며 적용 결과는 별도 보고서에 기록한다.",
-  "release_id": "8.1-stable.20"
+  "note": "8.1-stable.21: 자주 쓰는 모드의 어색한 문장·오역·이름을 바로잡은 품질 개선판. 언어·퀘스트·가이드북 문장을 다듬고 FTB Library 화면과 Mekanism Ponder 설명 등 빠져 있던 한국어를 추가. 품질 재검수 1~17순위와 1~9순위 재점검 반영. stable.20의 글자 셰이더와 이전 번역, 보조 번역 실행 코드 제외 방침 유지. 파일 검증과 실제 게임 화면 검증은 구분하며 적용 결과는 별도 보고서에 기록한다.",
+  "release_id": "8.1-stable.21"
 }
