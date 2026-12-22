@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "더 빠른 작업과 '용암 수리'로 $(l:justdirethings:tool_ferricore_hoe)페리코어 괭이$(/l)를 개선합니다. 경작을 하면 작물 성장을 더욱 촉진하고 자동 수확을 가능하게 하는 블레이즈블룸 토양이 생성되어 식물이 자동으로 자원을 떨어뜨리게 됩니다. $(br2)수확된 아이템은 빠르게 사라집니다. $(l:justdirethings:mach_itemcollector)아이템 수집기$(/l)를 사용하여 효율적으로 전리품을 수집하세요."
+      "text": "$(l:justdirethings:tool_ferricore_hoe)페리코어 괭이$(/l)보다 작업이 빠르고 '용암 수리' 능력이 있습니다. 이 괭이로 경작하면 블레이즈블룸 토양이 되며, 작물이 더 빨리 자라고 자동 수확이 켜져 식물이 자원을 저절로 떨어뜨립니다.$(br2)수확한 아이템은 금방 사라집니다. $(l:justdirethings:mach_itemcollector)아이템 수집기$(/l)로 효율적으로 모으세요."
     },
     {
       "type": "patchouli:crafting",

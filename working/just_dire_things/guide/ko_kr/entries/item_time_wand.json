@@ -10,7 +10,7 @@
     },
     {
       "type": "justdirethings:text_with_config",
-      "text": "용광로 같은 기계나 밀 같은 작물처럼 틱마다 작동하는 블록을 우클릭하세요. 처음에는 두 배, 다시 클릭하면 4x와 8x처럼 배수가 두 배씩 올라가 최대 #time_wand.time_wand_max_multiplier#x가 됩니다!$(br2)가속 배수가 높을수록 더 많은 Forge Energy와 시간 유체를 소비합니다.$(br2)가속 효과는 30초 동안 지속됩니다.",
+      "text": "화로 같은 기계나 밀 같은 작물처럼 틱마다 작동하는 블록을 우클릭하세요. 처음에는 두 배, 다시 클릭하면 4x와 8x처럼 배수가 두 배씩 올라가 최대 #time_wand.time_wand_max_multiplier#x가 됩니다!$(br2)가속 배수가 높을수록 더 많은 Forge Energy와 시간 유체를 소비합니다.$(br2)가속 효과는 30초 동안 지속됩니다.",
       "config_options": [
         "time_wand.time_wand_max_multiplier"
       ]

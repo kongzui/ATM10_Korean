@@ -1,46 +1,51 @@
 # 품질 재검수 인수인계서
 
-작성일: 2026-12-22. 마지막 작업은 9순위 퀘스트 재점검. 새 세션이 18순위부터 이어서 할 수 있게 지금 상태와 문서에 흩어져 있던
+작성일: 2026-12-22. 마지막 작업은 19순위 Just Dire Things. 새 세션이 20순위부터 이어서 할 수 있게 지금 상태와 문서에 흩어져 있던
 요령을 모았어요. 규칙은 `AGENTS.md`, 순서와 절차는 [재검수 계획](QUALITY_REREVIEW_PLAN.md)이 원본이고, 다르면 그쪽을 따라요.
 
 ## 1. 새 세션에서 할 말
 
-> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 18순위 Silent Gear 계열 재검수 시작해줘. 끝나면 게임에 적용하고 바뀐 부분 예시도 보여줘.
+> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 20순위 Ars Nouveau 계열 재검수 시작해줘. 끝나면 게임에 적용하고 바뀐 부분 예시도 보여줘.
 
 다음 순위도 숫자와 이름만 바꿔 쓰면 돼요.
 
 ## 2. 지금 상태
 
-- 단계 B(7~17순위) 검수와 1~9순위 재점검이 끝났고, 모두 게임에 적용했어요. 남은 초안이나 적용 대기 파일은 없어요.
-- 최신 배포판은 8.1-stable.21이에요. 지금까지 고친 내용이 모두 들어 있어요. 다음 배포판(stable.22)은 사용자가 만들자고 할 때만 만들어요.
-- 단계 C(18순위부터)는 **시작하지 않았어요.** 범위 파일도 만들지 않았어요.
+- 단계 B(7~17순위) 검수, 1~9순위 재점검, 단계 C의 18순위 Silent Gear와 19순위 Just Dire Things가 끝났고 모두 게임에 적용했어요.
+  남은 초안이나 적용 대기 파일은 없어요.
+- 최신 배포판은 8.1-stable.21이에요. 17순위와 재점검까지 들어 있고, **18·19순위는 아직 배포 전**이에요.
+  다음 배포판(stable.22)은 사용자가 만들자고 할 때만 만들어요.
+- 20순위부터는 **시작하지 않았어요.** 범위 파일도 만들지 않았어요.
 - 사용자가 게임 화면에서 확인할 곳: 인벤토리 왼쪽 위 톱니바퀴(FTB Library), 탐험가의 나침반 구조물 이름, Mekanism Ponder 화면,
   Sophisticated Storage 장식 테이블의 부위 이름, Tempad 지식 투사기 설명, Lootr 발전 과제,
-  Pipez 반전 필터의 `제외:`, XNet의 `중지 조건` 설명, 텔레포트 패드 이동 대상의 `더 비욘드`.
+  Pipez 반전 필터의 `제외:`, XNet의 `중지 조건` 설명, 텔레포트 패드 이동 대상의 `더 비욘드`,
+  Silent Gear 장비 툴팁과 특성 설명, Just Dire Things 안내서의 시간 지팡이 페이지(깨져 있던 `#text`를 고침).
 - 사용자에게 의견을 물어 둔 이름: 지도의 `환경 생물`(Ambient), `무너진 The Aether 차원문`, 배낭의
   `재입고 업그레이드`(Restock), Tombstone의 `은밀함`(Discretion)·`교란`(Diversion)·`마력이 스며든 다이아몬드`(Impregnated
-  Diamond), Functional Storage의 `가져오기`·`내보내기 업그레이드`와 `설정 도구`, `채석기 플러스`, Building Gadgets 2의 `찌그러뜨리기`.
+  Diamond), Functional Storage의 `가져오기`·`내보내기 업그레이드`와 `설정 도구`, `채석기 플러스`, Building Gadgets 2의 `찌그러뜨리기`,
+  Silent Gear의 `가죽 자투리`·`낚시 릴과 바늘`·`반지 몸통`, Just Dire Things의 `점액`(Goo)·`벌목`·`전리품 텔레포트`·`업그레이드: 비어 있음`.
   답이 오면 되돌리거나 유지해요.
 
 ## 3. 다음 할 일
 
 | 차례 | 계열 | 분량 | 참고 |
 |---:|---|---|---|
-| 1 | 18순위 Silent Gear 계열 | 언어 4개 1,453키, 퀘스트 80키, KubeJS 4파일 | 아래 4장 |
-| 2 | 단계 C의 나머지(19순위부터) | 재검수 계획 3장 | 한 계열씩, 사용자가 시작을 말할 때 |
+| 1 | 20순위 Ars Nouveau 계열 | 언어 4,274키(계획 기준), 퀘스트 76키, 안내서 | 아래 4장 |
+| 2 | 단계 C의 나머지(21순위부터) | 재검수 계획 3장 | 한 계열씩, 사용자가 시작을 말할 때 |
 
 한 번에 한 계열만 하고 보고한 뒤 멈춰요. 사용자가 계열마다 결과를 보고 고칠 곳을 정해요.
 
-## 4. 18순위를 시작할 때 알아 둘 것
+## 4. 20순위를 시작할 때 알아 둘 것
 
-- 단계 C의 첫 계열이고 재점검이 아니라 **첫 재검수**예요. 범위 파일과 대조 자료부터 만들어요. 계열 폴더 이름은 `silentgear`, 기준 커밋은
-  시작할 때의 HEAD로 적어요.
-- 언어 4개 1,453키예요: `silentgear` 1,196, `sgearmetalworks` 132, `silentgems` 120, `silentlib` 5. `silentgear`는 모드 내장 한국어와
-  값이 같은 595키가 있으니 봐주지 않고 심사해요.
-- 퀘스트는 `chapters/silent_gear.snbt` 80키, KubeJS는 `kubejs/data/silentgear/silentgear_traits/`의 특성 4파일(`name`, `description`)이에요.
-  특성 문구는 만드는 스크립트 `scripts/build_silentgear_kubejs.py`도 같이 고쳐요.
-- 정해 둔 이름: `업그레이드 베이스`(Upgrade Base), 모드명 `Silent Gear`는 원문 유지. 나머지 재료·부품·특성 이름은 워커를 부르기 전에
-  용어집으로 정리해요.
+- 재점검이 아니라 **첫 재검수**예요. 범위 파일과 대조 자료부터 만들어요. 기준 커밋은 시작할 때의 HEAD로 적어요.
+- 언어는 `ars_nouveau` 2,488키가 가장 크고 `ars_elemental` 666, `not_enough_glyphs` 249, `ars_additions` 235, `ars_elemancy` 203,
+  `ars_technica` 169, `starbunclemania` 151, `ars_controle` 83, `ars_creo` 18, `ars_unification` 11, `ars_ocultas` 1이에요.
+  `arseng` 17은 7순위(AE2), `allthearcanistgear` 28은 6순위(ATM 광물)에서 이미 봤어요.
+- `ars_nouveau`는 모드 내장 한국어 2,382키 가운데 2,218키가 지금 산출물과 같아요. 봐주지 않고 심사해요.
+- 퀘스트는 `chapters/ars_nouveau.snbt`, 안내서는 `ars_nouveau/patchouli_books/worn_notebook/ko_kr`의 4파일이에요. 안내서 문장 대부분은
+  언어 파일에 있어요.
+- 양이 많으니 문양(글리프) 이름, Source 관련 이름, 마법 부여와 생물 이름을 먼저 용어집으로 정한 뒤 워커에게 나눠 맡겨요.
+- 8장의 20순위 줄과 `마을 주민`, `개체`, `재사용 대기 시간`도 함께 고쳐요.
 
 ## 5. 사용자가 정한 기준
 
@@ -101,6 +106,9 @@ KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고
 | `pp_pre.py`, `pp_paths.txt` | 적용 전 게임 파일 확인과 적용 경로 목록 |
 | `diag.py`, `de_refresh.py` | 전체 검증 진단, 합쳐진 퀘스트 파일 확인 |
 | `fastverify.py`, `fastgit.py` | 6장 2번의 검증 세 가지를 같은 검사 그대로 더 빨리 돌림(모드 검증 5개를 동시에 실행). `fastverify.py cumulative`, `stable`, `diag`를 동시에 실행 |
+| `verify_all.sh <이름>` | 검증 세 가지를 동시에 돌리고 결과만 요약(약 80초) |
+| `apply_family.sh <이름>` | 자바 확인, `pp_paths.txt` 적용, 바이트 비교, 감사 갱신을 한 번에 함 |
+| `fam_diff.py <계열> <모드>`, `fam_qdiff.py <계열> <챕터>`, `fam_keep.py <계열> <모드>` | `ui_diff.py`·`ui_keep.py`를 계열 이름을 받게 고친 것(언어·퀘스트 수정 비교, 유지 키 점검) |
 | `early_infra_2/ORCHESTRATOR_NOTE.md`, `early_infra_2/orch.py`, `early_infra_2/diff.py`, `early_infra_2/show.py` | 재점검 때 워커에게 준 공통 지시, 보정 스크립트, 수정 비교(`diff.py <모드>`), 원문과 한국어를 짧게 나란히 보기(`show.py <모드>`)의 최신 예. 계열에 맞게 고쳐 씀 |
 
 ## 8. 다른 순위로 넘긴 표기
@@ -111,7 +119,6 @@ KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고
 |---:|---|
 | 12 | Refined Storage 퀘스트의 `처리 패턴` |
 | 14 | Productive Bees `업그레이드 기반`→`업그레이드 베이스`(발전 과제와 퀘스트), `엔드 스톤`(바닐라 `엔드 돌`), `패트릭(Patrick) 벌`과 ATM의 `뚱이 별` |
-| 19 | Just Dire Things의 `팍셀`→`팩셀` |
 | 20 | Ars Nouveau `크리에이티브 유리 단지`(Source Jar), Ars Additions `마법 조명 랜턴`과 Ars Nouveau `마법 불빛`(둘 다 Magelight), Ars Elemental `흙점술사` |
 | 21 | Iron's Spells `그림자 행인` |
 | 22 | Twilight Forest 발전 과제의 `리치 성`→`리치 탑` |

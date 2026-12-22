@@ -515,7 +515,7 @@
 | Damage / Damage Critical (원자로) | 손상도 / 손상 심각 | UI 용어 | Mekanism: Generators | 확정 | 기계가 망가진 정도이므로 `피해` X |
 | Push / Pull (전송기 연결 방식) | 투입 / 추출 | UI 용어 | Mekanism과 퀘스트 | 확정 | `밀기`·`당기기` X. 설정의 Pull Rate는 `추출 속도` |
 | Energy Storage (설정 화면) | 에너지 저장량 | UI 용어 | Mekanism 계열 설정 | 확정 | 저장 용량을 뜻할 때 `저장소` X |
-| Paxel | 팩셀 | 도구명 | Mekanism 계열과 퀘스트 | 확정 | 모드 내장 한국어. Just Dire Things의 `팍셀`은 그 계열을 검수할 때 맞춤 |
+| Paxel | 팩셀 | 도구명 | Mekanism, Just Dire Things, Silent Gear와 퀘스트 | 확정 | 모드 내장 한국어. `팍셀` X |
 
 ### 품질 재검수 9순위 · Mystical Agriculture
 
@@ -647,6 +647,16 @@
 | Harvest Tools (장비 유형) | 채굴 도구 | UI 용어 | Silent Gear | 확정 | 곡괭이·삽·도끼 묶음. `수확 도구` X |
 | Tool Rod / Binding / Lining | 도구 자루 / 결속재 / 안감 | 부품명 | Silent Gear와 주조 연동 | 확정 | 재료 막대인 `철 막대기`와 구분 |
 | at the cost of durability | 내구도를 소모해 | 설명 표현 | 특성·업그레이드 설명 | 확정 | `사용하여` X |
+
+### 품질 재검수 19순위 · Just Dire Things
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Goo / Goo Spread | 점액 / 점액 확산 | 블록명·기술 용어 | Just Dire Things와 퀘스트 | 확정 | `구`는 공 모양이나 숫자로 읽혀 쓰지 않음. `프라이모젤 점액` |
+| Tier (점액·도구·방어구) | 등급 | 기술 용어 | Just Dire Things와 퀘스트 | 확정 | `티어` X |
+| Upgrade: ~ / Template: ~ | 업그레이드: ~ / 형판: ~ | 아이템명 | Just Dire Things | 확정 | 원문 형식을 따름. 문장 속에서는 `지진 업그레이드`, `페리코어 형판` |
+| Drops Teleporter / Tree Feller / Step Assist | 전리품 텔레포트 / 벌목 / 자동 오르기 | 능력명 | Just Dire Things와 퀘스트 | 확정 | 동작 문장은 `순간이동합니다` |
+| Portal Gun / Portal Fluid | 포털 건 / 포털 유체 | 아이템·유체명 | Just Dire Things와 퀘스트 | 확정 | 바닐라 `차원문`과 다른 모드 고유 포털 |
 
 ### 보류 해소 · 2026-09-29
 

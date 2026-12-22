@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "이 삽은 $(l:justdirethings:tool_ferricore_shovel)페리코어 삽$(/l)보다 더 빠르게 굴착합니다. '용암 수리'를 통해 용암에 떨어지면 스스로 수리됩니다."
+      "text": "이 삽은 $(l:justdirethings:tool_ferricore_shovel)페리코어 삽$(/l)보다 빠르게 팝니다. '용암 수리' 능력이 있어 용암에 떨어뜨리면 스스로 수리됩니다."
     },
     {
       "type": "patchouli:crafting",

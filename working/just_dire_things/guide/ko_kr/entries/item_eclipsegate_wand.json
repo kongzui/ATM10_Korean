@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "이클립스 게이트 지팡이는 마법 도구의 최종 티어입니다.$(br2)$(l:justdirethings:item_voidshift_wand)보이드 시프트 지팡이$(/l)의 능력에 이클립스 게이트가 추가됩니다. 블록을 우클릭하면 그 주변과 뒤쪽 블록이 잠시 사라집니다!"
+      "text": "이클립스 게이트 지팡이는 마법 도구의 최종 등급입니다.$(br2)$(l:justdirethings:item_voidshift_wand)보이드 시프트 지팡이$(/l)의 능력에 이클립스 게이트가 추가됩니다. 블록을 우클릭하면 그 주변과 뒤쪽 블록이 잠시 사라집니다!"
     },
     {
       "type": "patchouli:text",

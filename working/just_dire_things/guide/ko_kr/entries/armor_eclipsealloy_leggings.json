@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "최고의 내구성을 위해 제작된 이 레깅스는 Forge Energy의 500,000 FE로 구동됩니다. $(l:justdirethings:item_pocket_generator)휴대용 발전기$(/l)를 사용하여 에너지 수준과 기능을 유지하세요."
+      "text": "극한의 지구력을 위해 만든 이 레깅스는 500,000 FE의 Forge Energy로 작동합니다. $(l:justdirethings:item_pocket_generator)휴대용 발전기$(/l)로 에너지를 채워 기능을 유지하세요."
     },
     {
       "type": "patchouli:crafting",

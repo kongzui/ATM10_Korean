@@ -1,0 +1,101 @@
+{
+  "family": "justdirethings",
+  "files": {
+    "chapters/justdirethings.snbt": {
+      "english_keys": 165,
+      "translated_keys": 165,
+      "revised": 57,
+      "kept": 108,
+      "revised_keys": [
+        "quest.026C63594F813BCC.quest_desc",
+        "quest.0272E58516A0C284.quest_desc",
+        "quest.05056CAA64E3971B.quest_desc",
+        "quest.05D8C6EF8FCD6250.quest_desc",
+        "quest.079A415488A32076.quest_desc",
+        "quest.09485B63483B7A15.quest_desc",
+        "quest.09D2137B4F42006E.quest_desc",
+        "quest.0B485DB737A036E9.quest_desc",
+        "quest.0C1D55AA9CC902BD.quest_desc",
+        "quest.0C2EC56133D3CC6C.quest_desc",
+        "quest.0C9DD8E53A1B92C0.quest_desc",
+        "quest.0FAF274ADA65B26A.quest_desc",
+        "quest.1705175C20CE91DD.quest_desc",
+        "quest.1E0C6409B2573CCA.quest_desc",
+        "quest.21147C8CBF98AEB4.quest_desc",
+        "quest.237D11FF5B09BA88.quest_desc",
+        "quest.242F74010488F261.quest_desc",
+        "quest.25213DBA6E6CEDD2.quest_desc",
+        "quest.2B1BAEC5DAAF9DAC.quest_desc",
+        "quest.2D86D4403E0F4EB9.quest_desc",
+        "quest.3138B83ABC2930F9.quest_desc",
+        "quest.37B903620493A354.quest_desc",
+        "quest.3AE1811C32B94A66.quest_desc",
+        "quest.3D9964CB0440DD5A.quest_desc",
+        "quest.441F37A95AB66E6B.quest_desc",
+        "quest.446A37C7FCDACF84.quest_desc",
+        "quest.49636B3C6E6D0C2A.quest_desc",
+        "quest.4987759CF379C1EB.quest_desc",
+        "quest.49EF8A4346AEF582.quest_desc",
+        "quest.4B3F20E5C7E3BCFB.quest_desc",
+        "quest.4C54BD57CAB8A54B.quest_desc",
+        "quest.4D98D2123BD5BFB3.quest_desc",
+        "quest.4E03AE15BEF86178.quest_desc",
+        "quest.5054977BD5354561.quest_desc",
+        "quest.53F9E5CE7EE6F852.quest_desc",
+        "quest.5961C1ED32522BEF.quest_desc",
+        "quest.5B910F1389C0B915.quest_desc",
+        "quest.5BD5737703F3F077.quest_desc",
+        "quest.5C6709350BEF4050.quest_desc",
+        "quest.5D4E51471F3939E0.quest_desc",
+        "quest.60A4994078500F63.quest_desc",
+        "quest.636854555AD75DC3.quest_desc",
+        "quest.6690AEE064DC2A7C.quest_desc",
+        "quest.6737CB17D562B134.quest_desc",
+        "quest.6889EFC6CC291463.quest_desc",
+        "quest.6A4D31194C4CE156.quest_desc",
+        "quest.6ADE6F9E004055F7.quest_desc",
+        "quest.6FD4C60B547F4131.quest_desc",
+        "quest.703BDCDC88DD813C.quest_desc",
+        "quest.70BF85E2D235BAD5.quest_desc",
+        "quest.7305EE0F7D73C231.quest_desc",
+        "quest.73552A4BA0687962.quest_desc",
+        "quest.76B1C5AFC5D6B7CF.quest_desc",
+        "quest.78840993C7832E89.quest_desc",
+        "quest.79BBCC1BEE90DBBB.quest_desc",
+        "quest.7B9486981786AC47.quest_desc",
+        "quest.7F0B2D58361FB00E.quest_desc"
+      ]
+    },
+    "chapters/productive_bees.snbt": {
+      "english_keys": 564,
+      "translated_keys": 536,
+      "revised": 4,
+      "kept": 532,
+      "revised_keys": [
+        "quest.05F8458AB4A6950B.quest_subtitle",
+        "quest.21FDF07571B5DCA7.quest_subtitle",
+        "quest.24B147D251D0CFFF.quest_subtitle",
+        "quest.655FB110E5F66DF0.quest_subtitle"
+      ]
+    },
+    "chapters/chapter_2_the_star.snbt": {
+      "english_keys": 246,
+      "translated_keys": 245,
+      "revised": 1,
+      "kept": 244,
+      "revised_keys": [
+        "quest.54BAF833344F0AAE.quest_desc"
+      ]
+    }
+  },
+  "english_keys": 975,
+  "translated_keys": 946,
+  "revised": 62,
+  "kept": 884,
+  "remaining_style_signals": {
+    "chapters/chapter_2_the_star.snbt:quest.21AB14A8553896E9.quest_desc": [
+      "여러분"
+    ]
+  },
+  "errors": []
+}

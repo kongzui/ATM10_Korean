@@ -441,6 +441,7 @@
     "config/ftbquests/quests/lang/ko_kr/chapters/bumblezone.snbt_merged": "9eb279aa6fa63d0247e88a61ddb814863d98473002fb5496b511543d42fda4f9",
     "config/ftbquests/quests/lang/ko_kr/chapters/cataclysm.snbt": "b5c6c993522c74e096ce2b96d8045802a5141fc2b2d55962d128a1a6ef8b8588",
     "config/ftbquests/quests/lang/ko_kr/chapters/cataclysm.snbt_merged": "b5c6c993522c74e096ce2b96d8045802a5141fc2b2d55962d128a1a6ef8b8588",
+    "config/ftbquests/quests/lang/ko_kr/chapters/chapter_2_the_star.snbt": "25bc3be1de12a7357f39fded1c7074b4bf34a4d4a84fc203bc4917edca7ef177",
     "config/ftbquests/quests/lang/ko_kr/chapters/chapter_2_the_star.snbt_merged": "685e60c4d6298a7c72e9b5bfa356b39891f7420b9745d127df433d402bf94bb0",
     "config/ftbquests/quests/lang/ko_kr/chapters/create.snbt_merged": "649c5dd44e2490dceb1086be0eb9fe134698f2e87b53e923214ce49f453a0a5a",
     "config/ftbquests/quests/lang/ko_kr/chapters/deeper_and_darker.snbt": "d6f937c50d15aaa0baf4be0851565f1e0f9e751b0d7f5e8f4b51f975428d5342",
@@ -466,7 +467,7 @@
     "config/ftbquests/quests/lang/ko_kr/chapters/integrated_dynamics.snbt_merged": "6ad0c3a1543ba60501fb3d1628a0b9ed702221c830e10f0f2164765dd50b12ef",
     "config/ftbquests/quests/lang/ko_kr/chapters/iron_spells_and_spellbooks.snbt": "ce0c7dfb111d4883af05570ad3ec4b48466c98eedc63e59157a9e8cb63551a79",
     "config/ftbquests/quests/lang/ko_kr/chapters/iron_spells_and_spellbooks.snbt_merged": "ce0c7dfb111d4883af05570ad3ec4b48466c98eedc63e59157a9e8cb63551a79",
-    "config/ftbquests/quests/lang/ko_kr/chapters/justdirethings.snbt": "f6a13f59d19ae99a79ffc9903699e8aa8f87638a6e631d8185cdb3c2786b30c6",
+    "config/ftbquests/quests/lang/ko_kr/chapters/justdirethings.snbt": "eaccfad364f6b545ca059bacefc3794008e22ee05db3e80301e04187f0602844",
     "config/ftbquests/quests/lang/ko_kr/chapters/justdirethings.snbt_merged": "f6a13f59d19ae99a79ffc9903699e8aa8f87638a6e631d8185cdb3c2786b30c6",
     "config/ftbquests/quests/lang/ko_kr/chapters/mahou_tsukai.snbt": "5767db91ac1b7b14e8c893e7696e5521e2beae04b96e35a89f46c22e47264378",
     "config/ftbquests/quests/lang/ko_kr/chapters/mahou_tsukai.snbt_merged": "5767db91ac1b7b14e8c893e7696e5521e2beae04b96e35a89f46c22e47264378",
@@ -489,6 +490,7 @@
     "config/ftbquests/quests/lang/ko_kr/chapters/pneumaticcraft.snbt": "7ead325d1e2e75f2c081c3031485a501761d11f47413d0fa230d6053ff07d375",
     "config/ftbquests/quests/lang/ko_kr/chapters/pneumaticcraft.snbt_merged": "7ead325d1e2e75f2c081c3031485a501761d11f47413d0fa230d6053ff07d375",
     "config/ftbquests/quests/lang/ko_kr/chapters/powah.snbt_merged": "b8d3fdd86b68547978da7606b131494a7448575b55cf29926cd412b58907d64c",
+    "config/ftbquests/quests/lang/ko_kr/chapters/productive_bees.snbt": "d805348f97748c2047f7d14d53c37091fda57334d379069d99f2206fc6fb2b85",
     "config/ftbquests/quests/lang/ko_kr/chapters/productive_bees.snbt_merged": "d60000ee2ed664f9068b2e4808498761ada0cf3232bfe5e81a3f1574e613fd69",
     "config/ftbquests/quests/lang/ko_kr/chapters/productive_trees.snbt_merged": "31c1c6c8c4e79e086d0fffd658fe09c54cdf8e7794a3eb5466e34a5dc8b4d8d4",
     "config/ftbquests/quests/lang/ko_kr/chapters/pylons.snbt": "a147e5af50c4efceb5e2b1a6f491f4790aa3ac7a22c57b498074deffebc22117",
@@ -1834,7 +1836,7 @@
   },
   "matches": [],
   "counts": {
-    "quest_files": 958,
+    "quest_files": 960,
     "kubejs_files": 873,
     "quest_chapters": 66
   },

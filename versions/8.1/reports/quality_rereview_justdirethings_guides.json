@@ -1,0 +1,505 @@
+{
+  "family": "justdirethings",
+  "guide_files": 165,
+  "revised_files": 121,
+  "edits": 171,
+  "files": {
+    "justdirethings/categories/goo.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "justdirethings/categories/misc.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "justdirethings/categories/resources.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/armor_basics.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "justdirethings/entries/armor_blazegold_boots.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/armor_blazegold_chestplate.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/armor_blazegold_helmet.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/armor_blazegold_leggings.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/armor_celestigem_boots.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/armor_celestigem_chestplate.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/armor_celestigem_helmet.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/armor_celestigem_leggings.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/armor_eclipsealloy_boots.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/armor_eclipsealloy_chestplate.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/armor_eclipsealloy_helmet.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/armor_eclipsealloy_leggings.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/armor_ferricore_boots.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/armor_ferricore_chestplate.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/armor_ferricore_helmet.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/armor_ferricore_leggings.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/goo_basics.json": {
+      "edits": 4,
+      "style_signals": []
+    },
+    "justdirethings/entries/goo_tier1.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "justdirethings/entries/goo_tier2.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "justdirethings/entries/goo_tier3.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "justdirethings/entries/goo_tier4.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "justdirethings/entries/item_blazejet_wand.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/item_eclipsegate_wand.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/item_ferricore_wrench.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/item_pocket_generator.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "justdirethings/entries/item_portal_gun_v2.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/item_time_wand.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/item_totem_of_death_recall.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/item_voidshift_wand.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/mach_advanced_controls.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "justdirethings/entries/mach_basics.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "justdirethings/entries/mach_blockswappert1.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/mach_blockswappert2.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/mach_clickert1.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/mach_droppert1.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/mach_experienceholder.json": {
+      "edits": 1,
+      "style_signals": [
+        "것입니다"
+      ]
+    },
+    "justdirethings/entries/mach_fluidplacert1.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "justdirethings/entries/mach_generatorfluidt1.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/mach_generatort1.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "justdirethings/entries/mach_inventoryholder.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "justdirethings/entries/mach_itemcollector.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/mach_paradox.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/mach_sensort1.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "justdirethings/entries/mach_sensort2.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "justdirethings/entries/misc_paradox.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/res_blazegold_raw.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/res_celestigem.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/res_celestigem_raw.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/res_coal_t1.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/res_coal_t2.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/res_coal_t3.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/res_coal_t4.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/res_eclipsealloy_raw.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/res_ferricore_raw.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/res_polymorphic_catalyst.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/res_polymorphic_fluid.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/res_portal_fluid.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/res_refined_fuel_t2.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "justdirethings/entries/res_refined_fuel_t3.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "justdirethings/entries/res_refined_fuel_t4.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "justdirethings/entries/res_time_crystal.json": {
+      "edits": 4,
+      "style_signals": [
+        "것입니다"
+      ]
+    },
+    "justdirethings/entries/tool_basics.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_blazegold_axe.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_blazegold_hoe.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_blazegold_pickaxe.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_blazegold_shovel.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_celestigem_axe.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_celestigem_bow.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_celestigem_hoe.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_celestigem_paxel.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_celestigem_pickaxe.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_celestigem_shovel.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_celestigem_sword.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_eclipsealloy_axe.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_eclipsealloy_bow.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_eclipsealloy_hoe.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_eclipsealloy_paxel.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_eclipsealloy_pickaxe.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_eclipsealloy_sword.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_ferricore_axe.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_ferricore_pickaxe.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/tool_ferricore_shovel.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_basics.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_cauterizewounds.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_deathprotection.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_debuffremover.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_decoy.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_dropteleport.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_earthquake.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_elytra.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_epicarrow.json": {
+      "edits": 2,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_extinguish.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_glowing.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_groundstomp.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_hammer.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_homing.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_instabreak.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_invulnerability.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_jumpboost.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_lawnmower.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_lingering.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_mindfog.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_mobscanner.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_negatefalldamage.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_nightvision.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_orescanner.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_orexray.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_potionarrow.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_runspeed.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_skysweeper.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_splash.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_stepheight.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_stupefy.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_swimspeed.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_treefeller.json": {
+      "edits": 3,
+      "style_signals": []
+    },
+    "justdirethings/entries/upgrade_walkspeed.json": {
+      "edits": 1,
+      "style_signals": []
+    },
+    "justdirethings/templates/text_with_config.json": {
+      "edits": 1,
+      "style_signals": []
+    }
+  },
+  "remaining_style_signals": {
+    "justdirethings/entries/mach_experienceholder.json": [
+      "것입니다"
+    ],
+    "justdirethings/entries/res_time_crystal.json": [
+      "것입니다"
+    ]
+  },
+  "errors": []
+}

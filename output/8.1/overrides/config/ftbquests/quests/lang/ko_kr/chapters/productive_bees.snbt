@@ -34,7 +34,7 @@
 	quest.05422E444126FDA6.title: "진홍빛 철(Crimson Iron) 벌"
 	quest.05428EA120583BD0.quest_subtitle: "에너자이저로 제작"
 	quest.05428EA120583BD0.title: "니트로 수정(Nitro Crystal) 벌"
-	quest.05F8458AB4A6950B.quest_subtitle: "다이아몬드 벌에게 보이드시머 구를 먹이세요"
+	quest.05F8458AB4A6950B.quest_subtitle: "다이아몬드 벌에게 보이드시머 점액을 먹이세요"
 	quest.05F8458AB4A6950B.title: "셀레스티젬(Celestigem) 벌"
 	quest.06044B4452A6B720.quest_desc: ["모래 둥지를 사막 생물 군계에 설치하면 초콜릿 채굴 벌이나 잿빛 채굴 벌을 유인합니다."]
 	quest.06044B4452A6B720.quest_subtitle: "사막 생물 군계에서 벌을 유인합니다"
@@ -203,7 +203,7 @@
 	quest.2086C73688C8BA51.title: "황산(Sulfuric Acid) 벌"
 	quest.2182492BCC1B33D8.quest_desc: ["벌통에 설치하면 꿀이 전달될 때마다 5% 확률로 새끼 벌이 스폰됩니다.\\n\\n포획기에 설치하면 새끼 벌만 잡습니다.\\n\\n여러 개를 설치하면 확률이 더 높아집니다."]
 	quest.2182492BCC1B33D8.quest_subtitle: "아기 만들기"
-	quest.21FDF07571B5DCA7.quest_subtitle: "철 벌에게 프라이모젤 구를 먹이세요"
+	quest.21FDF07571B5DCA7.quest_subtitle: "철 벌에게 프라이모젤 점액을 먹이세요"
 	quest.21FDF07571B5DCA7.title: "페리코어(Ferricore) 벌"
 	quest.2226555D9552236E.quest_subtitle: "대부분의 나무 둥지에서 스폰됩니다"
 	quest.22647504C37E547C.quest_subtitle: "방사성 벌에게 시아나이트 블록을 먹이세요"
@@ -217,7 +217,7 @@
 	quest.24846776077B52C3.quest_subtitle: "주입 제작"
 	quest.24846776077B52C3.title: "수프레뮴(Supremium) 벌"
 	quest.24888CAD50B32B04.quest_subtitle: "돌 둥지에서 스폰"
-	quest.24B147D251D0CFFF.quest_subtitle: "금 벌에게 블레이즈블룸 구를 먹이세요"
+	quest.24B147D251D0CFFF.quest_subtitle: "금 벌에게 블레이즈블룸 점액을 먹이세요"
 	quest.24B147D251D0CFFF.title: "블레이즈골드(Blazegold) 벌"
 	quest.264BFB8C5F79616F.quest_desc: ["눈 덮인 생물 군계에 눈 둥지를 설치하면 땀 벌을 유인합니다."]
 	quest.264BFB8C5F79616F.quest_subtitle: "추운 생물 군계에서 땀 벌 유인"
@@ -451,7 +451,7 @@
 	quest.614937A2F5823F3E.title: "마그마틱(Magmatic) 벌"
 	quest.618411DCC5C1A13C.quest_subtitle: "방사성 벌에게 플루토늄 가루를 먹이세요"
 	quest.618411DCC5C1A13C.title: "우라나이트 수정(Uranite Crystal) 벌"
-	quest.655FB110E5F66DF0.quest_subtitle: "고대 벌에게 섀도우펄스 구를 먹이세요"
+	quest.655FB110E5F66DF0.quest_subtitle: "고대 벌에게 섀도우펄스 점액을 먹이세요"
 	quest.655FB110E5F66DF0.title: "이클립스 합금(Eclipse Alloy) 벌"
 	quest.65A7307F9858ECB5.quest_desc: ["벌의 공격성과 플레이어를 찌를 가능성에 영향을 줍니다. 덜 중요한 특성이지만, 벌을 밖에 꺼내 두고 작업할 때는 공격적이지 않은 편이 좋습니다. 이 특성은 &a온순함&r, &9보통&r, &c적대적&r, &d공격적&r의 4단계입니다. 솔직히 단계마다 어떤 차이가 있는지는 저도 잘 몰라요. 확실한 건 &d공격적&r 벌은 건드리지 않아도 플레이어를 찌른다는 점입니다. 꿀 간식을 먹이면 벌의 공격성이 낮아집니다."]
 	quest.65A7307F9858ECB5.quest_subtitle: "제발 그만 좀 쏴요!"

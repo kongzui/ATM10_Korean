@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "간단한 유체 연료 발전기는 보다 효율적인 에너지 생산을 위해 정제된 연료를 사용하여 $(l:justdirethings:mach_generatort1)간단한 석탄 발전기$(/l)의 기능을 확장합니다.$(br2)연료 옵션은 $(l:justdirethings:res_refined_fuel_t2)정제 연료$(/l) 섹션을 참조하세요. 사용 가능한 3 티어의 연료가 있습니다."
+      "text": "간단한 유체 연료 발전기는 정제 연료를 사용해 $(l:justdirethings:mach_generatort1)간단한 석탄 발전기$(/l)보다 효율적으로 에너지를 만듭니다.$(br2)사용할 수 있는 연료는 $(l:justdirethings:res_refined_fuel_t2)정제 연료$(/l) 항목을 확인하세요. 연료는 세 등급이 있습니다."
     },
     {
       "type": "patchouli:crafting",

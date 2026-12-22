@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "이 최고급 흉갑은 Forge Energy의 500,000 FE를 활용하여 전례 없는 보호 기능을 제공합니다. 효율성을 극대화하려면 $(l:justdirethings:item_pocket_generator)휴대용 발전기$(/l)를 사용하여 정기적으로 재충전하세요."
+      "text": "이 최상급 흉갑은 500,000 FE의 Forge Energy를 사용해 전례 없는 방어력을 제공합니다. 효율을 최대한 높이려면 $(l:justdirethings:item_pocket_generator)휴대용 발전기$(/l)로 주기적으로 충전하세요."
     },
     {
       "type": "patchouli:crafting",
