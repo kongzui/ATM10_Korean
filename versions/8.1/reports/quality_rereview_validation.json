@@ -135,7 +135,7 @@
     },
     "quality_rereview_sophisticated_2": {
       "language_keys": 1137,
-      "quest_keys": 0,
+      "quest_keys": 164,
       "kubejs_files": 0,
       "guide_files": 0
     },
@@ -795,7 +795,7 @@
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/basic_logistics.snbt": "797f2886dab550463f3f7e9f1c76de71de087042326d79a9de02f3459514a8cd",
     "project/working/quality_rereview/pack_progress/quests/storage.json": "0f2f77fd04ddf6bde499e8a55d4db3048c7d8855280e96868d9af06b2c7b289f",
     "instance/config/ftbquests/quests/lang/en_us/chapters/storage.snbt_merged": "71f946af709035a223eab0be147edb41723e39d45ed925500f95571ce5ea90d8",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/storage.snbt": "bb47059effab4e93029fd9fb0355e1361f3ad56afc12d71b5f3adaad3682c676",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/storage.snbt": "467856b424ba58bca186ec27e536759600689d79574a84142fb5dbe52adf4af6",
     "project/working/quality_rereview/pack_progress/quests/generators.json": "a48fb1c4d29632b17c0c2d50c1a83cbe6786ec515f8003ef3f2947ae7ad7f7f7",
     "instance/config/ftbquests/quests/lang/en_us/chapters/generators.snbt_merged": "9864e911ce09bef9fd2af8bf2464fc5db5e170060960761af6544bbaee28240b",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/generators.snbt": "6324de9613a82d5a9c34af23808c63aa7acaacabab636a2996bc139dc9dcadb8",
@@ -1106,10 +1106,11 @@
     "project/working/quality_rereview/refined_storage/scope.json": "7220d3dec002f95344994c6391447727aae2bc9d236a8f1c4b49e7f6b843882f",
     "output/resourcepack/ATM10_Korean/assets/sophisticatedcore/lang/ko_kr.json": "378553ec99b2d452180ef16ca0cbbfc7f4b2fa50e92cf722b186b5d643d280e4",
     "output/resourcepack/ATM10_Korean/assets/sophisticatedbackpacks/lang/ko_kr.json": "5b6b6354d2f18d28ba34e72bf798cd205e9e7a7ecef1df3eb5b611e184babfb0",
-    "output/resourcepack/ATM10_Korean/assets/sophisticatedstorage/lang/ko_kr.json": "a3148a53afd664df89c5f052101771b858f6bc7b235a447863775d99ad6c2a35",
+    "output/resourcepack/ATM10_Korean/assets/sophisticatedstorage/lang/ko_kr.json": "16d6ac67ad7497c029db8bfb8f007a58ae7f1ea5c3862515ddba3d4f85469202",
     "output/resourcepack/ATM10_Korean/assets/sophisticatedstorageinmotion/lang/ko_kr.json": "106ecda22c12e907adb062c2b6c54f8867d15dbb783b8dab032f3dc0bf2797fe",
     "project/working/quality_rereview/sophisticated/scope.json": "e6ebf3f6d6d372168a4d3a9d390748bc5e7a251df9a3bd72dedd0be4e54d06cf",
-    "project/working/quality_rereview/sophisticated_2/scope.json": "9b7012cf100c22681b83f9ea6299430e9d56d35f64fe97a3480275ac07b02f67",
+    "project/working/quality_rereview/sophisticated_2/quests/storage.json": "d3fd962810757b554121433435c8fbd1e88c7f76745e24e4507de886705e2e23",
+    "project/working/quality_rereview/sophisticated_2/scope.json": "1eef430549c97e22fcbe1853af006934684b8f6467db872e442bb38c4ace51da",
     "project/working/quality_rereview/user_feedback/quests/forbidden__arcanus.json": "f19f57ad232a0170a5661c9adbd44483d97ab3e275aeb6199c59f21ba1f0c1e8",
     "instance/config/ftbquests/quests/lang/en_us/chapters/forbidden__arcanus.snbt_merged": "6e21b03c5a8fad0a808cbc377d6809a4f698fc0e615b0a76425a33728dcbe1f1",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/forbidden__arcanus.snbt": "0fa2f7e660f76446be3056407716b10f0c27e4a78906b780b28077e2b39010c5",
@@ -1121,6 +1122,6 @@
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/industrial_foregoing.snbt": "8037f36e6d0a5e0ce3f164a17660c34e5f22239c6e96b7768044e5e48dfa572e",
     "project/working/quality_rereview/user_feedback/quests/allthemodium.json": "919078cac26aeafb7cac986b224c546901884ea19cbb56f33c667c58b94e0da9",
     "project/working/quality_rereview/user_feedback/scope.json": "78286f3352fd97aefe150e64ec06b06a797838b638e32cb30c11da6177cb8bca",
-    "project/working/ftbquests/8.1_overrides.json": "38233f0e9767982153cea206575f1973f3842469bc3127986d50a3e57f013cbd"
+    "project/working/ftbquests/8.1_overrides.json": "3287c3feed2ff65f1e06e02a51385b266a52d533fa048f7aeb807c1431743eb8"
   }
 }

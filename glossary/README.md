@@ -413,7 +413,7 @@
 | Slowness | 속도 감소 | Minecraft 공식 효과명 | 전체 프로젝트 | 확정 | 1.21 바닐라 표기. `둔화`, `구속`과 섞지 않음 |
 | Limited Barrel | 제한된 통 | 블록명 | Sophisticated Storage | 확정 | 설정 이름도 아이템 이름과 같게 씀 |
 | Upgrade Base | 업그레이드 베이스 | 아이템명 | Sophisticated Backpacks·Storage, Silent Gear | 확정 | 2026-12-22 `업그레이드 기반 부품`에서 변경. `마법 부여 베이스`와 같은 표기 |
-| Storage Link / Storage Connector | 저장소 연결기 / 저장소 이음 블록 | 블록명 | Sophisticated Storage | 확정 | 앞은 떨어진 저장소를 제어기에 무선으로 잇고, 뒤는 저장소 사이 빈칸을 메움. `저장소 연결 장치` X |
+| Storage Link / Storage Connector | 저장소 링크 / 저장소 커넥터 | 블록명 | Sophisticated Storage | 확정 | 2026-12-22 사용자 결정. 링크는 떨어진 저장소를 제어기에 무선으로 잇고, 커넥터는 저장소 사이 빈틈을 이어 줌. 둘 다 `연결기`로 옮기면 구분되지 않음 |
 | Accent·Trim / Main (통·상자·배낭 부위) | 테두리 / 본체 | UI 용어 | Sophisticated 계열 | 확정 | `장식 테이블`의 `장식`과 구분 |
 | Swap (도구·무기) | 교체 | 기능 용어 | Sophisticated Backpacks | 확정 | 도구 교체 업그레이드의 버튼·키 이름도 `전환`이 아니라 `교체` |
 | No Sort | 정렬 제외 | UI 용어 | Sophisticated 계열 | 확정 | `미정렬` X |

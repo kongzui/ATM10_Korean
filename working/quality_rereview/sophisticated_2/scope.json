@@ -3,7 +3,9 @@
   "rank": 3,
   "status": "completed",
   "baseline_commit": "389aa8e5",
-  "quest_files": [],
+  "quest_files": [
+    "chapters/storage.snbt"
+  ],
   "language_namespaces": [
     "sophisticatedcore",
     "sophisticatedbackpacks",

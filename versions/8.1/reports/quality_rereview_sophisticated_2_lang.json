@@ -150,8 +150,8 @@
       "translated_keys": 420,
       "keys_without_jar_english": 0,
       "added": 0,
-      "revised": 62,
-      "kept": 358,
+      "revised": 64,
+      "kept": 356,
       "revised_keys": [
         "item.sophisticatedstorage.storage_tool.tooltip",
         "item.sophisticatedstorage.storage_tool.tooltip.controls.combination",
@@ -161,7 +161,9 @@
         "item.sophisticatedstorage.storage_connector",
         "block.sophisticatedstorage.storage_connector.tooltip",
         "block.sophisticatedstorage.storage_connector",
+        "item.sophisticatedstorage.storage_link",
         "block.sophisticatedstorage.storage_link.tooltip",
+        "block.sophisticatedstorage.storage_link",
         "item.sophisticatedstorage.upgrade_base",
         "item.sophisticatedstorage.pickup_upgrade.tooltip",
         "item.sophisticatedstorage.advanced_pickup_upgrade.tooltip",
@@ -229,8 +231,8 @@
   },
   "translated_keys": 1137,
   "added": 0,
-  "revised": 186,
-  "kept": 951,
+  "revised": 188,
+  "kept": 949,
   "remaining_style_signals": {},
   "errors": []
 }

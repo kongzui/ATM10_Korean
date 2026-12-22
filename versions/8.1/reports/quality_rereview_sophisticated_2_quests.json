@@ -1,0 +1,20 @@
+{
+  "family": "sophisticated_2",
+  "files": {
+    "chapters/storage.snbt": {
+      "english_keys": 164,
+      "translated_keys": 164,
+      "revised": 1,
+      "kept": 163,
+      "revised_keys": [
+        "quest.0108F3EFDFD6DFD0.quest_desc"
+      ]
+    }
+  },
+  "english_keys": 164,
+  "translated_keys": 164,
+  "revised": 1,
+  "kept": 163,
+  "remaining_style_signals": {},
+  "errors": []
+}

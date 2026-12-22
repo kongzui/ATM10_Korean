@@ -417,7 +417,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 8 재점검 | Mekanism 계열 | 언어 8개 5,216키, 퀘스트 468키, KubeJS 10파일 | 언어 573, 퀘스트 143, Ponder 5파일 14줄 | 언어 4,643, 퀘스트 325 | 대기 | [보고](../versions/8.1/reports/quality_rereview_mekanism_2.md) |
 | 1 재점검 | 팩 공통 진행 퀘스트 | 퀘스트 2,023키, 언어 5개 67키, KubeJS 6파일 | 퀘스트 283, 언어 새 번역 154, KubeJS 3파일 10줄 | 퀘스트 1,740, 언어 67 | 대기 | [보고](../versions/8.1/reports/quality_rereview_pack_progress_2.md) |
 | 2 재점검 | 항상 보는 공통 UI | 언어 13개 4,841키 | 언어 291(+새 번역 135, 이름 맞춤 4) | 언어 4,550 | 대기 | [보고](../versions/8.1/reports/quality_rereview_common_ui_recheck.md) |
-| 3 재점검 | Sophisticated 계열 | 언어 4개 1,137키 | 언어 186 | 언어 951 | 대기 | [보고](../versions/8.1/reports/quality_rereview_sophisticated_2.md) |
+| 3 재점검 | Sophisticated 계열 | 언어 4개 1,137키 | 언어 188, 퀘스트 1(이름 맞춤) | 언어 949 | 대기 | [보고](../versions/8.1/reports/quality_rereview_sophisticated_2.md) |
 
 ### 단계 B에 남은 일
 
