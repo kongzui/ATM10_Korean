@@ -77,7 +77,7 @@
    결과 JSON의 `unexpected_changes`가 비어 있어야 해요. 백업은 `temp/backups/`에 자동으로 생겨요.
 7. 적용 결과 JSON을 파일로 저장해 `python scripts/refresh_route_audits.py <파일>`을 돌리고, 저장소와 게임 파일을 바이트로 비교한 뒤
    2번 검증을 다시 돌려요.
-8. 보고서, 재검수 계획의 진행 현황과 계열별 기록, `PLAN.md`, 용어집을 갱신하고 커밋해요. push는 하지 않아요.
+8. 보고서, 재검수 계획의 진행 현황과 계열별 기록, `PLAN.md`, 용어집을 갱신하고 커밋한 뒤 바로 push해요.
 
 배포판을 만들 때는 `scripts/verify_stage1_translation.py`의 배포 목록 5곳과 `scripts/verify_stable_release.py`의 목록, `release.json`,
 `pack.mcmeta`를 새 번호로 바꾸고, `docs/releases/`에 안내를 쓴 뒤 지난 안내는 `docs/archive/releases/`로 옮겨요(안의 상대 링크도 한 단계 깊게).
