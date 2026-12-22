@@ -445,6 +445,13 @@
 | Spawner | 몬스터 생성기 | Minecraft 공식 블록명 | 전체 프로젝트 | 확정 | Spawner Controller는 `몬스터 생성기 제어기` |
 | Armory Cabinet | 장비 보관함 | 블록명 | Functional Storage | 확정 | Jade 표시 이름도 같게 씀 |
 | Recipe (화로 계열) / Cook Time | 제작법 / 처리 시간 | UI 용어 | Iron Furnaces 등 화로 계열 | 확정 | `조리법`, `조리 시간`으로 쓰지 않음 |
+| Puller / Pusher Upgrade | 가져오기 / 내보내기 업그레이드 | 아이템명 | Functional Storage와 퀘스트 | 확정 | 서랍 기준. 방향이 거꾸로 읽히는 `꺼내기`, `넣기` X |
+| Configuration Tool | 설정 도구 | 아이템명 | Functional Storage와 퀘스트 | 확정 | 이 도구의 `설정 모드`와 맞춤. `구성 도구` X |
+| Quarry Plus / Old Quarry Plus (블록) | 채석기 플러스 / 구형 채석기 플러스 | 블록명 | QuarryPlus | 확정 | 모드 이름과 탭은 `QuarryPlus` 유지 |
+| Refinery (기계) | 정유기 | 기계명 | QuarryPlus·Immersive Engineering·PneumaticCraft 등 | 확정 | 장소처럼 읽히는 `정유소` X |
+| Upgrade: ~, Tier N (Mining Gadgets) | 업그레이드: ~ N등급 | 아이템명 | Mining Gadgets | 확정 | 원문 형식을 따름. `업그레이드: 배터리 1등급`, `업그레이드: 3x3` |
+| A to B (Furnace) Upgrade | A → B (화로) 업그레이드 | 아이템명 | Iron Furnaces·Sophisticated Storage·Generator Galore | 확정 | `돌에서 철 화로 업그레이드` X |
+| XP Drain Singularity Tank | 경험치 배수구 특이점 탱크 | 블록명 | Mob Grinding Utils | 확정 | `경험치 배수`는 몇 배로 읽혀 쓰지 않음 |
 
 ### 품질 재검수 6순위 · Allthemodium·ATM 광물
 

@@ -1,0 +1,20 @@
+{
+  "block.quarryplus.quarry": "채석기 플러스",
+  "block.quarryplus.quarryplus": "구형 채석기 플러스",
+  "block.quarryplus.refineryplus": "정유기 플러스",
+  "gui.forward": "앞쪽",
+  "quarryplus.chat.change_mode": "작업 모드가 %s로 변경되었습니다.",
+  "quarryplus.chat.current_mode": "현재 %s로 작업 중입니다",
+  "quarryplus.chat.warn_cd_limit": "영역이 설정의 제한값을 넘습니다.",
+  "quarryplus.gui.advpump.delete_false": "삭제: 꺼짐",
+  "quarryplus.gui.advpump.delete_true": "삭제: 켜짐",
+  "quarryplus.gui.advpump.frame_false": "프레임: 꺼짐",
+  "quarryplus.gui.advpump.frame_true": "프레임: 켜짐",
+  "text.autoconfig.quarryplus.option.common.noEnergy": "에너지 소모 없음",
+  "text.autoconfig.quarryplus.option.quarry.quarryEnergyBreakBlock": "채석기 블록 파괴 에너지",
+  "text.autoconfig.quarryplus.option.quarry.quarryEnergyCapacity": "채석기 에너지 용량",
+  "text.autoconfig.quarryplus.option.quarry.quarryEnergyMakeFrame": "채석기 프레임 생성 에너지",
+  "text.autoconfig.quarryplus.option.quarry.quarryEnergyMoveHead": "채석기 헤드 이동 에너지",
+  "text.autoconfig.quarryplus.option.quarry.quarryEnergyRemoveFluid": "채석기 유체 제거 에너지",
+  "yog.pump.liquid": "- %s: %s mB"
+}

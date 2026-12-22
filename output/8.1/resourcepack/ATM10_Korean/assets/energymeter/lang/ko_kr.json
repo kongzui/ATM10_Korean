@@ -40,7 +40,7 @@
   "label.energymeter.sub_header_measuring": "측정",
   "label.energymeter.sub_header_transferring": "전송",
   "measure_mode.energymeter.instant": "순간값",
-  "measure_mode.energymeter.smoothed": "평활값",
+  "measure_mode.energymeter.smoothed": "평균값",
   "tab.energymeter.main": "에너지 측정기",
   "tab_type.energymeter.configuration": "설정",
   "tab_type.energymeter.graph": "그래프",

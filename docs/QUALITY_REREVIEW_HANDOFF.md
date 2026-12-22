@@ -1,46 +1,50 @@
 # 품질 재검수 인수인계서
 
-작성일: 2026-12-22. 마지막 작업은 4순위 재점검. 새 세션이 5순위 재점검부터 이어서 할 수 있게 지금 상태와 문서에 흩어져 있던
+작성일: 2026-12-22. 마지막 작업은 5순위 재점검. 새 세션이 6순위 재점검부터 이어서 할 수 있게 지금 상태와 문서에 흩어져 있던
 요령을 모았어요. 규칙은 `AGENTS.md`, 순서와 절차는 [재검수 계획](QUALITY_REREVIEW_PLAN.md)이 원본이고, 다르면 그쪽을 따라요.
 
 ## 1. 새 세션에서 할 말
 
-> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 5순위 초반 기반 도구·기계·물류 재점검 시작해줘. 끝나면 게임에 적용하고 바뀐 부분 예시도 보여줘.
+> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 6순위 Allthemodium·ATM 광물 재점검 시작해줘. 끝나면 게임에 적용하고 바뀐 부분 예시도 보여줘.
 
 다음 순위도 숫자와 이름만 바꿔 쓰면 돼요.
 
 ## 2. 지금 상태
 
-- 단계 B(7~17순위) 검수와 1·2·3·4·7·8순위 재점검이 끝났고, 모두 게임에 적용했어요. 남은 초안이나 적용 대기 파일은 없어요.
-- 배포판은 아직 8.1-stable.20(1~9순위)이에요. 10~17순위와 여섯 재점검은 게임에만 들어 있어요. stable.21은 사용자가 만들자고 할 때만
+- 단계 B(7~17순위) 검수와 1·2·3·4·5·7·8순위 재점검이 끝났고, 모두 게임에 적용했어요. 남은 초안이나 적용 대기 파일은 없어요.
+- 배포판은 아직 8.1-stable.20(1~9순위)이에요. 10~17순위와 일곱 재점검은 게임에만 들어 있어요. stable.21은 사용자가 만들자고 할 때만
   만들어요.
-- 5순위 재점검은 **시작하지 않았어요.** 범위 파일도 만들지 않았어요.
+- 6순위 재점검은 **시작하지 않았어요.** 범위 파일도 만들지 않았어요.
 - 사용자가 게임 화면에서 확인할 곳: 인벤토리 왼쪽 위 톱니바퀴(FTB Library), 탐험가의 나침반 구조물 이름, Mekanism Ponder 화면,
-  Sophisticated Storage 장식 테이블의 부위 이름, Tempad 지식 투사기 설명, Lootr 발전 과제.
+  Sophisticated Storage 장식 테이블의 부위 이름, Tempad 지식 투사기 설명, Lootr 발전 과제,
+  Pipez 반전 필터의 `제외:`, XNet의 `중지 조건` 설명.
 - 사용자에게 의견을 물어 둔 이름: 지도의 `환경 생물`(Ambient), `무너진 The Aether 차원문`, 배낭의
   `재입고 업그레이드`(Restock), Tombstone의 `은밀함`(Discretion)·`교란`(Diversion)·`마력이 스며든 다이아몬드`(Impregnated
-  Diamond). 답이 오면 되돌리거나 유지해요.
+  Diamond), Functional Storage의 `가져오기`·`내보내기 업그레이드`와 `설정 도구`, `채석기 플러스`, Building Gadgets 2의 `찌그러뜨리기`.
+  답이 오면 되돌리거나 유지해요.
 
 ## 3. 다음 할 일
 
 | 차례 | 계열 | 분량 | 참고 |
 |---:|---|---|---|
-| 1 | 5 재점검 초반 기반 도구·기계·물류 | 언어 20개 1,769키 | 아래 4장. 퀘스트는 1순위 재점검에서 봄 |
-| 2 | 6 재점검 Allthemodium·ATM 광물 | 언어 5개 2,662키, 안내서 47필드 | 압축 블록 이름은 규칙 검사로 대조 |
-| 3 | 9순위 퀘스트의 농담 말투 | 퀘스트 277키 | 말투 기준 전에 `~니다`로 통일했음. `기계 업그레이드 기반재`→`베이스`도 정하기 |
-| 4 | 단계 C(18순위부터) | 재검수 계획 3장 | 한 계열씩, 사용자가 시작을 말할 때 |
+| 1 | 6 재점검 Allthemodium·ATM 광물 | 언어 5개 2,662키, 안내서 47필드 | 아래 4장. 압축 블록 이름은 규칙 검사로 대조 |
+| 2 | 9순위 퀘스트의 농담 말투 | 퀘스트 277키 | 말투 기준 전에 `~니다`로 통일했음. `기계 업그레이드 기반재`→`베이스`도 정하기 |
+| 3 | 단계 C(18순위부터) | 재검수 계획 3장 | 한 계열씩, 사용자가 시작을 말할 때 |
 
 한 번에 한 계열만 하고 보고한 뒤 멈춰요. 사용자가 계열마다 결과를 보고 고칠 곳을 정해요.
 
-## 4. 5순위를 시작할 때 알아 둘 것
+## 4. 6순위를 시작할 때 알아 둘 것
 
-- 네임스페이스 20개와 작업 원본 경로는 지난 범위 파일 `working/quality_rereview/early_infra/scope.json`에서 그대로 가져와요. 여러 모드가
-  함께 쓰는 보정 파일 `manual_overrides.json` 3개(iron_jetpacks_equipment, functional_storage, basic_logistics)도 작업 원본이에요.
-- 새 계열 폴더는 `working/quality_rereview/early_infra_2/`로 만들고 기준 커밋은 시작할 때의 HEAD로 적어요.
-- 모드 내장 한국어와 지금 값이 같은 키가 348개로 많아요: functionalstorage 113, quarryplus 85, pipez 59, xnet 28, bhc 19,
-  simplemagnets 18, easy_villagers 10, toolbelt 9, itemcollectors 6, enderstorage 1. 이 키를 원문과 하나씩 비교하는 것이 이번 재점검의 핵심이에요.
-- 한국어가 없는 키는 없어요. 번역투 단어는 거의 정리되어 있어서(`해당` 1, `할 수 있게` 1) 오역·이름 불일치·누락에 집중해요.
-- 분량이 고르게 나뉘어 있어 워커 하나나 둘이면 돼요. 창고·물류(functionalstorage, pipez, xnet 등)는 같은 말을 쓰니 한 워커에게 묶어요.
+- 네임스페이스 5개(allthemodium 306, allthearcanistgear 28, allthewizardgear 16, alltheores 516, allthecompressed 1,796)와 안내서 19파일의
+  경로는 지난 범위 파일 `working/quality_rereview/atm_ores/scope.json`에서 그대로 가져와요. allthearcanistgear와 allthecompressed는
+  작업 원본이 두 곳씩이에요.
+- 새 계열 폴더는 `working/quality_rereview/atm_ores_2/`로 만들고 기준 커밋은 시작할 때의 HEAD로 적어요.
+- 압축 블록 1,796키는 기본 이름 199개에 `1x`~`9x`를 붙인 것이라 모두 읽지 않아요. 기본 이름이 원래 블록의 지금 이름과 같은지
+  프로그램으로 대조해요. 지난번 뒤에 AE2·Mekanism 등에서 바뀐 이름이 있으면 9단계를 함께 고쳐요.
+- 모드 내장 한국어와 지금 값이 같은 키는 alltheores 292, allthecompressed 819개예요. 나머지 3개 모드에는 내장 한국어가 없어요.
+- 안내서 47필드는 `scripts/build_atmgear_guide.py`의 번역 사전을 고친 뒤 같은 스크립트로 다시 만들고 `verify_atmgear_guide.py`로 확인해요.
+- 지난번에 남긴 것: `allthemodium_source_jar`의 영어가 `Unobtainium Source Jar`로 잘못 적힌 것, `The Beyond`를 영문으로 둘지 정하는 것.
+- 압축 블록을 빼면 866키라 워커 하나면 돼요.
 
 ## 5. 사용자가 정한 기준
 
@@ -96,7 +100,7 @@ KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고
 | `pp_pre.py`, `pp_paths.txt` | 적용 전 게임 파일 확인과 적용 경로 목록 |
 | `diag.py`, `de_refresh.py` | 전체 검증 진단, 합쳐진 퀘스트 파일 확인 |
 | `fastgit.py` | 검증기가 옛 파일을 읽는 속도를 높임. `import fastgit` 뒤에 검증기를 돌리면 같은 검사를 더 빨리 끝냄 |
-| `info_ui_2/ORCHESTRATOR_NOTE.md`, `info_ui_2/orch.py`, `info_ui_2/diff.py`, `info_ui_2/show.py` | 재점검 때 워커에게 준 공통 지시, 보정 스크립트, 수정 비교(`diff.py <모드>`), 원문과 한국어를 짧게 나란히 보기(`show.py <모드>`)의 최신 예. 계열에 맞게 고쳐 씀 |
+| `early_infra_2/ORCHESTRATOR_NOTE.md`, `early_infra_2/orch.py`, `early_infra_2/diff.py`, `early_infra_2/show.py` | 재점검 때 워커에게 준 공통 지시, 보정 스크립트, 수정 비교(`diff.py <모드>`), 원문과 한국어를 짧게 나란히 보기(`show.py <모드>`)의 최신 예. 계열에 맞게 고쳐 씀 |
 
 ## 8. 다른 순위로 넘긴 표기
 

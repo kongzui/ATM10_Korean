@@ -7,7 +7,7 @@
   "tooltip.pipez.filter.inverted": "반전",
   "tooltip.pipez.filter_destination_tool": "블록을 클릭해 목적지를 설정하세요",
   "tooltip.pipez.upgrade.configured": "%s용으로 설정됨",
-  "message.pipez.filter.nbt.exact": "(정확히)",
+  "message.pipez.filter.nbt.exact": "(정확히 일치)",
   "message.pipez.filter.nbt": "NBT 데이터: %s",
   "message.pipez.filter.inverted": "반전",
   "message.pipez.filter_destination_tool.destination.any": "목적지: 제한 없음",

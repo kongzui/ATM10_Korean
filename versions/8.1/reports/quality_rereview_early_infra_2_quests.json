@@ -1,0 +1,22 @@
+{
+  "family": "early_infra_2",
+  "files": {
+    "chapters/storage.snbt": {
+      "english_keys": 164,
+      "translated_keys": 164,
+      "revised": 3,
+      "kept": 161,
+      "revised_keys": [
+        "quest.19DFAEB6D88F3580.quest_desc",
+        "quest.508A8366219175FE.quest_desc",
+        "quest.7649D648A3688D4A.quest_desc"
+      ]
+    }
+  },
+  "english_keys": 164,
+  "translated_keys": 164,
+  "revised": 3,
+  "kept": 161,
+  "remaining_style_signals": {},
+  "errors": []
+}

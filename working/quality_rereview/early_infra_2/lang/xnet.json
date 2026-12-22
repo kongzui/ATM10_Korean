@@ -1,0 +1,10 @@
+{
+  "message.xnet.connector.header": "네트워크에 연결할 블록이나 기계 옆에 연결기를 설치하세요.",
+  "message.xnet.advanced_connector.header": "네트워크에 연결할 블록이나 기계 옆에 연결기를 설치하세요.",
+  "message.xnet.antenna.one": "1개: ",
+  "message.xnet.antenna.two": "2개: ",
+  "xnet.energy.minmax.tooltip.formatted": "%s 중지 조건:|에너지양이 너무 %s",
+  "xnet.fluid.minmax.tooltip.formatted": "%s 중지 조건:|유체량이 너무 %s",
+  "xnet.item.count.tooltip.formatted": "%s 중지 조건:|대상 인벤토리의 아이템 수가 너무 %s",
+  "xnet.connector.upgrade": "이 아이템을 들고 일반 연결기를|웅크린 채 우클릭하면|고급 연결기로 업그레이드합니다"
+}

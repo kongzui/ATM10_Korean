@@ -1,0 +1,8 @@
+{
+  "item.pipez.ultimate_upgrade": "궁극 파이프 업그레이드",
+  "tooltip.pipez.filter.not": "제외:",
+  "tooltip.pipez.filter.destination_distance": "%s블록 떨어짐",
+  "message.pipez.filter.nbt.tags": "태그 %s개",
+  "message.pipez.filter.nbt.tag": "태그 %s개",
+  "message.pipez.filter.nbt.exact": "(정확히 일치)"
+}

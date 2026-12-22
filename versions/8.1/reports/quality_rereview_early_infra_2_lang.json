@@ -1,0 +1,328 @@
+{
+  "family": "early_infra_2",
+  "files": {
+    "ironfurnaces": {
+      "english_keys": 143,
+      "translated_keys": 143,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 19,
+      "kept": 124,
+      "revised_keys": [
+        "item.ironfurnaces.upgrade_iron",
+        "item.ironfurnaces.upgrade_gold",
+        "item.ironfurnaces.upgrade_diamond",
+        "item.ironfurnaces.upgrade_emerald",
+        "item.ironfurnaces.upgrade_obsidian",
+        "item.ironfurnaces.upgrade_crystal",
+        "item.ironfurnaces.upgrade_obsidian2",
+        "item.ironfurnaces.upgrade_netherite",
+        "item.ironfurnaces.upgrade_copper",
+        "item.ironfurnaces.upgrade_silver",
+        "item.ironfurnaces.upgrade_silver2",
+        "item.ironfurnaces.upgrade_iron2",
+        "item.ironfurnaces.upgrade_gold2",
+        "item.ironfurnaces.upgrade_allthemodium",
+        "item.ironfurnaces.upgrade_vibranium",
+        "item.ironfurnaces.upgrade_unobtainium",
+        "tooltip.ironfurnaces.xmas1",
+        "tooltip.ironfurnaces.spooky_right_click",
+        "tooltip.ironfurnaces.spooky1"
+      ]
+    },
+    "mininggadgets": {
+      "english_keys": 85,
+      "translated_keys": 85,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 24,
+      "kept": 61,
+      "revised_keys": [
+        "item.mininggadgets.upgrade_battery_1",
+        "item.mininggadgets.upgrade_battery_2",
+        "item.mininggadgets.upgrade_battery_3",
+        "item.mininggadgets.upgrade_battery_creative",
+        "item.mininggadgets.upgrade_efficiency_1",
+        "item.mininggadgets.upgrade_efficiency_2",
+        "item.mininggadgets.upgrade_efficiency_3",
+        "item.mininggadgets.upgrade_efficiency_4",
+        "item.mininggadgets.upgrade_efficiency_5",
+        "item.mininggadgets.upgrade_fortune_1",
+        "item.mininggadgets.upgrade_fortune_2",
+        "item.mininggadgets.upgrade_fortune_3",
+        "item.mininggadgets.upgrade_freezing",
+        "item.mininggadgets.upgrade_light_placer",
+        "item.mininggadgets.upgrade_magnet",
+        "item.mininggadgets.upgrade_range_1",
+        "item.mininggadgets.upgrade_range_2",
+        "item.mininggadgets.upgrade_range_3",
+        "item.mininggadgets.upgrade_silk",
+        "item.mininggadgets.upgrade_size_1",
+        "item.mininggadgets.upgrade_size_2",
+        "item.mininggadgets.upgrade_size_3",
+        "item.mininggadgets.upgrade_void_junk",
+        "tooltop.mininggadgets.range"
+      ]
+    },
+    "buildinggadgets2": {
+      "english_keys": 112,
+      "translated_keys": 112,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 6,
+      "kept": 106,
+      "revised_keys": [
+        "buildinggadgets2.modes.build_to_me",
+        "buildinggadgets2.radialmenu.raytracefluids",
+        "buildinggadgets2.screen.missingasc",
+        "buildinggadgets2.screen.missingdesc",
+        "buildinggadgets2.snap",
+        "buildinggadgets2.squish"
+      ]
+    },
+    "constructionstick": {
+      "english_keys": 142,
+      "translated_keys": 142,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 6,
+      "kept": 136,
+      "revised_keys": [
+        "advancement.constructionstick.template_angel.desc",
+        "constructionstick.description.durability.limited",
+        "constructionstick.description.stick",
+        "constructionstick.description.upgrade",
+        "constructionstick.networking.stick_option.undo",
+        "key.constructionstick.open_gui"
+      ]
+    },
+    "simplemagnets": {
+      "english_keys": 38,
+      "translated_keys": 46,
+      "keys_without_jar_english": 8,
+      "added": 0,
+      "revised": 0,
+      "kept": 46,
+      "revised_keys": []
+    },
+    "ironjetpacks": {
+      "english_keys": 42,
+      "translated_keys": 42,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 0,
+      "kept": 42,
+      "revised_keys": []
+    },
+    "bhc": {
+      "english_keys": 66,
+      "translated_keys": 66,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 2,
+      "kept": 64,
+      "revised_keys": [
+        "tooltip.bhc.vigor_bow",
+        "tooltip.bhc.blade_of_vitality"
+      ]
+    },
+    "toolbelt": {
+      "english_keys": 13,
+      "translated_keys": 13,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 0,
+      "kept": 13,
+      "revised_keys": []
+    },
+    "easy_villagers": {
+      "english_keys": 32,
+      "translated_keys": 32,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 2,
+      "kept": 30,
+      "revised_keys": [
+        "tooltip.easy_villagers.cycle_trades",
+        "key.easy_villagers.cycle_trades"
+      ]
+    },
+    "itemcollectors": {
+      "english_keys": 15,
+      "translated_keys": 19,
+      "keys_without_jar_english": 4,
+      "added": 0,
+      "revised": 0,
+      "kept": 19,
+      "revised_keys": []
+    },
+    "mob_grinding_utils": {
+      "english_keys": 146,
+      "translated_keys": 146,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 5,
+      "kept": 141,
+      "revised_keys": [
+        "block.mob_grinding_utils.tank_sink",
+        "block.mob_grinding_utils.solid_xp_block.jei.info",
+        "death.attack.spikes.player",
+        "tooltip.chickenfeed_3",
+        "tooltip.mobswab_2"
+      ]
+    },
+    "functionalstorage": {
+      "english_keys": 162,
+      "translated_keys": 162,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 18,
+      "kept": 144,
+      "revised_keys": [
+        "block.functionalstorage.jungle_1",
+        "block.functionalstorage.jungle_2",
+        "block.functionalstorage.jungle_4",
+        "configurationtool.use",
+        "drawer_upgrade.functionalstorage.pull.fluid",
+        "drawer_upgrade.functionalstorage.pull.item",
+        "drawer_upgrade.functionalstorage.push.fluid",
+        "drawer_upgrade.functionalstorage.push.item",
+        "functionalupgrade.desc.generate_fluid",
+        "functionalupgrade.desc.generate_item",
+        "item.functionalstorage.configuration_tool",
+        "item.functionalstorage.puller_upgrade",
+        "item.functionalstorage.pusher_upgrade",
+        "storageupgrade.desc.modify_base_dec",
+        "storageupgrade.desc.modify_base_inc",
+        "storageupgrade.desc.modify_factor_div",
+        "storageupgrade.desc.modify_factor_mult",
+        "storageupgrade.desc.set_base"
+      ]
+    },
+    "pocketstorage": {
+      "english_keys": 28,
+      "translated_keys": 28,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 0,
+      "kept": 28,
+      "revised_keys": []
+    },
+    "enderstorage": {
+      "english_keys": 8,
+      "translated_keys": 8,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 0,
+      "kept": 8,
+      "revised_keys": []
+    },
+    "pipez": {
+      "english_keys": 83,
+      "translated_keys": 84,
+      "keys_without_jar_english": 1,
+      "added": 0,
+      "revised": 6,
+      "kept": 78,
+      "revised_keys": [
+        "item.pipez.ultimate_upgrade",
+        "tooltip.pipez.filter.not",
+        "tooltip.pipez.filter.destination_distance",
+        "message.pipez.filter.nbt.tags",
+        "message.pipez.filter.nbt.tag",
+        "message.pipez.filter.nbt.exact"
+      ]
+    },
+    "moderndynamics": {
+      "english_keys": 72,
+      "translated_keys": 72,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 4,
+      "kept": 68,
+      "revised_keys": [
+        "gui.moderndynamics.tooltip.slot.upgrade_desc1",
+        "gui.moderndynamics.tooltip.slot.upgrade_desc2",
+        "gui.moderndynamics.tooltip.stuffed",
+        "gui.moderndynamics.tooltip.upgrade_addItemTransferFrequency"
+      ]
+    },
+    "xnet": {
+      "english_keys": 186,
+      "translated_keys": 186,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 8,
+      "kept": 178,
+      "revised_keys": [
+        "message.xnet.connector.header",
+        "message.xnet.advanced_connector.header",
+        "message.xnet.antenna.one",
+        "message.xnet.antenna.two",
+        "xnet.energy.minmax.tooltip.formatted",
+        "xnet.fluid.minmax.tooltip.formatted",
+        "xnet.item.count.tooltip.formatted",
+        "xnet.connector.upgrade"
+      ]
+    },
+    "generatorgalore": {
+      "english_keys": 75,
+      "translated_keys": 75,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 4,
+      "kept": 71,
+      "revised_keys": [
+        "generatorgalore.recipe.burn_rate",
+        "generatorgalore.recipe.rate",
+        "generatorgalore.recipe.total",
+        "generatorgalore.recipe.total_bucket"
+      ]
+    },
+    "energymeter": {
+      "english_keys": 64,
+      "translated_keys": 64,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 1,
+      "kept": 63,
+      "revised_keys": [
+        "measure_mode.energymeter.smoothed"
+      ]
+    },
+    "quarryplus": {
+      "english_keys": 241,
+      "translated_keys": 244,
+      "keys_without_jar_english": 3,
+      "added": 0,
+      "revised": 18,
+      "kept": 226,
+      "revised_keys": [
+        "block.quarryplus.quarry",
+        "block.quarryplus.quarryplus",
+        "block.quarryplus.refineryplus",
+        "gui.forward",
+        "quarryplus.chat.change_mode",
+        "quarryplus.chat.current_mode",
+        "quarryplus.chat.warn_cd_limit",
+        "quarryplus.gui.advpump.delete_false",
+        "quarryplus.gui.advpump.delete_true",
+        "quarryplus.gui.advpump.frame_false",
+        "quarryplus.gui.advpump.frame_true",
+        "text.autoconfig.quarryplus.option.common.noEnergy",
+        "text.autoconfig.quarryplus.option.quarry.quarryEnergyBreakBlock",
+        "text.autoconfig.quarryplus.option.quarry.quarryEnergyCapacity",
+        "text.autoconfig.quarryplus.option.quarry.quarryEnergyMakeFrame",
+        "text.autoconfig.quarryplus.option.quarry.quarryEnergyMoveHead",
+        "text.autoconfig.quarryplus.option.quarry.quarryEnergyRemoveFluid",
+        "yog.pump.liquid"
+      ]
+    }
+  },
+  "translated_keys": 1769,
+  "added": 0,
+  "revised": 123,
+  "kept": 1646,
+  "remaining_style_signals": {},
+  "errors": []
+}

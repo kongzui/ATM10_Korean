@@ -1,0 +1,21 @@
+{
+  "item.ironfurnaces.upgrade_iron": "돌 → 철 화로 업그레이드",
+  "item.ironfurnaces.upgrade_gold": "철 → 금 화로 업그레이드",
+  "item.ironfurnaces.upgrade_diamond": "금 → 다이아몬드 화로 업그레이드",
+  "item.ironfurnaces.upgrade_emerald": "다이아몬드 → 에메랄드 화로 업그레이드",
+  "item.ironfurnaces.upgrade_obsidian": "에메랄드 → 흑요석 화로 업그레이드",
+  "item.ironfurnaces.upgrade_crystal": "다이아몬드 → 수정 화로 업그레이드",
+  "item.ironfurnaces.upgrade_obsidian2": "수정 → 흑요석 화로 업그레이드",
+  "item.ironfurnaces.upgrade_netherite": "흑요석 → 네더라이트 화로 업그레이드",
+  "item.ironfurnaces.upgrade_copper": "돌 → 구리 화로 업그레이드",
+  "item.ironfurnaces.upgrade_silver": "구리 → 은 화로 업그레이드",
+  "item.ironfurnaces.upgrade_silver2": "철 → 은 화로 업그레이드",
+  "item.ironfurnaces.upgrade_iron2": "구리 → 철 화로 업그레이드",
+  "item.ironfurnaces.upgrade_gold2": "은 → 금 화로 업그레이드",
+  "item.ironfurnaces.upgrade_allthemodium": "네더라이트 → Allthemodium 화로 업그레이드",
+  "item.ironfurnaces.upgrade_vibranium": "Allthemodium → Vibranium 화로 업그레이드",
+  "item.ironfurnaces.upgrade_unobtainium": "Vibranium → Unobtainium 화로 업그레이드",
+  "tooltip.ironfurnaces.xmas1": "그런데 포장지에 불이 붙지 않을까요?",
+  "tooltip.ironfurnaces.spooky_right_click": "화로를 우클릭하여 으스스하게 꾸미세요",
+  "tooltip.ironfurnaces.spooky1": "나한텐 너무 으스스해요"
+}
