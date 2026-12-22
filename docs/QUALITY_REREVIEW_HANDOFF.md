@@ -1,0 +1,136 @@
+# 품질 재검수 인수인계서
+
+작성일: 2026-12-22. 마지막 작업 커밋 `1f61e810`. 새 세션이 3순위 재점검부터 이어서 할 수 있게 지금 상태와 문서에 흩어져 있던
+요령을 모았어요. 규칙은 `AGENTS.md`, 순서와 절차는 [재검수 계획](QUALITY_REREVIEW_PLAN.md)이 원본이고, 다르면 그쪽을 따라요.
+
+## 1. 새 세션에서 할 말
+
+> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 3순위 Sophisticated 계열 재점검 시작해줘. 끝나면 게임에 적용하고 바뀐 부분 예시도 보여줘.
+
+다음 순위도 숫자와 이름만 바꿔 쓰면 돼요.
+
+## 2. 지금 상태
+
+- 단계 B(7~17순위) 검수와 1·2·7·8순위 재점검이 끝났고, 모두 게임에 적용했어요. 남은 초안이나 적용 대기 파일은 없어요.
+- 배포판은 아직 8.1-stable.20(1~9순위)이에요. 10~17순위와 네 재점검은 게임에만 들어 있어요. stable.21은 사용자가 만들자고 할 때만
+  만들어요.
+- 3순위 재점검은 **시작하지 않았어요.** 범위 파일도 만들지 않았어요.
+- 사용자가 게임 화면에서 확인할 곳: 인벤토리 왼쪽 위 톱니바퀴(FTB Library), 탐험가의 나침반 구조물 이름, Mekanism Ponder 화면.
+- 사용자에게 의견을 물어 둔 이름: 지도의 `환경 생물`(Ambient), `무너진 The Aether 차원문`. 답이 오면 되돌리거나 유지해요.
+
+## 3. 다음 할 일
+
+| 차례 | 계열 | 분량 | 참고 |
+|---:|---|---|---|
+| 1 | 3 재점검 Sophisticated 계열 | 언어 4개 1,137키 | 아래 4장 |
+| 2 | 4 재점검 인벤토리·정보·가이드 UI | 언어 20개 2,443키 | `trashslot` 설정 설명에 `true로 설정`이 남아 있음 |
+| 3 | 5 재점검 초반 기반 도구·기계·물류 | 언어 20개 1,769키 | 퀘스트는 1순위 재점검에서 봄 |
+| 4 | 6 재점검 Allthemodium·ATM 광물 | 언어 5개 2,662키, 안내서 47필드 | 압축 블록 이름은 규칙 검사로 대조 |
+| 5 | 9순위 퀘스트의 농담 말투 | 퀘스트 277키 | 말투 기준 전에 `~니다`로 통일했음 |
+| 6 | 단계 C(18순위부터) | 재검수 계획 3장 | 한 계열씩, 사용자가 시작을 말할 때 |
+
+한 번에 한 계열만 하고 보고한 뒤 멈춰요. 사용자가 계열마다 결과를 보고 고칠 곳을 정해요.
+
+## 4. 3순위를 시작할 때 알아 둘 것
+
+- 네임스페이스는 `sophisticatedcore`, `sophisticatedbackpacks`, `sophisticatedstorage`, `sophisticatedstorageinmotion`이에요.
+  작업 원본 경로는 지난 범위 파일 `working/quality_rereview/sophisticated/scope.json`에서 그대로 가져오면 돼요.
+- 새 계열 폴더는 `working/quality_rereview/sophisticated_2/`로 만들고 기준 커밋은 시작할 때의 HEAD로 적어요.
+- 빠진 한국어 키는 없어요. 모드 내장 한국어와 지금 값이 같은 키가 291개(97·68·126) 있어요. 지난번에 그냥 넘어갔을 수 있으니 먼저 봐요.
+- 지난 보고서의 보류 항목은 이미 정해졌어요: `제거 업그레이드`(Void), `자동 압축 업그레이드`(Compression), `관리자`(Admin),
+  음식 수치 `배고픔`. 다시 묻지 않아도 돼요.
+- 직접 관련된 퀘스트는 `storage` 챕터이고 `immersive_engineering`에도 나와요. 이름을 바꾸면 두 곳을 찾아 함께 고쳐요.
+
+## 5. 사용자가 정한 기준
+
+`AGENTS.md`와 용어집에 모두 들어 있어요. 특히 자주 걸리는 것만 적어요.
+
+- 모드에 원래 있던 한국어도 봐주지 않고 심사해요. 틀림, 안 통함, 어색함, 겹침이면 고치고, 품질이 비슷하면 원래 이름을 둬요
+  (`폭발내성`, `깎여나간`).
+- 설명·조건·수치는 `~니다/~하세요`, 농담·혼잣말·말 걸기만 `~요`예요. 원문이 농담이면 재치 있게 푼 기존 표현을 유지해요.
+- 사용자가 직접 정한 이름은 되돌리지 않아요: `활기찬`(Vibrant), `반응로`(Draconic), `마나` 셀, `수맥봉`, `허용 목록/차단 목록`,
+  `업그레이드: 생산성 알파` 형식, BaBee와 나무 품종 원문, 벌 이름의 영어 병기, `마법 부여 베이스`.
+- 사용자가 "답변만"이라고 하면 파일을 바꾸지 않아요. 추천안을 말하고 고치라는 말을 기다려요.
+- 완료 보고 끝에는 `원문 / 기존 / 수정 / 바꾼 이유` 표를 영역별로 붙이고, 되돌릴지 판단할 이름을 따로 적어요. 쉬운 말로 짧게 써요.
+
+## 6. 게임 적용 순서
+
+재검수 계획에는 자세히 없던 부분이에요. 배포판을 만들지 않고 게임에만 적용할 때의 순서예요.
+
+1. 수정본을 `--write-output`으로 반영하고 범위 파일의 `status`를 `completed`로 바꿔요. 예전 계열 수정본에 같은 키가 있으면 새 값으로
+   맞춰요. 검증기가 수정본과 산출물이 같은지 봐요.
+2. 검증 세 가지를 동시에, 백그라운드로 돌려요(약 2분 30초).
+
+   ```bash
+   python scripts/verify_quality_rereview.py
+   python scripts/verify_stable_release.py --version 8.1 --no-write
+   python temp/rereview/diag.py    # STATUS passed [] 가 정상
+   ```
+
+3. 자바가 꺼져 있는지 확인해요. 켜져 있으면 적용을 미루고 보고해요.
+4. 게임 파일이 직전 커밋의 산출물과 같은지 확인해요(`temp/rereview/pp_pre.py`). 이 스크립트는 새로 만든 파일을 목록에 넣지 않으니
+   `temp/rereview/pp_paths.txt`에 경로를 직접 더해요.
+5. 퀘스트를 바꿨는데 게임이 언어 파일을 `ko_kr.snbt_merged`로 합쳐 두었다면, 직전 커밋 산출물을 `temp/rereview/head_out`에 풀고
+   `temp/rereview/de_refresh.py`로 내용이 같은지 확인한 뒤 진행해요.
+6. `python scripts/apply_translations.py --dry-run --path <경로>...`로 대상이 맞는지 보고, `--dry-run`을 빼고 적용해요.
+   결과 JSON의 `unexpected_changes`가 비어 있어야 해요. 백업은 `temp/backups/`에 자동으로 생겨요.
+7. 적용 결과 JSON을 파일로 저장해 `python scripts/refresh_route_audits.py <파일>`을 돌리고, 저장소와 게임 파일을 바이트로 비교한 뒤
+   2번 검증을 다시 돌려요.
+8. 보고서, 재검수 계획의 진행 현황과 계열별 기록, `PLAN.md`, 용어집을 갱신하고 커밋해요. push는 하지 않아요.
+
+KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고쳐요: Ponder와 Mekanism 툴팁은 `scripts/build_mekanism_extras.py`,
+`tooltips.js`·`RecipeViewer.js`·`CustomAdditions.js`는 `scripts/build_atmgear_kubejs.py`. Ponder는 언어 파일
+`assets/kubejs/lang/ko_kr.json`의 `kubejs.ponder.*` 값이 화면에 나와요.
+
+## 7. 이 컴퓨터에만 있는 임시 도구
+
+`temp/`는 Git에 올라가지 않아요. 지워져도 작업은 할 수 있고, 있으면 빨라요. 모두 저장소 루트에서 `PYTHONUTF8=1`로 실행해요.
+
+| 파일(`temp/rereview/`) | 하는 일 |
+|---|---|
+| `jar_lang.json` | 모드 JAR의 영어(`EN`)와 내장 한국어(`KO`)를 모드별로 모은 자료. 팩 버전이 바뀌면 다시 만들어야 함 |
+| `pp_find.py` | 언어·퀘스트·용어집을 한 번에 읽어 두고 이름이 쓰인 곳을 빠르게 찾음 |
+| `ui_diff.py <모드>` | 워커 수정본을 원문·기존·수정·사유로 나란히 보여 줌. 안의 계열 이름을 바꿔 씀 |
+| `ui_keep.py <모드,모드>` | 유지한 키의 번역투 검사와 무작위 표본. 안의 계열 이름을 바꿔 씀 |
+| `pp_pre.py`, `pp_paths.txt` | 적용 전 게임 파일 확인과 적용 경로 목록 |
+| `diag.py`, `de_refresh.py` | 전체 검증 진단, 합쳐진 퀘스트 파일 확인 |
+| `common_ui_recheck/ORCHESTRATOR_NOTE.md` | 재점검 때 워커에게 준 공통 지시의 최신 예. 계열에 맞게 고쳐 씀 |
+
+## 8. 다른 순위로 넘긴 표기
+
+그 계열을 검수할 때 함께 고쳐요. 보고서마다 흩어져 있던 것을 모았어요.
+
+| 순위 | 고칠 곳 |
+|---:|---|
+| 12 | Refined Storage 퀘스트의 `처리 패턴` |
+| 14 | Productive Bees `엔드 스톤`(바닐라 `엔드 돌`), `패트릭(Patrick) 벌`과 ATM의 `뚱이 별` |
+| 19 | Just Dire Things의 `팍셀`→`팩셀` |
+| 20 | Ars Nouveau `크리에이티브 유리 단지`(Source Jar), Ars Additions `마법 조명 랜턴`과 Ars Nouveau `마법 불빛`(둘 다 Magelight), Ars Elemental `흙점술사` |
+| 21 | Iron's Spells `그림자 행인` |
+| 22 | Twilight Forest 발전 과제의 `리치 성`→`리치 탑` |
+| 24 | Aether `흑요석 각반`→`레깅스` |
+| 25 | Occultism `이스늄`과 `이에스늄`, `안정한 웜홀`, `엔드 스톤` |
+| 27 | PneumaticCraft 주민 직업 `압력 기계`, 모드명 음역 `메카니즘` |
+| 28 | Industrial Foregoing 퀘스트의 `반응기`(`basic_power`에도 있음) |
+| 30 | Integrated Dynamics `크레에이티브 에너지 배터리`(오타) |
+| 31 | XyCraft의 모드명 음역 `메카니즘` |
+| 32 | Theurgy `소울샌드`, `엔드 스톤`, `다크 오크` |
+| 33 | Forbidden Arcanus `Quantum 주입기`, 퀘스트의 `영혼 나무 통나무`→`Soul Tree 원목`, `5등급 대장간`→`5티어 대장간`(모드 화면이 `%s티어`) |
+| 37 | Railcraft `창의적인 기관차` |
+| 38 | SecurityCraft `다크 오크`, `엔드 스톤`, `렌더링 거리`, `true로 설정` |
+| 39 | Dungeons Arise `감염된 사원`(Infested Temple), Illager를 `약탈자`로 옮긴 이름, 나침반과 다른 `채굴 시설`·`불타버린 광산` |
+
+`개체`, `재사용 대기 시간` 같은 옛 용어는 Ars Nouveau, PneumaticCraft, Mahou Tsukai, Bumblezone 등 아직 검수하지 않은 모드에
+많이 남아 있어요. 그 순위에서 용어집대로 바꿔요.
+
+한국어가 아예 없는 모드의 새 번역은 재검수와 별개예요. 목록은
+[추가 네임스페이스 조사](../versions/8.1/reports/additional_namespace_backlog.md)에 있어요. 플레이어 눈에 잘 띄는 것은 Just Enough Breeding(JEI 탭),
+Just Zoom, Dark Mode Everywhere예요.
+
+## 9. 원래부터 있던 오류
+
+재검수와 무관하고 배포 검증에는 쓰이지 않아요. 새로 생긴 문제로 착각하지 않게 적어요.
+
+- `productivebees_family.verify_languages`의 `modularbees` 키 순서 오류 1건.
+- `mcw-trapdoors` JAR의 `ko_kr.json` 문법 오류. 대조 도구가 `처리하지 못함`이라고 알려 줘요.
+- 7.1 시절의 `verify_common_ui.py`와 AE2 전용 옛 검증기 3개는 8.1에서 실패해요.

@@ -9,6 +9,8 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
+다음 작업은 3순위 재점검이에요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+
 ## 재검수 2순위 재점검 · 항상 보는 공통 UI · 게임 적용 완료, 배포 대기
 
 - [x] 언어 13개 4,841키 중 291키 수정.

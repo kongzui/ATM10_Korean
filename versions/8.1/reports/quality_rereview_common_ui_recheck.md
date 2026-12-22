@@ -82,6 +82,5 @@ Sonnet 워커 4개가 13개 모드를 나눠 읽었어요. 오케스트레이터
 
 - Dungeons Arise: 탐험 지도와 발전 과제의 `감염된 사원`(Infested Temple), Illager를 `약탈자`로 옮긴 이름, 나침반과 다른
   `채굴 시설`·`불타버린 광산`.
-- Repurposed Structures의 지도 이름 `네더 요새 지도`가 어느 구조물인지 확인 필요.
 - 한국어 파일이 없는 화면·편의 모드: Just Enough Breeding(JEI 탭), Just Zoom, Dark Mode Everywhere, Not Enough Animations,
   Bridging Mod, Storage Delight 등. 목록은 [추가 네임스페이스 조사](additional_namespace_backlog.md)에 있어요.
