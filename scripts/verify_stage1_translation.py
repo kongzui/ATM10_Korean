@@ -54,6 +54,7 @@ RELEASE_MODS = {
     "8.1-stable.19": ("auroral", "neovitae"),
     "8.1-stable.20": ("auroral", "neovitae"),
     "8.1-stable.21": ("auroral", "neovitae"),
+    "8.1-stable.22": ("auroral", "neovitae"),
 }
 # 품질 재검수 계열을 누적한 배포예요. 새 재검수 배포를 추가할 때 함께 늘려요.
 QUALITY_REREVIEW_RELEASES = {
@@ -71,17 +72,23 @@ QUALITY_REREVIEW_RELEASES = {
     "8.1-stable.19",
     "8.1-stable.20",
     "8.1-stable.21",
+    "8.1-stable.22",
 }
 # Hellish Trials 금고 열쇠 전리품 수정을 포함한 배포예요. 이후 배포를 추가할 때 함께 늘려요.
-HELLISH_KEY_LOOT_RELEASES = {"8.1-stable.19", "8.1-stable.20", "8.1-stable.21"}
+HELLISH_KEY_LOOT_RELEASES = {
+    "8.1-stable.19",
+    "8.1-stable.20",
+    "8.1-stable.21",
+    "8.1-stable.22",
+}
 # 글꼴 축소 셰이더를 포함한 배포예요. 이후 배포를 추가할 때 함께 늘려요.
-TEXT_SHADER_RELEASES = {"8.1-stable.20", "8.1-stable.21"}
+TEXT_SHADER_RELEASES = {"8.1-stable.20", "8.1-stable.21", "8.1-stable.22"}
 TEXT_SHADERS = (
     "assets/minecraft/shaders/core/rendertype_text_intensity.fsh",
     "assets/minecraft/shaders/core/rendertype_text_intensity_see_through.fsh",
 )
 # Productive 계열 JAR 안에 든 공용 라이브러리의 업그레이드 이름이에요. 이후 배포를 추가할 때 함께 늘려요.
-PRODUCTIVELIB_RELEASES = {"8.1-stable.20", "8.1-stable.21"}
+PRODUCTIVELIB_RELEASES = {"8.1-stable.20", "8.1-stable.21", "8.1-stable.22"}
 PRODUCTIVELIB_LANG = "assets/productivelib/lang/ko_kr.json"
 CHAPTERS = {"auroral": "auroral", "neovitae": "neo_vitae"}
 PACK = "resourcepack/ATM10_Korean"

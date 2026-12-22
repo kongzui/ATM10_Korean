@@ -390,7 +390,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 후속 | 1·2순위 용어 교체 | 완료(stable.10). `솔라리움`만 Ender IO 계열 때 교체 |
 | 제보 | 사용자 제보 수정 | 완료(stable.19). 계열 순서와 별개 |
 | B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~17 완료(stable.21). AE2·Mekanism·Mystical Agriculture 퀘스트 재점검 완료(stable.21) |
-| C | 18~30 | 18~26 완료(배포 전), 27~30 미착수 |
+| C | 18~30 | 18~26 완료(stable.22), 27~30 미착수 |
 | D | 31~39 | 미착수 |
 | E | 40~41 | 미착수 |
 
@@ -428,16 +428,16 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 5 재점검 | 초반 기반 도구·기계·물류 | 언어 20개 1,769키 | 언어 123, 퀘스트 3(이름 맞춤) | 언어 1,646 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_early_infra_2.md) |
 | 6 재점검 | Allthemodium·ATM 광물 | 언어 5개 2,662키, 안내서 47필드 | 언어 90, 안내서 3, 퀘스트 22(이름 맞춤) | 언어 2,572, 안내서 44 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_atm_ores_2.md) |
 | 9 재점검 | Mystical Agriculture 퀘스트 | 퀘스트 277키 | 퀘스트 30, 언어 4(이름 맞춤) | 퀘스트 247 | 8.1-stable.21 | [보고](../versions/8.1/reports/quality_rereview_mystical_2.md) |
-| 18 | Silent Gear 계열 | 언어 4개 1,453키, 퀘스트 80키, KubeJS 특성 4파일 | 언어 243, 퀘스트 29, KubeJS 2줄 | 언어 1,210, 퀘스트 51 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_silentgear.md) |
-| 19 | Just Dire Things | 언어 1개 488키, 퀘스트 165키, 안내서 165파일 | 언어 74, 퀘스트 57(+이름 맞춤 5), 안내서 121파일 171곳 | 언어 414, 퀘스트 108, 안내서 44파일 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_justdirethings.md) |
-| 20 | Ars Nouveau 계열 | 언어 11개 4,274키, 퀘스트 75키, 안내서 4파일 | 언어 1,576, 퀘스트 28(+이름 맞춤 5), 안내서 3파일 | 언어 2,698, 퀘스트 47, 안내서 1파일 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_ars_nouveau.md) |
-| 21 | Iron's Spells 계열 | 언어 4개 1,649키, 퀘스트 213키 | 언어 559, 퀘스트 114(+이름 맞춤 3) | 언어 1,090, 퀘스트 99 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_irons_spells.md) |
-| 22 | The Twilight Forest | 언어 2,061키, 퀘스트 123키 | 언어 589, 퀘스트 67(+이름 맞춤 17) | 언어 1,472, 퀘스트 56 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_twilight.md) |
-| 23 | Ice and Fire | 언어 1,744키, 퀘스트 173키, 가이드 4파일 | 언어 1,028, 퀘스트 115, 가이드 2 | 언어 716, 퀘스트 58, 가이드 2 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_ice_and_fire.md) |
-| 24 | 차원·보스 6종 | 언어 6개 6,621키, 퀘스트 1,119키 | 언어 1,343(+연동 160), 퀘스트 393(+이름 맞춤 10) | 언어 5,278, 퀘스트 726 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_dimensions.md) |
-| 25 | Occultism | 언어 3,588키, 퀘스트 164키, 연동 158키·가이드 2파일 | 언어 2,769, 퀘스트 125, 연동 158, 가이드 2 | 언어 819, 퀘스트 39 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_occultism.md) |
-| 26 | Immersive Engineering | 언어 1,952키, 퀘스트 245키, 설명서 114쪽 | 언어 351, 퀘스트 140, 설명서 110쪽 | 언어 1,601, 퀘스트 105, 설명서 4쪽 | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_immersive_engineering.md) |
-| 의견 2 | 사용자 의견: 녹은 ~, 석류석, 나뭇잎 문장 | 언어 16개, 퀘스트 2개, 안내서 2파일 | 언어 352, 퀘스트 18(+숨김 라이선스 1), 안내서 2파일 | - | 게임 적용(배포 전) | [보고](../versions/8.1/reports/quality_rereview_user_feedback_2.md) |
+| 18 | Silent Gear 계열 | 언어 4개 1,453키, 퀘스트 80키, KubeJS 특성 4파일 | 언어 243, 퀘스트 29, KubeJS 2줄 | 언어 1,210, 퀘스트 51 | 8.1-stable.22 | [보고](../versions/8.1/reports/quality_rereview_silentgear.md) |
+| 19 | Just Dire Things | 언어 1개 488키, 퀘스트 165키, 안내서 165파일 | 언어 74, 퀘스트 57(+이름 맞춤 5), 안내서 121파일 171곳 | 언어 414, 퀘스트 108, 안내서 44파일 | 8.1-stable.22 | [보고](../versions/8.1/reports/quality_rereview_justdirethings.md) |
+| 20 | Ars Nouveau 계열 | 언어 11개 4,274키, 퀘스트 75키, 안내서 4파일 | 언어 1,576, 퀘스트 28(+이름 맞춤 5), 안내서 3파일 | 언어 2,698, 퀘스트 47, 안내서 1파일 | 8.1-stable.22 | [보고](../versions/8.1/reports/quality_rereview_ars_nouveau.md) |
+| 21 | Iron's Spells 계열 | 언어 4개 1,649키, 퀘스트 213키 | 언어 559, 퀘스트 114(+이름 맞춤 3) | 언어 1,090, 퀘스트 99 | 8.1-stable.22 | [보고](../versions/8.1/reports/quality_rereview_irons_spells.md) |
+| 22 | The Twilight Forest | 언어 2,061키, 퀘스트 123키 | 언어 589, 퀘스트 67(+이름 맞춤 17) | 언어 1,472, 퀘스트 56 | 8.1-stable.22 | [보고](../versions/8.1/reports/quality_rereview_twilight.md) |
+| 23 | Ice and Fire | 언어 1,744키, 퀘스트 173키, 가이드 4파일 | 언어 1,028, 퀘스트 115, 가이드 2 | 언어 716, 퀘스트 58, 가이드 2 | 8.1-stable.22 | [보고](../versions/8.1/reports/quality_rereview_ice_and_fire.md) |
+| 24 | 차원·보스 6종 | 언어 6개 6,621키, 퀘스트 1,119키 | 언어 1,343(+연동 160), 퀘스트 393(+이름 맞춤 10) | 언어 5,278, 퀘스트 726 | 8.1-stable.22 | [보고](../versions/8.1/reports/quality_rereview_dimensions.md) |
+| 25 | Occultism | 언어 3,588키, 퀘스트 164키, 연동 158키·가이드 2파일 | 언어 2,769, 퀘스트 125, 연동 158, 가이드 2 | 언어 819, 퀘스트 39 | 8.1-stable.22 | [보고](../versions/8.1/reports/quality_rereview_occultism.md) |
+| 26 | Immersive Engineering | 언어 1,952키, 퀘스트 245키, 설명서 114쪽 | 언어 351, 퀘스트 140, 설명서 110쪽 | 언어 1,601, 퀘스트 105, 설명서 4쪽 | 8.1-stable.22 | [보고](../versions/8.1/reports/quality_rereview_immersive_engineering.md) |
+| 의견 2 | 사용자 의견: 녹은 ~, 석류석, 나뭇잎 문장 | 언어 16개, 퀘스트 2개, 안내서 2파일 | 언어 352, 퀘스트 18(+숨김 라이선스 1), 안내서 2파일 | - | 8.1-stable.22 | [보고](../versions/8.1/reports/quality_rereview_user_feedback_2.md) |
 
 ### 단계 B에 남은 일
 
@@ -448,6 +448,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 - 사용자가 다시 검수하기로 한 1~6순위는 재점검을 모두 마쳤어요.
 - 9순위 퀘스트의 농담 말투도 다시 봤어요. 단계 B에서 더 볼 계열은 없고 단계 C를 진행하고 있어요.
 - 10~17순위와 아홉 재점검(1~9순위)은 8.1-stable.21로 묶어 배포했어요.
+- 18~26순위와 사용자 의견 반영 2는 8.1-stable.22로 묶어 배포했어요.
 
 계열 작업 자료는 `working/quality_rereview/<계열>/`에 두고, 퀘스트 수정본은
 `scripts/quality_rereview_quests.py <계열> --write-output`으로 산출물과 8.1 수동 검수 목록에

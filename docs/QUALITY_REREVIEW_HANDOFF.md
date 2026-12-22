@@ -12,8 +12,8 @@
 ## 2. 지금 상태
 
 - 단계 B(7~17순위) 검수, 1~9순위 재점검, 단계 C의 18순위 Silent Gear, 19순위 Just Dire Things, 20순위 Ars Nouveau 계열, 21순위 Iron's Spells 계열, 22순위 The Twilight Forest, 23순위 Ice and Fire, 24순위 차원·보스 6종, 25순위 Occultism, 26순위 Immersive Engineering이 끝났고 모두 게임에 적용했어요.
-- 최신 배포판은 8.1-stable.21이에요. 17순위와 재점검까지 들어 있고, **18~26순위와 사용자 의견 반영(`녹은 ~`, `석류석`)은 아직 배포 전**이에요.
-  다음 배포판(stable.22)은 사용자가 만들자고 할 때만 만들어요.
+- 최신 배포판은 8.1-stable.22예요. 지금까지 고친 내용이 모두 들어 있어요. 다음 배포판(stable.23)은 사용자가 만들자고 할 때만 만들어요.
+  지난 배포 뒤 바뀐 양과 이름은 `temp/rereview/rel_stats.py <지난 배포 커밋>`으로 셀 수 있어요.
 - 27순위부터는 시작하지 않았어요. 범위 파일도 만들지 않았어요.
 - 사용자가 게임 화면에서 확인할 곳: 인벤토리 왼쪽 위 톱니바퀴(FTB Library), 탐험가의 나침반 구조물 이름, Mekanism Ponder 화면,
   Sophisticated Storage 장식 테이블의 부위 이름, Tempad 지식 투사기 설명, Lootr 발전 과제,

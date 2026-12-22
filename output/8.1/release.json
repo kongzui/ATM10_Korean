@@ -7,6 +7,6 @@
   "status": "compatibility_ready",
   "full_apply_allowed": true,
   "baseline_commit": "5011ad5",
-  "note": "8.1-stable.21: 자주 쓰는 모드의 어색한 문장·오역·이름을 바로잡은 품질 개선판. 언어·퀘스트·가이드북 문장을 다듬고 FTB Library 화면과 Mekanism Ponder 설명 등 빠져 있던 한국어를 추가. 품질 재검수 1~17순위와 1~9순위 재점검 반영. stable.20의 글자 셰이더와 이전 번역, 보조 번역 실행 코드 제외 방침 유지. 파일 검증과 실제 게임 화면 검증은 구분하며 적용 결과는 별도 보고서에 기록한다.",
-  "release_id": "8.1-stable.21"
+  "note": "8.1-stable.22: 마법·모험·차원 모드의 어색한 문장·오역·이름을 바로잡은 품질 개선판. Silent Gear, Just Dire Things, Ars Nouveau, Iron's Spells, The Twilight Forest, Ice and Fire, 차원·보스 모드 6종, Occultism, Immersive Engineering의 언어·퀘스트·안내서를 다시 다듬음. 품질 재검수 18~26순위와 사용자 의견(녹은 ~, 석류석) 반영. stable.21까지의 번역과 글자 셰이더, 보조 번역 실행 코드 제외 방침 유지. 파일 검증과 실제 게임 화면 검증은 구분하며 적용 결과는 별도 보고서에 기록한다.",
+  "release_id": "8.1-stable.22"
 }
