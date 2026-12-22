@@ -568,7 +568,7 @@
     "output/resourcepack/ATM10_Korean/assets/relics/lang/ko_kr.json": "0d03a6b56c720ccad3e3a1b2255a20d5cb91a764d83a278f3c3695ad614c218a",
     "output/resourcepack/ATM10_Korean/assets/reliquified_artifacts/lang/ko_kr.json": "77f4fb487067ac3073d09925119eec6c81afb266da7c9b61227791b62837789c",
     "project/working/quality_rereview/artifacts_relics/scope.json": "507ad07d255e526537a6c6c82dfd29c338c8f5d99e26d64fb3abfa0f9e1a0433",
-    "output/resourcepack/ATM10_Korean/assets/allthemodium/lang/ko_kr.json": "a156466e431f5b7e18a4d6c9cae7438345cd9c120d5d8ed85846010f62fd0534",
+    "output/resourcepack/ATM10_Korean/assets/allthemodium/lang/ko_kr.json": "649a5179da0c7f26e623fe0fa1aa7c3c7fc6741fd0ee0c5cf0c79841895f931e",
     "output/resourcepack/ATM10_Korean/assets/allthearcanistgear/lang/ko_kr.json": "f25885a9d8d9c914f5c38c67911844c972fec5f5d045cbbfd0592572c451ef84",
     "output/resourcepack/ATM10_Korean/assets/allthewizardgear/lang/ko_kr.json": "9982dc77527b7051f692ebe454e296977cb2197d08c37d0f43435a6faf909cf9",
     "output/resourcepack/ATM10_Korean/assets/alltheores/lang/ko_kr.json": "be5bbd95ed5239082727f8d2598119f7235bf4a4728864869472b9e3ab82d1c8",
@@ -592,9 +592,9 @@
     "output/resourcepack/ATM10_Korean/assets/allthemodium/patchouli_books/allthemodium_book/ko_kr/entries/ore/unobtainium.json": "f0f96abb6483a6b91f908258d74c8f857bf863b62bd9cd376ee1417782b3b4dd",
     "output/resourcepack/ATM10_Korean/assets/allthemodium/patchouli_books/allthemodium_book/ko_kr/entries/ore/vibranium.json": "aca3434353b708c6abd81a76d6be0c36e22e4ba5c1b9be060fe0193c22b7d81a",
     "project/working/quality_rereview/atm_ores/scope.json": "db2fa2da27b9d1feb3ff01ef401dc909a376ba0e33e868fe702a412b7a114744",
-    "project/working/quality_rereview/atm_ores_2/quests/allthemodium.json": "0cc0b6e52e17a841ed87b143e94a25a9bcbbd8fd128f7cf5a22422dd770d6958",
+    "project/working/quality_rereview/atm_ores_2/quests/allthemodium.json": "cff11989e72c44a51702fca7789a692321f3234da6cbfa26a471dfd0f3a30e19",
     "instance/config/ftbquests/quests/lang/en_us/chapters/allthemodium.snbt_merged": "1861a438395e3d1e89ce3fa38e60b653e0cc0bc62950f9a452fed7fe3cdf6223",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/allthemodium.snbt": "fb2b92e868a1bc03aa3073c1761f94fbb24a219322baafe2c493bcf63c75c733",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/allthemodium.snbt": "dc67fbe8dc848dee62968a61a48939e88093bd6d62312d2e06ecd8a9da0b20c9",
     "project/working/quality_rereview/atm_ores_2/quests/ice__fire.json": "89908383bfa7a2342f709fae42335f662304e1e106215ea320ff1c60893e6b0f",
     "instance/config/ftbquests/quests/lang/en_us/chapters/ice__fire.snbt_merged": "0e64f966ec2055ae695036c7072b84f6514848aea9074601864bdbc18ea6b93f",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/ice__fire.snbt": "d3183d0d7581f95a890c4e4e2539bac3ca57643a7e5cd126b5da437534ff3e10",
@@ -793,7 +793,7 @@
     "project/working/quality_rereview/pack_progress/quests/mainquestline_part_1.json": "b520ce5d426f452000d4f81d97e4a1dc2bc8e78a9d0b34a337d13f8320194133",
     "instance/config/ftbquests/quests/lang/en_us/chapters/mainquestline_part_1.snbt_merged": "439a2456683815f331c581cdff11a3179a5c5dbd4824520857bf00953f876dee",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/mainquestline_part_1.snbt": "b94a1e12c4593417c6be6cebd3f2ca9c5d08d89f709ee1522bfd5f840378adbf",
-    "project/working/quality_rereview/pack_progress/quests/allthemodium.json": "6953484410c38ff354693df95fc36bb6434db74ee3931a8720cbb2f701dc6bda",
+    "project/working/quality_rereview/pack_progress/quests/allthemodium.json": "2088d4ed61fdbbbd7adef28f3d3a69a1f6bb5efab46b0f8aa50db01a6bf88a9f",
     "project/working/quality_rereview/pack_progress/quests/chapter_2_the_star.json": "6da5765e66fd4f95f50eaf15f444c5a81658c1aafeb7d76f948ab7b9eabd3147",
     "instance/config/ftbquests/quests/lang/en_us/chapters/chapter_2_the_star.snbt_merged": "0fc690d4eca2ae46a613dba637cccbff1f5fc6289aa05bb8214b9c7fa0f8a483",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/chapter_2_the_star.snbt": "685e60c4d6298a7c72e9b5bfa356b39891f7420b9745d127df433d402bf94bb0",
@@ -835,7 +835,7 @@
     "project/working/quality_rereview/pack_progress_2/quests/reward_table.json": "9769ebf14b46e05cea9feaf907222145b60eabeba7fb38865e0c737d1efc3a24",
     "project/working/quality_rereview/pack_progress_2/quests/welcome.json": "e25b10b399a213534fc8cadc7965193e337a5d3d5988df51dce1dbe58f03a5e9",
     "project/working/quality_rereview/pack_progress_2/quests/mainquestline_part_1.json": "dbe45978982ad256ecd18a658fc79517e9742be1b4e2705002aec3457c1e6fea",
-    "project/working/quality_rereview/pack_progress_2/quests/allthemodium.json": "81cfe006ded46cad087afa36a47d7bad290d4919ed7a83133478df0a848ff9fb",
+    "project/working/quality_rereview/pack_progress_2/quests/allthemodium.json": "62942fdef587c844e7e9b615d6a8105e62e6752f04b833c5b854ea2eac5bfdd8",
     "project/working/quality_rereview/pack_progress_2/quests/chapter_2_the_star.json": "8759b6fd6dc952f516d190d266374ff711779e81cf4b23d9087dae548c372eb5",
     "project/working/quality_rereview/pack_progress_2/quests/achapter_2r_6the_atm_star.json": "a8b8757e9e638071b54e7250a9bf0ef4984a8c0d851a608028528cad5b940a1f",
     "project/working/quality_rereview/pack_progress_2/quests/tips_and_tricks.json": "100475cfb47725f7a47336bda830eb4c3622302547e8d57f01ff8314d5e81ec7",
@@ -1148,6 +1148,6 @@
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/industrial_foregoing.snbt": "8037f36e6d0a5e0ce3f164a17660c34e5f22239c6e96b7768044e5e48dfa572e",
     "project/working/quality_rereview/user_feedback/quests/allthemodium.json": "919078cac26aeafb7cac986b224c546901884ea19cbb56f33c667c58b94e0da9",
     "project/working/quality_rereview/user_feedback/scope.json": "78286f3352fd97aefe150e64ec06b06a797838b638e32cb30c11da6177cb8bca",
-    "project/working/ftbquests/8.1_overrides.json": "88dad201581daf1ce8a217a15a77ba683ddc64cb3469b5f29a3030e2a77f127e"
+    "project/working/ftbquests/8.1_overrides.json": "59bbe3a9e6cabd66a2d6db66cc28082426f6bc12e8439ea9596b88a43ebefa74"
   }
 }
