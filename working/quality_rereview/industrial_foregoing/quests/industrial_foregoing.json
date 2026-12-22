@@ -1,0 +1,119 @@
+{
+  "quest.06F84E2C484FAC5B.quest_desc": [
+    "조약돌 생성기를 아시나요? 석재 가공 공장은 그 기능을 한 단계 더 발전시킨 기계입니다. 돌을 자갈, 모래, 규소로 분쇄하거나 돌로 제련하고, 흑요석을 만드는 등 JEI에 표시된 여러 가공을 수행할 수 있습니다."
+  ],
+  "quest.0D2DD9AA960843A3.quest_desc": [
+    "몹 감지기는 작업 영역의 엔티티를 감지해, 그 수와 같은 세기의 레드스톤 신호를 뒤쪽으로 출력합니다.\\n\\n이 기계는 범위 애드온을 지원합니다."
+  ],
+  "quest.0EA9E52B67B533DF.quest_desc": [
+    "고무를 제련하면 Industrial Foregoing의 주요 자원인 플라스틱이 됩니다."
+  ],
+  "quest.15551AC6C68E12E0.quest_desc": [
+    "&bIndustrial Foregoing&r판 몬스터 생성기라고 보면 됩니다. &a정수&r와 몹이 담긴 몹 포획기를 사용해 그 몹의 복제본을 스폰합니다.\\n\\n몬스터 생성기에 넣을 수 없는 보스와 일부 몹은 몹 복제기에서도 차단됩니다.\\n\\n*&8예외가 조금 있습니다. 고급 툴팁(F3 + H)을 켜고 생성 알 위에서 SHIFT를 눌러 몹 복제기 차단 태그가 있는지 확인하세요."
+  ],
+  "quest.1684D52FDAAC894B.quest_desc": [
+    "아까 광석 의사가 아니라던 친구, 기억나죠? 이번에는 발효 스테이션이 대신 나서서 생광석 고기를 발효 광석 고기로 바꿉니다. 이 기계에는 4가지 모드가 있습니다.\\n\\n1. 광석 2배 가공, 5초.\\n2. 광석 3배 가공, 45초.\\n3. 광석 4배 가공, 120초. &#FF69B4분홍색 슬라임&r을 촉매로 사용합니다.\\n4. 광석 5배 가공, 300초. &b에테르 가스&r를 촉매로 사용합니다."
+  ],
+  "quest.1823CC81D613892B.quest_desc": [
+    "몹 도살 공장은 작업 영역의 몹을 &l제거&r하고 &#FF69B4분홍색 슬라임&r과 &6액상 고기&r로 바꿉니다.\\n\\n비적대적 몹 -> &#FF69B4분홍색 슬라임&r을 더 많이 생산\\n적대적 몹 -> &6액상 고기&r를 더 많이 생산\\n\\n이 기계는 범위 애드온을 지원합니다."
+  ],
+  "quest.1F66CDC9799B5DEC.quest_desc": [
+    "대부분의 렌치로 &bIndustrial Foregoing&r 기계를 돌릴 수 없어, &bIF&r 기계를 회전시키는 렌치를 정리했습니다. 주로 레이저 드릴에서 시험했으므로 다른 기계에서는 작동하지 않는 렌치가 있을 수 있습니다.\\n\\n사용 가능한 모든 렌치는 이 퀘스트의 작업을 눌러 확인하세요."
+  ],
+  "quest.224C07AC71C5F40E.quest_desc": [
+    "작업 영역의 식물에 &l뼛가루&r 또는 &#8B4513비료&r를 사용합니다. 한 작물이 더 이상 &l뼛가루&r를 받지 않을 때까지 계속 &#8B4513비료&r를 사용한 뒤 다음 식물로 넘어갑니다. 따라서 &e해바라기&r처럼 계속 &l뼛가루&r를 받거나 최종 성장 단계가 없는 식물에서는 작업이 멈출 수 있습니다.\\n\\n이 기계는 범위 애드온을 지원합니다."
+  ],
+  "quest.2580135392DEF522.quest_subtitle": "농작물판 HNN?",
+  "quest.2782EA80C1C74EBD.quest_desc": [
+    "몹 분쇄기는 작업 영역의 몹을 &l제거&r하고 전리품을 수집하며, 몹이 주는 &a경험치&r를 &a정수&r로 바꿉니다. 정수를 만드는 대신 경험치를 사용해 몹 분쇄기에 약탈 효과를 적용할 수도 있습니다.\\n\\n몬스터 생성기에 넣을 수 없는 보스와 일부 몹은 몹 분쇄기에서도 차단됩니다. 이런 몹은 &l제거&r되지 않고 작업당 75의 피해를 받습니다.\\n\\n이 기계는 범위 애드온을 지원합니다."
+  ],
+  "quest.2782EA80C1C74EBD.quest_subtitle": "무한 게이트웨이 분쇄용으로도 딱!",
+  "quest.2CCFEE98FE3B2E97.quest_desc": [
+    "블록 설치와 파괴를 자동화하는 기계들입니다. 특히 라텍스 생산을 자동화할 때 유용합니다."
+  ],
+  "quest.2DC012EF21FB359E.quest_desc": [
+    "마법 부여 추출기는 장비의 마법 부여를 자동으로 제거합니다. 제거한 마법은 책에 옮기거나 &a정수&r로 바꿀 수 있습니다."
+  ],
+  "quest.321FA7348E532F4E.quest_desc": [
+    "라텍스는 건조 고무를 만드는 유체로, 용해 챔버에서도 몇 가지 쓸모가 있습니다."
+  ],
+  "quest.339DF320DDCAD98B.quest_desc": [
+    "수송기는 1블록 떨어진 인벤토리 사이에서 아이템이나 유체를 옮깁니다. 추출 쪽과 삽입 쪽에 각각 수송기가 하나씩 필요합니다. 가운데 영역을 우클릭하면 모드를 바꿀 수 있습니다.\\n\\n한 블록에 여러 종류의 수송기를 함께 둘 수 있습니다. 애드온으로 업그레이드할 수 있으며, 속도 애드온은 전송 속도를, 효율성 애드온은 전송량을 늘립니다."
+  ],
+  "quest.3CB7884B7B32CF00.quest_desc": [
+    "&b에테르 가스&r를 처음 구할 때는 조금 무서울 수 있습니다.\\n\\n&5보라색 렌즈&r를 장착한 유체 레이저 드릴로 위더를 시추하면 &b에테르 가스&r를 얻습니다.\\n\\n하지만 너무 걱정하지 마세요. Industrial Foregoing에는 이 작업에 쓸 수 있는 &4정지장&r이 있습니다. 정지장은 위쪽 3x3 영역에 있는 모든 대상을 위더까지 제자리에 멈춰 세웁니다.\\n\\n&c전력이 끊기지 않길 바라요. 끊기는 날엔... &0위더&c와 싸울 준비는 되셨겠죠? Mob Grinding Utils의 차광 유리나 강화 모드를 켠 크리스탈릭스 유리처럼 위더의 공격을 견디는 유리로 주변을 막아 두는 것을 권장합니다.&c"
+  ],
+  "quest.3E6706BC4C318A40.quest_desc": [
+    "오물통은 작업 영역의 동물에게서 &#8B4513오물&r을 모으고, 플레이어의 &a경험치&r를 흡수해 &a정수&r로 바꿉니다.\\n\\n오물 처리기는 &#8B4513오물&r을 &#8B4513비료&r로 바꿉니다.\\n\\n오물통은 범위 애드온을 지원합니다."
+  ],
+  "quest.3E6706BC4C318A40.quest_subtitle": "거름밭에서 갓 대령했습니다, 으스스한 나리",
+  "quest.408203C29BAABA44.quest_desc": [
+    "딱 한 가지에만 씁니다."
+  ],
+  "quest.418E57E34FFC19E1.quest_subtitle": "공허 채굴기",
+  "quest.41E8550FC36ABCA5.title": "인피니티 도구",
+  "quest.483E93500E645835.quest_desc": [
+    "적어도 주괴보다는 쓸모가 많아요."
+  ],
+  "quest.485AFAE5BBEF2FC7.quest_desc": [
+    "동물 목장기는 &z양&r의 털을 깎고 &8소&r에게서 &8우유&r를 짭니다.\\n\\n동물 사료 자동 공급기는 동물에게 먹이를 주어 번식시킵니다.\\n\\n동물 새끼 분리기는 새끼를 기계 뒤쪽으로 순간이동시킵니다.\\n\\n이 기계들은 모두 범위 애드온을 지원합니다."
+  ],
+  "quest.4A8C60412E59E971.quest_desc": [
+    "마법이 부여된 아이템과 그렇지 않은 아이템을 분류하는 기계입니다. 마법이 부여된 아이템은 위쪽 인벤토리로, 그렇지 않은 아이템은 아래쪽 인벤토리로 들어갑니다."
+  ],
+  "quest.4C366515E3CCB0B2.quest_desc": [
+    "튜브로 쭉쭉 들이켜는 고기라니, 맛있겠네요."
+  ],
+  "quest.4DB5DD6E20619B4D.quest_desc": [
+    "기계 성능을 높이는 부품입니다. 애드온은 4개 등급이 있고, 범위 애드온은 따로 8개 등급이 있습니다."
+  ],
+  "quest.4F3EF1574F31A7E2.quest_desc": [
+    "정지장은 작업 영역의 몹을 제자리에 고정하고 회복시킵니다. 회복량이 더 필요하다면 애드온을 달아 보세요!"
+  ],
+  "quest.538186D01429F05F.quest_desc": [
+    "이 퀘스트에서는 AE2로 &c물약 양조기&r를 자동화하는 방법을 다룹니다. 먼저 다음과 같은 구성을 만드세요:",
+    "{image:atm:textures/questpics/industrialforegoing/potionbrewerdemonstration.png width:175 height:200 align:center}",
+    "(크리에이티브 에너지 셀은 주 네트워크를 대신하는 자리 표시자입니다)",
+    "{@pagebreak}",
+    "&c물약 양조기&r에 &1물&r과 &6블레이즈 가루&r를 공급하려면 &9반출 버스&r 또는 &9인터페이스&r가 필요합니다. &6블레이즈 가루&r는 연료로 사용합니다. 아직 병은 공급하지 마세요. 네트워크가 물병으로 가득 차게 됩니다.",
+    "{@pagebreak}",
+    "다음 단계에는",
+    "&5고급 패턴 공급기&r가 필요합니다. 사용법은 Extended AE 및 Advanced AE 챕터를 확인하세요. 다음으로 패턴을 인코딩해야 합니다. Modular Bees의 Royal Treats에 사용할 &4치유의 물약&r을 양조하는 예시로, 유리병 3개, 네더 사마귀 1개, 반짝이는 수박 조각 1개를 입력하여 &4치유의 물약&r 3개를 만드는 패턴을 인코딩하세요. 여기서는 &5고급 패턴 공급기&r의 특별한 기능 두 가지를 모두 사용합니다. 첫 번째는 아이템을 지정한 면으로 보내는 기능입니다. 이를 이용해 유리병을 기계의 위쪽 면으로 보냅니다. 다음과 같이 &5고급 패턴 인코더&r로 패턴을 인코딩하세요:",
+    "{image:atm:textures/questpics/industrialforegoing/advanced_pattern.png width:200 height:100 align:center}",
+    "{@pagebreak}",
+    "다음으로 &5고급 패턴 공급기&r에서 필터 반입을 활성화해야 합니다. 그러면 &5고급 패턴 공급기&r는 현재 활성화된 제작 작업과 일치하는 아이템만 받습니다. 따라서 물약을 너무 일찍 받아들이지 않습니다. 특히 같은 공급기를 사용하는 큰 제작 작업에서는 처리 애드온을 추가해도 좋습니다.\\n\\n마지막으로 물약 양조기의 면을 다음과 같이 설정하세요:",
+    "{image:atm:textures/questpics/industrialforegoing/blaze_input.png width:125 height:100 align:center}",
+    "{image:atm:textures/questpics/industrialforegoing/bottle_input.png width:125 height:100 align:center}",
+    "{image:atm:textures/questpics/industrialforegoing/brewing_input.png width:125 height:100 align:center}",
+    "{image:atm:textures/questpics/industrialforegoing/output.png width:125 height:100 align:center}",
+    "&9인터페이스&r 방식을 사용한다면 면을 다음과 같이 설정하세요:",
+    "{image:atm:textures/questpics/industrialforegoing/blaze_input_for_interface.png width:125 height:100 align:center}",
+    "{image:atm:textures/questpics/industrialforegoing/water_for_interface.png width:125 height:100 align:center}",
+    "{@pagebreak}",
+    "선택 사항으로 &5고급 패턴 공급기&r와 &c양조기&r 사이에 전송 라벨을 놓을 수 있습니다.\\n\\n이 구성이 여전히 헷갈리거나 영상으로 보고 싶다면 ChosenArchitect의 다음 영상을 확인하세요:",
+    "{\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://youtu.be/DOW4xkxqp6g?si=paZ2xFKyycPumqaS&t=427\"},\"color\":\"blue\",\"text\":\"영상 링크\",\"underlined\":true} "
+  ],
+  "quest.55820773BDD5319D.quest_desc": [
+    "&bIndustrial Foregoing&r(줄여서 IF)는 다양한 용도로 사용할 수 있는 많은 기계를 추가하는 기술 모드입니다.\\n\\n시작하려면 &a조악한 기계 프레임&r을 제작하세요."
+  ],
+  "quest.5FE631066CAB7397.quest_desc": [
+    "몹을 손쉽게 가두고 옮길 때 씁니다."
+  ],
+  "quest.616CFD4078D67B51.quest_desc": [
+    "컨베이어는 아이템, 엔티티, 유체를 옮기는 또 다른 방법입니다. 컨베이어 업그레이드를 장착하면 월드와도 상호작용할 수 있습니다.\\n\\n발광석 가루로 업그레이드하면 더 빨라지고, 플라스틱으로 업그레이드하면 위에 있는 아이템을 주울 수 없게 됩니다."
+  ],
+  "quest.6C001E18093FC037.quest_desc": [
+    "식물 수확기는 작업 영역의 식물을 수확합니다. 수확하면 슬러지 정제기에 넣을 수 있는 &#5919B6슬러지&r가 생길 수 있습니다. &b에테르 가스&r를 공급하면 작물을 자동으로 다시 심습니다.\\n\\n식물 파종기는 작물과 묘목을 자동으로 심습니다. 색상으로 구분된 9개 인벤토리 슬롯은 기계 윗면의 표시와 대응하며, 작업 영역의 9개 구역에는 각각 짝이 되는 슬롯의 씨앗을 심습니다.\\n\\n두 기계 모두 범위 애드온을 지원합니다."
+  ],
+  "quest.79D48F8F31B152C3.quest_desc": [
+    "&bIndustrial Foregoing &#27AEB9Souls&r는 다른 기계를 가속하는 장치를 추가합니다.\\n\\n&#27AEB9영혼 레이저 베이스&r는 이 시스템의 핵심이며, 위더에서 에테르 가스를 추출하는 유체 레이저 베이스와 비슷하게 작동합니다. &9파란색 레이저 렌즈&r로 &#27AEB9워든&r에게서 &#27AEB9영혼&r을 추출합니다. 뽑아낸 영혼은 &#27AEB9영혼 파이프&r로 꺼내거나 주요 디지털 저장 모드 두 가지(AE2와 RS)에서 쓸 수 있습니다. &#27AEB9영혼 가속기&r는 이 &#27AEB9영혼&r으로 블록을 가속합니다.\\n\\n&#27AEB9워든&r에게서 &#27AEB9영혼&r을 추출하는 과정은 대상에게 &4&l고통스럽고&r 피해를 주며, 죽을 수도 있습니다. 정지장을 사용하고 회복 속도 업그레이드도 충분히 장착하는 것을 권장합니다.",
+    "{@pagebreak}",
+    "다음과 같이 바닥과 &#27AEB9영혼 레이저 베이스&r 사이를 3블록 비우세요:",
+    "{image:atm:textures/questpics/industrialforegoing/soul_laser_gap.png width:100 height:100 align:center}",
+    "또한 &#27AEB9워든&r이 완전히 땅 위로 나온 뒤 정지장에 넣으세요."
+  ],
+  "quest.79D48F8F31B152C3.quest_subtitle": "더 빨리, 더 빨리!",
+  "quest.7E39FB9F3E973009.quest_subtitle": "아니요, Mekanism 화학 물질이 아니라 위더 우유예요.",
+  "task.391AB5CA0E5C35FD.title": "라텍스와 플라스틱 이해하기",
+  "task.5BCE4EFD40BF767D.title": "IF 기계에 쓸 수 있는 렌치"
+}

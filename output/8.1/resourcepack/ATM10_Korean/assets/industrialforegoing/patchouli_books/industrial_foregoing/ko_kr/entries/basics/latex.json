@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "이 유체는 $(l:basics/latex_processing_unit)라텍스 처리 장치$()에서 작은 건조 고무를 만드는 데 사용됩니다."
+      "text": "이 유체는 $(l:basics/latex_processing_unit)라텍스 처리 장치$()에서 작은 건조 고무를 만듭니다."
     }
   ]
 }
