@@ -1,0 +1,340 @@
+{
+  "family": "final_audit",
+  "files": {
+    "actuallyadditions": {
+      "english_keys": 1026,
+      "translated_keys": 1027,
+      "keys_without_jar_english": 1,
+      "added": 0,
+      "revised": 2,
+      "kept": 1025,
+      "revised_keys": [
+        "tooltip.actuallyadditions.coal_generator_stats",
+        "booklet.actuallyadditions.chapter.coffeeMachine.text.3"
+      ]
+    },
+    "ae2": {
+      "english_keys": 1021,
+      "translated_keys": 1021,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 9,
+      "kept": 1012,
+      "revised_keys": [
+        "gui.ae2.ShowingOf",
+        "gui.ae2.White",
+        "item.ae2.white_covered_cable",
+        "item.ae2.white_covered_dense_cable",
+        "item.ae2.white_glass_cable",
+        "item.ae2.white_lumen_paint_ball",
+        "item.ae2.white_paint_ball",
+        "item.ae2.white_smart_cable",
+        "item.ae2.white_smart_dense_cable"
+      ]
+    },
+    "apotheosis": {
+      "english_keys": 778,
+      "translated_keys": 777,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 1,
+      "kept": 776,
+      "revised_keys": [
+        "name.apotheosis.rune_forged_greaves"
+      ]
+    },
+    "apothic_enchanting": {
+      "english_keys": 425,
+      "translated_keys": 425,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 2,
+      "kept": 423,
+      "revised_keys": [
+        "item.apothic_enchanting.leggings_tome",
+        "info.apothic_enchanting.leggings_tome"
+      ]
+    },
+    "ars_nouveau": {
+      "english_keys": 2467,
+      "translated_keys": 2488,
+      "keys_without_jar_english": 21,
+      "added": 0,
+      "revised": 1,
+      "kept": 2487,
+      "revised_keys": [
+        "ars_nouveau.sound.trial_spawner_spawn_mob"
+      ]
+    },
+    "computercraft": {
+      "english_keys": 238,
+      "translated_keys": 235,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 3,
+      "kept": 232,
+      "revised_keys": [
+        "commands.computercraft.dump.desc",
+        "commands.computercraft.shutdown.desc",
+        "commands.computercraft.turn_on.desc"
+      ]
+    },
+    "curios": {
+      "english_keys": 48,
+      "translated_keys": 76,
+      "keys_without_jar_english": 28,
+      "added": 0,
+      "revised": 1,
+      "kept": 75,
+      "revised_keys": [
+        "curios.identifier.crafting_on_a_stick"
+      ]
+    },
+    "explorerscompass": {
+      "english_keys": 68,
+      "translated_keys": 788,
+      "keys_without_jar_english": 720,
+      "added": 0,
+      "revised": 26,
+      "kept": 762,
+      "revised_keys": [
+        "structure.ctov.pillager_outpost_mesa",
+        "structure.ctov.large.village_jungle_tree",
+        "structure.ctov.large.village_mesa_fortified",
+        "structure.ctov.large.village_mountain",
+        "structure.ctov.large.village_mountain_alpine",
+        "structure.ctov.large.village_plains_fortified",
+        "structure.ctov.large.village_savanna_na",
+        "structure.ctov.large.village_swamp_fortified",
+        "structure.ctov.large.village_taiga_fortified",
+        "structure.ctov.medium.village_jungle_tree",
+        "structure.ctov.medium.village_mesa_fortified",
+        "structure.ctov.medium.village_mountain",
+        "structure.ctov.medium.village_mountain_alpine",
+        "structure.ctov.medium.village_plains_fortified",
+        "structure.ctov.medium.village_savanna_na",
+        "structure.ctov.medium.village_swamp_fortified",
+        "structure.ctov.medium.village_taiga_fortified",
+        "structure.ctov.pillager_outpost_mountain",
+        "structure.ctov.small.village_jungle_tree",
+        "structure.ctov.small.village_mesa_fortified",
+        "structure.ctov.small.village_mountain",
+        "structure.ctov.small.village_mountain_alpine",
+        "structure.ctov.small.village_plains_fortified",
+        "structure.ctov.small.village_savanna_na",
+        "structure.ctov.small.village_swamp_fortified",
+        "structure.ctov.small.village_taiga_fortified"
+      ]
+    },
+    "immersiveengineering": {
+      "english_keys": 1952,
+      "translated_keys": 1952,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 31,
+      "kept": 1921,
+      "revised_keys": [
+        "block.immersiveengineering.chute_colored_white",
+        "block.immersiveengineering.sheetmetal_colored_white",
+        "block.immersiveengineering.slab_sheetmetal_colored_white",
+        "block.minecraft.banner.immersiveengineering.bevels.white",
+        "block.minecraft.banner.immersiveengineering.hammer.white",
+        "block.minecraft.banner.immersiveengineering.hammer_grip.white",
+        "block.minecraft.banner.immersiveengineering.hammer_head.white",
+        "block.minecraft.banner.immersiveengineering.ornate.white",
+        "block.minecraft.banner.immersiveengineering.screwdriver.white",
+        "block.minecraft.banner.immersiveengineering.screwdriver_grip.white",
+        "block.minecraft.banner.immersiveengineering.screwdriver_head.white",
+        "block.minecraft.banner.immersiveengineering.treated_wood.white",
+        "block.minecraft.banner.immersiveengineering.warning.white",
+        "block.minecraft.banner.immersiveengineering.warning_cat.white",
+        "block.minecraft.banner.immersiveengineering.warning_cold.white",
+        "block.minecraft.banner.immersiveengineering.warning_ear_defenders.white",
+        "block.minecraft.banner.immersiveengineering.warning_electric.white",
+        "block.minecraft.banner.immersiveengineering.warning_falling.white",
+        "block.minecraft.banner.immersiveengineering.warning_fire.white",
+        "block.minecraft.banner.immersiveengineering.warning_hot.white",
+        "block.minecraft.banner.immersiveengineering.warning_magnet.white",
+        "block.minecraft.banner.immersiveengineering.warning_sound.white",
+        "block.minecraft.banner.immersiveengineering.warning_turret.white",
+        "block.minecraft.banner.immersiveengineering.warning_warden.white",
+        "block.minecraft.banner.immersiveengineering.windmill.white",
+        "block.minecraft.banner.immersiveengineering.wirecutter.white",
+        "block.minecraft.banner.immersiveengineering.wirecutter_grip.white",
+        "block.minecraft.banner.immersiveengineering.wirecutter_head.white",
+        "block.minecraft.banner.immersiveengineering.wolf.white",
+        "block.minecraft.banner.immersiveengineering.wolf_l.white",
+        "block.minecraft.banner.immersiveengineering.wolf_r.white"
+      ]
+    },
+    "integratedterminals": {
+      "english_keys": 179,
+      "translated_keys": 179,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 1,
+      "kept": 178,
+      "revised_keys": [
+        "info_book.integratedterminals.storage_terminal.power_usage.text2"
+      ]
+    },
+    "irons_spellbooks": {
+      "english_keys": 1315,
+      "translated_keys": 1317,
+      "keys_without_jar_english": 2,
+      "added": 0,
+      "revised": 12,
+      "kept": 1305,
+      "revised_keys": [
+        "item.irons_spellbooks.casters_tea.desc",
+        "tooltip.irons_spellbooks.mana_cost",
+        "tooltip.irons_spellbooks.mana_cost_per_second",
+        "tooltip.irons_spellbooks.cooldown_length_seconds",
+        "tooltip.irons_spellbooks.cast_type",
+        "tooltip.irons_spellbooks.instant_mana_description",
+        "tooltip.irons_spellbooks.evasion_description",
+        "potion.potency.6",
+        "potion.potency.7",
+        "potion.potency.8",
+        "potion.potency.9",
+        "potion.potency.10"
+      ]
+    },
+    "minecolonies": {
+      "english_keys": 3898,
+      "translated_keys": 3898,
+      "keys_without_jar_english": 0,
+      "added": 0,
+      "revised": 1,
+      "kept": 3897,
+      "revised_keys": [
+        "com.minecolonies.core.gui.townhall.rank_permission_error"
+      ]
+    },
+    "neovitae": {
+      "english_keys": 3053,
+      "translated_keys": 3114,
+      "keys_without_jar_english": 61,
+      "added": 0,
+      "revised": 2,
+      "kept": 3112,
+      "revised_keys": [
+        "ritual.neovitae.speed.desc",
+        "ritual.neovitae.speed.info"
+      ]
+    },
+    "occultism": {
+      "english_keys": 3587,
+      "translated_keys": 3588,
+      "keys_without_jar_english": 1,
+      "added": 0,
+      "revised": 5,
+      "kept": 3583,
+      "revised_keys": [
+        "tag.item.occultism.random_spawn_from.common",
+        "tag.item.occultism.random_spawn_from.rideable",
+        "tag.item.occultism.random_spawn_from.small",
+        "tag.item.occultism.random_spawn_from.special",
+        "tag.item.occultism.random_spawn_from.water"
+      ]
+    }
+  },
+  "translated_keys": 20885,
+  "added": 0,
+  "revised": 97,
+  "kept": 20788,
+  "remaining_style_signals": {
+    "actuallyadditions:booklet.actuallyadditions.chapter.intro.text.4": [
+      "여러분",
+      "것입니다"
+    ],
+    "actuallyadditions:booklet.actuallyadditions.chapter.lamps.text.2": [
+      "것입니다"
+    ],
+    "actuallyadditions:booklet.actuallyadditions.chapter.crystals.text.5": [
+      "것입니다"
+    ],
+    "actuallyadditions:booklet.actuallyadditions.chapter.fluidLaser.text.1": [
+      "것입니다"
+    ],
+    "apothic_enchanting:enchantment.apothic_enchanting.infusion.desc": [
+      "을 위한"
+    ],
+    "ars_nouveau:ars_nouveau.familiar.owned": [
+      "를 가지고 있"
+    ],
+    "ars_nouveau:ars_nouveau.tome_flavor.lufia_tome": [
+      "여러분"
+    ],
+    "ars_nouveau:ars_nouveau.tooltip.scryers_oculus": [
+      "여러분"
+    ],
+    "ars_nouveau:tooltip.wixie_shard2": [
+      "를 위한"
+    ],
+    "minecolonies:com.minecolonies.coremod.gui.chat.hyrios": [
+      "여러분"
+    ],
+    "minecolonies:minecolonies.quests.general.ancientmagic.obj0.answer0": [
+      "을 가지고 있"
+    ],
+    "neovitae:book.neovitae.guide.alchemy_arrays.sigil_magnetism.recipe.text": [
+      "그것을"
+    ],
+    "neovitae:book.neovitae.guide.alchemy_arrays.sigil_mining.description": [
+      "를 위한"
+    ],
+    "neovitae:book.neovitae.guide.dungeons.demon_food.vitae_morsel.text": [
+      "것입니다"
+    ],
+    "neovitae:book.neovitae.guide.dungeons.endless_realm.progression.text": [
+      "것입니다"
+    ],
+    "neovitae:book.neovitae.guide.dungeons.lobby.rooms2.text": [
+      "것입니다"
+    ],
+    "neovitae:book.neovitae.guide.rituals.ritual_basics.troubleshooting.text": [
+      "것입니다"
+    ],
+    "neovitae:book.neovitae.guide.rituals.ritual_well_of_suffering.info.text": [
+      "것입니다"
+    ],
+    "neovitae:book.neovitae.guide.spiritus.crystallized_spiritus.intro.text": [
+      "것입니다"
+    ],
+    "neovitae:book.neovitae.guide.spiritus.explosive_charges.fungal.text": [
+      "것입니다"
+    ],
+    "neovitae:book.neovitae.guide.spiritus.ore_processing.intro.text": [
+      "것입니다"
+    ],
+    "neovitae:book.neovitae.guide.utility.getting_started.tier1_altar.text": [
+      "것입니다"
+    ],
+    "neovitae:book.neovitae.guide.utility.glossary.key_terms.text": [
+      "그것을"
+    ],
+    "neovitae:book.neovitae.guide.utility.hydration.recipe_hydration.text": [
+      "것입니다"
+    ],
+    "occultism:book.occultism.dictionary_of_spirits.getting_started.chalks.description": [
+      "을 위한"
+    ],
+    "occultism:book.occultism.dictionary_of_spirits.getting_started.demons_dream.intro2.text": [
+      "것입니다"
+    ],
+    "occultism:book.occultism.dictionary_of_spirits.getting_started.iesnium.otherglass.text": [
+      "것입니다"
+    ],
+    "occultism:book.occultism.dictionary_of_spirits.getting_started.spirit_fire.main_uses.text": [
+      "것입니다"
+    ],
+    "occultism:book.occultism.dictionary_of_spirits.getting_started.third_eye.how_to_obtain.text": [
+      "것입니다"
+    ],
+    "occultism:item.occultism.ritual_dummy.craft_iesnium_anvil.tooltip": [
+      "것입니다"
+    ]
+  },
+  "errors": []
+}

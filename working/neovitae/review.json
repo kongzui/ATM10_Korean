@@ -16361,13 +16361,13 @@
     {
       "key": "ritual.neovitae.speed.desc",
       "english": "Propels non-sneaking entities in the master stone's facing direction. Sneak inside the area to receive Speed II for 30 minutes instead. Aspects modulate velocity, target filtering, and add Soft Fall.",
-      "translation": "웅크리지 않은 엔티티를 중심 의식석이 향한 방향으로 밀어 보냅니다. 영역 안에서 웅크리면 대신 30분 동안 신속 II를 받습니다. 속성에 따라 속력과 대상 필터가 달라지고 부드러운 착지가 추가됩니다.",
+      "translation": "웅크리지 않은 엔티티를 중심 의식석이 향한 방향으로 밀어 보냅니다. 영역 안에서 웅크리면 대신 30분 동안 속도 증가 II를 받습니다. 속성에 따라 속력과 대상 필터가 달라지고 부드러운 착지가 추가됩니다.",
       "reviewed": true
     },
     {
       "key": "ritual.neovitae.speed.info",
       "english": "Propels non-sneaking entities in the master stone's facing direction. Sneak inside the area to receive Speed II for 30 minutes instead. Aspects modulate velocity, target filtering, and add Soft Fall.",
-      "translation": "웅크리지 않은 엔티티를 중심 의식석이 향한 방향으로 밀어 보냅니다. 영역 안에서 웅크리면 대신 30분 동안 신속 II를 받습니다. 속성에 따라 속력과 대상 필터가 달라지고 부드러운 착지가 추가됩니다.",
+      "translation": "웅크리지 않은 엔티티를 중심 의식석이 향한 방향으로 밀어 보냅니다. 영역 안에서 웅크리면 대신 30분 동안 속도 증가 II를 받습니다. 속성에 따라 속력과 대상 필터가 달라지고 부드러운 착지가 추가됩니다.",
       "reviewed": true
     },
     {

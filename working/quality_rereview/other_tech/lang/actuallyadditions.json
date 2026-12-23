@@ -134,7 +134,7 @@
   "booklet.actuallyadditions.chapter.crate.text.7": "<item>상자 → 저장 상자 업그레이드<r>처럼 <item>중형 → 대형 저장 상자 업그레이드<r>는 <imp>중형 저장 상자<r>를 Shift+우클릭하기만 하면 <imp>대형 저장 상자<r>로 바꿉니다. 내용물은 그대로입니다.",
   "booklet.actuallyadditions.chapter.coffeeMachine.text.1": "<item>커피 제조기<r>는 여러 강화 효과를 주는 <imp>물약 같은<r> <item>커피<r>를 만듭니다. <n>한 잔을 만들려면 <item>빈 컵<r>, 야생에서 찾아 수확하고 <imp>경작지에 다시 심을<r> 수 있는 <coffee>개의 <item>커피콩<r>, <rf> CF/t와 물 <water>mB가 필요합니다. <n>뒤쪽의 커피 제조기 제작법 페이지에서 커피 컵에 마우스를 올리면 효과를 볼 수 있습니다.",
   "booklet.actuallyadditions.chapter.coffeeMachine.text.2": "커피에 효과를 넣으려면 <imp>뒤 페이지에 나오는 아이템을 오른쪽 슬롯에 넣으세요<r>. <n>한 아이템으로 채운 슬롯이 많을수록 효과의 <imp>강도<r>가 높아집니다. <imp>최대 강도<r>는 커피 한 잔에 넣을 수 있는 최대 개수입니다. <n>순서가 중요합니다. 예를 들어 <item>우유<r>(정확한 작용은 뒤 페이지 참고)를 쓸 때는 원하는 커피가 나오도록 <imp>번호가 붙은 슬롯<r>에 재료를 잘 배치해야 합니다.",
-  "booklet.actuallyadditions.chapter.coffeeMachine.text.3": "<imp>화염 저항 I(0:20)<r>과 <imp>신속 I(2:30)<r> 효과가 든 커피 제작법의 예입니다.",
+  "booklet.actuallyadditions.chapter.coffeeMachine.text.3": "<imp>화염 저항 I(0:20)<r>과 <imp>속도 증가 I(2:30)<r> 효과가 든 커피 제작법의 예입니다.",
   "booklet.actuallyadditions.chapter.coffeeMachine.text.6": "<item>우유<r>는 커피를 끓일 때 중요한 재료입니다. 번호가 더 낮은 슬롯에 있는 재료의 모든 효과에 <imp>2분을 더하고<r> <imp>강도를 1 낮춥니다<r>. 효과의 강도가 1이면 그 효과는 사라집니다.",
   "booklet.actuallyadditions.chapter.crusher": "분쇄기와 이중 분쇄기",
   "booklet.actuallyadditions.chapter.crusher.text.1": "<item>분쇄기<r>는 <rf> CF/t를 사용해 광석, 주괴, 보석을 알맞은 <imp>가루<r>로 만듭니다. <n><imp>광석<r>을 넣으면 <imp>가루 2개<r>를 얻습니다. <n><item>이중 분쇄기<r>도 같은 일을 하지만 광석 두 개를 동시에 분쇄할 수 있습니다. <n>다음 페이지에서 분쇄기에 쓸 수 있는 유용한 추가 제작법을 볼 수 있습니다. <n><n><i>내가 반한 분쇄기",

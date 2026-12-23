@@ -1,0 +1,91 @@
+{
+  "family": "final_audit",
+  "files": {
+    "chapters/achapter_2r_6the_atm_star.snbt": {
+      "english_keys": 76,
+      "translated_keys": 76,
+      "revised": 1,
+      "kept": 75,
+      "revised_keys": [
+        "quest.745E616E97838D2E.title"
+      ]
+    },
+    "chapters/apotheosis_gear.snbt": {
+      "english_keys": 65,
+      "translated_keys": 65,
+      "revised": 1,
+      "kept": 64,
+      "revised_keys": [
+        "quest.6B5B01C612951BAF.quest_desc"
+      ]
+    },
+    "chapters/building_tips.snbt": {
+      "english_keys": 255,
+      "translated_keys": 254,
+      "revised": 1,
+      "kept": 253,
+      "revised_keys": [
+        "task.0ED255BCB75ECCF1.title"
+      ]
+    },
+    "chapters/bumblezone.snbt": {
+      "english_keys": 189,
+      "translated_keys": 189,
+      "revised": 1,
+      "kept": 188,
+      "revised_keys": [
+        "quest.3B7BB08D6AA2E7FE.quest_desc"
+      ]
+    },
+    "chapters/cataclysm.snbt": {
+      "english_keys": 230,
+      "translated_keys": 230,
+      "revised": 1,
+      "kept": 229,
+      "revised_keys": [
+        "quest.1C5EA7D62BAF2108.quest_desc"
+      ]
+    },
+    "chapters/forbidden__arcanus.snbt": {
+      "english_keys": 122,
+      "translated_keys": 122,
+      "revised": 1,
+      "kept": 121,
+      "revised_keys": [
+        "quest.22F5F931D38E5187.quest_desc"
+      ]
+    },
+    "chapters/tips_and_tricks.snbt": {
+      "english_keys": 62,
+      "translated_keys": 62,
+      "revised": 2,
+      "kept": 60,
+      "revised_keys": [
+        "quest.51538F4DCE24E3E7.quest_desc",
+        "quest.51538F4DCE24E3E7.title"
+      ]
+    }
+  },
+  "english_keys": 999,
+  "translated_keys": 998,
+  "revised": 8,
+  "kept": 990,
+  "remaining_style_signals": {
+    "chapters/bumblezone.snbt:quest.253957D992A88C88.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/bumblezone.snbt:quest.6434796EAAF2A4EC.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/cataclysm.snbt:quest.1744E700CF742CE2.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/cataclysm.snbt:quest.2011638351B67396.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/forbidden__arcanus.snbt:quest.692183ACBB2AABF7.quest_desc": [
+      "여러분"
+    ]
+  },
+  "errors": []
+}

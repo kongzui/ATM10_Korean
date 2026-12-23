@@ -1,0 +1,70 @@
+{
+  "family": "재검수 완료 후 전체 점검",
+  "rank": null,
+  "status": "completed",
+  "baseline_commit": "6d8bab59",
+  "quest_files": [
+    "chapters/achapter_2r_6the_atm_star.snbt",
+    "chapters/apotheosis_gear.snbt",
+    "chapters/building_tips.snbt",
+    "chapters/bumblezone.snbt",
+    "chapters/cataclysm.snbt",
+    "chapters/forbidden__arcanus.snbt",
+    "chapters/tips_and_tricks.snbt"
+  ],
+  "language_namespaces": [
+    "actuallyadditions",
+    "ae2",
+    "apotheosis",
+    "apothic_enchanting",
+    "ars_nouveau",
+    "computercraft",
+    "curios",
+    "explorerscompass",
+    "immersiveengineering",
+    "integratedterminals",
+    "irons_spellbooks",
+    "minecolonies",
+    "neovitae",
+    "occultism"
+  ],
+  "language_sources": {
+    "actuallyadditions": [
+      "working/actually_additions/actuallyadditions/ko_kr.json"
+    ],
+    "apotheosis": [
+      "working/apotheosis/apotheosis/ko_kr.json"
+    ],
+    "apothic_enchanting": [
+      "working/apotheosis/apothic_enchanting/ko_kr.json"
+    ],
+    "ars_nouveau": [
+      "working/ars_nouveau/ars_nouveau/ko_kr.json"
+    ],
+    "computercraft": [
+      "working/cc_tweaked/computercraft/ko_kr.json"
+    ],
+    "explorerscompass": [
+      "working/common_ui/compass/explorerscompass/structure_overrides.json",
+      "working/common_ui/compass/explorerscompass/structure_fallbacks.json"
+    ],
+    "immersiveengineering": [
+      "working/immersive_engineering/immersiveengineering/ko_kr.json"
+    ],
+    "integratedterminals": [
+      "working/integrated_dynamics/integratedterminals/ko_kr.json"
+    ],
+    "irons_spellbooks": [
+      "working/irons_spells/irons_spellbooks/ko_kr.json"
+    ],
+    "minecolonies": [
+      "working/minecolonies/minecolonies/ko_kr.json"
+    ],
+    "neovitae": [
+      "working/neovitae/ko_kr.json"
+    ],
+    "occultism": [
+      "working/occultism/occultism/ko_kr.json"
+    ]
+  }
+}

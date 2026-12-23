@@ -128,7 +128,7 @@ ItemEvents.modifyTooltips(allthemods => {
         Text.of("§c획득할 수 없습니다"),
     ])
     allthemods.add('forbidden_arcanus:crimson_stone',[
-        Text.of("§a약탈자 전초 기지에서 찾을 수 있습니다"),
+        Text.of("§a약탈자 전초기지에서 찾을 수 있습니다"),
     ])
     allthemods.add('forbidden_arcanus:soul_crimson_stone',[
         Text.of("§c한 번 사용하면 진홍빛 돌로 바뀝니다"),

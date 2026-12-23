@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: example-setups/example-setups-index.md
-  title: "주 네트워크" 예제
+  title: '"주 네트워크" 예제'
   icon: controller
 ---
 
