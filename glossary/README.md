@@ -923,6 +923,24 @@
 | Stem (버섯) | 자루 | 이름 규칙 | 전체 프로젝트 | 확정 | 바닐라 `버섯 자루`, `진홍빛 자루`. 식물은 `줄기` |
 | Hostile Mob | 적대적 몹 | Minecraft 공식 용어 | 전체 프로젝트 | 확정 | `적대적인 몹`은 해당 계열을 고칠 때 교체 |
 
+### 품질 재검수 40순위 · 클라이언트 설정 UI
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Element / Element Animator | 요소 / 요소 애니메이터 | 기능 이름 | FancyMenu | 확정 | `오디오 요소`, `티커 요소`처럼 앞말도 번역 |
+| Placeholder / Listener | 플레이스홀더 / 리스너 | 기능 이름 | FancyMenu | 확정 | 음역 유지 |
+| Action / Requirement | 동작 / 조건 | 기능 이름 | FancyMenu | 확정 | Loading Requirement는 `로딩 조건` |
+| On ~ (Listener) | ~할 때 / ~했을 때 | 이름 규칙 | FancyMenu | 확정 | `죽음`, `점프`처럼 명사로 끊지 않음 |
+| Hover ~ | ~(마우스를 올렸을 때) | 이름 규칙 | FancyMenu | 확정 | `호버 ~` X. Markdown의 `호버 이벤트`만 예외 |
+| Anchor Point / Sticky Anchor | 앵커 지점 / 앵커 간격 유지 | 기능 이름 | FancyMenu | 확정 | `기준점`, `앵커 포인트`, `붙는 앵커` X |
+| Stay on Screen | 화면 안에 유지 | 설정 이름 | FancyMenu | 확정 | `화면에 고정` X |
+| Widget / Button Locator | 위젯 / 버튼 로케이터 | 기능 이름 | FancyMenu | 확정 | 좌표가 아니라 식별자 |
+| Nine-Slice | 나인슬라이스 | 기술 용어 | FancyMenu | 확정 | 붙여 씀 |
+| Grid Snapping | 격자에 맞추기 | 설정 이름 | FancyMenu | 확정 | `그리드 스냅` X |
+| Buffer A~D / Image / iChannel | 원문 유지 | 셰이더 용어 | FancyMenu | 확정 | 셰이더 코드에 쓰는 이름 |
+| Enabled·On / Disabled·Off (설정 값) | 켜짐 / 꺼짐 | 설정 값 | 클라이언트 설정 UI | 확정 | 레이아웃 상태는 `활성화됨`, `비활성화됨` |
+| Context Menu | 우클릭 메뉴 / 컨텍스트 메뉴 | UI 용어 | Fzzy Config / FancyMenu | 확정 | FancyMenu는 마우스를 올려도 열려서 `컨텍스트 메뉴` |
+
 ### 번역 누락 보충 · 2026-12-22
 
 한국어가 없던 모드에 새로 정한 이름이다.

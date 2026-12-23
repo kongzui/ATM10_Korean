@@ -4,6 +4,23 @@
 고르는 기준은 `AGENTS.md`의 `작업 완료 보고`를 따라요. 답을 받은 줄은 지우고, 정해진 이름은 용어집에 적어요.
 `~`는 뒤에 여러 이름이 붙는다는 뜻이에요.
 
+## 40순위
+
+| 모드 | 원문 | 기존 | 수정 | 바꾼 이유 |
+|---|---|---|---|---|
+| FancyMenu | On Death / On Jump | 죽음 / 점프 | 죽었을 때 / 점프할 때 | 리스너가 언제 실행되는지 보이게 |
+| FancyMenu | Hover Label | 호버 라벨 | 라벨(마우스를 올렸을 때) | 음역. 대신 이름이 길어짐 |
+| FancyMenu | Sticky Anchor | 붙는 앵커 | 앵커 간격 유지 | 앵커와의 거리를 유지하는 기능 |
+| FancyMenu | Stay on Screen | 화면에 고정 | 화면 안에 유지 | 밖으로 나가지 않게 하는 기능 |
+| FancyMenu | Kill-Switch | 킬 스위치 | 긴급 차단 | 음역 |
+| FancyMenu | Distance Smoothing | 거리 부드럽게 하기 | 간격 균일화 | 간격을 똑같이 맞추는 기능 |
+| FancyMenu | Titanic (UI 배율) | 초거대급 | 타이탄급 | 다른 단계 `초거대`와 헷갈림 |
+| Iris | Toggle Shaders | 셰이더 전환 | 셰이더 켜기/끄기 | 다른 셰이더로 바꾼다는 뜻으로 읽힘 |
+| Sodium Extra | Dust | 먼지 | 가루 | 레드스톤 가루 입자 |
+| Sodium Extra | Features that shouldn't be in Sodium. | Sodium에 들어가기 어려운 기능들. | Sodium에는 들어가면 안 될 기능들. | 원문의 농담 |
+| Fzzy Config | Context Menu | 상황에 맞는 메뉴 | 우클릭 메뉴 | 직역 |
+| More Industrial Foregoing Addons | 탭 이름 | Industrial Foregoing 추가 애드온 | More Industrial Foregoing Addons | 공식 모드명 |
+
 ## 38~39순위
 
 | 모드 | 원문 | 기존 | 수정 | 바꾼 이유 |

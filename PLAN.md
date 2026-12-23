@@ -9,7 +9,17 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
-1~39순위가 끝나 단계 D를 마쳤어요. 다음은 단계 E의 40순위 클라이언트 설정 UI예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+1~40순위가 끝났어요. 다음은 마지막 41순위 건축·장식 대량 변형이에요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+
+## 재검수 40순위 · 클라이언트 설정 UI
+
+- [x] FancyMenu 편집기: 용어와 말투를 통일하고 언어 1,441키 수정.
+- [x] Sodium Extra·Iris·Fzzy Config 등 설정 화면 모드: 언어 144키 수정.
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 7파일 선택 적용.
+- [ ] 게임 화면 확인(비디오 설정의 Sodium Extra 항목, Iris 셰이더 팩 화면, FancyMenu 편집기의 긴 이름).
+- [ ] 다음 배포판에 포함.
+
+재검수 보고: [클라이언트 설정 UI](versions/8.1/reports/quality_rereview_client_ui.md).
 
 ## 재검수 38~39순위 · SecurityCraft·Supplementaries, 생물 군계·구조물·몹
 
