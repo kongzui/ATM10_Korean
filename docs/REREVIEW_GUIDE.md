@@ -158,6 +158,8 @@
 
 1. 수정본을 `--write-output`으로 반영하고 `scope.json`의 `status`를 `completed`로 바꿔요. 안 바꾸면 검증이
    `기준 output과 검증 해시가 달라요`로 멈춰요. 예전 계열 수정본에 같은 키가 있으면 새 값으로 맞춰요.
+   퀘스트 반영 도구는 범위에 든 챕터의 숨은 라이선스 문구를 표준 문구로 바꿔요. 예전 계열에 다른 문구가 있으면 누적 검증이
+   멈추니, 그 값을 새 수정본에도 적어요.
 2. 검증을 동시에 돌려요. 이 컴퓨터에 `temp/rereview/fastverify.py`가 있으면 같은 검사를 더 빨리 끝내요.
 
    ```powershell
@@ -170,6 +172,8 @@
 
 3. 자바가 꺼져 있는지 확인해요. 켜져 있으면 적용을 미루고 보고해요.
 4. 게임 파일이 직전 커밋의 산출물과 같은지 봐요. 퀘스트 언어가 게임에서 `ko_kr.snbt_merged`로 합쳐졌으면 내용으로 비교해요.
+   이 컴퓨터에서는 적용한 뒤 6번의 갱신 도구 대신 `temp/rereview/post_refresh.py <직전 배포 산출물> <적용 결과 JSON>`을 돌리면
+   적용 직전 상태를 되살려 같은 검사를 해 줘요.
 5. `python scripts/apply_translations.py --dry-run --path <경로>...`로 대상을 확인하고 `--dry-run`을 빼고 적용해요.
    결과의 `unexpected_changes`가 비어 있어야 해요. 백업은 `temp/backups/`에 생겨요.
 6. 결과 JSON으로 `python scripts/refresh_route_audits.py <파일>`을 돌리고, 저장소와 게임 파일을 바이트로 비교해요.
@@ -177,7 +181,7 @@
 8. 용어집, [모드 현황](MOD_STATUS.md), [PLAN](../PLAN.md)을 갱신하고 커밋·push해요. 끝난 보고서는 `docs/done/rereview/`에 넣어요.
 
 처음부터 있던 오류라 새 문제로 착각하지 않아도 되는 것: `productivebees_family.verify_languages`의 `modularbees` 키 순서 1건,
-`mcw-trapdoors` JAR의 `ko_kr.json` 문법 오류(`pack.mcmeta`의 `filter`로 가려 두었으니 지우지 않아요), 8.1에서 실패하는 7.1용 검증기(`verify_common_ui.py`와 AE2 전용 3개).
+`mcw-trapdoors` JAR의 `ko_kr.json` 문법 오류(`pack.mcmeta`의 `filter`로 가려 두었으니 지우지 않아요), 8.1에서 실패하는 7.1용 검증기(`verify_common_ui.py`와 AE2 전용 3개. 누적 검증이 같은 내용을 보므로 고치지 않아요).
 
 ## 8. 배포판 만들기
 

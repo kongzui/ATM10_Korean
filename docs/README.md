@@ -12,7 +12,7 @@
 | 어떤 모드가 어디에 속하는지, 예전에 무엇을 고쳤는지 | [모드 현황](MOD_STATUS.md) |
 | 번역을 다시 다듬기 | [재검수 안내서](REREVIEW_GUIDE.md), 워커용 [지시문](REREVIEW_WORKER_BRIEF.md) |
 | 새 ATM10 버전에 맞추기 | [버전업 안내서](VERSION_UPGRADE_GUIDE.md) |
-| 기능·표시 오류 점검 결과와 고칠 후보 | [전체 점검 보고서](FINAL_AUDIT_REPORT.md) |
+| 재검수 뒤의 기능·표시 오류 점검 결과(끝남) | [전체 점검 보고서](done/reports/8.1/final_audit.md) |
 | 바꾼 이름을 되돌릴지 고르기 | [되돌릴 만한 이름](REVERT_CANDIDATES.md) |
 | 코드에 박힌 영어를 왜 두었는지 | [보조 번역 문서](AUXILIARY_TRANSLATION_SCRIPTS.md) |
 | 단축키 옮기기 | [단축키 이전 안내](KEYBIND_MIGRATION.md) |

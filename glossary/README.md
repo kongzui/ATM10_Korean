@@ -275,6 +275,8 @@
 | Waypoint Label | 라벨 | 지도 UI 용어 | 지도·탐색 모드 | 확정 | 바닐라 아이템 `이름표`와 구분 |
 | Global Waypoint | 전역 웨이포인트 | 지도 UI 용어 | JourneyMap | 확정 | JourneyMap 안의 다수 표기. Waystones의 `전체 공개 웨이스톤`과는 모드별로 구분 |
 | Ambient Creature | 환경 생물 | 지도 UI 용어 | JourneyMap | 확정 | 박쥐 같은 분류. `주변 생물`은 가까이 있는 생물로 읽혀 쓰지 않음 |
+| ~ Fortified Village | ~ 요새 마을 | 이름 | Explorer's Compass | 확정 | 구조물 모드의 이름과 통일. `요새화된 ~ 마을` X |
+| Savanna Native American Village | 사바나 원주민 마을 | 이름 | Explorer's Compass | 확정 | 구조물 모드의 이름과 통일. `사바나 아메리카 원주민 마을` X |
 
 #### 장신구(Curios)
 
@@ -284,6 +286,7 @@
 | Cosmetic | 치장용 | Curios 슬롯 용어 | Curios 및 직접 연동 콘텐츠 | 확정 | 실제 효과가 없는 외형 전용 슬롯을 뜻함 |
 | Charm | 부적 | Curios 슬롯 유형 | Curios 및 직접 연동 콘텐츠 | 확정 | 별도 `Talisman` 슬롯과 구분 |
 | Talisman | 탈리스만 | Curios 슬롯 유형 | Curios 및 직접 연동 콘텐츠 | 확정 | `Charm`의 `부적`과 이름이 충돌하지 않게 함 |
+| Crafting on a Stick | 휴대용 작업대 | 이름 | Curios 슬롯 | 확정 | 베틀·모루도 넣는 칸이라 제작대만으로는 좁음. `휴대용 제작대` X |
 
 #### 가이드북(GuideME·Patchouli·Modonomicon)
 
@@ -354,6 +357,11 @@
 | Buffer A~D / Image / iChannel | 원문 유지 | 셰이더 용어 | FancyMenu | 확정 | 셰이더 코드에 쓰는 이름 |
 | Enabled·On / Disabled·Off (설정 값) | 켜짐 / 꺼짐 | 설정 값 | 클라이언트 설정 UI | 확정 | 레이아웃 상태는 `활성화됨`, `비활성화됨` |
 | Context Menu | 우클릭 메뉴 / 컨텍스트 메뉴 | UI 용어 | Fzzy Config / FancyMenu | 확정 | FancyMenu는 마우스를 올려도 열려서 `컨텍스트 메뉴` |
+| On Death / On Jump | 죽었을 때 / 점프할 때 | 이름 | FancyMenu | 확정 | 리스너가 언제 실행되는지 보이게. `죽음 / 점프` X |
+| Kill-Switch | 긴급 차단 | 이름 | FancyMenu | 확정 | 음역. `킬 스위치` X |
+| Distance Smoothing | 간격 균일화 | 이름 | FancyMenu | 확정 | 간격을 똑같이 맞추는 기능. `거리 부드럽게 하기` X |
+| Titanic (UI 배율) | 타이탄급 | 이름 | FancyMenu | 확정 | 다른 단계 `초거대`와 헷갈림. `초거대급` X |
+| Toggle Shaders | 셰이더 켜기/끄기 | 이름 | Iris | 확정 | 다른 셰이더로 바꾼다는 뜻으로 읽힘. `셰이더 전환` X |
 
 #### 팩 공통 퀘스트와 추가 콘텐츠
 
@@ -468,7 +476,7 @@
 | Pickup Upgrade | 줍기 업그레이드 | 아이템·블록명 | Sophisticated Backpacks 및 관련 모드 | 확정 | `[기능명] 업그레이드` 형식 사용 |
 | Advanced Pickup Upgrade | 고급 줍기 업그레이드 | 아이템·블록명 | Sophisticated Backpacks 및 관련 모드 | 확정 | `고급 줍기 기능`은 사용하지 않음 |
 | Limited Barrel | 제한된 통 | 블록명 | Sophisticated Storage | 확정 | 설정 이름도 아이템 이름과 같게 씀 |
-| Upgrade Base | 업그레이드 베이스 | 아이템명 | Sophisticated Backpacks·Storage, Silent Gear | 확정 | 2026-12-22 `업그레이드 기반 부품`에서 변경. `마법 부여 베이스`와 같은 표기 |
+| Upgrade Base | 업그레이드 베이스 | 아이템명 | Sophisticated Backpacks·Storage, Silent Gear, Productive 계열 | 확정 | 2026-12-22 `업그레이드 기반 부품`에서 변경. `마법 부여 베이스`와 같은 표기 |
 | Storage Link / Storage Connector | 저장소 링크 / 저장소 커넥터 | 블록명 | Sophisticated Storage | 확정 | 2026-12-22 사용자 결정. 링크는 떨어진 저장소를 제어기에 무선으로 잇고, 커넥터는 저장소 사이 빈틈을 이어 줌. 둘 다 `연결기`로 옮기면 구분되지 않음 |
 | Accent·Trim / Main (통·상자·배낭 부위) | 테두리 / 본체 | UI 용어 | Sophisticated 계열 | 확정 | `장식 테이블`의 `장식`과 구분 |
 | Swap (도구·무기) | 교체 | 기능 용어 | Sophisticated Backpacks | 확정 | 도구 교체 업그레이드의 버튼·키 이름도 `전환`이 아니라 `교체` |
@@ -477,6 +485,8 @@
 | Armory Cabinet | 장비 보관함 | 블록명 | Functional Storage | 확정 | Jade 표시 이름도 같게 씀 |
 | Puller / Pusher Upgrade | 가져오기 / 내보내기 업그레이드 | 아이템명 | Functional Storage와 퀘스트 | 확정 | 서랍 기준. 방향이 거꾸로 읽히는 `꺼내기`, `넣기` X |
 | Configuration Tool | 설정 도구 | 아이템명 | Functional Storage와 퀘스트 | 확정 | 이 도구의 `설정 모드`와 맞춤. `구성 도구` X |
+| Restock Upgrade | 재입고 업그레이드 | 이름 | Sophisticated 계열 | 확정 | 다른 업그레이드와 구분. `넣기 기능(모드 원래 이름)` X |
+| Storage Controller | 저장소 제어기 | 블록명 | Functional Storage, Sophisticated Storage와 퀘스트 | 확정 | 2026-12-23 Functional Storage의 `저장소 컨트롤러`에서 통일. 다른 모드의 Controller도 대부분 `제어기`이고, Refined Storage·Draconic·Flux Networks·Dyson Cube만 `컨트롤러` |
 
 #### Silent Gear 계열
 
@@ -488,6 +498,9 @@
 | Crude / Super / Paint Mixer | 조잡한 / 슈퍼 / 페인트 혼합기 | 블록명 | Silent Gear | 확정 | `믹서` X |
 | Harvest Tools (장비 유형) | 채굴 도구 | UI 용어 | Silent Gear | 확정 | 곡괭이·삽·도끼 묶음. `수확 도구` X |
 | Tool Rod / Binding / Lining | 도구 자루 / 결속재 / 안감 | 부품명 | Silent Gear와 주조 연동 | 확정 | 재료 막대인 `철 막대기`와 구분 |
+| Leather Scrap | 가죽 자투리 | 이름 | Silent Gear | 확정 | 우리말이 자연스러움. `가죽 스크랩` X |
+| Fishing Reel and Hook | 낚시 릴과 바늘 | 이름 | Silent Gear | 확정 | 낚시 용어. `낚시 릴 및 갈고리` X |
+| Ring Shank | 반지 몸통 | 이름 | Silent Gear | 확정 | 음역이라 뜻이 안 보임. `반지 생크` X |
 
 #### Apotheosis 계열·Gateways
 
@@ -498,6 +511,7 @@
 | Affix / Invader | 어픽스 / 침략자 | 기술 용어·몹 분류 | Apotheosis 계열 | 확정 | Invader는 바닐라 Raider(`습격자`)와 다른 우두머리 몹 |
 | World Tier | 월드 티어 | 기술 용어 | Apotheosis와 Gateways | 확정 | 굳은 고유 시스템명. 일반 Tier의 `등급`과 구분 |
 | Honeyed Archer / Undead Knight / Withering Archer | 꿀범벅 궁수 / 언데드 기사 / 시듦의 궁수 | 몹 이름 | Apotheosis 정예 몹 | 확정 | |
+| Tome of Legplates | 레깅스의 서 | 이름 | Apothic Enchanting | 확정 | 바닐라 부위 이름은 레깅스. `각반의 서` X |
 
 #### Allthemodium·ATM 광물
 
@@ -631,6 +645,7 @@
 | Port(멀티블록) | 포트 | UI·구조 용어 | Immersive Engineering과 퀘스트 | 확정 | Connection은 `연결부` |
 | Machinist / Structural Engineer / Outfitter | 기계공 / 구조 공학자 / 의상 제작자 | 주민 직업 | Immersive Engineering과 퀘스트 | 확정 | |
 | Commando / Fusilier / Bulwark | 코만도 / 퓨질리어 / 불워크 | 몹 이름 | Immersive Engineering과 퀘스트 | 확정 | |
+| HV·MV·LV Wire Connector | HV·MV·LV 전선 연결기 | 이름 | Immersive Engineering | 확정 | 전선 코일·축전기 이름과 통일. `고압·중압·저압 전선 연결기` X |
 
 #### PneumaticCraft
 
@@ -646,6 +661,7 @@
 | Jump / Label / Standby / Wait | 이동 / 라벨 / 대기 모드 / 대기 | 퍼즐 조각 이름 | PneumaticCraft | 확정 | `도약`, `레이블` X |
 | Push / Pull (면 설정) | 내보내기 / 가져오기 | UI 용어 | PneumaticCraft 스마트 상자 | 확정 | |
 | Pressure Mechanic | 압력 정비공 | 주민 직업 | PneumaticCraft | 확정 | `기계공`(Machinist)과 구분 |
+| Air Grate Tube Module | 송풍구 튜브 모듈 | 이름 | PneumaticCraft | 확정 | 소리만 옮겨 기능이 안 보임. `에어 그레이트 튜브 모듈` X |
 
 #### Industrial Foregoing
 
@@ -657,6 +673,7 @@
 | Infinity Backpack / Hammer / Nuke | 인피니티 배낭 / 망치 / 핵폭탄 | 도구 이름 | Industrial Foregoing과 퀘스트 | 확정 | |
 | Poor / Epic (인피니티 도구 등급) | 조악 / 영웅 | 등급 이름 | Industrial Foregoing과 퀘스트 | 확정 | Pity 기계 이름은 `조악한 ~` |
 | Bioreactor / Mycelial Reactor | 생물 반응기 / 균사 반응기 | 기계명 | Industrial Foregoing과 퀘스트 | 확정 | 발전용 Reactor의 `원자로`, `반응로`와 구분 |
+| Splitting Conveyor Upgrade | 분배 컨베이어 업그레이드 | 이름 | Industrial Foregoing | 확정 | 아이템을 나눠 보내는 기능. `분할 컨베이어 업그레이드` X |
 
 #### Oritech
 
@@ -668,6 +685,12 @@
 | Raw Silicon / Raw Biopolymer | 실리콘 원료 / 바이오폴리머 원료 | 아이템 이름 | Oritech와 퀘스트 | 확정 | 광석이 아니라서 `원석`을 쓰지 않음 |
 | Dubious Container | 수상한 용기 | 블록 이름 | Oritech와 퀘스트 | 확정 | `두비오스 용기` X |
 | Hyper Enchanting | 초월 마법 부여 | 기능 이름 | Oritech | 확정 | `하이퍼` X |
+| Elite / Ultimate Machine Core | 엘리트 / 궁극 기계 코어 | 이름 | Oritech | 확정 | 다른 모드의 등급 이름과 통일. `정예 / 최종 기계 핵` X |
+| Energy Transmission Pole | 송전 전봇대 | 이름 | Oritech | 확정 | 짧게. `전력 전송 전봇대` X |
+| Boring Nukes (설정) | 얌전한 핵폭발 | 이름 | Oritech | 확정 | 폭발을 약하게 하는 설정. `지루한 핵무기` X |
+| Flash Steps (증강) | 순보 | 이름 | Oritech | 확정 | 순간적으로 빠르게 움직이는 효과. `플래시 단계` X |
+| Ore Vision (증강) | 광석 투시 | 이름 | Oritech | 확정 | `비전`이 다른 뜻으로 읽힘. `광석 비전` X |
+| Psionic Strikes (증강) | 사이오닉 일격 | 이름 | Oritech | 확정 | Strike의 느낌을 살림. `사이오닉 공격` X |
 
 #### Integrated Dynamics 계열
 
@@ -691,6 +714,9 @@
 | Reader / Writer | 판독기 / 작성기 | 부품 이름 | Integrated Dynamics 계열 | 확정 | |
 | Expose (값·제작법) | 제공 | 기술 용어 | Integrated Dynamics 계열 | 확정 | `노출` X |
 | Modulus / Predicate | 나머지 / 술어 | 연산자 용어 | Integrated Dynamics 계열 | 확정 | |
+| Menril Log | 멘릴나무 원목 | 이름 | Integrated Dynamics | 확정 | 바닐라 `참나무 원목`과 같은 형식. `멘릴 원목` X |
+| Enriched Menril Log | 농축된 멘릴나무 원목 | 이름 | Integrated Dynamics | 확정 | 튼튼한 게 아니라 수지가 많은 원목. `강화된 멘릴 원목` X |
+| Extra-Dimensional Reader | 초차원 판독기 | 이름 | Integrated Dynamics | 확정 | `추가`는 하나 더라는 뜻으로 읽힘. `추가 차원 판독기` X |
 
 #### Just Dire Things
 
@@ -701,6 +727,7 @@
 | Upgrade: ~ / Template: ~ | 업그레이드: ~ / 형판: ~ | 아이템명 | Just Dire Things | 확정 | 원문 형식을 따름. 문장 속에서는 `지진 업그레이드`, `페리코어 형판` |
 | Drops Teleporter / Tree Feller / Step Assist | 전리품 텔레포트 / 벌목 / 자동 오르기 | 능력명 | Just Dire Things와 퀘스트 | 확정 | 동작 문장은 `순간이동합니다` |
 | Portal Gun / Portal Fluid | 포털 건 / 포털 유체 | 아이템·유체명 | Just Dire Things와 퀘스트 | 확정 | 바닐라 `차원문`과 다른 모드 고유 포털 |
+| Upgrade: Blank | 업그레이드: 비어 있음 | 이름 | Just Dire Things | 확정 | 원문 형식. `빈 업그레이드` X |
 
 #### 기계·물류 소형 모드
 
@@ -723,6 +750,9 @@
 | Label Accessor | 라벨 접근기 | 아이템 이름 | Transfer Labels와 퀘스트 | 확정 | 모드명 Transfer Labels는 원문 유지 |
 | Rail Ejector / Ray Receiver Controller | EM 레일 사출기 컨트롤러 / 광선 수신기 컨트롤러 | 기계명 | Dyson Cube Project | 확정 | |
 | Rights / Matrix / Frequency / Warp | 권한 / 매트릭스 / 주파수 / 통과 | UI 용어 | MFFS 화면과 위키 | 확정 | |
+| Colorizer | 색상 변경기 | 이름 | Steve's Carts | 확정 | 음역. `컬러라이저` X |
+| Flare / Flare Rod | 조명탄 / 조명탄 막대기 | 이름 | XyCraft | 확정 | 눈을 멀게 하는 무기로 읽힘. `섬광탄 / 섬광 막대` X |
+| Squish | 찌그러뜨리기 | 이름 | Building Gadgets 2 | 확정 | 크기를 줄이는 기능으로 읽힘. `축소` X |
 
 #### RFTools·Railcraft·Actually Additions·CC: Tweaked
 
@@ -739,6 +769,11 @@
 | Redstone Relay | 레드스톤 릴레이 | 블록 이름 | CC: Tweaked, Redstone Pen | 확정 | `레드스톤 중계기`는 바닐라 Repeater |
 | Augment (Actually Additions) | 증강 | 아이템 이름 | Actually Additions | 확정 | Upgrade가 아님 |
 | Void Crystal | 공허 수정 | 재료 이름 | Actually Additions, Cataclysm | 확정 | `보이드 수정` X |
+| Logbook | 방문 기록부 | 이름 | Railcraft | 확정 | 근처에 온 플레이어를 적는 블록. `항공 일지` X |
+| Charge Wire Spool | 충전 전선 타래 | 이름 | Railcraft | 확정 | 음역. `충전 와이어 스풀` X |
+| Phantom Booster | 범위 증폭기 | 이름 | Actually Additions | 확정 | 기능이 보이게. `팬텀 부스터` X |
+| Crafting Table On A Stick | 막대기에 꽂은 제작대 | 이름 | Actually Additions | 확정 | 원문의 농담을 살림. `막대형 제작대` X |
+| Drill ~ Augment | 드릴 ~ 증강 | 이름 | Actually Additions | 확정 | 원문이 Upgrade가 아님. `드릴 ~ 업그레이드` X |
 
 ### 마법
 
@@ -764,6 +799,11 @@
 | Summoning Sickness | 소환 후유증 | 효과명 | Ars Nouveau 계열 | 확정 | `소환 질병` X |
 | Archwood Log | 아크우드 원목 | 블록명 | Ars Nouveau 계열 | 확정 | `통나무` X |
 | Contingency / Subform / Anima | 조건부 발동 / 하위 형태 / 아니마 | 마법 용어 | Sauce(Ars Nouveau 연동) | 확정 | 주문 속성은 Ars Nouveau 표기를 따름 |
+| Ashguard's ~ | 재 수호자의 ~ | 이름 | Ars Nouveau 계열 | 확정 | 뜻이 있는 이름. `애시가드의 ~` X |
+| Geomancer's ~ | 대지술사의 ~ | 이름 | Ars Nouveau 계열 | 확정 | 점을 치는 직업이 아님. `흙점술사의 ~` X |
+| Cindermancer ~ | 잿불술사의 ~ | 이름 | Ars Nouveau 계열 | 확정 | 뜻이 있는 이름. `신더맨서 ~` X |
+| Source Relay: Depositor | 마나 전달체: 공급형 | 이름 | Ars Nouveau 계열 | 확정 | 뿌리는 게 아니라 채워 줌. `마나 전달체: 살포형` X |
+| ~: Basketweave | ~: 바구니 무늬 | 이름 | Ars Nouveau 계열 | 확정 | 천이 아니라 바구니를 엮은 무늬. `~: 직물직조` X |
 
 #### Iron's Spells 계열
 
@@ -779,6 +819,9 @@
 | Oakskin / Rend / Recall | 참나무 피부 / 방어력 감소 / 귀환 | 주문·효과명 | Iron's Spells 계열 | 확정 | `오크 가죽` X |
 | Class (주문) / Focus Material | 학파 / 집중 재료 | 기술 용어 | Iron's Spells 퀘스트 | 확정 | `클래스` X |
 | Pocket Dimension / Portal Frame | 주머니 차원 / 차원문 틀 | 이름 | Iron's Spells 계열 | 확정 | |
+| Shadow-Walker ~ | 그림자 보행자의 ~ | 이름 | Iron's Spells | 확정 | 행인은 지나가는 사람. `그림자 행인의 ~` X |
+| Conjurer's Talisman | 소환술사의 탈리스만 | 이름 | Iron's Spells | 확정 | 다른 이름과 통일. `소환사의 부적` X |
+| Staff of the Nines | 아홉의 지팡이 | 이름 | Iron's Spells | 확정 | 구인 광고로 읽힘. `구인의 지팡이` X |
 
 #### Occultism
 
@@ -809,6 +852,8 @@
 | Mercury / Sulfur / Salt / Niter (Theurgy) | 수은 / 유황 / 소금 / 초석 | 재료명 | Theurgy와 퀘스트 | 확정 | `머큐리`, `황` X |
 | Source / Target / Result Pedestal | 재구성 원료 / 대상 / 결과 받침대 | 블록 이름 | Theurgy와 퀘스트 | 확정 | Ars Nouveau의 Source `마나`와 다름 |
 | Strata / Minerals (Theurgy) | 지층 / 광물 | 재료 분류 | Theurgy와 퀘스트 | 확정 | |
+| Mercurial Wand | 수은 지팡이 | 이름 | Theurgy | 확정 | 음역이라 뜻이 안 보임. `머큐리얼 지팡이` X |
+| Reformation Source Pedestal | 재구성 원료 받침대 | 이름 | Theurgy | 확정 | 복제할 재료를 올리는 곳. `재구성 근원 받침대` X |
 
 #### Mahou Tsukai
 
@@ -820,6 +865,10 @@
 | The Ripper / Nobu / Black Keys | 리퍼 / 노부 / 흑건 | 무기 이름 | Mahou Tsukai와 퀘스트 | 확정 | |
 | Spell Cloth | 주문 천 | 아이템 이름 | Mahou Tsukai와 퀘스트 | 확정 | Ars Nouveau의 Parchment `양피지`와 다름 |
 | Ley Point / Smite (Mahou Tsukai) | 지맥점 / 징벌 | 마법 용어 | Mahou Tsukai | 확정 | 바닐라 마법 부여 Smite는 `강타` |
+| Crimson Black Keys of Proximity Projection | 근접 투영의 진홍빛 흑건 | 이름 | Mahou Tsukai | 확정 | 열쇠가 아니라 던지는 검. `근접 투영의 적흑 열쇠` X |
+| Mandated Funbook | 강제 재미 책 | 이름 | Mahou Tsukai | 확정 | 농담이 안 통하는 음역. `필수 펀북` X |
+| Probability Alter | 확률 변경 | 이름 | Mahou Tsukai | 확정 | 무엇을 바꾸는지 안 맞음. `확률 전환(모드 원래 이름)` X |
+| Wall Stick | 벽 붙기 | 이름 | Mahou Tsukai | 확정 | 막대가 아니라 벽에 붙는 효과. `벽봉` X |
 
 #### 기타 마법(Forbidden & Arcanus·EvilCraft·Nature's Aura·Roots Classic)
 
@@ -835,6 +884,15 @@
 | Ender Crate | 엔더 궤짝 | 블록 이름 | Nature's Aura와 퀘스트 | 확정 | 바닐라 `엔더 상자`와 구분 |
 | Hopper Enhancement | 호퍼 강화기 | 블록 이름 | Nature's Aura | 확정 | Upgrade가 아님 |
 | Pestle / Mortar | 절굿공이 / 절구 | 도구 이름 | Roots Classic과 퀘스트 | 확정 | `막자` X |
+| Gilded Chiseled Polished Darkstone | 금박을 입힌 조각된 윤나는 다크스톤 | 이름 | Forbidden & Arcanus | 확정 | 뜻은 분명하지만 이름이 길어짐. `금박 조각된 광택 다크스톤` X |
+| Crimson Stone | 진홍빛 돌 | 이름 | Forbidden & Arcanus | 확정 | 바닐라의 `진홍빛`과 통일. `크림슨 돌` X |
+| Vein Sword | 핏줄 검 | 이름 | EvilCraft | 확정 | 피를 다루는 모드의 혈관. `광맥 검` X |
+| Sceptre of Thunder | 천둥의 지팡이 | 이름 | EvilCraft | 확정 | `홀`은 낯선 말. `천둥의 홀` X |
+| Spectral Glasses | 영체 안경 | 이름 | EvilCraft | 확정 | 음역이라 뜻이 안 보임. `스펙트럴 안경` X |
+| Vengeance Focus | 복수의 포커스 | 이름 | EvilCraft | 확정 | 여러 개(복수)라는 뜻으로 읽힘. `복수 집중기` X |
+| Swamp Homi | 늪의 친구 | 이름 | Nature's Aura | 확정 | 농기구로 읽힘. `늪의 호미` X |
+| Eye of the Blaze | 블레이즈의 눈 | 이름 | Nature's Aura | 확정 | 블레이즈가 있는 네더 요새를 찾는 눈. `불꽃의 눈` X |
+| Token of Undying Friendship | 불사의 우정 토큰 | 이름 | Nature's Aura | 확정 | 바닐라 `불사의 토템`과 같은 말. `죽지 않는 우정의 토큰` X |
 
 #### Neo Vitae
 
@@ -867,6 +925,8 @@
 | Vitaemancy / Vitaemancer | Vitaemancy / Vitaemancy 시전자 | 고유 마법 이름 | Neo Vitae와 퀘스트 | 확정 | `생명술`, `생명술사`, 홀로 쓴 `술사` X |
 | Tier (제단) | N등급 | 등급 | Neo Vitae와 퀘스트 | 확정 | `등급 3` X. 로마 숫자는 원문대로 `등급 III` |
 | Base (연금술진 재료) | 기초 재료 | 기술 용어 | Neo Vitae | 확정 | `바탕` X |
+| Crippled Arm | 못 쓰는 팔 | 이름 | Neo Vitae | 확정 | 보조 손이 아예 막히는 효과. `불편한 팔` X |
+| Storm Trooper | 스톰트루퍼 | 이름 | Neo Vitae | 확정 | 총을 못 맞히는 영화 속 병사 농담. `돌격병` X |
 
 ### 탐험·차원·몹
 
@@ -929,6 +989,7 @@
 | Tidal ~ / Chitin Claw | 해일 ~ / 키틴 발톱 | 장비 이름 | Cataclysm과 퀘스트 | 확정 | `타이달`, `클로` X |
 | Meat Shredder / The Immolator / Black Steel Targe | 고기 분쇄기 / 불사르는 자 / 흑강 원형 방패 | 장비 이름 | Cataclysm과 퀘스트 | 확정 | |
 | Coral Golem / Frosted Prison | 산호 골렘 / 서리 감옥 | 몹·구조물 이름 | Cataclysm과 퀘스트 | 확정 | |
+| Tidal Claws | 해일 발톱 | 이름 | L_Ender's Cataclysm | 확정 | 뜻 번역. `타이달 클로` X |
 
 #### 생물 군계·구조물·몹
 
@@ -942,6 +1003,10 @@
 | Stronghold 변형 | 요새 (네더) | 구조물명 | Repurposed Structures | 확정 | Nether Fortress의 `네더 요새`와 구분 |
 | Desert Temple Mimic | 가짜 사막 피라미드 | 구조물명 | Towns and Towers | 확정 | 사막 피라미드를 흉내 낸 함정 구조물 |
 | 창작 고유명 구조물 | 음역(카이라 성채, 키세기 성소, 쏜본 탑) | 표기 규칙 | When Dungeons Arise 등 | 확정 | 이름 짓기 순서 4단계. 뜻을 확인할 수 없는 이름(쿼터 전초기지 등)은 새로 짓지 않고 유지 |
+| Water Silk | 해캄 | 이름 | BWG | 확정 | 한국어 이름이 있음. `물실크` X |
+| Weeping Milkcap | 배젖버섯 | 이름 | BWG | 확정 | 한국어 이름이 있음. `눈물젖버섯` X |
+| Infested Temple | 벌레 들끓는 사원 | 이름 | When Dungeons Arise | 확정 | 나침반 이름과 통일. `감염된 사원` X |
+| Mining System | 광산 시설 | 이름 | When Dungeons Arise | 확정 | 나침반 이름과 통일. `채굴 시설` X |
 
 #### Ad Astra
 
@@ -1015,6 +1080,10 @@
 | Rhubarb / Arrowroot / Sunchoke | 루바브 / 애로루트 / 돼지감자 | 작물 이름 | Pam's HarvestCraft 2, Theurgy | 확정 | `대황`, `화살뿌리` X |
 | Candy Cane / Picket Fence | 사탕 지팡이 / 말뚝형 울타리 | 아이템·블록 이름 | Merrymaking, Aether, Macaw's | 확정 | |
 | Garland / Stocking | 가랜드 / 크리스마스 양말 | 장식 이름 | Merrymaking, Macaw's Holidays | 확정 | `화환`, `긴 양말` X. Wreath는 `리스` |
+| Noodle Soup | 국수 | 이름 | Farmer's Delight | 확정 | 특정 요리 이름이 아님. `우동(모드 원래 이름)` X |
+| Mutton Wrap | 양고기 랩 | 이름 | Farmer's Delight | 확정 | 원문과 다른 요리. `케밥(모드 원래 이름)` X |
+| Rice Bale | 벼 묶음 | 이름 | Farmer's Delight | 확정 | 짚이 아니라 벼를 묶은 블록. `볏짚 더미(모드 원래 이름)` X |
+| Heating Unit | 가열 장치 | 이름 | Cooking for Blockheads | 확정 | 방이 아니라 조리 기구를 데움. `난방 장치(모드 원래 이름)` X |
 
 #### MineColonies 계열
 
@@ -1027,6 +1096,12 @@
 | Gatehouse / Stable / Barracks | 관문 / 마구간 / 군사 기지 | 건물 이름 | MineColonies | 확정 | `누대` X |
 | Level (주민·건물) | 단계 | 기술 용어 | MineColonies | 확정 | `Tier`는 `등급` |
 | Blueprint / Build Tool | 설계도 / 건축 도구 | 기술 용어 | Structurize, MineColonies | 확정 | |
+| ~ Teleport Scroll | ~ 텔레포트 스크롤 | 이름 | MineColonies | 확정 | 용어 통일. `~ 순간이동 스크롤(모드 원래 이름)` X |
+| Captain of the Guard | 경비대장 | 이름 | MineColonies | 확정 | 자연스러운 직함. `경비 장교(모드 원래 이름)` X |
+| Provost | 헌병대장 | 이름 | MineColonies | 확정 | 원문과 뜻이 다름. `진검승부(모드 원래 이름)` X |
+| Indefatigability | 강철 체력 | 이름 | MineColonies | 확정 | 지치지 않는다는 뜻. `불멸(모드 원래 이름)` X |
+| Gourmand | 식도락 | 이름 | MineColonies | 확정 | 나쁜 뜻으로 읽힘. `식탐(모드 원래 이름)` X |
+| Squash Soup | 땅콩호박 수프 | 이름 | MineColonies | 확정 | 바닐라 호박이 아님. `호박 스프(모드 원래 이름)` X |
 
 ### 건축·장식·생활
 
@@ -1042,6 +1117,12 @@
 | Passcode-protected ~ | 암호로 보호된 ~ | 이름 규칙 | SecurityCraft | 확정 | |
 | Allowlist / Denylist Module | 허용 목록 / 차단 목록 모듈 | 아이템 이름 | SecurityCraft | 확정 | |
 | Remote Access Tool | 원격 제어기 | 아이템 이름 | SecurityCraft | 확정 | `원격 접속기` X |
+| Cage Trap | 철창 함정 | 이름 | SecurityCraft | 확정 | 사람을 가두는 함정. `새장 덫` X |
+| Panic Button | 비상 버튼 | 이름 | SecurityCraft | 확정 | 음역. `패닉 버튼` X |
+| Codebreaker | 암호 해독기 | 이름 | SecurityCraft | 확정 | 음역. `코드브레이커` X |
+| Incognito Mask | 익명 마스크 | 이름 | SecurityCraft | 확정 | 원문에 없는 영어. `시크릿 마스크` X |
+| Portable Tune Player | 휴대용 멜로디 재생기 | 이름 | SecurityCraft | 확정 | 직역. `휴대용 음정 플레이어` X |
+| ~ Security Sea Boat | ~ 해상 보안 보트 | 이름 | SecurityCraft | 확정 | 직역. `~ 보안 바다 보트` X |
 
 #### Supplementaries·Amendments
 
@@ -1051,6 +1132,13 @@
 | Urn / Jar | 단지 / 유리병 | 블록 이름 | Supplementaries | 확정 | `항아리` X |
 | Overencumbered | 과적 | 효과 이름 | Supplementaries | 확정 | 기계 `과부하`와 구분 |
 | Fire Pit | 화로대 | 블록 이름 | Supplementaries, Additional Lights | 확정 | `화덕` X |
+| Doormat | 현관 매트 | 이름 | Supplementaries | 확정 | 낯선 말. `구두 흙털개` X |
+| Daub | 흙반죽 | 이름 | Supplementaries | 확정 | 회가 아니라 흙과 짚. `회반죽` X |
+| Wicker Fence | 고리버들 울타리 | 이름 | Supplementaries | 확정 | 설명식 이름. `가지로 만든 울타리` X |
+| Confetti Popper | 색종이 폭죽 | 이름 | Supplementaries | 확정 | 뜻을 알 수 없음. `미니콘 폭죽` X |
+| Slice Map | 단면 지도 | 이름 | Supplementaries | 확정 | 음역. `슬라이스 맵` X |
+| Wall Lantern | 벽 랜턴 | 이름 | Amendments | 확정 | 바닐라 `랜턴`. `벽등` X |
+| Double Cake | 2단 케이크 | 이름 | Amendments | 확정 | 직역. `겹 케이크` X |
 
 #### BiblioCraft 계열
 
@@ -1071,6 +1159,13 @@
 | Door Print / Trapdoor Print | 문 도안 / 다락문 도안 | 제작 재료 이름 | Macaw's Doors, Trapdoors | 확정 | `양식` X |
 | Covered Desk | 옆판 책상 | 가구 이름 | Macaw's Furniture | 확정 | 양옆이 판으로 막힌 책상. `덮개형 책상` X |
 | Paving / Paneling | 포장재 / 판벽 | 블록 이름 | Macaw's Paths, Rechiseled / Chisel | 확정 | Panel은 `패널` |
+| Framing Saw Pattern | 프레임 절단기 패턴 | 이름 | FramedBlocks | 확정 | AE2 패턴과 비슷한 아이템. `프레임 절단기 형판` X |
+| ~ Stable Horse Door | ~ 말 마구간 문 | 이름 | Macaw's Doors | 확정 | 말 머리 구멍이 있는 문. `~ 마구간 목장형 문` X |
+| ~ Lamp | ~ 램프 | 블록 이름 | 전체 프로젝트 | 확정 | 2026-12-23 Actually Additions·Supplementaries·XyCraft의 `조명`에서 통일. 바닐라 `레드스톤 조명`과 그 변형(Create 장밋빛 석영 조명, Utilitarian 청금석 조명)만 `조명` |
+| ~ Table | ~ 테이블 | 가구 이름 | 가구 모드와 BiblioCraft 계열 | 확정 | 2026-12-23 `탁자`에서 통일. Create의 `탁자보`, `설계도 탁자`는 유지 |
+| ~ Drawer (가구) | ~ 서랍장 | 가구 이름 | Handcrafted, Refurbished Furniture, Macaw's Furniture, Storage Delight | 확정 | 서랍이 달린 가구 한 개. Functional Storage의 저장 블록은 `서랍`, `서랍 조리대`는 유지 |
+| Stone Tile ~ | 돌 타일 ~ | 블록 이름 | Supplementaries, Cataclysm, Rechiseled | 확정 | 2026-12-23 `석재 타일`에서 통일. Neo Vitae의 길 블록은 `석재 벽돌 길`과 짝이라 유지 |
+| Reinforced ~ | 보강된(Chipped) / 강화된(SecurityCraft) / 강화(기계 등급) ~ | 이름 앞말 | 해당 모드 | 확정 | 물건이 달라 일부러 나눔 |
 
 #### 무늬 블록(Chipped·Chisel·Rechiseled)
 
@@ -1082,6 +1177,14 @@
 | Carved / Etched / Layered ~ | 무늬를 새긴 / 선을 새긴 / 층진 ~ | 무늬 이름 | Chipped, Chisel, Rechiseled | 확정 | `에칭`, `층층`, `단층` X |
 | Loded ~ | 자석석 무늬 ~ | 무늬 이름 | Chipped | 확정 | lodestone 그림. `자철석` X |
 | Angry / Sad / Glad / Crying / Duh ~ | 화난 / 슬픈 / 기쁜 / 우는 / 멍한 얼굴 ~ | 무늬 이름 | Chipped | 확정 | 호박과 잭오랜턴에는 `얼굴`을 붙이지 않음 |
+| Angry / Glad / Sad ~ | 화난 / 기쁜 / 슬픈 얼굴 ~ | 이름 | Chipped | 확정 | 얼굴 무늬인지 안 보임. 대신 이름이 길어짐. `화난 / 기쁜 / 슬픈 ~` X |
+| Pointless ~ Trapdoor | 쓸모없는 ~ 다락문 | 이름 | Chipped | 확정 | 가운데가 뚫린 농담용 다락문. `뾰족하지 않은 ~ 다락문` X |
+| Raster ~ | 격자살 ~ | 이름 | Chipped | 확정 | 음역은 뜻이 안 통함. `래스터 ~` X |
+| Tripped ~ | 엇갈린 줄무늬 ~ | 이름 | Chipped | 확정 | 그림에 단차가 없음. `단차형 ~` X |
+| Curly ~ Pillar | 소용돌이 무늬 ~ 기둥 | 이름 | Chipped | 확정 | 그림이 소용돌이 무늬. `곱슬형 ~ 기둥` X |
+| Prismal ~ Remnants | 프리즘형 ~ 파편 | 이름 | Chipped | 확정 | 부스러기 모양이 아님. `프리즘형 ~ 부스러기` X |
+| Boo Carved Pumpkin | BOO 조각된 호박 | 이름 | Chipped | 확정 | 호박에 BOO 글자가 새겨짐. `부 조각된 호박` X |
+| Legacy ~ Wool | 옛 무늬 ~ 양털 | 이름 | Chisel | 확정 | 공 모양으로 읽힘. `구형 ~ 양털` X |
 
 #### 소형 편의 모드
 
@@ -1091,6 +1194,7 @@
 | Time in a Bottle | 시간이 담긴 병 | 아이템 이름 | Time in a Bottle | 확정 | |
 | Personal Shrinking Device | 개인 축소 장치 | 아이템 이름 | Shrink | 확정 | |
 | Entangled Block / Entangled Binder | 얽힌 블록 / 얽힘 연결기 | 블록·아이템 이름 | Entangled | 확정 | |
+| Weathering Station | 산화 처리대 | 이름 | Everything is Copper | 확정 | 구리를 녹슬게 하는 블록. `풍화 처리대` X |
 
 ## 5. 보류 용어
 
@@ -1138,4 +1242,7 @@
 | 정수(Mystical Agriculture) | 에센스 | Ars Nouveau의 Essence는 `정수` |
 | 감압판 | 압력판 | |
 | 흰색, 밝은·연한 회색 | 하얀색, 회백색 | 바닐라 염료 색이 아닌 일반 묘사 |
+| 조명(Lamp), 탁자(가구 Table) | 램프, 테이블 | 레드스톤 조명 계열, `탁자보`, `설계도 탁자` |
+| 저장소 컨트롤러 | 저장소 제어기 | Refined Storage의 `컨트롤러` |
+| 업그레이드 기반 | 업그레이드 베이스 | |
 | 키친싱크 모드팩 | 온갖 모드를 담은 모드팩 | |
