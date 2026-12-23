@@ -9,19 +9,20 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
-1~40순위와 41-1이 끝났어요. 다음은 마지막 41순위의 둘째 묶음 41-2예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+1~40순위와 41-1, 41-2가 끝났어요. 다음은 마지막 41순위의 셋째 묶음 41-3이에요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
 
 ## 재검수 41순위 · 건축·장식 대량 변형
 
 - [x] 31개 모드 45,467키를 네 묶음으로 나눠 계획에 기록.
 - [x] 41-1 BiblioCraft 계열: 언어 22,431키를 전부 읽고 488키 수정, 검증, 2파일 적용.
-- [ ] 41-2 가구·색 블록·조명·유리 13개 모드(5,642키).
+- [x] 41-2 가구·색 블록·조명·유리 13개 모드: 언어 5,642키를 전부 읽고 553키 수정(이름 맞춤 7키 더), 검증, 10파일 적용.
 - [ ] 41-3 Macaw's 11개 모드(3,456키).
 - [ ] 41-4 Chipped·Chisel·Rechiseled(13,938키).
-- [ ] 게임 화면 확인(BiblioCraft 시계 설정 화면, 타자기와 인쇄대, 자물쇠 메시지).
+- [ ] 게임 화면 확인(BiblioCraft 시계 설정 화면, 타자기와 인쇄대, 자물쇠 메시지, FramedBlocks 툴팁과 절단기 화면).
 - [ ] 다음 배포판에 포함.
 
-재검수 보고: [41-1 BiblioCraft 계열](versions/8.1/reports/quality_rereview_building_biblio.md).
+재검수 보고: [41-1 BiblioCraft 계열](versions/8.1/reports/quality_rereview_building_biblio.md),
+[41-2 가구·색 블록·조명·유리](versions/8.1/reports/quality_rereview_building_furniture.md).
 
 ## 마을·음식·탐험 모드와 설정 화면 묶음 배포 · 8.1-stable.25
 

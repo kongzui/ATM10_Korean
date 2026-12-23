@@ -948,6 +948,13 @@
 | Polished ~ | 윤나는 ~ | 이름 규칙 | 전체 프로젝트 | 확정 | 바닐라 표기. `광택 낸` X |
 | Seat / Seat Back | 의자 / 의자 등받이 | 가구 이름 | BiblioCraft 계열 | 확정 | 앉는 부분과 등받이가 따로인 가구. Create·Handcrafted의 `좌석`과 다름 |
 | Typewriter Page / Typewriter Paper | 타자기 페이지 / 타자기용 종이 | 아이템·태그 이름 | BiblioCraft | 확정 | 글을 친 종이와 빈 종이를 구별. `타자기 용지` X |
+| Exposed / Weathered / Oxidized Copper | 약간 녹슨 / 녹슨 / 산화된 구리 | Minecraft 공식 이름 | 전체 프로젝트 | 확정 | `노출된`, `풍화된` X |
+| Candle | 초 | Minecraft 공식 이름 | 전체 프로젝트 | 확정 | `양초` X. Candle Holder는 `촛대` |
+| Activator Rail / Powered Rail | 활성화 레일 / 동력 레일 | Minecraft 공식 이름 | 전체 프로젝트 | 확정 | `작동 레일`, `전동 레일` X |
+| Persimmon (색) | 주홍색 | 색 이름 | Dyenamics 계열, Create: Dragons Plus | 확정 | 남색으로도 읽히는 `감색` X |
+| Fire Pit | 화로대 | 블록 이름 | Supplementaries, Additional Lights | 확정 | `화덕` X |
+| Storage Cabinet | 수납 캐비닛 | 가구 이름 | Refurbished Furniture | 확정 | `보관 캐비닛` X |
+| Camo | 위장 | 기능 이름 | FramedBlocks | 확정 | 프레임 블록에 입히는 다른 블록의 모습 |
 
 ### 번역 누락 보충 · 2026-12-22
 

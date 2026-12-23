@@ -9,6 +9,12 @@
 | 모드 | 원문 | 기존 | 수정 | 바꾼 이유 |
 |---|---|---|---|---|
 | BiblioCraft | Typewriter Page | 타자기 용지 | 타자기 페이지 | 글을 친 종이인데 빈 종이로 읽힘 |
+| Dyenamics 계열 | Persimmon ~ | 감색 ~ | 주홍색 ~ | `감색`은 남색이라는 뜻도 있음 |
+| Everything is Copper | Weathering Station | 풍화 처리대 | 산화 처리대 | 구리를 녹슬게 하는 블록 |
+| Additional Lights | ~ Fire Pit | ~ 화덕 | ~ 화로대 | Supplementaries와 통일 |
+| Additional Lights | ~ Lamp | ~ 전등 | ~ 램프 | 다른 모드와 통일 |
+| Refurbished Furniture | ~ Storage Cabinet | ~ 보관 캐비닛 | ~ 수납 캐비닛 | 주방 수납 캐비닛과 통일 |
+| FramedBlocks | Framing Saw Pattern | 프레임 절단기 형판 | 프레임 절단기 패턴 | AE2 패턴과 비슷한 아이템 |
 
 ## 40순위
 
