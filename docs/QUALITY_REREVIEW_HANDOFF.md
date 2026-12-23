@@ -1,20 +1,20 @@
 # 품질 재검수 인수인계서
 
-작성일: 2026-12-23. 마지막 작업은 27~30순위 묶음. 새 세션이 31순위부터 이어서 할 수 있게 지금 상태와 문서에 흩어져 있던
+작성일: 2026-12-23. 마지막 작업은 31~34순위 묶음. 새 세션이 35순위부터 이어서 할 수 있게 지금 상태와 문서에 흩어져 있던
 요령을 모았어요. 규칙은 `AGENTS.md`, 순서와 절차는 [재검수 계획](QUALITY_REREVIEW_PLAN.md)이 원본이고, 다르면 그쪽을 따라요.
 
 ## 1. 새 세션에서 할 말
 
-> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 31순위 소형 자동화 재검수 시작해줘. 끝나면 게임에 적용하고 되돌릴 만한 변경을 표로 보여줘.
+> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 35순위 MineColonies 계열 재검수 시작해줘. 끝나면 게임에 적용하고 되돌릴 만한 변경을 표로 보여줘.
 
-다음 순위도 숫자와 이름만 바꿔 쓰면 돼요. 여러 순위를 한꺼번에 하고 싶으면 `31~34순위를 한꺼번에`처럼 말하면 돼요.
+다음 순위도 숫자와 이름만 바꿔 쓰면 돼요. 여러 순위를 한꺼번에 하고 싶으면 `35~39순위를 한꺼번에`처럼 말하면 돼요.
 
 ## 2. 지금 상태
 
-- 단계 B(7~17순위) 검수, 1~9순위 재점검, 단계 C의 18순위 Silent Gear, 19순위 Just Dire Things, 20순위 Ars Nouveau 계열, 21순위 Iron's Spells 계열, 22순위 The Twilight Forest, 23순위 Ice and Fire, 24순위 차원·보스 6종, 25순위 Occultism, 26순위 Immersive Engineering, 27순위 PneumaticCraft, 28순위 Industrial Foregoing, 29순위 Oritech, 30순위 Integrated Dynamics 계열이 끝났고 모두 게임에 적용했어요.
-- 최신 배포판은 8.1-stable.23이에요. 27~30순위는 게임에만 적용했고 배포판에는 아직 없어요. 다음 배포판(stable.24)은 사용자가 만들자고 할 때만 만들어요.
+- 단계 B(7~17순위) 검수, 1~9순위 재점검, 단계 C의 18순위 Silent Gear, 19순위 Just Dire Things, 20순위 Ars Nouveau 계열, 21순위 Iron's Spells 계열, 22순위 The Twilight Forest, 23순위 Ice and Fire, 24순위 차원·보스 6종, 25순위 Occultism, 26순위 Immersive Engineering, 27순위 PneumaticCraft, 28순위 Industrial Foregoing, 29순위 Oritech, 30순위 Integrated Dynamics 계열, 단계 D의 31순위 소형 자동화, 32순위 Theurgy·Mahou Tsukai, 33순위 기타 마법, 34순위 8.1 신규 콘텐츠가 끝났고 모두 게임에 적용했어요.
+- 최신 배포판은 8.1-stable.23이에요. 27~34순위는 게임에만 적용했고 배포판에는 아직 없어요. 다음 배포판(stable.24)은 사용자가 만들자고 할 때만 만들어요.
   지난 배포 뒤 바뀐 양과 이름은 `temp/rereview/rel_stats.py <지난 배포 커밋>`으로 셀 수 있어요.
-- 31순위부터는 시작하지 않았어요. 범위 파일도 만들지 않았어요.
+- 35순위부터는 시작하지 않았어요. 범위 파일도 만들지 않았어요.
 - stable.23은 [번역 누락 보충](../versions/8.1/reports/missing_translation.md)을 담은 배포예요.
   번역 원본은 `working/missing_translation/`, 도구는 `scripts/missing_languages.py`와 `scripts/missing_guides.py`예요.
   이 모드들의 값을 고칠 때는 산출물과 번역 원본을 함께 고쳐요. 안내서는 검증기가 둘이 같은지 봐요.
@@ -29,18 +29,20 @@
   차원·보스 6종의 발전 과제와 퀘스트 챕터, The Bumblezone 여왕의 거래 메시지, Eternal Starlight의 비자나무 가구 이름,
   Immersive Engineering의 공학자의 설명서(줄바꿈과 링크), 퀘스트 챕터, HV·MV·LV 연결기와 카트리지 이름,
   PneumaticCraft 프로그래머의 퍼즐 조각 이름과 툴팁 길이, 안내서, Industrial Foregoing 인피니티 도구 등급,
-  Oritech 안내서 목차와 정보 상자, 증강 이름, Integrated Dynamics 논리 프로그래머의 연산자 이름과 멘릴나무 가구.
+  Oritech 안내서 목차와 정보 상자, 증강 이름, Integrated Dynamics 논리 프로그래머의 연산자 이름과 멘릴나무 가구,
+  Mahou Tsukai의 책과 설정 화면, 왼쪽 위 `마력` 막대, Theurgy 책과 연금술 유황 이름, Modular Routers의 모듈 이름, LaserIO 설정 값(`켜짐`/`꺼짐`),
+  EvilCraft 책, Nature's Aura 책 제목, Neo Vitae 책(등급 표기와 `Vitaemancy`), Logistics Networks 안내서.
 - 사용자에게 의견을 물어 둔 이름은 [되돌릴 만한 이름](REVERT_CANDIDATES.md)에 원문, 기존 이름과 함께 모아 두었어요. 답이 오면 되돌리거나 유지하고 그 줄을 지워요.
 
 ## 3. 다음 할 일
 
 | 차례 | 계열 | 분량 | 참고 |
 |---:|---|---|---|
-| 1 | 31순위 소형 자동화 | 재검수 계획 3장 | 8장의 31순위 줄도 함께. 아래 4장 |
-| 2 | 단계 D의 나머지(32순위부터) | 재검수 계획 3장 | Mahou Tsukai는 기계 번역투가 심해 먼저 해도 좋음 |
+| 1 | 35순위 MineColonies 계열 | 재검수 계획 3장 | 모드 내장 한국어를 그대로 써 온 계열. 아래 4장 |
+| 2 | 단계 D의 나머지(36순위부터) | 재검수 계획 3장 | 8장의 36~39순위 줄도 함께 |
 
 한 번에 한 계열만 하고 보고한 뒤 멈춰요. 사용자가 계열마다 결과를 보고 고칠 곳을 정해요.
-사용자가 여러 순위를 한꺼번에 하자고 하면 멈추지 않고 이어서 해요. 27~30순위가 그 예예요.
+사용자가 여러 순위를 한꺼번에 하자고 하면 멈추지 않고 이어서 해요. 27~30순위와 31~34순위가 그 예예요.
 
 ## 4. 다음 계열을 시작할 때 알아 둘 것
 
@@ -60,6 +62,10 @@
 - 여러 순위를 함께 하면 워커 30개 안팎까지 동시에 돌려도 표기가 거의 섞이지 않았어요. 이름 대응표를 먼저 산출물 초안에 적용해 둔 덕분이에요.
 - 설명서가 `.txt`나 `.md` 파일이면 숫자를 기준 한국어와 비교해요. 원문대로 고쳐 숫자가 달라진 파일은 범위 파일의
   `guide_number_exceptions`에 숫자와 이유를 적어요. 26순위의 `scope.json`이 그 예예요.
+- Neo Vitae, Auroral, Ad Astra, Logistics Networks의 문구를 고치면 `working/<모드>/`의 검수 기록(`review.json`, `quest_audit.json`,
+  `guide/review.json`)도 새 번역으로 맞춰야 안정판 검증을 통과해요. `temp/rereview/c5/evid.py`가 한 번에 맞춰요. Neo Vitae 책은 원문이 숫자를
+  낱말로 쓴 문장에 아라비아 숫자를 쓸 수 없어요(`열 초`). `chkv.py`로 몇 초 만에 미리 볼 수 있어요.
+- 고친 값이 다시 기준값과 같아지면 수정본에서 빠져 산출물에 옛 수정이 남아요. `temp/rereview/c5/back.py`가 되돌려요.
 - `basic_armor` 챕터의 방어구 제목은 모두 `~ 갑옷`이고 모드별 챕터는 `~ 방어구`예요. 바꾸려면 챕터 전체를 한 번에 바꿔야 해요.
 
 ## 5. 사용자가 정한 기준
@@ -126,7 +132,8 @@ KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고
 | `fam_diff.py <계열> <모드>`, `fam_qdiff.py <계열> <챕터>`, `fam_keep.py <계열> <모드>` | `ui_diff.py`·`ui_keep.py`를 계열 이름을 받게 고친 것(언어·퀘스트 수정 비교, 유지 키 점검) |
 | `fam3.py <계열> <모드> <__NN 또는 ->`, `josa.py <계열>` | 원문·기존·수정을 짧게 보기, 수정본의 조사 오류 검사 |
 | `ie_pre.py`, `ie_pre2.py`, `ie_orch.py`, `ie_fix.py`, `ie_show.py`, `ie_put.py` | 26순위의 이름 선적용, 대조 자료, 병합, 보정, 검토용 출력, 설명서 쓰기. 설명서가 있는 계열의 최신 예 |
-| `c4/` | 27~30순위 도구. 이름표(`names.py`), 선적용과 대조 자료(`pre.py`), 워커 결과 검사(`check.py`), 비교(`show.py`), 병합(`merge.py`), 보정(`fix.py`), 이름 대조(`namecheck.py`, `idname.py`), 남은 옛 이름 찾기(`sync.py`), 번역투 찾기(`sig.py`). 여러 계열을 함께 할 때의 최신 예 |
+| `c4/` | 27~30순위 도구. 이름표(`names.py`), 선적용과 대조 자료(`pre.py`), 워커 결과 검사(`check.py`), 비교(`show.py`), 병합(`merge.py`), 보정(`fix.py`), 이름 대조(`namecheck.py`, `idname.py`), 남은 옛 이름 찾기(`sync.py`), 번역투 찾기(`sig.py`) |
+| `c5/` | 31~34순위 도구. `c4/`를 고친 것으로 여러 계열을 함께 할 때의 최신 예. 계열 구성은 `cfg.py`에만 적음. 반영(`put.py`), 계열 밖 이름 맞춤(`ext.py`), 검수 기록 갱신(`evid.py`), 엄격 검사(`chkv.py`), md 안내서 비교(`mdview.py`)를 더함. `NOTE.md`에 워커 공통 지시 |
 | `apply_batch.py <이름> [dry]` | 경로가 많을 때 나눠서 적용하고 바이트 비교. 뒤에 `refresh_route_audits.py temp/rereview/apply_<이름>.json`을 돌림 |
 | `early_infra_2/ORCHESTRATOR_NOTE.md`, `early_infra_2/orch.py`, `early_infra_2/diff.py`, `early_infra_2/show.py` | 재점검 때 워커에게 준 공통 지시, 보정 스크립트, 수정 비교(`diff.py <모드>`), 원문과 한국어를 짧게 나란히 보기(`show.py <모드>`)의 최신 예. 계열에 맞게 고쳐 씀 |
 
@@ -138,17 +145,12 @@ KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고
 |---:|---|
 | 12 | Refined Storage 퀘스트의 `처리 패턴` |
 | 14 | Productive Bees `업그레이드 기반`→`업그레이드 베이스`(발전 과제와 퀘스트), `엔드 스톤`(바닐라 `엔드 돌`), `패트릭(Patrick) 벌`과 ATM의 `뚱이 별` |
-| 31 | XyCraft의 모드명 음역 `메카니즘` |
-| 32 | Theurgy `아주르 실버`→`하늘빛 은`, `크림슨 아이언`→`진홍빛 철`, `촉매제`→`촉매`, `소울샌드`, `엔드 스톤`, `다크 오크` |
-| 33 | Forbidden Arcanus `Quantum 주입기`, 퀘스트의 `영혼 나무 통나무`→`Soul Tree 원목`, `5등급 대장간`→`5티어 대장간`(모드 화면이 `%s티어`) |
 | 36 | Cooking for Blockheads `흰색 주방 모서리`→`하얀색` |
 | 37 | RFTools `기계 기반`(Machine Base), Railcraft `창의적인 기관차`, 블록 이름의 `벽` 32개→`담장`, `밝은 회색`→`회백색` 8개(Little Big Redstone 4, Ender IO `연한 회색` 6 등 다른 모드에도 있음) |
 | 38 | SecurityCraft `슬래브` 5개→`반 블록`, `벽`→`담장`, `다크 오크`, `엔드 스톤`, `렌더링 거리`, `true로 설정` |
 | 39 | Dungeons Arise `감염된 사원`(Infested Temple), Illager를 `약탈자`로 옮긴 이름, 나침반과 다른 `채굴 시설`·`불타버린 광산` |
 
-`마을 주민`(바닐라 이름은 `주민`)은 Mahou Tsukai, Reliquary에 한 곳씩 남아 있어요.
-
-`개체`, `재사용 대기 시간` 같은 옛 용어는 Mahou Tsukai 등 아직 검수하지 않은 모드에
+`개체`, `재사용 대기 시간` 같은 옛 용어는 아직 검수하지 않은 모드에
 많이 남아 있어요. 그 순위에서 용어집대로 바꿔요.
 
 한국어가 아예 없던 모드는 모두 번역했어요. 일부러 남긴 영어와 이유는

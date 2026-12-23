@@ -4,6 +4,44 @@
 고르는 기준은 `AGENTS.md`의 `작업 완료 보고`를 따라요. 답을 받은 줄은 지우고, 정해진 이름은 용어집에 적어요.
 `~`는 뒤에 여러 이름이 붙는다는 뜻이에요.
 
+## 31~34순위
+
+| 모드 | 원문 | 기존 | 수정 | 바꾼 이유 |
+|---|---|---|---|---|
+| Modular Routers | Modular Router | 모듈러 라우터 | 모듈식 라우터 | 모드의 원래 한국어 이름으로 되돌림 |
+| Modular Routers | Puller Module | 풀러 모듈(모드 원래 이름) | 끌어오기 모듈 | 음역이라 기능이 안 보임 |
+| Modular Routers | Void Module | 공허 모듈(모드 원래 이름) | 제거 모듈 | 아이템을 없애는 기능. 다른 모드와 통일 |
+| XyCraft | Buffer | 완충기 | 버퍼 | 충격을 줄이는 장치로 읽힘 |
+| XyCraft | Flare / Flare Rod | 섬광탄 / 섬광 막대 | 조명탄 / 조명탄 막대기 | 눈을 멀게 하는 무기로 읽힘 |
+| Theurgy | Divination Rod | 점봉, 점술봉 | 점술 막대 | 두 가지로 갈려 있었음 |
+| Theurgy | Mercurial Wand | 머큐리얼 지팡이 | 수은 지팡이 | 음역이라 뜻이 안 보임 |
+| Theurgy | Reformation Source Pedestal | 재구성 근원 받침대 | 재구성 원료 받침대 | 복제할 재료를 올리는 곳 |
+| Theurgy | Man you're Hot! (퀘스트) | 너 정말 섹시해! | 이야, 정말 핫하시네요! | 뜨거운 장치를 두고 하는 말장난 |
+| Mahou Tsukai | The Ripper | 열도(모드 원래 이름) | 리퍼 | 뜻을 알 수 없음 |
+| Mahou Tsukai | Projection | 사출(모드 원래 이름) | 투영 | 무기를 쏘는 `무기 사출`과 겹침 |
+| Mahou Tsukai | Spell Cloth | 양피지(모드 원래 이름) | 주문 천 | 천 아이템 |
+| Mahou Tsukai | Crimson Black Keys of Proximity Projection | 근접 투영의 적흑 열쇠 | 근접 투영의 진홍빛 흑건 | 열쇠가 아니라 던지는 검 |
+| Mahou Tsukai | Mandated Funbook | 필수 펀북 | 강제 재미 책 | 농담이 안 통하는 음역 |
+| Mahou Tsukai | Probability Alter | 확률 전환(모드 원래 이름) | 확률 변경 | 무엇을 바꾸는지 안 맞음 |
+| Mahou Tsukai | Wall Stick | 벽봉 | 벽 붙기 | 막대가 아니라 벽에 붙는 효과 |
+| Mahou Tsukai | Nobu | Nobu(모드 원래 이름) | 노부 | 다른 무기 이름처럼 한글로 |
+| Forbidden & Arcanus | Gilded Chiseled Polished Darkstone | 금박 조각된 광택 다크스톤 | 금박을 입힌 조각된 윤나는 다크스톤 | 뜻은 분명하지만 이름이 길어짐 |
+| Forbidden & Arcanus | Crimson Stone | 크림슨 돌 | 진홍빛 돌 | 바닐라의 `진홍빛`과 통일 |
+| EvilCraft | Vein Sword | 광맥 검 | 핏줄 검 | 피를 다루는 모드의 혈관 |
+| EvilCraft | Nether Fish | 네더 물고기 | 네더 좀벌레 | 물고기가 아니라 좀벌레(Silverfish) |
+| EvilCraft | Sceptre of Thunder | 천둥의 홀 | 천둥의 지팡이 | `홀`은 낯선 말 |
+| EvilCraft | Spectral Glasses | 스펙트럴 안경 | 영체 안경 | 음역이라 뜻이 안 보임 |
+| EvilCraft | Vengeance Focus | 복수 집중기 | 복수의 포커스 | 여러 개(복수)라는 뜻으로 읽힘 |
+| EvilCraft | Dark Temple | 어둠의 사원, 다크 신전 | 다크 신전 | 두 이름이 섞여 있어 하나로 통일 |
+| Nature's Aura | Swamp Homi | 늪의 호미 | 늪의 친구 | 농기구로 읽힘 |
+| Nature's Aura | Ender Crate | 엔더 상자 | 엔더 궤짝 | 바닐라 엔더 상자와 겹침 |
+| Nature's Aura | Eye of the Blaze | 불꽃의 눈 | 블레이즈의 눈 | 블레이즈가 있는 네더 요새를 찾는 눈 |
+| Nature's Aura | Token of Undying Friendship | 죽지 않는 우정의 토큰 | 불사의 우정 토큰 | 바닐라 `불사의 토템`과 같은 말 |
+| Roots Classic | Pestle | 막자 | 절굿공이 | `절구`와 짝이 되는 말 |
+| Neo Vitae | Crippled Arm | 불편한 팔 | 못 쓰는 팔 | 보조 손이 아예 막히는 효과 |
+| Neo Vitae | Storm Trooper | 돌격병 | 스톰트루퍼 | 총을 못 맞히는 영화 속 병사 농담 |
+| Ad Astra | Fuel Refinery | 연료 정제소(모드 원래 이름) | 연료 정제기 | 장소가 아니라 기계 |
+
 ## 27~30순위
 
 | 모드 | 원문 | 기존 | 수정 | 바꾼 이유 |

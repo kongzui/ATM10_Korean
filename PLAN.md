@@ -9,7 +9,21 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
-1~30순위가 끝났어요. 단계 C까지 마쳤고, 다음은 단계 D의 31순위 소형 자동화예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+1~34순위가 끝났어요. 다음은 단계 D의 35순위 MineColonies 계열이에요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+
+## 재검수 31~34순위 · 소형 자동화, Theurgy·Mahou Tsukai, 기타 마법, 8.1 신규 콘텐츠
+
+- [x] 31순위 소형 자동화: 언어 236키, 퀘스트 43키, 안내서 120파일, MFFS 위키 25문장 수정.
+- [x] 32순위 Theurgy, Mahou Tsukai: 기계 번역이 남아 있던 책과 설정을 다시 써서 언어 3,048키, 퀘스트 91키 수정.
+- [x] 33순위 기타 마법: 언어 616키, 퀘스트 124키, Nature's Aura 책 96파일 수정.
+- [x] 34순위 8.1 신규 콘텐츠: 언어 1,262키, 퀘스트 31키, 안내서 81파일 수정.
+- [x] 바뀐 이름을 별 제작·원자로 퀘스트와 KubeJS 툴팁에도 맞춤. BiblioWoods에는 바뀐 이름이 쓰이지 않음을 확인.
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 347파일 선택 적용.
+- [ ] 게임 화면 확인(Mahou Tsukai 책과 설정, Theurgy 책, Nature's Aura 책 제목, Neo Vitae 책).
+- [ ] 다음 배포판에 포함.
+
+재검수 보고: [소형 자동화](versions/8.1/reports/quality_rereview_small_automation.md), [Theurgy·Mahou Tsukai](versions/8.1/reports/quality_rereview_theurgy_mahou.md),
+[기타 마법](versions/8.1/reports/quality_rereview_other_magic.md), [8.1 신규 콘텐츠](versions/8.1/reports/quality_rereview_new_content_8_1.md).
 
 ## 재검수 27~30순위 · PneumaticCraft, Industrial Foregoing, Oritech, Integrated Dynamics
 

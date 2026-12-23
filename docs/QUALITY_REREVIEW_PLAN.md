@@ -391,7 +391,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 제보 | 사용자 제보 수정 | 완료(stable.19). 계열 순서와 별개 |
 | B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~17 완료(stable.21). AE2·Mekanism·Mystical Agriculture 퀘스트 재점검 완료(stable.21) |
 | C | 18~30 | 18~26 완료(stable.22), 27~30 완료(게임 적용, 배포 전) |
-| D | 31~39 | 미착수 |
+| D | 31~39 | 31~34 완료(게임 적용, 배포 전), 35~39 미착수 |
 | E | 40~41 | 미착수 |
 
 ### 계열별 기록
@@ -441,6 +441,10 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 28 | Industrial Foregoing | 언어 689키, 퀘스트 106키, 안내서 80파일 | 언어 181, 퀘스트 37, 안내서 46파일 | 언어 508, 퀘스트 69, 안내서 34파일 | 게임 적용, 배포 전 | [보고](../versions/8.1/reports/quality_rereview_industrial_foregoing.md) |
 | 29 | Oritech | 언어 1,256키, 퀘스트 85키, 안내서 185파일 | 언어 549, 퀘스트 25, 안내서 184파일 | 언어 707, 퀘스트 60, 안내서 1파일 | 게임 적용, 배포 전 | [보고](../versions/8.1/reports/quality_rereview_oritech.md) |
 | 30 | Integrated Dynamics 계열 | 언어 7개 모드 2,960키, 퀘스트 54키 | 언어 1,177, 퀘스트 18 | 언어 1,783, 퀘스트 36 | 게임 적용, 배포 전 | [보고](../versions/8.1/reports/quality_rereview_integrated_dynamics.md) |
+| 31 | 소형 자동화 | 언어 9개 모드 1,836키, 퀘스트 170키, 안내서 150파일, MFFS 위키 268문장 | 언어 236, 퀘스트 43, 안내서 120파일, 위키 25문장 | 언어 1,600, 퀘스트 127, 안내서 30파일 | 게임 적용, 배포 전 | [보고](../versions/8.1/reports/quality_rereview_small_automation.md) |
+| 32 | Theurgy·Mahou Tsukai | 언어 4,667키, 퀘스트 157키 | 언어 3,048, 퀘스트 91 | 언어 1,619, 퀘스트 66 | 게임 적용, 배포 전 | [보고](../versions/8.1/reports/quality_rereview_theurgy_mahou.md) |
+| 33 | 기타 마법 | 언어 6개 2,221키, 퀘스트 264키, 안내서 100파일 | 언어 616, 퀘스트 124(+이름 맞춤 8), 안내서 96파일, KubeJS 8줄 | 언어 1,605, 퀘스트 140, 안내서 4파일 | 게임 적용, 배포 전 | [보고](../versions/8.1/reports/quality_rereview_other_magic.md) |
+| 34 | 8.1 신규 콘텐츠 | 언어 5개 4,717키, 퀘스트 151키, 안내서 81파일 | 언어 1,262, 퀘스트 31, 안내서 81파일 | 언어 3,455, 퀘스트 120 | 게임 적용, 배포 전 | [보고](../versions/8.1/reports/quality_rereview_new_content_8_1.md) |
 | 의견 2 | 사용자 의견: 녹은 ~, 석류석, 나뭇잎 문장 | 언어 16개, 퀘스트 2개, 안내서 2파일 | 언어 352, 퀘스트 18(+숨김 라이선스 1), 안내서 2파일 | - | 8.1-stable.22 | [보고](../versions/8.1/reports/quality_rereview_user_feedback_2.md) |
 
 ### 단계 B에 남은 일
@@ -454,6 +458,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 - 10~17순위와 아홉 재점검(1~9순위)은 8.1-stable.21로 묶어 배포했어요.
 - 18~26순위와 사용자 의견 반영 2는 8.1-stable.22로 묶어 배포했어요.
 - 27~30순위는 사용자 요청으로 네 계열을 한 번에 검수해 게임에 적용했어요. 배포판에는 아직 넣지 않았어요.
+- 31~34순위도 네 계열을 한 번에 검수해 게임에 적용했어요. 배포판에는 아직 넣지 않았어요.
 - 재검수와 별개로 한국어가 없던 부분을 채워 8.1-stable.23으로 배포했어요. [번역 누락 보충 보고서](../versions/8.1/reports/missing_translation.md)를 봐요.
 
 계열 작업 자료는 `working/quality_rereview/<계열>/`에 두고, 퀘스트 수정본은

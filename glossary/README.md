@@ -823,6 +823,43 @@
 | Expose (값·제작법) | 제공 | 기술 용어 | Integrated Dynamics 계열 | 확정 | `노출` X |
 | Modulus / Predicate | 나머지 / 술어 | 연산자 용어 | Integrated Dynamics 계열 | 확정 | |
 
+### 품질 재검수 31~34순위 · 소형 자동화, Theurgy·Mahou Tsukai, 기타 마법, 8.1 신규 콘텐츠
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Modular Router | 모듈식 라우터 | 블록 이름 | Modular Routers와 퀘스트 | 확정 | 모드 한국어. 문장에서는 `라우터` |
+| Puller / Void Module | 끌어오기 모듈 / 제거 모듈 | 아이템 이름 | Modular Routers와 퀘스트 | 확정 | `풀러`, `공허` X |
+| Biometric Identifier | 생체 인식기 | 블록 이름 | MFFS | 확정 | |
+| Buffer / Flare (XyCraft) | 버퍼 / 조명탄 | 블록·아이템 이름 | XyCraft와 퀘스트 | 확정 | `완충기`, `섬광탄` X |
+| Mekanical ~ | Mekanism ~ | 기계명 | XyCraft | 확정 | 모드명은 원문 |
+| Round Robin | 순환 분배 | 기능 이름 | LaserIO, Ad Astra | 확정 | `라운드 로빈` X |
+| Divination Rod | 점술 막대 | 도구 이름 | Theurgy와 퀘스트 | 확정 | `점봉`, `점술봉` X |
+| Mercury / Sulfur / Salt / Niter (Theurgy) | 수은 / 유황 / 소금 / 초석 | 재료명 | Theurgy와 퀘스트 | 확정 | `머큐리`, `황` X |
+| Source / Target / Result Pedestal | 재구성 원료 / 대상 / 결과 받침대 | 블록 이름 | Theurgy와 퀘스트 | 확정 | Ars Nouveau의 Source `마나`와 다름 |
+| Strata / Minerals (Theurgy) | 지층 / 광물 | 재료 분류 | Theurgy와 퀘스트 | 확정 | |
+| Mahou Tsukai | Mahou Tsukai | 공식 모드명 | 전체 프로젝트 | 확정 | `마호 츠카이` X. 화면 막대 `Mahou`는 `마력` |
+| Projection / Weapon Projectiles | 투영 / 무기 사출 | 마법 이름 | Mahou Tsukai와 퀘스트 | 확정 | 복제하는 마법과 쏘는 마법을 구분 |
+| Boundary (Mahou Tsukai) | 결계 | 마법 이름 | Mahou Tsukai와 퀘스트 | 확정 | `경계` X |
+| Exchange (Mahou Tsukai) | 변환 | 마법 이름 | Mahou Tsukai와 퀘스트 | 확정 | 내구도·시간·면역 변환 |
+| The Ripper / Nobu / Black Keys | 리퍼 / 노부 / 흑건 | 무기 이름 | Mahou Tsukai와 퀘스트 | 확정 | |
+| Spell Cloth | 주문 천 | 아이템 이름 | Mahou Tsukai와 퀘스트 | 확정 | Ars Nouveau의 Parchment `양피지`와 다름 |
+| Ley Point / Smite (Mahou Tsukai) | 지맥점 / 징벌 | 마법 용어 | Mahou Tsukai | 확정 | 바닐라 마법 부여 Smite는 `강타` |
+| Tier (헤파이스토스 대장간) | N티어 대장간 | 등급 | Forbidden & Arcanus와 별 퀘스트 | 확정 | 모드 화면이 `%s티어`. `5등급 대장간` X |
+| Quantum (Forbidden & Arcanus) | 양자 | 이름 요소 | Forbidden & Arcanus와 퀘스트 | 확정 | 양자 코어·주입기·포획기 |
+| Polished Darkstone | 윤나는 다크스톤 | 블록 이름 | Forbidden & Arcanus와 퀘스트, KubeJS 툴팁 | 확정 | 바닐라 `윤나는`. `광택` X |
+| Vengeance ~ (Focus, Essence) | 복수의 ~ (포커스, 정수) | 아이템 이름 | EvilCraft와 퀘스트 | 확정 | 몹 Vengeance Spirit은 `복수령` |
+| Environmental Accumulator | 환경 축적기 | 블록 이름 | EvilCraft와 퀘스트 | 확정 | `축전기` X |
+| Dark Temple | 다크 신전 | 구조물명 | EvilCraft와 퀘스트 | 확정 | `어둠의 사원` X |
+| Nether Fish | 네더 좀벌레 | 몹 이름 | EvilCraft | 확정 | Silverfish에서 온 이름 |
+| Ender Crate | 엔더 궤짝 | 블록 이름 | Nature's Aura와 퀘스트 | 확정 | 바닐라 `엔더 상자`와 구분 |
+| Hopper Enhancement | 호퍼 강화기 | 블록 이름 | Nature's Aura | 확정 | Upgrade가 아님 |
+| Pestle / Mortar | 절굿공이 / 절구 | 도구 이름 | Roots Classic과 퀘스트 | 확정 | `막자` X |
+| Vitaemancy / Vitaemancer | Vitaemancy / Vitaemancy 시전자 | 고유 마법 이름 | Neo Vitae와 퀘스트 | 확정 | `생명술`, `생명술사`, 홀로 쓴 `술사` X |
+| Tier (제단) | N등급 | 등급 | Neo Vitae와 퀘스트 | 확정 | `등급 3` X. 로마 숫자는 원문대로 `등급 III` |
+| Base (연금술진 재료) | 기초 재료 | 기술 용어 | Neo Vitae | 확정 | `바탕` X |
+| Loaded / Unloaded (청크) | 로드된 / 로드되지 않은 | 기술 용어 | 전체 프로젝트 | 확정 | `불러온` X |
+| Fuel Refinery | 연료 정제기 | 기계명 | Ad Astra | 확정 | `정제소` X |
+
 ### 번역 누락 보충 · 2026-12-22
 
 한국어가 없던 모드에 새로 정한 이름이다.
