@@ -4,7 +4,7 @@
     {
       "type": "standard",
 
-      "summary": "Mama's Herbs and Harvest는 농사 모드이며 MerryMaking과 Happy Hallows 같은 Mama's Minis 레시피의 기반이기도 해요. 재배할 수 있는 작물 32종과 포도, 열매를 맺는 나무 8종, 허브 14종이 있어요.",
+      "summary": "Mama's Herbs and Harvest는 농사 모드이며, MerryMaking과 Happy Hallows 같은 Mama's Minis 모드 제작법의 바탕이기도 합니다. 재배할 수 있는 작물 32종과 포도, 열매가 열리는 나무 8종, 허브 14종이 있습니다.",
 
       "elements": [
         {
@@ -17,7 +17,7 @@
         {
 
 		  "type": "text",
-		  "literal_text": "새 블록, 아이템과 음식을 추가하는 '팬트리 업데이트'는 2026년 2월 초에 출시됐어요.",
+		  "literal_text": "새 블록, 아이템, 음식을 추가하는 '팬트리 업데이트'는 2026년 2월 초에 출시됐습니다.",
 		  "text": null
 
 

@@ -21,7 +21,7 @@ navigation:
   ## <Color id="gold">제작법</Color>
 </Column>
 
-* <ItemImage id="hot_cocoa" scale="0.75"/> [핫초코](hot_cocoa.md) — 잠시 동상을 막아 주는 따끈한 음료
+* <ItemImage id="hot_cocoa" scale="0.75"/> [핫 코코아](hot_cocoa.md) — 잠시 동상을 막아 주는 따끈한 음료
 * <ItemImage id="frosted_cookies" scale="0.75"/> [아이싱 쿠키](frosted_cookies.md) — 마법의 빛이 반짝이는 달콤한 간식
 * <ItemImage id="roasted_snowball" scale="0.75"/> [구운 눈덩이](roasted_snowball.md) — 노릇하게 구운 눈덩이. 앵무조개가 몹시 싫어합니다
 * <ItemImage id="sugared_roasted_snowball" scale="0.75"/> [설탕을 입힌 구운 눈덩이](sugared_roasted_snowball.md) — 앵무조개가 받아 주는 사과

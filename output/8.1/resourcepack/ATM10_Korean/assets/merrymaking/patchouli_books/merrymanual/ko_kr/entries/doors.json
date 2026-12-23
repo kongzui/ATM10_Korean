@@ -13,7 +13,7 @@
     {
       "type": "spotlight",
       "item": "merrymaking:oak_wreath_lights_white_door",
-      "text": "기본 게임의 어떤 문이든 리스를 달려면 조합대에서 문과 리스를 조합하세요. $(br2)조명 리스가 달린 문은 빛도 내요."
+      "text": "바닐라 문에는 어느 것이든 리스를 달 수 있습니다. 제작대에서 문과 리스를 함께 넣어 제작하세요. $(br2)조명 리스를 단 문은 빛도 냅니다."
     },
     {
       "type": "crafting",

@@ -1,0 +1,165 @@
+{
+  "family": "음식·농업",
+  "rank": 36,
+  "status": "completed",
+  "baseline_commit": "71e14e90",
+  "quest_files": [
+    "chapters/food_and_farming.snbt"
+  ],
+  "language_namespaces": [
+    "farmersdelight",
+    "cookingforblockheads",
+    "farmingforblockheads",
+    "pamhc2crops",
+    "pamhc2foodcore",
+    "pamhc2foodextended",
+    "pamhc2trees",
+    "herbsandharvest",
+    "merrymaking",
+    "aquaculture",
+    "sushigocrafting",
+    "botanypots"
+  ],
+  "language_sources": {
+    "farmersdelight": [
+      "working/farmers_delight/farmersdelight/ko_kr.json"
+    ],
+    "cookingforblockheads": [
+      "working/farmers_delight/cookingforblockheads/ko_kr.json",
+      "working/missing_translation/lang/cookingforblockheads.json"
+    ],
+    "farmingforblockheads": [
+      "working/farmers_delight/farmingforblockheads/ko_kr.json"
+    ],
+    "pamhc2crops": [
+      "working/pams_harvestcraft_2/pamhc2crops/ko_kr.json"
+    ],
+    "pamhc2foodcore": [
+      "working/pams_harvestcraft_2/pamhc2foodcore/ko_kr.json"
+    ],
+    "pamhc2foodextended": [
+      "working/pams_harvestcraft_2/pamhc2foodextended/ko_kr.json"
+    ],
+    "pamhc2trees": [
+      "working/pams_harvestcraft_2/pamhc2trees/ko_kr.json"
+    ],
+    "herbsandharvest": [
+      "working/herbsandharvest/ko_kr.json"
+    ],
+    "merrymaking": [
+      "working/merrymaking/ko_kr.json",
+      "working/missing_translation/lang/merrymaking.json"
+    ],
+    "aquaculture": [
+      "working/aquaculture_sushi/aquaculture/ko_kr.json"
+    ],
+    "sushigocrafting": [
+      "working/aquaculture_sushi/sushigocrafting/ko_kr.json",
+      "working/missing_translation/lang/sushigocrafting.json"
+    ],
+    "botanypots": [
+      "working/botany_pots_trees/botanypots/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [],
+  "guide_roots": {
+    "herbsandharvest": {
+      "output": "resourcepack/ATM10_Korean/assets/herbsandharvest/books",
+      "working": "",
+      "english": "assets/herbsandharvest/books"
+    },
+    "merrymaking": {
+      "output": "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr",
+      "working": "working/",
+      "english": "assets/merrymaking/patchouli_books/merrymanual/en_us",
+      "jar": "merrymaking-*.jar"
+    },
+    "sushigocrafting": {
+      "output": "resourcepack/ATM10_Korean/assets/sushigocrafting/patchouli_books/sushigocrafting/ko_kr",
+      "working": "working/aquaculture_sushi/guide/ko_kr",
+      "english": "assets/sushigocrafting/patchouli_books/sushigocrafting/en_us",
+      "jar": "sushigocrafting-*.jar"
+    }
+  },
+  "guide_files": [
+    "resourcepack/ATM10_Korean/assets/herbsandharvest/books/chapters/basket.json",
+    "resourcepack/ATM10_Korean/assets/herbsandharvest/books/chapters/blocks.json",
+    "resourcepack/ATM10_Korean/assets/herbsandharvest/books/chapters/cheese.json",
+    "resourcepack/ATM10_Korean/assets/herbsandharvest/books/chapters/cover.json",
+    "resourcepack/ATM10_Korean/assets/herbsandharvest/books/chapters/crops.json",
+    "resourcepack/ATM10_Korean/assets/herbsandharvest/books/chapters/foods.json",
+    "resourcepack/ATM10_Korean/assets/herbsandharvest/books/chapters/grapes.json",
+    "resourcepack/ATM10_Korean/assets/herbsandharvest/books/chapters/herbs.json",
+    "resourcepack/ATM10_Korean/assets/herbsandharvest/books/chapters/intro.json",
+    "resourcepack/ATM10_Korean/assets/herbsandharvest/books/chapters/items.json",
+    "resourcepack/ATM10_Korean/assets/herbsandharvest/books/chapters/outro.json",
+    "resourcepack/ATM10_Korean/assets/herbsandharvest/books/chapters/title.json",
+    "resourcepack/ATM10_Korean/assets/herbsandharvest/books/chapters/trees.json",
+    "resourcepack/ATM10_Korean/assets/herbsandharvest/books/cover.json",
+    "resourcepack/ATM10_Korean/assets/herbsandharvest/books/guide_book.json",
+    "resourcepack/ATM10_Korean/assets/herbsandharvest/books/toc.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/categories/armor.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/categories/book.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/categories/doors.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/categories/fences.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/categories/foods.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/categories/garlands.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/categories/hanukkah.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/categories/kwanzaa.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/categories/lamp_post.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/categories/lights.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/categories/mantels.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/categories/misc.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/categories/mobs.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/categories/music.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/categories/other.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/categories/present.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/categories/roofs.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/categories/trees.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/categories/wreaths.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/armor.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/book.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/chalice.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/creeper.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/doors.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/dreidel.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/fences.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/foods.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/garlands.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/kinara.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/lamp_post.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/leaves.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/lights.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/logs.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/mantels.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/menorah.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/mkeka.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/music.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/others.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/pie.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/presents.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/roofs.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/ruge.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/stocking.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/templates.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/trees.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/ugly_mobs.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/walls.json",
+    "resourcepack/ATM10_Korean/assets/merrymaking/patchouli_books/merrymanual/ko_kr/entries/wreaths.json",
+    "resourcepack/ATM10_Korean/assets/sushigocrafting/patchouli_books/sushigocrafting/ko_kr/categories/getting_started.json",
+    "resourcepack/ATM10_Korean/assets/sushigocrafting/patchouli_books/sushigocrafting/ko_kr/categories/using_tools.json",
+    "resourcepack/ATM10_Korean/assets/sushigocrafting/patchouli_books/sushigocrafting/ko_kr/categories/world.json",
+    "resourcepack/ATM10_Korean/assets/sushigocrafting/patchouli_books/sushigocrafting/ko_kr/entries/getting_started/effects.json",
+    "resourcepack/ATM10_Korean/assets/sushigocrafting/patchouli_books/sushigocrafting/ko_kr/entries/getting_started/ingredients.json",
+    "resourcepack/ATM10_Korean/assets/sushigocrafting/patchouli_books/sushigocrafting/ko_kr/entries/getting_started/nori.json",
+    "resourcepack/ATM10_Korean/assets/sushigocrafting/patchouli_books/sushigocrafting/ko_kr/entries/using_tools/cooler_box.json",
+    "resourcepack/ATM10_Korean/assets/sushigocrafting/patchouli_books/sushigocrafting/ko_kr/entries/using_tools/cutting_board.json",
+    "resourcepack/ATM10_Korean/assets/sushigocrafting/patchouli_books/sushigocrafting/ko_kr/entries/using_tools/rice_cooker.json",
+    "resourcepack/ATM10_Korean/assets/sushigocrafting/patchouli_books/sushigocrafting/ko_kr/entries/using_tools/roller.json",
+    "resourcepack/ATM10_Korean/assets/sushigocrafting/patchouli_books/sushigocrafting/ko_kr/entries/world/avocado.json",
+    "resourcepack/ATM10_Korean/assets/sushigocrafting/patchouli_books/sushigocrafting/ko_kr/entries/world/crops.json",
+    "resourcepack/ATM10_Korean/assets/sushigocrafting/patchouli_books/sushigocrafting/ko_kr/entries/world/fish.json",
+    "resourcepack/ATM10_Korean/assets/sushigocrafting/patchouli_books/sushigocrafting/ko_kr/entries/world/seaweed.json",
+    "resourcepack/ATM10_Korean/assets/sushigocrafting/patchouli_books/sushigocrafting/ko_kr/entries/world/tobiko.json"
+  ]
+}

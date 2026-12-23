@@ -85,7 +85,7 @@
     {
       "path": "food/hot_cocoa.md",
       "source_sha256": "a72493f67cc1178c94bb7414c67169453b11f5ad816265de5bb68a9b321d31a9",
-      "target_sha256": "953907994e07336b17b65ebec716a7e484a7506089809a42191f2be223cd4aa3",
+      "target_sha256": "114dae03b48275f840c79dd526e420188a0dc64e1861bc2291c217a122555cdf",
       "visible_lines": 11,
       "validation_errors": [],
       "reviewed": true
@@ -93,7 +93,7 @@
     {
       "path": "food/index.md",
       "source_sha256": "a759c8f7bf7a5c13ee5f5a9e4997eb3bcebd2c5eb0862e682bf819f73acc5dad",
-      "target_sha256": "7388d8692297fbdcd66ef63d5b1285071d679aac71cfc21d88bf7d55c1438c13",
+      "target_sha256": "8f5a0742aa16fdcb206622b907528059deeab01d3d88388ee2a025f392beb233",
       "visible_lines": 12,
       "validation_errors": [],
       "reviewed": true
@@ -141,7 +141,7 @@
     {
       "path": "index.md",
       "source_sha256": "8ba4d4224db6c224bda3af1b851d567ff113bb80ecad55d705a31e3fa64cd09d",
-      "target_sha256": "b028a8bbe3834b1dbca0d6962c8fc8d9aedd302383b5cb0e4e8bd4b2d84a47fc",
+      "target_sha256": "17ccb6f3b2ea73f916a2fb057ad59843829a3571608cc1f2645496c0478dc837",
       "visible_lines": 39,
       "validation_errors": [],
       "reviewed": true

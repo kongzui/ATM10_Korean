@@ -85,7 +85,7 @@ TITLES = {
     "Aurora Lantern": "오로라 랜턴",
     "Decorations": "장식",
     "Food & Drinks": "음식과 음료",
-    "Hot Cocoa": "핫초코",
+    "Hot Cocoa": "핫 코코아",
     "Frosted Cookies": "아이싱 쿠키",
     "Sugared Roasted Snowball": "설탕을 입힌 구운 눈덩이",
     "Roasted Snowball": "구운 눈덩이",

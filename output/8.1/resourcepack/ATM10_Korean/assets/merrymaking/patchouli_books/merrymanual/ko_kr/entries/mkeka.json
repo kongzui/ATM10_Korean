@@ -1,21 +1,21 @@
 {
-  "name": "음케카",
+  "name": "므케카",
   "icon": "merrymaking:mkeka",
   "category": "merrymaking:kwanzaa",
   "pages": [
     {
       "type": "spotlight",
-      "title": "음케카",
+      "title": "므케카",
       "item": "merrymaking:mkeka",
-      "text": "음케카는 방향을 바꿔 설치할 수 있으며 키나라, 성배, 옥수수와 상호작용해요.$(br2)음케카에는 키나라 1개를 놓거나 다음 조합을 놓을 수 있어요: $(li)성배 1개 $(li)옥수수 최대 3개 $(li)성배 1개와 옥수수 최대 3개"
+      "text": "므케카는 방향이 있으며 키나라, 성배, 옥수수와 함께 씁니다.$(br2)므케카에는 키나라 하나만 올리거나, 다음 중 하나를 올릴 수 있습니다: $(li)성배만 $(li)옥수수 최대 3개 $(li)성배와 옥수수 최대 3개"
     },
     {
       "type": "patchouli:text",
-      "text": "음케카 위의 물건을 치우려면 빈손으로 클릭하세요."
+      "text": "므케카 위의 물건은 빈손으로 클릭하면 치울 수 있습니다."
     },
     {
       "type": "crafting",
-      "title": "음케카",
+      "title": "므케카",
       "recipe": "merrymaking:mkeka"
     }
   ]

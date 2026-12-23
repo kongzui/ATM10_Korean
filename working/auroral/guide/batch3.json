@@ -1,7 +1,7 @@
 {
   "food/hot_cocoa.md": [
-    "title: 핫초코",
-    "# <Color id=\"gold\">핫초코</Color>",
+    "title: 핫 코코아",
+    "# <Color id=\"gold\">핫 코코아</Color>",
     "김이 모락모락 나는 한 잔으로 추위를 막으면서 몸도 회복할 수 있어요.",
     "## <Color id=\"gold\">효과</Color>",
     "* **동상 면역** — 3분 동안 동상 효과를 완전히 막아요",
@@ -17,7 +17,7 @@
     "# <Color id=\"gold\">음식과 음료</Color>",
     "<ItemLink id=\"cold_brewing_stand\" />에서 양조하거나 서리가 깃든 재료로 만드는 추운 생물 군계의 먹거리예요. 각각 시간을 벌어 주거나 따뜻함을 주고, 추위를 견디는 데 작은 도움을 줘요.",
     "## <Color id=\"gold\">제작법</Color>",
-    "* <ItemImage id=\"hot_cocoa\" scale=\"0.75\"/> [핫초코](hot_cocoa.md) — 잠시 동상을 막아 주는 따뜻한 음료",
+    "* <ItemImage id=\"hot_cocoa\" scale=\"0.75\"/> [핫 코코아](hot_cocoa.md) — 잠시 동상을 막아 주는 따뜻한 음료",
     "* <ItemImage id=\"frosted_cookies\" scale=\"0.75\"/> [아이싱 쿠키](frosted_cookies.md) — 마법의 빛이 반짝이는 달콤한 간식",
     "* <ItemImage id=\"roasted_snowball\" scale=\"0.75\"/> [구운 눈덩이](roasted_snowball.md) — 노릇하게 구운 눈덩이로, 앵무조개의 기분을 몹시 상하게 해요",
     "* <ItemImage id=\"sugared_roasted_snowball\" scale=\"0.75\"/> [설탕을 입힌 구운 눈덩이](sugared_roasted_snowball.md) — 앵무조개가 받아 주는 사과",

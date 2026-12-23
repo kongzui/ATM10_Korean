@@ -6,7 +6,7 @@
 
 
 
-      "summary": "팬트리 업데이트에서는 여러 음식을 추가해요. 자세히 알아볼 주제를 아래에서 선택하세요:",
+      "summary": "팬트리 업데이트에서는 여러 새 음식이 추가됩니다. 아래에서 자세히 알아볼 주제를 선택하세요:",
 
       "sub_sections": [
         {
@@ -67,7 +67,7 @@
 
           "title": "herbsandharvest.guide_book.foods.meat",
 
-          "summary": "Herbs and Harvest에는 몇 가지 고기가 추가돼요.\n\n모두 기존 아이템으로 제작할 수 있으며, 구우면 익힌 형태가 돼요.\n\n고기는 레시피에 사용하거나 그대로 먹을 수 있어요.",
+          "summary": "Herbs and Harvest에는 몇 가지 고기가 추가됩니다.\n\n모두 기존 아이템으로 제작할 수 있고, 각각 구워서 익힌 고기로 만들 수 있습니다.\n\n고기는 음식 재료로 쓰거나 그대로 먹을 수 있습니다.",
 
           "elements": [
 
@@ -114,7 +114,7 @@
 
            "title": "herbsandharvest.guide_book.foods.dairy",
 
-           "summary": "여러 유제품을 만들 수 있어요. 자세히 알아보려면 아래 링크를 선택하세요.",
+           "summary": "유제품은 여러 가지가 있습니다. 자세히 알아보려면 아래 링크를 클릭하세요.",
 
            "sub_sections": [
 			{
@@ -152,13 +152,13 @@
 
           "title": "herbsandharvest.guide_book.foods.dairy.milk",
 
-          "summary": "Herbs and Harvest에는 새로운 우유 3종이 추가돼요.\n\n우유는 레시피와 치즈 제조에 사용하거나 가마솥에서 데워 크림을 만들 수 있어요.",
+          "summary": "Herbs and Harvest에는 새로운 우유 세 종류가 추가됩니다.\n\n우유는 음식 제작과 치즈 만들기에 쓰고, 가마솥에서 데워 크림을 만들 수도 있습니다.",
 
           "elements": [
 
              {
                   "type": "text",
-                  "literal_text": "우유 종류는 다음과 같아요:\n",
+                  "literal_text": "우유 종류는 다음과 같습니다:\n",
                   "text": null
               },
 
@@ -193,13 +193,13 @@
 
           "title": "herbsandharvest.guide_book.foods.dairy.milk.got_milk",
 
-          "summary": "우유 얻는 방법:\n\n소에게 하듯이 빈 양동이를 염소에게 사용하면 염소 우유를, 양에게 사용하면 양 우유를 얻어요. ",
+          "summary": "우유 얻는 방법:\n\n소에게서 우유를 짜듯, 빈 양동이를 염소에게 사용하면 염소 우유를, 양에게 사용하면 양 우유를 얻습니다. ",
 
           "elements": [
 
               {
                   "type": "text",
-                  "literal_text": "낙타 우유를 얻으려면 Shift 키를 누른 채 낙타에게 양동이를 사용하세요.\n\n참고: 낙타의 인벤토리가 열리거나 낙타에 탈 수도 있지만 우유는 정상적으로 얻어요.",
+                  "literal_text": "낙타 우유는 Shift 키를 누른 채 낙타에게 양동이를 사용해 얻으세요.\n\n참고: 낙타의 인벤토리가 열리거나 낙타에 올라탈 수 있지만, 우유는 그대로 받습니다.",
                   "text": null
               }
           ]
@@ -210,7 +210,7 @@
 
           "title": "herbsandharvest.guide_book.foods.dairy.cream",
 
-          "summary": "크림은 데운 가마솥에서 만들어요.",
+          "summary": "크림은 데운 가마솥에서 만듭니다.",
 
           "elements": [
 				{
@@ -236,7 +236,7 @@
 				},
               {
                   "type": "text",
-                  "literal_text": "\n\n아무 종류의 우유나 넣으면 시간이 지나 크림으로 변해요.\n\n양동이를 사용해 가마솥에서 크림을 꺼내세요.",
+                  "literal_text": "\n\n아무 우유나 넣으면 시간이 지나 크림으로 변합니다.\n\n양동이로 가마솥에서 크림을 꺼내세요.",
                   "text": null
               }
           ]
@@ -246,7 +246,7 @@
           "type": "standard",
           "title": "herbsandharvest.guide_book.foods.dairy.butter",
 
-          "summary": "데운 가마솥에서 우유를 익히면 크림이 만들어져요.\n\n크림이 가득 찬 가마솥에 양동이를 사용해 크림을 얻으세요.",
+          "summary": "데운 가마솥에서 우유를 끓이면 크림이 됩니다.\n\n크림이 가득 찬 가마솥에 양동이를 사용해 크림을 얻으세요.",
 
           "elements": [
 				{
@@ -267,7 +267,7 @@
 				},
               {
                   "type": "text",
-                  "literal_text": "\n\n버터 교반기에 크림 양동이를 사용하면 버터를 만들 수 있어요.\n\n교반 작업이 끝나면 버터가 나와요.",
+                  "literal_text": "\n\n버터 교반기에 크림 양동이를 사용하면 버터를 만들 수 있습니다.\n\n교반이 끝나면 버터가 나옵니다.",
                   "text": null
               }
           ]
@@ -278,13 +278,13 @@
           "type": "standard",
           "title": "herbsandharvest.guide_book.foods.dairy.cheese",
 
-          "summary": "치즈는 8종류로, 경성 치즈 4종과 연성 치즈 4종이 있어요.\n\n이 책의 치즈 제조 안내에서 각 치즈를 만드는 방법을 확인할 수 있어요.",
+          "summary": "치즈는 모두 여덟 종류로, 경성 치즈와 연성 치즈가 네 가지씩 있습니다.\n\n각 치즈를 만드는 방법은 이 책의 치즈 제조 안내를 보세요.",
 
           "elements": [
 
 				{
                   "type": "text",
-                  "literal_text": "연성 치즈는 다음과 같아요:",
+                  "literal_text": "연성 치즈는 다음과 같습니다:",
                   "text": null
 				},
 				{
@@ -312,7 +312,7 @@
 				},
 				{
                   "type": "text",
-                  "literal_text": "\n\n경성 치즈는 다음과 같아요:",
+                  "literal_text": "\n\n경성 치즈는 다음과 같습니다:",
                   "text": null
 				},
 
@@ -347,7 +347,7 @@
           "type": "standard",
           "title": "herbsandharvest.guide_book.foods.bfast",
 
-          "summary": "Herbs and Harvest에는 몇 가지 아침 식사 음식이 있어요.\n\n다음 목록에서 아침 식사 음식과 레시피 발견 아이템을 확인할 수 있어요:",
+          "summary": "Herbs and Harvest에는 몇 가지 아침 식사 메뉴가 있습니다.\n\n다음은 아침 식사 메뉴와 제작법 발견 아이템입니다:",
 
           "elements": [
 				{
@@ -394,7 +394,7 @@
 
           "title": "herbsandharvest.guide_book.foods.bread",
 
-          "summary": "Herbs and Harvest에는 여러 빵이 추가돼요. 자세히 알아보려면 아래 링크를 선택하세요:",
+          "summary": "Herbs and Harvest에는 여러 가지 빵이 추가됩니다. 자세히 알아보려면 아래 링크를 클릭하세요:",
 
              "sub_sections": [
         {
@@ -424,7 +424,7 @@
           "type": "standard",
           "title": "herbsandharvest.guide_book.foods.bread.grain",
 
-          "summary": "Herbs and Harvest의 여러 곡물로 다양한 빵과 샌드위치를 만들 수 있어요.\n\n만들 수 있는 빵은 다음과 같아요:",
+          "summary": "Herbs and Harvest의 다양한 곡물로 여러 가지 빵과 샌드위치를 만들 수 있습니다.\n\n만들 수 있는 빵은 다음과 같습니다:",
 
           "elements": [
 
@@ -466,7 +466,7 @@
           "type": "standard",
           "title": "herbsandharvest.guide_book.foods.bread.grain.slice",
 
-          "summary": "빵 한 덩어리를 같은 종류의 빵 조각 8개로 제작할 수 있어요.",
+          "summary": "빵 한 덩어리를 제작하면 같은 종류의 빵 조각 8개가 나옵니다.",
 
           "elements": [
 
@@ -501,7 +501,7 @@
 
 				{
                   "type": "text",
-                  "literal_text": "\n\nMinecraft 빵도 빵 조각으로 제작할 수 있어요:",
+                  "literal_text": "\n\nMinecraft의 빵도 조각으로 만들 수 있습니다:",
                   "text": null
 				},
 				{
@@ -524,7 +524,7 @@
           "type": "standard",
           "title": "herbsandharvest.guide_book.foods.bread.sandwich",
 
-          "summary": " 샌드위치마다 정해진 빵이 필요하며, 그 빵이 레시피 발견 아이템이기도 해요.\n\n샌드위치와 필요한 빵의 전체 목록은 다음과 같아요:",
+          "summary": " 샌드위치마다 정해진 빵이 필요하며, 그 빵이 제작법 발견 아이템이기도 합니다.\n\n샌드위치와 빵 종류의 전체 목록은 다음과 같습니다:",
 
           "elements": [
 
@@ -571,7 +571,7 @@
           "type": "standard",
           "title": "herbsandharvest.guide_book.foods.salad",
 
-          "summary": "Herbs and Harvest에는 샐러드가 4종류 있으며, 상추를 얻으면 각 레시피를 발견해요.\n\n샐러드를 먹고 나면 빈 그릇이 남아요.",
+          "summary": "Herbs and Harvest의 샐러드는 네 종류이며, 모두 상추를 얻으면 제작법이 해금됩니다.\n\n샐러드를 다 먹으면 빈 그릇이 남습니다.",
 
           "elements": [
           {
@@ -607,7 +607,7 @@
           "type": "standard",
           "title": "herbsandharvest.guide_book.foods.other",
 
-          "summary": "기타 음식과 발견 아이템은 다음과 같아요:",
+          "summary": "그 밖의 음식과 발견 아이템은 다음과 같습니다:",
 
           "elements": [
 
@@ -733,7 +733,7 @@
           "type": "standard",
           "title": "herbsandharvest.guide_book.foods.cond",
 
-          "summary": "조미료와 기타 재료를 제작할 때에는 레시피에 따라 그릇이나 향신료 병이 필요해요.\n\n조미료와 레시피 발견 아이템은 다음과 같아요:",
+          "summary": "조미료와 기타 재료는 제작법에 따라 그릇이나 향신료 병이 필요합니다.\n\n조미료와 제작법 발견 아이템은 다음과 같습니다:",
 
           "elements": [
 						{
@@ -815,7 +815,7 @@
 
           "title": "herbsandharvest.guide_book.foods.dessert",
 
-          "summary": "Herbs and Harvest에는 디저트가 아주 많아요. 자세히 알아보려면 아래 링크를 선택하세요:",
+          "summary": "Herbs and Harvest에는 디저트가 아주 많습니다. 자세히 알아보려면 아래 링크를 클릭하세요:",
 
              "sub_sections": [
         {
@@ -867,13 +867,13 @@
           "type": "standard",
           "title": "herbsandharvest.guide_book.foods.dessert.info",
 
-          "summary": "디저트에는 케이크, 치즈케이크, 파이, 쿠키, 컵케이크, 머핀, 시나몬 롤, 스위트 롤과 자두 푸딩이 있어요.",
+          "summary": "디저트에는 케이크, 치즈케이크, 파이, 쿠키, 컵케이크, 머핀, 시나몬 롤, 스위트 롤, 자두 푸딩이 있습니다.",
 
           "elements": [
 
               {
                   "type": "text",
-                  "literal_text": "케이크, 치즈케이크, 파이와 자두 푸딩은 모두 설치할 수 있는 블록이며, 빈손으로 클릭하면 디저트 조각을 얻어요.\n\n자두 푸딩을 제외하면 조각이 8개씩 나오고, 더 작은 자두 푸딩에서는 조각이 4개 나와요.",
+                  "literal_text": "케이크, 치즈케이크, 파이, 자두 푸딩은 모두 설치할 수 있는 블록이며, 빈손으로 클릭하면 디저트 조각을 얻습니다.\n\n자두 푸딩을 뺀 나머지에서는 조각이 8개씩 나오고, 훨씬 작은 자두 푸딩에서는 4개가 나옵니다.",
                   "text": null
               }
           ]
@@ -884,13 +884,13 @@
           "type": "standard",
           "title": "herbsandharvest.guide_book.foods.dessert.infoc",
 
-          "summary": "작은 디저트와 페이스트리는 한 번 먹으면 사라지는 음식 아이템이에요.\n\n앞서 설명했듯 작은 일회용 디저트와 페이스트리만 페이스트리 스탠드에 놓을 수 있어요.",
+          "summary": "작은 디저트와 페이스트리는 한 번 먹으면 사라지는 음식 아이템입니다.\n\n앞서 설명했듯이 컵케이크 스탠드에는 이런 작은 일회용 디저트와 페이스트리만 올릴 수 있습니다.",
 
           "elements": [
 
               {
                   "type": "text",
-                  "literal_text": "디저트 레시피 발견 아이템은 각 디저트 페이지에 적혀 있어요.",
+                  "literal_text": "디저트 제작법 발견 아이템은 각 디저트 페이지에 적혀 있습니다.",
                   "text": null
               }
           ]
@@ -901,7 +901,7 @@
           "type": "standard",
           "title": "herbsandharvest.guide_book.foods.dessert.cakes",
 
-          "summary": "밀을 얻으면 모든 케이크 레시피를 발견해요.\n\n자두를 얻으면 자두 푸딩 레시피를 발견해요.\n\n케이크와 컵케이크는 다음과 같아요:",
+          "summary": "케이크 제작법은 모두 밀을 얻으면 해금됩니다.\n\n자두 푸딩 제작법은 자두를 얻으면 해금됩니다.\n\n케이크와 컵케이크는 다음과 같습니다:",
 
           "elements": [
 
@@ -961,7 +961,7 @@
           "type": "standard",
           "title": "herbsandharvest.guide_book.foods.dessert.ccakes",
 
-          "summary": "크림치즈를 얻으면 모든 치즈케이크 레시피를 발견해요.",
+          "summary": "치즈케이크 제작법은 모두 크림치즈를 얻으면 해금됩니다.",
 
           "elements": [
 
@@ -999,7 +999,7 @@
           "type": "standard",
           "title": "herbsandharvest.guide_book.foods.dessert.pies",
 
-          "summary": "밀을 얻으면 파이 레시피를 발견해요.",
+          "summary": "파이 제작법은 밀을 얻으면 해금됩니다.",
 
           "elements": [
 
@@ -1051,7 +1051,7 @@
           "type": "standard",
           "title": "herbsandharvest.guide_book.foods.dessert.cookies",
 
-          "summary": "쿠키 레시피도 밀을 얻으면 발견해요. ",
+          "summary": "쿠키 제작법도 밀을 얻으면 해금됩니다. ",
 
           "elements": [
 
@@ -1092,7 +1092,7 @@
           "type": "standard",
           "title": "herbsandharvest.guide_book.foods.dessert.muffin",
 
-          "summary": "밀을 얻으면 머핀과 롤 레시피를 발견해요.",
+          "summary": "머핀과 롤 제작법은 밀을 얻으면 해금됩니다.",
 
           "elements": [
 				{

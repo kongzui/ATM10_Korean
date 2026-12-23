@@ -1,0 +1,25 @@
+{
+  "family": "food_farming",
+  "files": {
+    "chapters/food_and_farming.snbt": {
+      "english_keys": 92,
+      "translated_keys": 92,
+      "revised": 6,
+      "kept": 86,
+      "revised_keys": [
+        "quest.13AFCD3B6F62B986.quest_desc",
+        "quest.1515B32545F51266.title",
+        "quest.18EADBAFC932F864.quest_desc",
+        "quest.37CA6F9F0226F10E.quest_desc",
+        "quest.58D5BD3106BFD94A.quest_subtitle",
+        "quest.72717D1135486D7F.quest_subtitle"
+      ]
+    }
+  },
+  "english_keys": 92,
+  "translated_keys": 92,
+  "revised": 6,
+  "kept": 86,
+  "remaining_style_signals": {},
+  "errors": []
+}

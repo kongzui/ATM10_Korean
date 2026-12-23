@@ -16049,19 +16049,19 @@
     {
       "key": "ritual.neovitae.green_grove.desc",
       "english": "Suffuses the earth with life; bonemeals nearby crops and saplings. Spiritus aspects extend it to farmland hydration, Plant Leech, or scaled chance.",
-      "translation": "대지에 생명력을 불어넣어 근처 작물과 묘목에 뼛가루 효과를 줍니다. Spiritus 속성에 따라 농지 수분 공급, 식물 흡수, 확률 조정 기능이 더해집니다.",
+      "translation": "대지에 생명력을 불어넣어 근처 작물과 묘목에 뼛가루 효과를 줍니다. Spiritus 속성에 따라 경작지 수분 공급, 식물 흡수, 확률 조정 기능이 더해집니다.",
       "reviewed": true
     },
     {
       "key": "ritual.neovitae.green_grove.info",
       "english": "Suffuses the earth with life; bonemeals nearby crops and saplings. Spiritus aspects extend it to farmland hydration, Plant Leech, or scaled chance.",
-      "translation": "대지에 생명력을 불어넣어 근처 작물과 묘목에 뼛가루 효과를 줍니다. Spiritus 속성에 따라 농지 수분 공급, 식물 흡수, 확률 조정 기능이 더해집니다.",
+      "translation": "대지에 생명력을 불어넣어 근처 작물과 묘목에 뼛가루 효과를 줍니다. Spiritus 속성에 따라 경작지 수분 공급, 식물 흡수, 확률 조정 기능이 더해집니다.",
       "reviewed": true
     },
     {
       "key": "ritual.neovitae.green_grove.spiritus.invictus",
       "english": "Spiritus Invictus: Hydrates nearby farmland to full moisture.",
-      "translation": "Spiritus Invictus: 근처 농지의 수분을 가득 채웁니다.",
+      "translation": "Spiritus Invictus: 근처 경작지의 수분을 가득 채웁니다.",
       "reviewed": true
     },
     {

@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "같은 초밥도 재료 종류를 바꾸면 음식의 성능을 높이는 서로 다른 효과를 얻습니다."
+      "text": "초밥에 어떤 재료를 쓰느냐에 따라 서로 다른 효과가 붙어 음식이 더 좋아집니다."
     },
     {
       "type": "spotlight",
@@ -19,7 +19,7 @@
       "type": "spotlight",
       "item": "sushigocrafting:tuna_fillet",
       "title": "익숙해진 맛",
-      "text": "이 효과가 있을 때 음식을 먹으면 허기와 포만도를 추가로 회복합니다."
+      "text": "이 효과가 있을 때 음식을 먹으면 허기를 더 많이 회복합니다."
     },
     {
       "type": "spotlight",

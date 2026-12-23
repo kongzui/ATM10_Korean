@@ -83,7 +83,7 @@ navigation:
 
 ### <Color id="aqua">음식과 음료</Color>
 
-* <ItemImage id="hot_cocoa" scale="0.75"/> [핫초코](food/hot_cocoa.md)
+* <ItemImage id="hot_cocoa" scale="0.75"/> [핫 코코아](food/hot_cocoa.md)
 * <ItemImage id="frosted_cookies" scale="0.75"/> [아이싱 쿠키](food/frosted_cookies.md)
 * <ItemImage id="roasted_snowball" scale="0.75"/> [구운 눈덩이](food/roasted_snowball.md)
 * <ItemImage id="sugared_roasted_snowball" scale="0.75"/> [설탕을 입힌 구운 눈덩이](food/sugared_roasted_snowball.md)

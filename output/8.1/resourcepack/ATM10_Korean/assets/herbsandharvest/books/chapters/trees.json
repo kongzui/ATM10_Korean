@@ -4,7 +4,7 @@
 		{
 			"type": "standard",
 
-			"summary": "Herbs and Harvest에는 과일나무 8종이 추가돼요.\n\n자세히 알아볼 주제를 아래에서 선택하세요:",
+			"summary": "Herbs and Harvest에는 과일나무 8종이 추가됩니다.\n\n아래에서 자세히 알아볼 주제를 선택하세요:",
 
 			"sub_sections": [
 				{
@@ -41,13 +41,13 @@
 
 			"title": "herbsandharvest.guide_book.trees.info",
 
-			"summary": "과일나무는 둥근 모양에 짙은 녹색 잎이 있어요.\n\n오버월드의 거의 모든 생물군계에서 자연적으로 자라요.",
+			"summary": "과일나무는 둥근 모양이며 짙은 녹색 잎이 납니다.\n\n오버월드의 거의 모든 생물 군계에서 자연적으로 자랍니다.",
 
 			"elements": [
 
 				{
                   "type": "text",
-                  "literal_text": "과일나무 잎에는 계속 열매가 자라며 뼛가루를 사용하면 더 빨리 수확할 수 있어요.\n\n과일나무 묘목은 오버월드 상자에서 찾을 수 있으며 화분에 심을 수도 있어요.",
+                  "literal_text": "과일나무 잎에는 열매가 계속 열리며, 뼛가루를 쓰면 더 빨리 수확할 수 있습니다.\n\n과일나무 묘목은 오버월드 상자에서 찾을 수 있고 화분에 심을 수도 있습니다.",
                   "text": null
 				}
 

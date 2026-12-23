@@ -1,0 +1,13 @@
+{
+  "block.farmingforblockheads.fertilized_farmland_rich": "비옥한 경작지",
+  "block.farmingforblockheads.fertilized_farmland_healthy": "비옥한 경작지",
+  "block.farmingforblockheads.fertilized_farmland_stable": "비옥한 경작지",
+  "block.farmingforblockheads.fertilized_farmland_rich_stable": "비옥한 경작지",
+  "block.farmingforblockheads.fertilized_farmland_healthy_stable": "비옥한 경작지",
+  "tooltip.farmingforblockheads.feeding_trough": "주변에 짝짓기할 수 있는 동물에게 자동으로 먹이를 줍니다",
+  "tooltip.farmingforblockheads.yellow_fertilizer": "경작지가 짓밟히지 않게 합니다",
+  "gui.farmingforblockheads.market.no_selection": "선택 안 됨",
+  "farmingforblockheads.subtitle.falling": "무언가가 아주 높은 곳에서 떨어짐",
+  "farmingforblockheads.configuration.fertilizerRegressionChance.tooltip": "비옥한 경작지가 보너스를 줄 때마다 일반 경작지로 돌아갈 확률입니다.",
+  "farmingforblockheads.configuration.treatMerchantsLikeBabies.tooltip": "켜면 상인을 기술적으로만 아기로 취급합니다. 피처럼 상인이 죽을 때 나오는 전리품을 노린 악용을 막을 수 있습니다."
+}

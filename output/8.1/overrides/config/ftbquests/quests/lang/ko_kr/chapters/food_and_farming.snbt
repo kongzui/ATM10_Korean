@@ -10,17 +10,17 @@
 	quest.0EFF1AA37772156B.quest_desc: ["이 블록은 멀티블록 주방에 물을 공급합니다.\\n\\n케이블이나 파이프로 물을 뽑아내면 무한한 물을 얻을 수도 있습니다."]
 	quest.0EFF1AA37772156B.quest_subtitle: "블록 1개면 충분하죠!"
 	quest.0EFF1AA37772156B.title: "싱크대 = 무한한 물"
-	quest.13AFCD3B6F62B986.quest_desc: ["얼음과 눈 제작법을 사용할 수 있게 합니다!"]
+	quest.13AFCD3B6F62B986.quest_desc: ["얼음과 눈이 들어가는 제작법을 쓸 수 있습니다!"]
 	quest.13AFCD3B6F62B986.quest_subtitle: "얼음, 얼음, 베이비!"
 	quest.13AFCD3B6F62B986.title: "냉동 장치"
 	quest.1515B32545F51266.quest_desc: ["오븐에 전력을 연결할 수 있게 합니다."]
-	quest.1515B32545F51266.title: "난방 장치"
+	quest.1515B32545F51266.title: "가열 장치"
 	quest.1697CC05D08B388D.quest_subtitle: "맛있는 프라이드치킨!"
 	quest.1697CC05D08B388D.title: "닭들은 사라져야 한다"
 	quest.16D0F1E3CEB60ABF.title: "철 낚싯대"
 	quest.1827DEEA2DF1B144.quest_desc: ["음식과 농사 챕터에 오신 것을 환영합니다!\\n\\n여기에서는 식재료를 기르고 음식을 만드는 여러 방법을 알아볼 수 있습니다!"]
 	quest.1827DEEA2DF1B144.title: "음식과 농사"
-	quest.18EADBAFC932F864.quest_desc: ["양털을 얻으려면 가위로 양의 털을 깎아야 합니다. 다른 방법은 없겠죠...?"]
+	quest.18EADBAFC932F864.quest_desc: ["양의 털을 깎으려면 가위가 필요합니다. 설마 다른 방법으로 양털을 얻진 않겠죠...?"]
 	quest.18EADBAFC932F864.quest_subtitle: "평화주의자 플레이"
 	quest.18EADBAFC932F864.title: "털 깎을 시간"
 	quest.1D2EF12FD7FDD217.quest_desc: ["닭은 자연스럽게 알을 낳습니다. 뭐, 정말 자연스럽다고 해야 할지는 모르겠지만요...\\n\\n닭들이 그냥... &o알 운동!!!&r을 하는 걸지도요."]
@@ -46,7 +46,7 @@
 	quest.2E9C035EEE7E5C34.title: "옛날 방식으로 해 봅시다"
 	quest.361DFDB1E1352D6B.quest_desc: ["물 근처에서 사탕수수를 찾아보세요."]
 	quest.361DFDB1E1352D6B.title: "설탕 설탕"
-	quest.37CA6F9F0226F10E.quest_desc: ["이 블록은 요리 재료를 보관합니다.\\n\\n위에 토스터기나 소가 든 병 같은 다른 주방 멀티블록 아이템을 올려놓을 수도 있습니다."]
+	quest.37CA6F9F0226F10E.quest_desc: ["이 블록은 요리 재료를 보관합니다.\\n\\n위에 토스터나 소가 든 병 같은 다른 주방 멀티블록 아이템을 올려놓을 수도 있습니다."]
 	quest.37CA6F9F0226F10E.quest_subtitle: "요리할 공간이 더 필요해"
 	quest.37CA6F9F0226F10E.title: "요리 공간이 더 필요하신가요?"
 	quest.3EA883C0BB7BD38F.quest_desc: ["양털을 좀 모아 봅시다!"]
@@ -69,7 +69,7 @@
 	quest.58495CFBF4F20CE9.quest_subtitle: "활동할 공간이 정말 많네요!"
 	quest.58495CFBF4F20CE9.title: "훨씬 더 많은 저장 공간"
 	quest.58D5BD3106BFD94A.quest_desc: ["책의 다음 단계를 제작하세요. 장담하는데, 그럴 가치가 있습니다.\\n\\n다이아몬드도 하나 돌려드릴게요."]
-	quest.58D5BD3106BFD94A.quest_subtitle: "완전 그럴 가치 있어요"
+	quest.58D5BD3106BFD94A.quest_subtitle: "확실히 그만한 가치가 있어요"
 	quest.58D5BD3106BFD94A.title: "다이아몬드의 힘으로 요리하기"
 	quest.5A1DCD6C7F712A78.title: "넵투늄 낚싯대"
 	quest.635620A03E3505BF.quest_desc: ["이걸 어떻게 얻었는지는 알고 싶지 않네요."]
@@ -78,7 +78,7 @@
 	quest.659A903F97F93BE2.quest_subtitle: "빠르고 단순하게"
 	quest.659A903F97F93BE2.title: "생명의 빵"
 	quest.72717D1135486D7F.quest_desc: ["씨앗을 좀 모아 봅시다."]
-	quest.72717D1135486D7F.quest_subtitle: "블록 손 1 : 잔디 블록 0"
+	quest.72717D1135486D7F.quest_subtitle: "맨손 1 : 잔디 0"
 	quest.72717D1135486D7F.title: "잔디를 때려라"
 	quest.73B8A70240E6070E.quest_desc: ["소를 찾아 양동이를 들고 우클릭하세요.\\n\\n그런데 진짜, 황소는 왜 없는 거죠?"]
 	quest.73B8A70240E6070E.quest_subtitle: "게임에 황소는 왜 없을까요?"

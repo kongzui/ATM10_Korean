@@ -2,13 +2,13 @@
 item_ids:
   - auroral:hot_cocoa
 navigation:
-  title: 핫초코
+  title: 핫 코코아
   icon: auroral:hot_cocoa
   parent: food/index.md
   position: 1
 ---
 
-# <Color id="gold">핫초코</Color>
+# <Color id="gold">핫 코코아</Color>
 
 <Column alignItems="center" fullWidth={true}>
   <ItemImage id="hot_cocoa" scale="2" />

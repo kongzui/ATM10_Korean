@@ -6,7 +6,7 @@
 
 
 
-      "summary": "팬트리 업데이트에서는 여러 블록을 추가해요. 자세히 알아볼 주제를 아래에서 선택하세요:",
+      "summary": "팬트리 업데이트에서는 여러 블록이 추가됩니다. 아래에서 자세히 알아볼 주제를 선택하세요:",
 
       "sub_sections": [
         {
@@ -67,7 +67,7 @@
 
           "title": "herbsandharvest.guide_book.blocks.basin",
 
-          "summary": "삽을 들고 모래 블록을 우클릭하면 염전을 만들 수 있어요.\n\n물 양동이를 사용하거나 비가 내려 물이 차게 하세요.\n\n그다음 물이 마를 때까지 기다리세요.",
+          "summary": "삽으로 모래 블록을 우클릭하면 염전이 만들어집니다.\n\n물 양동이를 쓰거나 비가 내려 물이 차게 하세요.\n\n그다음 물이 마를 때까지 기다리세요.",
 
           "elements": [
               {
@@ -80,7 +80,7 @@
 
               {
                   "type": "text",
-                  "literal_text": "염전이 마르면 소금이 생겨요.\n\n아래에 깔때기를 놓으면 소금 수집을 자동화할 수 있어요.",
+                  "literal_text": "염전이 마르면 소금이 생깁니다.\n\n아래에 호퍼를 놓으면 소금 수집을 자동화할 수 있습니다.",
                   "text": null
               }
           ]
@@ -94,7 +94,7 @@
           "type": "standard",
           "title": "herbsandharvest.guide_book.blocks.p_jars",
 
-          "summary": "팬트리 보관 병에는 어떤 아이템이든 한 스택까지 보관할 수 있어요.",
+          "summary": "팬트리 보관 병에는 어떤 아이템이든 한 스택까지 보관할 수 있습니다.",
 
           "elements": [
               {
@@ -106,7 +106,7 @@
               },
               {
                   "type": "text",
-                  "literal_text": "팬트리 보관 병에는 아이템만 보관할 수 있고 블록은 보관할 수 없어요.",
+                  "literal_text": "팬트리 보관 병에는 아이템만 보관할 수 있고 블록은 보관할 수 없습니다.",
                   "text": null
               }
           ]
@@ -117,7 +117,7 @@
           "type": "standard",
           "title": "herbsandharvest.guide_book.blocks.s_jars",
 
-          "summary": "이 작은 향신료 병에는 조미료 한 스택을 보관할 수 있어요.\n\n병 안의 재료에 따라 라벨이 자동으로 바뀌어요.\n\n향신료 병은 부숴서 회수해도 내용물을 그대로 보관해요.",
+          "summary": "이 작은 향신료 병에는 조미료를 한 스택까지 보관할 수 있습니다.\n\n라벨은 병 안의 재료에 따라 자동으로 바뀝니다.\n\n향신료 병은 부숴서 회수해도 내용물이 그대로 남습니다.",
 
           "elements": [
 
@@ -170,7 +170,7 @@
 
           "title": "herbsandharvest.guide_book.blocks.plates",
 
-          "summary": "접시에는 아이템 하나를 놓아 전시할 수 있어요.\n\n식사용 접시로 팬 요리나 샤퀴테리 보드에서 1인분을 담아낼 수도 있어요.",
+          "summary": "접시에는 아이템 하나를 올려 전시할 수 있습니다.\n\n식사용 접시는 팬 요리나 샤퀴테리 보드에서 음식을 덜어 담을 때도 씁니다.",
 
           "elements": [
 				{
@@ -182,7 +182,7 @@
 				},
 				{
 				"type": "text",
-				"literal_text": "식사용 접시는 3가지 모양이 있어요:\n",
+				"literal_text": "식사용 접시는 3가지 모양이 있습니다:\n",
 				"text": null
 				},
 				{
@@ -215,7 +215,7 @@
 
           "title": "herbsandharvest.guide_book.blocks.shelf",
 
-          "summary": "치즈 숙성 선반은 상호작용할 수 있는 블록이며 화로와 비슷한 GUI를 사용해요. 자세히 알아볼 주제를 아래에서 선택하세요.",
+          "summary": "치즈 숙성 선반은 상호작용할 수 있는 블록으로, 화로와 비슷한 GUI를 씁니다. 아래에서 자세히 알아볼 주제를 선택하세요.",
 
            "sub_sections": [
         {
@@ -247,7 +247,7 @@
 
           "title": "herbsandharvest.guide_book.blocks.shelf.info",
 
-          "summary": "선반을 클릭해 GUI를 열고 입력 칸에 숙성 전 치즈 휠을 넣으세요. GUI를 닫으면 선반 위에 치즈 휠이 보여요. 선반 하나에는 치즈 휠을 두 개까지 놓을 수 있어요.",
+          "summary": "선반을 클릭해 GUI를 열고 입력 칸에 숙성 전 치즈 휠을 넣으세요. GUI를 닫으면 선반 위에 놓인 치즈 휠이 보입니다. 선반 하나에는 치즈 휠을 두 개까지 넣을 수 있습니다.",
 
           "elements": [
               {
@@ -259,7 +259,7 @@
               },
               {
                   "type": "text",
-                  "literal_text": "\n시간이 지나면 치즈 휠이 숙성돼요. 숙성된 치즈 휠을 꺼내려면 블록 화면을 다시 여세요.",
+                  "literal_text": "\n시간이 지나면 숙성된 치즈 휠로 바뀝니다. 블록 화면을 다시 열어 꺼내세요.",
                   "text": null
               }
           ]
@@ -271,13 +271,13 @@
 
           "title": "herbsandharvest.guide_book.blocks.shelf.auto",
 
-          "summary": "레드스톤으로 치즈 숙성 과정을 자동화할 수 있어요. ",
+          "summary": "레드스톤으로 치즈 숙성 과정을 자동화할 수 있습니다. ",
 
           "elements": [
 
               {
                   "type": "text",
-                  "literal_text": "\n깔때기로 숙성 전 치즈 휠을 치즈 숙성 선반에 넣고, 숙성된 치즈 휠을 꺼낼 수 있어요.",
+                  "literal_text": "\n호퍼로 치즈 숙성 선반에 숙성 전 치즈 휠을 넣고, 숙성된 치즈 휠을 꺼낼 수 있습니다.",
                   "text": null
               }
           ]
@@ -289,7 +289,7 @@
 
           "title": "herbsandharvest.guide_book.blocks.churn",
 
-          "summary": "버터 교반기는 크림으로 버터를 만들어요. 교반기를 설치한 뒤 크림 양동이를 교반기에 사용하세요.",
+          "summary": "버터 교반기는 크림으로 버터를 만듭니다. 교반기를 설치한 뒤 크림 양동이를 교반기에 사용하세요.",
 
           "elements": [
               {
@@ -301,7 +301,7 @@
               },
               {
                   "type": "text",
-                  "literal_text": "교반기가 움직이며 소리를 내다가 작업이 끝나면 버터 한 개를 떨어뜨려요. 이 과정은 발사기로 자동화할 수 있어요.",
+                  "literal_text": "교반기가 움직이며 소리를 내고, 작업이 끝나면 버터 한 개를 떨어뜨립니다. 이 과정은 발사기로 자동화할 수 있습니다.",
                   "text": null
               }
           ]
@@ -313,7 +313,7 @@
 
           "title": "herbsandharvest.guide_book.blocks.stands",
 
-          "summary": "디저트를 전시하는 스탠드는 두 종류예요. 자세히 알아보려면 아래 링크를 선택하세요.",
+          "summary": "디저트를 전시하는 스탠드는 두 종류입니다. 자세히 알아보려면 아래 링크를 클릭하세요.",
 
              "sub_sections": [
         {
@@ -344,13 +344,13 @@
 
           "title": "herbsandharvest.guide_book.blocks.stands.cake",
 
-          "summary": "케이크 스탠드는 큰 단층 받침대예요. 케이크, 파이 또는 치즈케이크 하나를 놓거나 작은 페이스트리나 디저트를 최대 8개까지 놓을 수 있어요.",
+          "summary": "케이크 스탠드는 큰 단층 받침대입니다. 케이크, 파이, 치즈케이크 가운데 하나를 올리거나 작은 페이스트리나 디저트를 최대 8개까지 올릴 수 있습니다.",
 
           "elements": [
 
               {
                   "type": "text",
-                  "literal_text": "케이크 스탠드에 놓은 케이크, 파이 또는 치즈케이크는 원래 개수만큼 조각을 제공해요.\n\n참고: 짭짤한 파이도 케이크 스탠드에 놓을 수 있어요.",
+                  "literal_text": "케이크 스탠드에 올린 케이크, 파이, 치즈케이크에서는 원래 개수만큼 조각이 나옵니다.\n\n참고: 짭짤한 파이도 케이크 스탠드에 올릴 수 있습니다.",
                   "text": null
               }
           ]
@@ -362,13 +362,13 @@
 
           "title": "herbsandharvest.guide_book.blocks.stands.pastry",
 
-          "summary": "페이스트리 스탠드는 조금 더 작고 2단으로 되어 있어요.\n\n같은 종류의 작은 페이스트리나 디저트를 최대 8개까지 놓을 수 있어요.",
+          "summary": "컵케이크 스탠드는 조금 더 작고 두 단으로 된 받침대입니다.\n\n작은 페이스트리나 디저트 한 종류를 최대 8개까지 올릴 수 있습니다.",
 
           "elements": [
 
               {
                   "type": "text",
-                  "literal_text": "\n\n머핀, 컵케이크, 쿠키와 롤을 페이스트리 스탠드에 놓을 수 있어요.",
+                  "literal_text": "\n\n컵케이크 스탠드에는 머핀, 컵케이크, 쿠키, 롤을 올릴 수 있습니다.",
                   "text": null
               }
           ]
@@ -380,7 +380,7 @@
 
           "title": "herbsandharvest.guide_book.blocks.pot",
 
-          "summary": "수프 냄비는 설치할 수 있는 음식 블록이에요. 자세히 알아보려면 아래 링크를 선택하세요.",
+          "summary": "수프 냄비는 설치할 수 있는 음식 블록입니다. 자세히 알아보려면 아래 링크를 클릭하세요.",
 
              "sub_sections": [
         {
@@ -419,7 +419,7 @@
 
           "title": "herbsandharvest.guide_book.blocks.pot.craft",
 
-          "summary": "수프를 만들려면 빈 수프 냄비가 필요해요. 제작법은 다음과 같아요:",
+          "summary": "수프를 만들려면 빈 수프 냄비가 필요합니다. 제작법은 다음과 같습니다:",
 
           "elements": [
 
@@ -432,7 +432,7 @@
               },
               {
                   "type": "text",
-                  "literal_text": "\n\n빈 수프 냄비는 설치할 수 있으며 빈손으로 다시 회수할 수 있어요.",
+                  "literal_text": "\n\n빈 수프 냄비는 설치했다가 빈손으로 다시 회수할 수 있습니다.",
                   "text": null
               }
           ]
@@ -444,13 +444,13 @@
 
           "title": "herbsandharvest.guide_book.blocks.pot.soup",
 
-          "summary": "빈 냄비와 재료를 조합하면 설치할 수 있는 수프 냄비가 만들어져요.\n\n수프 냄비를 데우려면 아래에 모닥불이나 불 같은 열원을 놓으세요.",
+          "summary": "빈 냄비에 재료를 넣어 제작하면 설치할 수 있는 수프 냄비가 됩니다.\n\n수프 냄비를 데우려면 아래에 모닥불이나 불 같은 열원을 두세요.",
 
           "elements": [
 
               {
                   "type": "text",
-                  "literal_text":  "수프 냄비가 데워지면 그릇을 사용해 수프를 담아내세요.",
+                  "literal_text":  "수프 냄비가 데워지면 그릇을 사용해 수프를 뜨세요.",
                   "text": null
               },
                {
@@ -471,7 +471,7 @@
 
               {
                   "type": "text",
-                  "literal_text": "\n참고: 데운 냄비에만 그릇을 사용해 수프를 담을 수 있어요. 냄비 하나에서는 수프 8그릇이 나와요.",
+                  "literal_text": "\n참고: 데운 냄비에서만 그릇으로 수프를 뜰 수 있습니다. 냄비 하나에서 수프 8그릇이 나옵니다.",
                   "text": null
               }
 
@@ -485,7 +485,7 @@
 
           "title": "herbsandharvest.guide_book.blocks.pot.list",
 
-          "summary": "플레이어가 수프의 주재료나 고기를 얻으면 해당 수프 레시피를 발견해요.\n\n수프 목록과 괄호 안에 표시된 발견 재료: ",
+          "summary": "주재료나 고기를 얻으면 그 수프의 제작법이 해금됩니다.\n\n수프 목록과 발견 재료(괄호 안): ",
 
           "elements": [
 
@@ -576,7 +576,7 @@
 
           "title": "herbsandharvest.guide_book.blocks.pan",
 
-          "summary": "구운 팬 요리도 설치할 수 있는 음식 블록이에요. 자세히 알아보려면 아래 링크를 선택하세요.",
+          "summary": "구운 팬 요리도 설치할 수 있는 음식 블록입니다. 자세히 알아보려면 아래 링크를 클릭하세요.",
 
              "sub_sections": [
         {
@@ -615,7 +615,7 @@
 
           "title": "herbsandharvest.guide_book.blocks.pan.info",
 
-          "summary": "구운 팬 요리를 만들려면 빈 베이킹 팬이 필요해요. 제작법은 다음과 같아요:",
+          "summary": "구운 팬 요리를 만들려면 빈 베이킹 팬이 필요합니다. 제작법은 다음과 같습니다:",
 
           "elements": [
 
@@ -629,7 +629,7 @@
 
               {
                   "type": "text",
-                  "literal_text": "\n\n빈 베이킹 팬은 설치할 수 있으며 빈손으로 다시 회수할 수 있어요.",
+                  "literal_text": "\n\n빈 베이킹 팬은 설치했다가 빈손으로 다시 회수할 수 있습니다.",
                   "text": null
               }
           ]
@@ -641,13 +641,13 @@
 
           "title": "herbsandharvest.guide_book.blocks.pan.make",
 
-          "summary": "팬과 레시피 재료를 조합한 뒤 화로나 훈연기에 구우면 구운 팬 요리가 완성돼요.",
+          "summary": "팬에 제작법 재료를 넣어 제작한 뒤 화로나 훈연기에서 구우면 구운 팬 요리가 됩니다.",
 
           "elements": [
 
 				{
                   "type": "text",
-                  "literal_text": "구운 팬 요리는 설치할 수 있는 블록이에요. 팬 요리를 담아내려면 접시를 사용하세요. 팬 하나에서 8인분이 나와요.\n\n플레이어가 주재료나 고기를 얻으면 해당 팬 요리 레시피를 발견해요.",
+                  "literal_text": "구운 팬 요리는 설치할 수 있는 블록입니다. 팬 요리를 덜어 담으려면 접시를 사용하세요. 팬 하나에서 8인분이 나옵니다.\n\n주재료나 고기를 얻으면 그 팬 요리의 제작법이 해금됩니다.",
                   "text": null
 				}
 
@@ -660,7 +660,7 @@
 
           "title": "herbsandharvest.guide_book.blocks.pan.list",
 
-          "summary": "팬 요리 레시피와 발견 재료:",
+          "summary": "팬 요리 제작법과 발견 재료:",
 
           "elements": [
 
@@ -702,7 +702,7 @@
 
           "title": "herbsandharvest.guide_book.blocks.pan.listc",
 
-          "summary": "팬 요리 레시피와 발견 재료(계속):",
+          "summary": "팬 요리 제작법과 발견 재료(계속):",
 
           "elements": [
 
@@ -745,7 +745,7 @@
 
           "title": "herbsandharvest.guide_book.blocks.serve",
 
-          "summary": "구운 팬 요리에 식사용 접시를 사용하면 해당 요리를 담은 음식 접시가 만들어져요.\n\n음식 접시는 설치할 수 있는 블록이며, 나중에 우클릭해 먹을 수 있어요.",
+          "summary": "구운 팬 요리에 식사용 접시를 사용하면 그 요리를 담은 음식 접시가 만들어집니다.\n\n음식 접시는 설치할 수 있는 블록이며, 나중에 우클릭해 먹을 수 있습니다.",
 
           "elements": [
               {
@@ -757,7 +757,7 @@
               },
               {
                   "type": "text",
-                  "literal_text": "접시를 든 채로 음식을 먹을 수도 있으며, 다 먹으면 빈 접시가 남아요.",
+                  "literal_text": "접시를 손에 든 채 먹을 수도 있으며, 다 먹으면 빈 접시가 남습니다.",
                   "text": null
               }
           ]
@@ -769,7 +769,7 @@
 
           "title": "herbsandharvest.guide_book.blocks.drink",
 
-          "summary": "Herbs and Harvest에는 여러 음료가 있어요. 음료를 만들려면 유리 식기가 필요해요.\n\n자세히 알아보려면 아래 링크를 선택하세요:",
+          "summary": "Herbs and Harvest에는 여러 가지 음료가 있습니다. 음료를 만들려면 유리 식기가 필요합니다.\n\n자세히 알아보려면 아래 링크를 클릭하세요:",
 
              "sub_sections": [
         {
@@ -800,7 +800,7 @@
 
           "title": "herbsandharvest.guide_book.blocks.drink.pitcher",
 
-          "summary": "음료 피처는 유리로 제작하며 재사용할 수 있어요.\n\n유리 피처를 제작해 여러 음료 레시피와 조합하면 설치할 수 있는 음료 피처가 만들어져요.",
+          "summary": "음료 피처는 유리로 제작하며 다시 쓸 수 있습니다.\n\n유리 피처를 제작한 뒤 음료 제작법의 재료와 함께 제작하면 설치할 수 있는 음료 피처가 됩니다.",
 
           "elements": [
 
@@ -814,7 +814,7 @@
 
               {
                   "type": "text",
-                  "literal_text": "유리컵에 피처를 사용해 음료를 따르세요. 피처 하나로 최대 4잔을 따를 수 있으며, 다 따르면 인벤토리에 빈 유리 피처가 남아요.",
+                  "literal_text": "유리컵에 피처를 사용해 음료를 따르세요. 피처 하나로 최대 4잔을 따를 수 있으며, 다 따르면 인벤토리에 빈 유리 피처가 남습니다.",
                   "text": null
               }
           ]
@@ -826,7 +826,7 @@
 
           "title": "herbsandharvest.guide_book.blocks.drink.cup",
 
-          "summary": "컵도 유리로 제작하며 재사용할 수 있어요.\n\n설치한 유리컵은 빈손으로 다시 회수할 수 있어요.\n음료가 들어 있다면 회수해도 내용물이 유지돼요.",
+          "summary": "컵도 유리로 제작하며 다시 쓸 수 있습니다.\n\n설치한 유리컵은 빈손으로 다시 회수할 수 있습니다.\n음료가 담긴 컵은 회수해도 음료가 그대로 남습니다.",
 
           "elements": [
 
@@ -840,7 +840,7 @@
 
               {
                   "type": "text",
-                  "literal_text": "음료가 든 컵을 회수하면 마실 수 있는 아이템이 되며, 다 마시면 인벤토리에 빈 컵이 남아요.",
+                  "literal_text": "음료가 든 컵을 회수하면 마실 수 있는 아이템이 되고, 다 마시면 인벤토리에 빈 컵이 남습니다.",
                   "text": null
               }
           ]
