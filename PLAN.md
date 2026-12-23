@@ -11,6 +11,14 @@
 
 1~34순위가 끝났어요. 다음은 단계 D의 35순위 MineColonies 계열이에요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
 
+## 기술·자동화·마법 모드 묶음 배포 · 8.1-stable.24
+
+- [x] 재검수 27~34순위를 stable.24로 묶고 안내, 이름 변경표 작성.
+- [x] 누적 전체 검증, ZIP 두 개 생성, 게임에 버전 표시 적용.
+- [ ] 단계 D 35순위 MineColonies 계열 재검수.
+
+[배포 안내](docs/releases/8.1-stable.24.md).
+
 ## 재검수 31~34순위 · 소형 자동화, Theurgy·Mahou Tsukai, 기타 마법, 8.1 신규 콘텐츠
 
 - [x] 31순위 소형 자동화: 언어 236키, 퀘스트 43키, 안내서 120파일, MFFS 위키 25문장 수정.
@@ -20,7 +28,7 @@
 - [x] 바뀐 이름을 별 제작·원자로 퀘스트와 KubeJS 툴팁에도 맞춤. BiblioWoods에는 바뀐 이름이 쓰이지 않음을 확인.
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 347파일 선택 적용.
 - [ ] 게임 화면 확인(Mahou Tsukai 책과 설정, Theurgy 책, Nature's Aura 책 제목, Neo Vitae 책).
-- [ ] 다음 배포판에 포함.
+- [x] 8.1-stable.24에 포함.
 
 재검수 보고: [소형 자동화](versions/8.1/reports/quality_rereview_small_automation.md), [Theurgy·Mahou Tsukai](versions/8.1/reports/quality_rereview_theurgy_mahou.md),
 [기타 마법](versions/8.1/reports/quality_rereview_other_magic.md), [8.1 신규 콘텐츠](versions/8.1/reports/quality_rereview_new_content_8_1.md).
@@ -34,7 +42,7 @@
 - [x] 바뀐 이름을 BiblioWoods, Productive Bees, Railcraft, Apotheosis, 다른 퀘스트 챕터에도 맞춤.
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 464파일 선택 적용.
 - [ ] 게임 화면 확인(Oritech 안내서 목차, PneumaticCraft 프로그래머 화면, 멘릴나무 가구 이름).
-- [ ] 다음 배포판에 포함.
+- [x] 8.1-stable.24에 포함.
 
 재검수 보고: [PneumaticCraft](versions/8.1/reports/quality_rereview_pneumaticcraft.md), [Industrial Foregoing](versions/8.1/reports/quality_rereview_industrial_foregoing.md),
 [Oritech](versions/8.1/reports/quality_rereview_oritech.md), [Integrated Dynamics](versions/8.1/reports/quality_rereview_integrated_dynamics.md).
@@ -48,7 +56,7 @@
 - [ ] 게임 화면 확인(괴물 도감 줄 넘침, 가이드 책 이름).
 - [x] stable.23으로 배포. 누적 전체 검증, ZIP 두 개 생성, 게임에 버전 표시 적용.
 
-[작업 보고](versions/8.1/reports/missing_translation.md), [배포 안내](docs/releases/8.1-stable.23.md).
+[작업 보고](versions/8.1/reports/missing_translation.md), [배포 안내](docs/archive/releases/8.1-stable.23.md).
 
 ## 마법·모험·차원 모드 묶음 배포 · 8.1-stable.22
 

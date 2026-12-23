@@ -7,6 +7,6 @@
   "status": "compatibility_ready",
   "full_apply_allowed": true,
   "baseline_commit": "5011ad5",
-  "note": "8.1-stable.23: 영어로 남아 있던 부분을 채운 번역 추가판. 번역 파일에 없던 화면·아이템 문구 5,645키(영어로 나오던 것 4,911키)와 Ice and Fire 괴물 도감, MFFS 위키 등 안내서 8종 1,071문장을 추가하고, 뒤바뀐 주방 모서리 색 이름과 MFFS 화면 문구를 고침. stable.22까지의 번역과 글자 셰이더, 보조 번역 실행 코드 제외 방침 유지. 파일 검증과 실제 게임 화면 검증은 구분하며 적용 결과는 별도 보고서에 기록한다.",
-  "release_id": "8.1-stable.23"
+  "note": "8.1-stable.24: 기술·자동화·마법 모드의 문장과 이름을 다듬은 품질 개선판. PneumaticCraft·Industrial Foregoing·Oritech·Integrated Dynamics 계열, 소형 자동화 모드, Theurgy·Mahou Tsukai, 기타 마법 모드와 8.1 신규 콘텐츠의 언어 8,572키, 퀘스트 559키, 안내서를 고침. stable.23까지의 번역과 글자 셰이더, 보조 번역 실행 코드 제외 방침 유지. 파일 검증과 실제 게임 화면 검증은 구분하며 적용 결과는 별도 보고서에 기록한다.",
+  "release_id": "8.1-stable.24"
 }
