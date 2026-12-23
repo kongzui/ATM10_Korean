@@ -860,6 +860,42 @@
 | Loaded / Unloaded (청크) | 로드된 / 로드되지 않은 | 기술 용어 | 전체 프로젝트 | 확정 | `불러온` X |
 | Fuel Refinery | 연료 정제기 | 기계명 | Ad Astra | 확정 | `정제소` X |
 
+### 품질 재검수 35~37순위 · MineColonies 계열, 음식·농업, 기타 기술
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Colony / Citizen | 콜로니 / 주민 | 기술 용어 | MineColonies 계열, Advanced Peripherals | 확정 | `식민지`, `시민` X |
+| Town Hall / Builder's Hut / Courier's Hut | 마을회관 / 건축사무소 / 배달업소 | 건물 이름 | MineColonies | 확정 | 모드 한국어 유지 |
+| Crusher / Sifter (MineColonies) | 건물 `분쇄소`·`체질소`, 직업 `분쇄업자`·`체꾼` | 건물·직업 이름 | MineColonies | 확정 | 영어가 같아도 건물과 직업을 구분 |
+| Dining Hall / Chef / Waiter | 식당 / 셰프 / 웨이터 | 건물·직업 이름 | MineColonies | 확정 | `다이닝홀` X |
+| Gatehouse / Stable / Barracks | 관문 / 마구간 / 군사 기지 | 건물 이름 | MineColonies | 확정 | `누대` X |
+| Level (주민·건물) | 단계 | 기술 용어 | MineColonies | 확정 | `Tier`는 `등급` |
+| Blueprint / Build Tool | 설계도 / 건축 도구 | 기술 용어 | Structurize, MineColonies | 확정 | |
+| Tier (저장 모듈·제작기·방어막·방어구) | N등급 ~ | 등급 | RFTools, Merrymaking | 확정 | `1등급 저장 모듈`. `티어` X |
+| Squash / Winter Squash / Zucchini | 땅콩호박 / 겨울 호박 / 주키니 | 작물 이름 | 전체 프로젝트 | 확정 | 바닐라 Pumpkin만 `호박` |
+| Melon / Cantaloupe | 수박 / 칸탈루프 | 작물 이름 | 전체 프로젝트 | 확정 | 바닐라 Melon은 `수박`. 허니듀처럼 다른 품종이면 `멜론` |
+| Leek / Scallion | 리크 / 쪽파 | 작물 이름 | 전체 프로젝트 | 확정 | `부추` X. Auroral의 Glow-Leek는 `발광 대파` |
+| Rhubarb / Arrowroot / Sunchoke | 루바브 / 애로루트 / 돼지감자 | 작물 이름 | Pam's HarvestCraft 2, Theurgy | 확정 | `대황`, `화살뿌리` X |
+| Mulberry / Tomatillo / Soybean | 오디 / 토마티요 / 대두 | 작물 이름 | 전체 프로젝트 | 확정 | `콩`은 Bean |
+| Mustard Seeds / Barrel Cactus | 겨자씨 / 통 선인장 | 작물 이름 | 전체 프로젝트 | 확정 | |
+| Cinnamon | 계피 | 재료 이름 | 전체 프로젝트 | 확정 | 빵 이름 `시나몬 롤`만 예외 |
+| Yogurt / Cheddar / Sour Cream | 요구르트 / 체다 / 사워크림 | 음식 이름 | 전체 프로젝트 | 확정 | `요거트`, `체더` X |
+| Apple Cider / Hot Cocoa | 애플 사이더 / 핫 코코아 | 음식 이름 | 전체 프로젝트 | 확정 | `사과주`, `핫초코` X. Hot Chocolate는 `핫 초콜릿` |
+| Candy Cane / Picket Fence | 사탕 지팡이 / 말뚝형 울타리 | 아이템·블록 이름 | Merrymaking, Aether, Macaw's | 확정 | |
+| Farmland | 경작지 | 바닐라 블록 | 전체 프로젝트 | 확정 | `농지` X |
+| Charcoal ~ | 숯 ~ | 재료 이름 | 전체 프로젝트 | 확정 | `목탄` X. Charcoal Dust는 `숯 가루` |
+| Light Gray | 회백색 | 색 이름 | 전체 프로젝트 | 확정 | 바닐라 염료 색. `밝은 회색`, `연한 회색` X |
+| Coal Coke / Creosote (Railcraft) | 코크스 / 크레오소트유 | 재료·유체명 | Railcraft와 퀘스트 | 확정 | Create·Modern Industrialization은 `크레오소트` |
+| Quarried / Abyssal Stone | 채석장 돌 / 심연석 | 블록 이름 | Railcraft와 퀘스트 | 확정 | |
+| Sulfur (Railcraft) | 황 | 재료 이름 | Railcraft | 확정 | Theurgy만 `유황` |
+| Track / Rail | 선로 / 레일 | 기술 용어 | Railcraft와 퀘스트 | 확정 | 바닐라 블록 Rail은 `레일` |
+| Signal Aspect | 신호 표시 | 기술 용어 | Railcraft | 확정 | `현시` X |
+| Machine Base (RFTools) | 기계 베이스 | 아이템 이름 | RFTools와 퀘스트 | 확정 | `기계 기반` X |
+| Redstone Relay | 레드스톤 릴레이 | 블록 이름 | CC: Tweaked, Redstone Pen | 확정 | `레드스톤 중계기`는 바닐라 Repeater |
+| Augment (Actually Additions) | 증강 | 아이템 이름 | Actually Additions | 확정 | Upgrade가 아님 |
+| Void Crystal | 공허 수정 | 재료 이름 | Actually Additions, Cataclysm | 확정 | `보이드 수정` X |
+| Round Robin | 순환 분배 | 기능 이름 | LaserIO, Ad Astra, SFM | 확정 | 31~34순위 표에서 SFM까지 넓힘 |
+
 ### 번역 누락 보충 · 2026-12-22
 
 한국어가 없던 모드에 새로 정한 이름이다.

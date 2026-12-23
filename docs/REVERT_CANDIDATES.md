@@ -4,6 +4,46 @@
 고르는 기준은 `AGENTS.md`의 `작업 완료 보고`를 따라요. 답을 받은 줄은 지우고, 정해진 이름은 용어집에 적어요.
 `~`는 뒤에 여러 이름이 붙는다는 뜻이에요.
 
+## 35~37순위
+
+| 모드 | 원문 | 기존 | 수정 | 바꾼 이유 |
+|---|---|---|---|---|
+| MineColonies | Chef | 요리사(모드 원래 이름) | 셰프 | 건물 이름이 `셰프의 주방` |
+| MineColonies | Dining Hall | 다이닝홀 | 식당 | 음역 |
+| MineColonies | ~ Teleport Scroll | ~ 순간이동 스크롤(모드 원래 이름) | ~ 텔레포트 스크롤 | 용어 통일 |
+| MineColonies | Captain of the Guard | 경비 장교(모드 원래 이름) | 경비대장 | 자연스러운 직함 |
+| MineColonies | Provost | 진검승부(모드 원래 이름) | 헌병대장 | 원문과 뜻이 다름 |
+| MineColonies | Indefatigability | 불멸(모드 원래 이름) | 강철 체력 | 지치지 않는다는 뜻 |
+| MineColonies | Gourmand | 식탐(모드 원래 이름) | 식도락 | 나쁜 뜻으로 읽힘 |
+| MineColonies | Squash Soup | 호박 스프(모드 원래 이름) | 땅콩호박 수프 | 바닐라 호박이 아님 |
+| Farmer's Delight | Noodle Soup | 우동(모드 원래 이름) | 국수 | 특정 요리 이름이 아님 |
+| Farmer's Delight | Mutton Wrap | 케밥(모드 원래 이름) | 양고기 랩 | 원문과 다른 요리 |
+| Farmer's Delight | Rice Bale | 볏짚 더미(모드 원래 이름) | 벼 묶음 | 짚이 아니라 벼를 묶은 블록 |
+| Farmer's Delight, Pam's | Apple Cider | 사과주(Farmer's Delight 원래 이름), 사과 사이다 | 애플 사이더 | 술도 탄산음료도 아님 |
+| Cooking for Blockheads | Heating Unit | 난방 장치(모드 원래 이름) | 가열 장치 | 방이 아니라 조리 기구를 데움 |
+| Pam's HarvestCraft 2 | Leek | 부추 | 리크 | 다른 채소 |
+| Pam's HarvestCraft 2 | Rhubarb | 대황 | 루바브 | 약재 이름 |
+| Pam's HarvestCraft 2 | Arrowroot | 화살뿌리 | 애로루트 | 낱말 직역 |
+| Pam's HarvestCraft 2 | Sunchoke | 선초크 | 돼지감자 | 음역이라 뜻이 안 보임 |
+| Herbs and Harvest | Squash | 호박 | 땅콩호박 | 바닐라 호박과 이름이 같았음 |
+| Herbs and Harvest | Cinnamon | 시나몬 | 계피 | 다른 음식 모드와 통일 |
+| Merrymaking | Candy Cane | 막대사탕 | 사탕 지팡이 | 다른 모드와 통일 |
+| Merrymaking | ~ Picket Fence | ~ 울타리 | ~ 말뚝형 울타리 | 일반 울타리와 이름이 같았음 |
+| Railcraft | ~ Tank Wall | ~ 탱크 벽 | ~ 탱크 담장 | 표기 규칙대로 바꿈. 탱크 외벽이라 `벽`이나 `외벽`이 나을 수 있음 |
+| Railcraft | Quarried Stone | 채석된 돌 | 채석장 돌 | 재료 이름답게 |
+| Railcraft | Abyssal Stone | 심연의 돌 | 심연석 | 짧은 재료 이름 |
+| Railcraft | Logbook | 항공 일지 | 방문 기록부 | 근처에 온 플레이어를 적는 블록 |
+| Railcraft | Charge Wire Spool | 충전 와이어 스풀 | 충전 전선 타래 | 음역 |
+| RFTools | Spawner | 생성기 | 소환기 | 발전기로 읽힘 |
+| RFTools | Tier 1 ~ | 1티어 ~(저장 모듈은 모드 원래 이름) | 1등급 ~ | 용어 통일 |
+| CC: Tweaked | Redstone Relay | 레드스톤 중계기 | 레드스톤 릴레이 | 바닐라 중계기와 이름이 같았음 |
+| Actually Additions | Phantom Booster | 팬텀 부스터 | 범위 증폭기 | 기능이 보이게 |
+| Actually Additions | Crafting Table On A Stick | 막대형 제작대 | 막대기에 꽂은 제작대 | 원문의 농담을 살림 |
+| Actually Additions | Drill ~ Augment | 드릴 ~ 업그레이드 | 드릴 ~ 증강 | 원문이 Upgrade가 아님 |
+| Steve's Carts | Colorizer | 컬러라이저 | 색상 변경기 | 음역 |
+| Productive Metalworks | ~ Ball | ~ 구 | ~ 볼 | 숫자 9로 읽힘 |
+| SFM | Round Robin | 라운드 로빈 | 순환 분배 | 다른 모드와 통일 |
+
 ## 31~34순위
 
 | 모드 | 원문 | 기존 | 수정 | 바꾼 이유 |

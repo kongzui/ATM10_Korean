@@ -9,13 +9,26 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
-1~34순위가 끝났어요. 다음은 단계 D의 35순위 MineColonies 계열이에요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+1~37순위가 끝났어요. 다음은 단계 D의 38순위 SecurityCraft·Supplementaries예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+
+## 재검수 35~37순위 · MineColonies 계열, 음식·농업, 기타 기술
+
+- [x] 35순위 MineColonies 계열: 모드에 들어 있던 한국어를 전부 심사해 언어 2,148키 수정. 주민 대사 말투 통일.
+- [x] 36순위 음식·농업: 음식과 작물 이름을 12개 모드에서 하나로 맞추고 언어 810키, 퀘스트 6키, 안내서 54파일 수정.
+- [x] 37순위 기타 기술: 언어 1,113키, 퀘스트 74키, 안내서 176파일(CC 도움말 53개 포함), SFM 예제 5개, Little Big Redstone 위키 8문장 수정.
+- [x] 바뀐 이름을 Theurgy, Auroral, Mekanism, Ender IO 등 다른 모드와 퀘스트 3챕터에도 맞춤. BiblioWoods에는 옛 이름이 없음을 확인.
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 291파일 선택 적용.
+- [ ] 게임 화면 확인(MineColonies 주민 대사와 연구 화면, Railcraft 탱크 이름, RFTools 안내서, CC 도움말).
+- [ ] 다음 배포판에 포함.
+
+재검수 보고: [MineColonies 계열](versions/8.1/reports/quality_rereview_minecolonies.md), [음식·농업](versions/8.1/reports/quality_rereview_food_farming.md),
+[기타 기술](versions/8.1/reports/quality_rereview_other_tech.md).
 
 ## 기술·자동화·마법 모드 묶음 배포 · 8.1-stable.24
 
 - [x] 재검수 27~34순위를 stable.24로 묶고 안내, 이름 변경표 작성.
 - [x] 누적 전체 검증, ZIP 두 개 생성, 게임에 버전 표시 적용.
-- [ ] 단계 D 35순위 MineColonies 계열 재검수.
+- [x] 단계 D 35순위 MineColonies 계열 재검수.
 
 [배포 안내](docs/releases/8.1-stable.24.md).
 
