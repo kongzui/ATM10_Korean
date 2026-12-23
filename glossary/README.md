@@ -886,6 +886,7 @@
 | Charcoal ~ | 숯 ~ | 재료 이름 | 전체 프로젝트 | 확정 | `목탄` X. Charcoal Dust는 `숯 가루` |
 | Light Gray | 회백색 | 색 이름 | 전체 프로젝트 | 확정 | 바닐라 염료 색. `밝은 회색`, `연한 회색` X |
 | Coal Coke / Creosote (Railcraft) | 코크스 / 크레오소트유 | 재료·유체명 | Railcraft와 퀘스트 | 확정 | Create·Modern Industrialization은 `크레오소트` |
+| Tank Wall / Water Tank Siding | 탱크 외벽 / 물탱크 외벽 | 블록 이름 | Railcraft와 퀘스트 | 확정 | 사용자 확정. 담장처럼 세우는 블록이 아니라 탱크를 이루는 바깥벽. `담장` X |
 | Quarried / Abyssal Stone | 채석장 돌 / 심연석 | 블록 이름 | Railcraft와 퀘스트 | 확정 | |
 | Sulfur (Railcraft) | 황 | 재료 이름 | Railcraft | 확정 | Theurgy만 `유황` |
 | Track / Rail | 선로 / 레일 | 기술 용어 | Railcraft와 퀘스트 | 확정 | 바닐라 블록 Rail은 `레일` |

@@ -29,7 +29,6 @@
 | Herbs and Harvest | Cinnamon | 시나몬 | 계피 | 다른 음식 모드와 통일 |
 | Merrymaking | Candy Cane | 막대사탕 | 사탕 지팡이 | 다른 모드와 통일 |
 | Merrymaking | ~ Picket Fence | ~ 울타리 | ~ 말뚝형 울타리 | 일반 울타리와 이름이 같았음 |
-| Railcraft | ~ Tank Wall | ~ 탱크 벽 | ~ 탱크 담장 | 표기 규칙대로 바꿈. 탱크 외벽이라 `벽`이나 `외벽`이 나을 수 있음 |
 | Railcraft | Quarried Stone | 채석된 돌 | 채석장 돌 | 재료 이름답게 |
 | Railcraft | Abyssal Stone | 심연의 돌 | 심연석 | 짧은 재료 이름 |
 | Railcraft | Logbook | 항공 일지 | 방문 기록부 | 근처에 온 플레이어를 적는 블록 |
