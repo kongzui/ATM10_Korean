@@ -397,7 +397,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~17 완료(stable.21). AE2·Mekanism·Mystical Agriculture 퀘스트 재점검 완료(stable.21) |
 | C | 18~30 | 18~26 완료(stable.22), 27~30 완료(stable.24) |
 | D | 31~39 | 31~34 완료(stable.24), 35~39 완료(stable.25) |
-| E | 40~41 | 40 완료(stable.25), 41-1~41-4 완료(다음 배포). 1~41순위 재검수를 모두 마침 |
+| E | 40~41 | 40 완료(stable.25), 41-1~41-4 완료(stable.26). 1~41순위 재검수를 모두 마침 |
 
 ### 계열별 기록
 
@@ -456,10 +456,10 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 38 | SecurityCraft·Supplementaries | 언어 3개 3,027키 | 언어 1,454(+이름 맞춤 18) | 언어 1,573 | 8.1-stable.25 | [보고](../versions/8.1/reports/quality_rereview_security_supplementaries.md) |
 | 39 | 생물 군계·구조물·몹 | 언어 21개 2,948키, 안내서 41파일 | 언어 633(+이름 맞춤 636), 안내서 39파일 | 언어 2,315, 안내서 2파일 | 8.1-stable.25 | [보고](../versions/8.1/reports/quality_rereview_biomes_structures_mobs.md) |
 | 40 | 클라이언트 설정 UI | 언어 9개 4,235키 | 언어 1,585 | 언어 2,650 | 8.1-stable.25 | [보고](../versions/8.1/reports/quality_rereview_client_ui.md) |
-| 41-1 | 건축·장식 1부 · BiblioCraft 계열 | 언어 3개 22,431키 | 언어 488 | 언어 21,943 | 다음 배포 | [보고](../versions/8.1/reports/quality_rereview_building_biblio.md) |
-| 41-2 | 건축·장식 2부 · 가구·색 블록·조명·유리 | 언어 13개 5,642키 | 언어 553(+이름 맞춤 7) | 언어 5,089 | 다음 배포 | [보고](../versions/8.1/reports/quality_rereview_building_furniture.md) |
-| 41-3 | 건축·장식 3부 · Macaw's 11개 | 언어 11개 3,456키, 퀘스트 1키 | 언어 417, 퀘스트 1 | 언어 3,039 | 다음 배포 | [보고](../versions/8.1/reports/quality_rereview_building_macaws.md) |
-| 41-4 | 건축·장식 4부 · Chipped·Chisel·Rechiseled | 언어 4개 13,938키 | 언어 4,407 | 언어 9,531 | 다음 배포 | [보고](../versions/8.1/reports/quality_rereview_building_chisel.md) |
+| 41-1 | 건축·장식 1부 · BiblioCraft 계열 | 언어 3개 22,431키 | 언어 488 | 언어 21,943 | 8.1-stable.26 | [보고](../versions/8.1/reports/quality_rereview_building_biblio.md) |
+| 41-2 | 건축·장식 2부 · 가구·색 블록·조명·유리 | 언어 13개 5,642키 | 언어 553(+이름 맞춤 7) | 언어 5,089 | 8.1-stable.26 | [보고](../versions/8.1/reports/quality_rereview_building_furniture.md) |
+| 41-3 | 건축·장식 3부 · Macaw's 11개 | 언어 11개 3,456키, 퀘스트 1키 | 언어 417, 퀘스트 1 | 언어 3,039 | 8.1-stable.26 | [보고](../versions/8.1/reports/quality_rereview_building_macaws.md) |
+| 41-4 | 건축·장식 4부 · Chipped·Chisel·Rechiseled | 언어 4개 13,938키 | 언어 4,407 | 언어 9,531 | 8.1-stable.26 | [보고](../versions/8.1/reports/quality_rereview_building_chisel.md) |
 | 의견 2 | 사용자 의견: 녹은 ~, 석류석, 나뭇잎 문장 | 언어 16개, 퀘스트 2개, 안내서 2파일 | 언어 352, 퀘스트 18(+숨김 라이선스 1), 안내서 2파일 | - | 8.1-stable.22 | [보고](../versions/8.1/reports/quality_rereview_user_feedback_2.md) |
 
 ### 단계 B에 남은 일
@@ -474,6 +474,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 - 18~26순위와 사용자 의견 반영 2는 8.1-stable.22로 묶어 배포했어요.
 - 27~30순위와 31~34순위는 사용자 요청으로 네 계열씩 한 번에 검수했고, 8.1-stable.24로 묶어 배포했어요.
 - 35~37순위와 38~39순위는 묶어서, 40순위는 따로 검수했고, 8.1-stable.25로 묶어 배포했어요.
+- 41순위는 네 묶음으로 나눠 검수했고, 8.1-stable.26으로 묶어 배포했어요.
 - 재검수와 별개로 한국어가 없던 부분을 채워 8.1-stable.23으로 배포했어요. [번역 누락 보충 보고서](../versions/8.1/reports/missing_translation.md)를 봐요.
 
 계열 작업 자료는 `working/quality_rereview/<계열>/`에 두고, 퀘스트 수정본은

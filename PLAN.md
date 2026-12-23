@@ -9,7 +9,14 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
-1~41순위 재검수가 모두 끝났어요. 다음은 41순위를 담은 배포판이고, 만들지는 사용자가 정해요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+1~41순위 재검수가 모두 끝났어요. 8.1-stable.26까지 배포했고, 남은 것은 게임 화면 확인과 사용자 의견 반영이에요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+
+## 건축·장식 모드 묶음 배포 · 8.1-stable.26
+
+- [x] 재검수 41순위를 stable.26으로 묶고 안내, 이름 변경표 작성.
+- [x] 누적 전체 검증, ZIP 두 개 생성, 게임에 버전 표시 적용.
+
+[배포 안내](docs/releases/8.1-stable.26.md).
 
 ## 재검수 41순위 · 건축·장식 대량 변형
 
@@ -19,7 +26,7 @@
 - [x] 41-3 Macaw's 11개 모드: 언어 3,456키를 전부 읽고 417키와 퀘스트 1키 수정, 검증, 11파일 적용.
 - [x] 41-4 Chipped·Chisel·Rechiseled: 언어 13,938키를 전부 읽고 4,407키 수정, 검증, 4파일 적용.
 - [ ] 게임 화면 확인(BiblioCraft 시계 설정 화면, 타자기와 인쇄대, 자물쇠 메시지, FramedBlocks 툴팁과 절단기 화면, Macaw's 축제 장식 이름, Chipped 무늬 이름과 Rechiseled 끌 화면).
-- [ ] 다음 배포판에 포함.
+- [x] 8.1-stable.26에 포함.
 
 재검수 보고: [41-1 BiblioCraft 계열](versions/8.1/reports/quality_rereview_building_biblio.md),
 [41-2 가구·색 블록·조명·유리](versions/8.1/reports/quality_rereview_building_furniture.md),
@@ -31,7 +38,7 @@
 - [x] 재검수 35~40순위를 stable.25로 묶고 안내, 이름 변경표 작성.
 - [x] 누적 전체 검증, ZIP 두 개 생성, 게임에 버전 표시 적용.
 
-[배포 안내](docs/releases/8.1-stable.25.md).
+[배포 안내](docs/archive/releases/8.1-stable.25.md).
 
 ## 재검수 40순위 · 클라이언트 설정 UI
 

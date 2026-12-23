@@ -1,0 +1,25 @@
+{
+  "release": "8.1-stable.26",
+  "minecraft": "1.21.1",
+  "atm10": "8.1",
+  "packages": [
+    {
+      "name": "ATM10_Korean_8.1-stable.26_resourcepack.zip",
+      "bytes": 5413232,
+      "files": 2705,
+      "sha256": "720842e43cafcea222c40fae9502a988ffa50780cad0a3225de8446918df9ce5",
+      "zip_crc_and_content_verified": true
+    },
+    {
+      "name": "ATM10_Korean_8.1-stable.26_overrides.zip",
+      "bytes": 6458572,
+      "files": 341,
+      "sha256": "f4f0c28ec13561651acdbd439a24366af8581d1d4f8632529f7e9d5a9d8b1e78",
+      "zip_crc_and_content_verified": true
+    }
+  ],
+  "game_screen_validation": "not_run",
+  "auxiliary_translation_scripts_active": false,
+  "old_scripts_neutralized_by_overwrite": true,
+  "deployment": "not_verified_by_release_validator_see_apply_report"
+}

@@ -9,14 +9,14 @@ All the Mods 10을 모드별로 완성도 있게 한글화하고, 게임팩 버�
 관리합니다. 모드 언어 파일뿐 아니라 관련 FTB Quests와 KubeJS 표시 문구도 함께 다루며,
 원본 모드 JAR은 수정하지 않아요.
 
-## 현재 배포: 8.1-stable.25 / 7.1-stable.1
+## 현재 배포: 8.1-stable.26 / 7.1-stable.1
 
 7.1 검수 번역을 유지하고 ATM10 8.1의 변경분을 보완한 호환판이에요. 신규 모드 전체 번역은
 누적 업데이트로 더하며 Auroral 언어 148키·가이드 29페이지와 Neo Vitae 언어 3,114키를 포함해요.
 Ad Astra·Giselle Addon 언어 999키와 Astrodux 가이드 35파일도 추가했어요.
 Logistics Networks 언어 456키와 GuideME 가이드 17페이지까지 누적했어요.
 Step Crafter의 언어 79키와 Better Advanced Tooltips의 설정 5키도 추가했어요.
-[전체 품질 재검수](docs/QUALITY_REREVIEW_PLAN.md)를 계열 순서대로 진행하며, stable.8은 팩 공통 진행
+[전체 품질 재검수](docs/QUALITY_REREVIEW_PLAN.md)를 계열 순서대로 진행해 stable.26에서 한 바퀴를 마쳤어요. stable.8은 팩 공통 진행
 퀘스트, stable.9는 JEI·Jade·FTB 공통 UI의 문장·용어를 다시 다듬었어요. stable.10은 두 계열에 새 용어
 기준(스폰·엔티티·쿨타임 등)을 반영했고, stable.11은 지도·장신구·웨이스톤·나침반 UI를, stable.12는 Sophisticated 배낭·저장소를, stable.13은 Tombstone·Lootr·Tempad 등 정보·가이드 UI를, stable.14는 초반 도구·기계·물류와 보류 용어 확정을, stable.15는 Allthemodium·All The Ores·압축 블록과 안내서를, stable.16은 AE2와 애드온 언어·퀘스트·GuideME 가이드를, stable.17은 Mekanism 계열 언어·퀘스트·KubeJS 툴팁을, stable.18은 Mystical Agriculture 언어·퀘스트·작물 설정 이름을 반영했어요.
 stable.19는 사용자 제보로 네더 시련 금고 열쇠 불일치, 퀘스트의 `&` 표기 오류, Forbidden & Arcanus 이름을 고쳤어요.
@@ -26,19 +26,20 @@ stable.22는 Ars Nouveau·Iron's Spells·The Twilight Forest·Occultism·Immersi
 stable.23은 영어로 남아 있던 모드와 설정 화면 문구, Ice and Fire 괴물 도감 등 안내서 8종을 번역했어요.
 stable.24는 PneumaticCraft·Oritech·Integrated Dynamics 등 기술 모드와 Theurgy·Mahou Tsukai·Neo Vitae 등 마법 모드의 문장과 이름, 안내서를 고쳤어요.
 stable.25는 MineColonies·음식 모드·Railcraft·SecurityCraft·생물 군계 모드와 Sodium Extra·Iris 등 설정 화면의 문장과 이름을 고쳤어요.
+stable.26은 Chipped·Chisel·Rechiseled·Macaw's 등 건축·장식 모드의 블록 이름을 고쳤어요.
 **Modern UI 사용 시 주의**: Modern UI와 AE2 가이드를 한국어와 함께 쓰면 가이드 글자가 겹칠 수 있어요(글꼴 렌더링 호환 문제).
 두 안정판 모두 화면·툴팁·채팅 보조 번역 실행 코드를 제외했어요.
 일반 번역은 유지하며 해당 보조 문구는 원래 표시를 사용해요. 사용자가 이전 stable.1의 정상 작동을
 확인했으며 이후 새 모드 번역의 화면 확인은 대기 중이에요.
 화면·버전별 상세 확인 목록은 별도로 받지 않았어요.
 
-- [8.1 설치·업데이트 안내](docs/releases/8.1-stable.25.md)
+- [8.1 설치·업데이트 안내](docs/releases/8.1-stable.26.md)
 - [7.1 설치·업데이트 안내](docs/releases/7.1-stable.1.md)
 - [8.1 누적 번역 업데이트 순서](docs/ATM10_VERSION_TRANSLATION_UPGRADE_PLAN.md)
 - [7.1 단축키를 8.1로 한 번에 옮기기](docs/KEYBIND_MIGRATION.md)
 - [보조 번역 제외 범위와 향후 검토](docs/AUXILIARY_TRANSLATION_SCRIPTS.md)
 - [완료 현황과 검증 범위](versions/8.1/reports/upgrade_progress.md)
-- 배포 파일: `temp/releases/8.1-stable.25/`와 `temp/releases/7.1-stable.1/`에 ZIP 두 개씩
+- 배포 파일: `temp/releases/8.1-stable.26/`와 `temp/releases/7.1-stable.1/`에 ZIP 두 개씩
 - 리소스팩 ZIP은 `resourcepacks/`에 넣고 활성화해요. override ZIP은 인스턴스 루트에
   `config/`와 `kubejs/`를 병합하는 용도예요. 두 ZIP의 설치 위치가 달라요.
 

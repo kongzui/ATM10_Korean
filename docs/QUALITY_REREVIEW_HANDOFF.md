@@ -5,14 +5,14 @@
 
 ## 1. 새 세션에서 할 말
 
-> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 stable.26 배포판 만들어줘.
+> docs/QUALITY_REREVIEW_HANDOFF.md 읽고, 게임에서 어색했던 이 문장들을 고쳐줘: (문장이나 화면 사진)
 
 순위가 있는 재검수는 남지 않았어요. 다음 배포판을 만들지는 사용자가 정해요.
 
 ## 2. 지금 상태
 
 - 단계 B(7~17순위) 검수, 1~9순위 재점검, 단계 C의 18순위 Silent Gear, 19순위 Just Dire Things, 20순위 Ars Nouveau 계열, 21순위 Iron's Spells 계열, 22순위 The Twilight Forest, 23순위 Ice and Fire, 24순위 차원·보스 6종, 25순위 Occultism, 26순위 Immersive Engineering, 27순위 PneumaticCraft, 28순위 Industrial Foregoing, 29순위 Oritech, 30순위 Integrated Dynamics 계열, 단계 D의 31순위 소형 자동화, 32순위 Theurgy·Mahou Tsukai, 33순위 기타 마법, 34순위 8.1 신규 콘텐츠, 35순위 MineColonies 계열, 36순위 음식·농업, 37순위 기타 기술, 38순위 SecurityCraft·Supplementaries, 39순위 생물 군계·구조물·몹, 단계 E의 40순위 클라이언트 설정 UI가 끝났고 모두 게임에 적용했어요.
-- 최신 배포판은 8.1-stable.25예요. 40순위까지 고친 내용이 모두 들어 있어요. 41-1~41-4에서 고친 5,873키는 게임에만 적용했고 배포판에는 아직 없어요. 다음 배포판(stable.26)은 사용자가 만들자고 할 때만 만들어요.
+- 최신 배포판은 8.1-stable.26이에요. 1~41순위에서 고친 내용이 모두 들어 있어요. 그다음 배포판은 사용자가 만들자고 할 때만 만들어요.
   지난 배포 뒤 바뀐 양과 이름은 `temp/rereview/rel_stats.py <지난 배포 커밋>`으로 셀 수 있어요.
 - 41-1([보고](../versions/8.1/reports/quality_rereview_building_biblio.md)), 41-2([보고](../versions/8.1/reports/quality_rereview_building_furniture.md)), 41-3([보고](../versions/8.1/reports/quality_rereview_building_macaws.md)), 41-4([보고](../versions/8.1/reports/quality_rereview_building_chisel.md))가 모두 끝났어요.
 - stable.23은 [번역 누락 보충](../versions/8.1/reports/missing_translation.md)을 담은 배포예요.
@@ -45,7 +45,7 @@
 
 | 차례 | 계열 | 분량 | 참고 |
 |---:|---|---|---|
-| 1 | 배포판 stable.26 | 41순위 전체 | 사용자가 만들자고 할 때만. 41순위에서 이름이 바뀐 블록이 많으니 이름 변경표는 무늬 단위로 묶어요 |
+| 1 | 게임 화면 확인과 사용자 의견 반영 | 2장의 확인할 곳 | 답이 오면 고치거나 되돌리고 [되돌릴 만한 이름](REVERT_CANDIDATES.md)에서 그 줄을 지워요 |
 
 41순위는 31개 모드 45,467키라 네 묶음으로 나눠서 했어요. 큰 계열을 다시 볼 때 참고하도록 방법을 남겨요.
 사용자가 "일반적으로 재검수하던 대로" 하라고 정했어요. 이름이 규칙적이어도 낱말표나 프로그램 대조로 대신하지 말고,

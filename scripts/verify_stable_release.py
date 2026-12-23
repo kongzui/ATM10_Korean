@@ -214,6 +214,7 @@ def verify(version: str, *, write_report: bool = True) -> dict:
                 "8.1-stable.23",
                 "8.1-stable.24",
                 "8.1-stable.25",
+                "8.1-stable.26",
             }
             else "not_applied_user_will_install"
         ),
