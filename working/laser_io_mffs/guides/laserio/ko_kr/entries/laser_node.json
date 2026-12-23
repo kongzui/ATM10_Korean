@@ -19,7 +19,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "노드의 각 면에는 카드를 넣는 3x3 슬롯이 있습니다. 노드의 해당 면을 우클릭하면 화면이 열립니다. $(br2)원하는 면에 접근하기 어렵다면 위쪽 버튼으로 작업할 면을 바꿀 수 있습니다.$(br2)옆 그림에서는 노드가 서쪽 인벤토리와 상호 작용합니다. "
+      "text": "노드의 각 면에는 카드를 넣는 3x3 슬롯이 있습니다. 노드의 면을 우클릭하면 그 면의 화면이 열립니다. $(br2)원하는 면에 접근하기 어렵다면 위쪽 버튼으로 작업할 면을 바꿀 수 있습니다.$(br2)옆 그림은 노드가 서쪽 면의 인벤토리를 다루는 모습입니다. "
     },
     {
       "type": "patchouli:image",
@@ -28,7 +28,7 @@
         "laserio:textures/book/entries/laser_node_gui1.png"
       ],
       "border": true,
-      "text": "카드가 포함된 노드 UI"
+      "text": "카드를 넣은 노드 UI"
     },
     {
       "type": "patchouli:text",
@@ -36,12 +36,12 @@
     },
     {
       "type": "patchouli:image",
-      "title": "레이저 노드 작동",
+      "title": "작동 중인 레이저 노드",
       "images": [
         "laserio:textures/book/entries/laser_node2.png"
       ],
       "border": true,
-      "text": "2 상자 사이의 노드"
+      "text": "상자 2개 사이의 노드"
     },
     {
       "type": "patchouli:text",
@@ -54,7 +54,7 @@
         "laserio:textures/book/entries/laser_node3.png"
       ],
       "border": true,
-      "text": "두 개의 노드가 연결됨"
+      "text": "서로 연결된 두 노드"
     },
     {
       "type": "patchouli:crafting",

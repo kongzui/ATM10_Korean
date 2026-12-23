@@ -63,7 +63,7 @@
   },
   "hostilenetworks": {
     "hostilenetworks.fail.buffering": "모델 생산물이 버퍼에 대기 중입니다",
-    "hostilenetworks.fail.cannot_train": "시뮬레이션을 시작할 수 없습니다\n모델을 더 이상 훈련할 수 없습니다",
+    "hostilenetworks.fail.cannot_train": "시뮬레이션을 시작할 수 없습니다\n모델을 더 이상 학습시킬 수 없습니다",
     "hostilenetworks.gui.mode.inference.desc": "시뮬레이션에서 생산물을 얻지만,",
     "hostilenetworks.gui.mode.inference.desc2": "모델 데이터는 증가하지 않습니다",
     "hostilenetworks.gui.mode.power": "에너지 소비량: %s%%",

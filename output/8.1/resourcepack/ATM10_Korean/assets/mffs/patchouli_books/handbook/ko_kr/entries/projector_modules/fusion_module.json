@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "mffs:fusion_module",
       "link_recipe": true,
-      "text": "$(5)역장 융합 모듈$()을 여러 $(l:mffs:machines/projector)역장 프로젝터$()의 매트릭스 슬롯에 넣으면 둘 이상의 역장을 합칠 수 있습니다. 다른 역장과 겹치는 블록을 잘라 내 여러 역장을 하나로 자연스럽게 이어 줍니다."
+      "text": "$(5)역장 융합 모듈$()을 $(l:mffs:machines/projector)역장 프로젝터$()의 매트릭스 슬롯에 넣으면 투사한 역장 둘 이상을 융합할 수 있습니다. 이 모듈은 투사한 블록 중 다른 역장과 겹치는 부분을 잘라 냅니다. 이 모듈이 있는 여러 역장은 매끄럽게 하나로 합쳐집니다."
     },
     {
       "type": "patchouli:crafting",

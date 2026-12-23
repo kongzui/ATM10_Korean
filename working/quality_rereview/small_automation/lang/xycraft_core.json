@@ -1,0 +1,18 @@
+{
+  "config.client.xycraft_core.actuator_pickup_delay": "액추에이터 줍기 지연",
+  "config.client.xycraft_core.debug.show_hidden_recipes": "숨겨진 제작법 표시",
+  "description.xycraft.xynergy.consume": "작동당 에너지: %s",
+  "gui.xycraft.slot.strict": "엄격 모드",
+  "gui.xycraft.slot.strict.set": "%1$s 키로 엄격 모드를 전환합니다.",
+  "jei.xycraft.recipe.general.requirement.locked": "연구하지 않은 제작법",
+  "tag.block.c.ores_in_ground.kivi": "땅속 키비 광석",
+  "tag.block.xycraft.quick_pickup": "빠른 회수 블록",
+  "tag.item.c.consumables.prevents_player_death": "사망 방지 소모품",
+  "tag.item.c.dirty_dusts.aluminum": "불순물이 섞인 알루미늄 가루",
+  "tag.item.c.ores_in_ground.kivi": "땅속 키비 광석",
+  "tag.item.c.raw_materials.aluminum": "알루미늄 원석",
+  "tag.item.c.shards.aluminum": "알루미늄 파편",
+  "tag.item.c.storage_blocks.raw_aluminum": "알루미늄 원석 저장 블록",
+  "tag.item.xycraft.tools.quick_pickup": "빠른 회수 도구",
+  "xycraft.commands.system.frequency": "%s 빈도를 %s틱으로 설정했습니다."
+}

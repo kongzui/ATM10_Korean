@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(l:modules/sender_1)발신기 모듈 Mk1/$처럼 작동하지만 대상 지정 기능이 더 강력합니다.$(li)대상 인벤토리는 최대 24블록, $(l:augments/range_up)범위 증강/$을 사용하면 최대 48블록 떨어질 수 있습니다.$(li)대상이 $(italic)보이지 않아도/$ 됩니다."
+      "text": "$(l:modules/sender_1)발신기 모듈 Mk1/$처럼 작동하지만 대상 지정 기능이 더 강력합니다.$(li)대상 인벤토리는 최대 24블록, $(l:augments/range_up)범위 증강/$을 사용하면 최대 48블록 떨어질 수 있습니다.$(li)대상까지 시야가 $(italic)트여 있지 않아도/$ 됩니다."
     },
     {
       "type": "text",

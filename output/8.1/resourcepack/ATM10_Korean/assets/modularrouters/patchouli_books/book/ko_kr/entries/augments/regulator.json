@@ -9,11 +9,11 @@
     },
     {
       "type": "text",
-      "text": "$(li)발신기 $(l:modules/sender_1)Mk1/$ / $(l:modules/sender_2)Mk2/$ / $(l:modules/sender_3)Mk3/$ 모듈과 $(l:modules/player)플레이어 모듈/$ (삽입 모드)은 인벤토리에 해당 아이템이 설정 수량보다 적을 때만 아이템을 보냅니다.$(li)회수기 $(l:modules/puller_1)Mk1/$ / $(l:modules/puller_2)Mk2/$ 모듈과 $(l:modules/player)플레이어 모듈/$ (추출 모드)은 인벤토리에 해당 아이템이 설정 수량보다 많을 때만 아이템을 가져옵니다."
+      "text": "$(li)발신기 $(l:modules/sender_1)Mk1/$ / $(l:modules/sender_2)Mk2/$ / $(l:modules/sender_3)Mk3/$ 모듈과 $(l:modules/player)플레이어 모듈/$ (삽입 모드)은 인벤토리에 든 그 아이템이 설정 수량보다 적을 때만 아이템을 보냅니다.$(li)끌어오기 $(l:modules/puller_1)Mk1/$ / $(l:modules/puller_2)Mk2/$ 모듈과 $(l:modules/player)플레이어 모듈/$ (추출 모드)은 인벤토리에 든 그 아이템이 설정 수량보다 많을 때만 아이템을 가져옵니다."
     },
     {
       "type": "text",
-      "text": "$(li)$(l:modules/dropper)공급기/$, $(l:modules/flinger)투척기/$, $(l:modules/placer)배치기/$, $(l:modules/void)공허/$ 모듈은 라우터 버퍼에 해당 아이템이 설정 수량보다 많을 때만 작동합니다.$(li)$(l:modules/breaker)파괴기/$와 $(l:modules/vacuum)흡입/$ 모듈은 라우터 버퍼에 해당 아이템이 설정 수량보다 적을 때만 작동합니다."
+      "text": "$(li)$(l:modules/dropper)공급기/$, $(l:modules/flinger)투척기/$, $(l:modules/placer)배치기/$, $(l:modules/void)제거/$ 모듈은 라우터 버퍼에 든 그 아이템이 설정 수량보다 많을 때만 작동합니다.$(li)$(l:modules/breaker)파괴/$와 $(l:modules/vacuum)흡입/$ 모듈은 라우터 버퍼에 든 그 아이템이 설정 수량보다 적을 때만 작동합니다."
     },
     {
       "type": "text",

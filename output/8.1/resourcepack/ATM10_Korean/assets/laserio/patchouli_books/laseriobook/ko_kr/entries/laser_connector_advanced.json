@@ -23,12 +23,12 @@
     },
     {
       "type": "patchouli:image",
-      "title": "파트너 좌표",
+      "title": "짝 좌표",
       "images": [
         "laserio:textures/book/entries/laser_connector_advanced2.png"
       ],
       "border": true,
-      "text": "파트너 커넥터의 좌표 표시"
+      "text": "짝이 된 커넥터의 좌표 표시"
     },
     {
       "type": "patchouli:text",

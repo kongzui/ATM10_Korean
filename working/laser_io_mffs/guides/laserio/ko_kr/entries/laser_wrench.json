@@ -15,7 +15,7 @@
         "laserio:textures/book/entries/laser_wrench.png"
       ],
       "border": true,
-      "text": "현재 선택된 블록은 녹색으로 강조 표시됩니다."
+      "text": "현재 선택한 블록은 초록색으로 강조 표시됩니다."
     },
     {
       "type": "patchouli:crafting",

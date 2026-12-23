@@ -1,6 +1,6 @@
 {
   "name": "스마트 필터",
-  "description": "스마트 필터는 일반 아이템 대신 모듈의 필터 슬롯에 넣어 더욱 정교한 아이템 일치 기능을 제공하는 아이템 모음입니다.",
+  "description": "스마트 필터는 모듈의 필터 슬롯에 일반 아이템 대신 넣는 아이템으로, 더 정교하게 아이템을 걸러냅니다.",
   "icon": "modularrouters:bulk_item_filter",
   "sortnum": 5
 }

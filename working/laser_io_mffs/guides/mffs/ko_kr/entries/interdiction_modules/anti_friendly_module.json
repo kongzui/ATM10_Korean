@@ -12,7 +12,7 @@
     {
       "type": "patchouli:crafting",
       "recipe": "mffs:anti_friendly_module",
-      "text": "$(5)친화적 모듈$()를 제작합니다."
+      "text": "$(5)우호적 몹 차단 모듈$() 제작법입니다."
     }
   ]
 }

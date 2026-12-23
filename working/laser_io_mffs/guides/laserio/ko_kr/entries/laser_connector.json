@@ -15,7 +15,7 @@
         "laserio:textures/book/entries/laser_connector1.png"
       ],
       "border": true,
-      "text": "2 노드 사이의 커넥터"
+      "text": "노드 2개를 잇는 커넥터"
     },
     {
       "type": "patchouli:crafting",

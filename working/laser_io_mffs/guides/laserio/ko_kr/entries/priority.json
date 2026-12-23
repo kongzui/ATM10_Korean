@@ -1,5 +1,5 @@
 {
-  "name": "우선 사항",
+  "name": "우선순위",
   "sortnum": 3,
   "category": "laserio:mechanics",
   "icon": "laserio:textures/gui/buttons/modeinserter.png",
@@ -14,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "좌클릭하면 1 증가하고 우클릭하면 1 감소합니다. Shift를 누르면 변화량이 10배, Ctrl을 누르면 64배가 됩니다.$(br2)두 키를 함께 누르면 640배가 됩니다.$(br2)예를 들어 Shift+우클릭하면 10 감소합니다."
+      "text": "좌클릭하면 1 증가하고 우클릭하면 감소합니다. Shift를 누르면 변화량이 10배, Ctrl을 누르면 64배가 됩니다.$(br2)두 키를 함께 누르면 640배가 됩니다.$(br2)예를 들어 Shift+우클릭하면 10 감소합니다."
     }
   ]
 }

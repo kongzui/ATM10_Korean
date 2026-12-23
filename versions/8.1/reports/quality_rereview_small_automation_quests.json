@@ -1,0 +1,90 @@
+{
+  "family": "small_automation",
+  "files": {
+    "chapters/hostile_neural_networks.snbt": {
+      "english_keys": 28,
+      "translated_keys": 28,
+      "revised": 3,
+      "kept": 25,
+      "revised_keys": [
+        "quest.10E8BC20D406D9FB.quest_subtitle",
+        "quest.12AE2856444996F6.quest_desc",
+        "quest.14F7F256DA863280.quest_subtitle"
+      ]
+    },
+    "chapters/modular_router.snbt": {
+      "english_keys": 66,
+      "translated_keys": 66,
+      "revised": 26,
+      "kept": 40,
+      "revised_keys": [
+        "quest.00E1F1279F97557B.quest_desc",
+        "quest.01C5D8357D8B0D62.quest_desc",
+        "quest.067AB3E4C4492F0D.quest_desc",
+        "quest.0D5691403AEC25A8.title",
+        "quest.1069244EB72F64CA.quest_desc",
+        "quest.185074907753AE77.quest_desc",
+        "quest.1AA81C41431FD145.quest_desc",
+        "quest.2405663C033CBDF1.quest_desc",
+        "quest.2B60D123123A5E8E.quest_desc",
+        "quest.2BB5769119BA2472.quest_desc",
+        "quest.3025081DA6D2B398.quest_desc",
+        "quest.346B9339E3D66478.quest_desc",
+        "quest.36DED7099E80ED51.quest_desc",
+        "quest.37F2BE3C2BAF7C2D.quest_desc",
+        "quest.3C54C36CE97A48DC.quest_desc",
+        "quest.40788326E791845D.quest_desc",
+        "quest.475E1B94A61B9EB0.quest_desc",
+        "quest.4CC963F5AECF285A.quest_desc",
+        "quest.4EAFE7B240AF0A4D.quest_desc",
+        "quest.53A5F5E49EA8D5AF.quest_desc",
+        "quest.53A5F5E49EA8D5AF.title",
+        "quest.53B58FC3958750E7.quest_desc",
+        "quest.6063F4B7BE4D394C.quest_desc",
+        "quest.63E4529AF8894018.quest_desc",
+        "quest.72A71E1D6D8996FD.quest_desc",
+        "quest.7F8DEDD0A54D1E11.quest_desc"
+      ]
+    },
+    "chapters/pylons.snbt": {
+      "english_keys": 21,
+      "translated_keys": 21,
+      "revised": 7,
+      "kept": 14,
+      "revised_keys": [
+        "quest.011F787E620DE9E8.quest_desc",
+        "quest.32E52AD6EF194A60.quest_desc",
+        "quest.5B5FC539BD1F4A73.quest_desc",
+        "quest.5C2C29ECA67F9B49.quest_desc",
+        "quest.5E02AE661945306C.quest_desc",
+        "task.35320BB07FB39D05.title",
+        "task.59DD89698DBAA215.title"
+      ]
+    },
+    "chapters/xycraft.snbt": {
+      "english_keys": 55,
+      "translated_keys": 55,
+      "revised": 7,
+      "kept": 48,
+      "revised_keys": [
+        "quest.16B4A00948D1F60D.quest_desc",
+        "quest.2AC7BC448C007BDB.quest_desc",
+        "quest.2C4ECA4F5B1639F4.quest_desc",
+        "quest.355244420EA47546.quest_desc",
+        "quest.39E4FC9BA89E44BC.quest_desc",
+        "quest.7574A782DCFB87CE.quest_desc",
+        "task.706FA543A6C675D3.title"
+      ]
+    }
+  },
+  "english_keys": 170,
+  "translated_keys": 170,
+  "revised": 43,
+  "kept": 127,
+  "remaining_style_signals": {
+    "chapters/modular_router.snbt:quest.6B747129A85AA768.quest_desc": [
+      "여러분"
+    ]
+  },
+  "errors": []
+}

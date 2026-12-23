@@ -7,12 +7,12 @@
       "type": "patchouli:spotlight",
       "item": "mffs:inverter_module",
       "link_recipe": true,
-      "text": "$(5)인버터 모듈$()는 $(l:mffs:machines/projector)역장 프로젝터$()의 매트릭스 슬롯에 배치하여 다음을 수행할 수 있습니다. 투영된 모양을 뒤집기, 채워진 역장 영역을 생성합니다."
+      "text": "$(5)반전 모듈$()을 $(l:mffs:machines/projector)역장 프로젝터$()의 매트릭스 슬롯에 넣으면 투사하는 모양의 안팎을 뒤집어, 속이 꽉 찬 역장 영역을 만듭니다."
     },
     {
       "type": "patchouli:crafting",
       "recipe": "mffs:inverter_module",
-      "text": "$(5)인버터 모듈$() 제작."
+      "text": "$(5)반전 모듈$() 제작법입니다."
     }
   ]
 }

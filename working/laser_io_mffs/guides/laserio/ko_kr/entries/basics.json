@@ -10,7 +10,7 @@
     },
     {
       "type": "patchouli:image",
-      "title": "UI 삽입",
+      "title": "삽입 UI",
       "images": [
         "laserio:textures/book/entries/basics1.png"
       ],
@@ -23,7 +23,7 @@
     },
     {
       "type": "patchouli:image",
-      "title": "UI 추출",
+      "title": "추출 UI",
       "images": [
         "laserio:textures/book/entries/basics-extract.png"
       ],
@@ -32,16 +32,16 @@
     },
     {
       "type": "patchouli:text",
-      "text": "재고 유지 모드:$(br2)1. $(l:laserio:modes)모드$(/l)$(br)2. $(l:laserio:sneaky)접근 면$(/l)$(br)3. $(l:laserio:regulate)수량 조절$(/l)$(br)4. $(l:laserio:exact)정확히$(/l)$(br)5. 필터$(br)6. $(l:laserio:overclocker_card)카드 오버클러커$(/l)$(br)7. $(l:laserio:extractamount)추출량$(/l)$(br)8. $(l:laserio:tickspeed)틱 속도$(/l)$(br)9. $(l:laserio:channel)채널$(/l)"
+      "text": "비축 모드:$(br2)1. $(l:laserio:modes)모드$(/l)$(br)2. $(l:laserio:sneaky)접근 면$(/l)$(br)3. $(l:laserio:regulate)수량 조절$(/l)$(br)4. $(l:laserio:exact)정확히$(/l)$(br)5. 필터$(br)6. $(l:laserio:overclocker_card)카드 오버클러커$(/l)$(br)7. $(l:laserio:extractamount)추출량$(/l)$(br)8. $(l:laserio:tickspeed)틱 속도$(/l)$(br)9. $(l:laserio:channel)채널$(/l)"
     },
     {
       "type": "patchouli:image",
-      "title": "스톡 UI",
+      "title": "비축 UI",
       "images": [
         "laserio:textures/book/entries/basics-stock.png"
       ],
       "border": true,
-      "text": "재고 모드로 설정된 아이템 카드입니다."
+      "text": "비축 모드로 설정된 아이템 카드입니다."
     }
   ]
 }

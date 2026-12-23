@@ -1,0 +1,17 @@
+{
+  "gui.pylons.blockedMobs": "스폰을 막을 몹 추가:",
+  "gui.pylons.energyMissing": "에너지가 부족합니다.",
+  "gui.pylons.insideWorldSpawn": "월드 스폰 지점과 너무 가깝습니다.",
+  "pylons.configuration.expulsionWorldSpawnRadius": "월드 스폰 지점 반경",
+  "pylons.configuration.harvesterPowerBuffer": "에너지 버퍼",
+  "pylons.configuration.harvesterPowerCost": "에너지 소모량",
+  "pylons.configuration.harvesterRequiresPower": "에너지 필요",
+  "pylons.int.jei.category.expulsion_pylon": "선택한 청크 범위(1x1~5x5청크)에서 다른 플레이어를 추방합니다.\n플레이어 필터로 허용 목록에 플레이어를 추가할 수 있습니다.\n\nOP는 자동으로 허용됩니다.\n\n팀 지원을 켜면 팀원도 자동으로 허용됩니다.\n\n레드스톤으로 자동으로 켜고 끌 수 있습니다.\n",
+  "pylons.int.jei.category.harvester_pylon": "파일런 주변 범위(3x3~9x9블록)의 작물을 수확해 위쪽 인벤토리로 보냅니다.\n농장의 물 블록 안이나 작물과 같은 높이에 놓으세요.\n\n기본 설정에서는 파일런에 괭이가 필요하며 수확마다 내구도 1을 사용합니다.\n파괴 불가 괭이는 내구도를 쓰지 않으며 내구성 마법 부여도 적용됩니다.\n\n설정에서 내구도 대신 에너지를 사용하게 바꿀 수 있습니다.\n\n레드스톤으로 자동으로 켜고 끌 수 있습니다.\n",
+  "pylons.int.jei.category.infusion_pylon": "활성화한 물약 필터의 효과를 거리와 관계없이 자신에게 적용합니다.\n기본 설정에서는 소유자가 접속해 있는 동안 설치된 청크를 불러옵니다.\n\n자신에게 물약 효과를 건 뒤\n필터를 들고 우클릭하면 효과를 추출해 필터를 활성화합니다.\n\n기본 설정에서 추출 가능한 최소 지속 시간은 60초이며,\n필터를 활성화하려면 지속 시간 1시간이 필요합니다.\n\n같은 물약 필터를 양손에 하나씩 들고 우클릭하면 합칠 수 있습니다.\n\n레드스톤으로 자동으로 켜고 끌 수 있습니다.\n",
+  "pylons.int.jei.category.interdiction_pylon": "선택한 청크 범위(1x1~5x5청크)에서 지정한 몹의 자연 스폰과 강제 스폰을 막습니다.\n몹 필터로 막을 몹을 지정하세요.\n\n무생명 필터를 쓰면 훨씬 넓은 범위에서 모든 몹의 자연 스폰만 막습니다.\n\n레드스톤으로 자동으로 켜고 끌 수 있습니다.\n",
+  "pylons.int.jei.category.protection_pylon": "선택한 청크 범위(1x1~5x5청크)에서 파일런 소유자가 블록을 부수거나 몹을 죽이는 실수를 막습니다.\n몹 필터와 블록 필터로 보호할 대상을 지정하세요.\n\n레드스톤으로 자동으로 켜고 끌 수 있습니다.\n",
+  "tooltip.pylons.interdiction1": "파일런 주변의 설정한 청크 범위에서",
+  "tooltip.pylons.interdiction2": "몹 스폰을 막습니다.",
+  "tooltip.pylons.lifeless1": "범위 안의 자연 스폰을 막습니다."
+}

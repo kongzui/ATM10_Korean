@@ -7,12 +7,12 @@
       "type": "patchouli:spotlight",
       "item": "mffs:anti_hostile_module",
       "link_recipe": true,
-      "text": "$(5)대적 모듈$()는 $(l:mffs:machines/interdiction_matrix)차단 매트릭스$()용 옵션 모듈입니다. 이 모듈을 설치하면, 매트릭스는 스캔 범위에 들어오는 적대적인 몹을 자동으로 감지하고 거의 즉각적으로 죽일 수 있습니다. 플레이어와 주민, 동물 등 적대적이지 않은 개체는 피해를 입지 않습니다."
+      "text": "$(5)적대적 몹 차단 모듈$()은 $(l:mffs:machines/interdiction_matrix)차단 매트릭스$()에 넣는 선택 모듈입니다. 설치하면 스캔 범위에 들어온 적대적 몹을 감지해 거의 즉시 처치합니다. 플레이어와 주민, 동물처럼 적대적이지 않은 엔티티는 피해를 입지 않습니다."
     },
     {
       "type": "patchouli:crafting",
       "recipe": "mffs:anti_hostile_module",
-      "text": "$(5)대적 모듈$()를 제작합니다."
+      "text": "$(5)적대적 몹 차단 모듈$() 제작법입니다."
     }
   ]
 }

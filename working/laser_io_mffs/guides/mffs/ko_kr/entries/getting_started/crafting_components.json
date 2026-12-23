@@ -1,5 +1,5 @@
 {
-  "name": "구성 요소 제작",
+  "name": "제작 재료",
   "icon": "mffs:focus_matrix",
   "category": "mffs:getting_started",
   "sortnum": 2,
@@ -8,12 +8,12 @@
       "type": "patchouli:spotlight",
       "item": "mffs:focus_matrix",
       "link_recipe": true,
-      "text": "$(l:mffs:projector_modes)제작에 사용되는 견고한 철판프로젝터 모드$(), $(l:mffs:projector_modules)프로젝터 모듈$() 및 $(l:mffs:machines)기계$(). 커플이 가까이에 있다는 것은 항상 좋은 일입니다."
+      "text": "$(l:mffs:projector_modes)프로젝터 모드$(), $(l:mffs:projector_modules)프로젝터 모듈$(), $(l:mffs:machines)기계$()를 만들 때 쓰는 튼튼한 강철판입니다. 몇 개 챙겨 두면 늘 쓸모가 있죠."
     },
     {
       "type": "patchouli:crafting",
       "recipe": "mffs:focus_matrix",
-      "text": "포커스 매트릭스 제작."
+      "text": "초점 매트릭스 제작법입니다."
     }
   ]
 }

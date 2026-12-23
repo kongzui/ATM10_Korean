@@ -1,0 +1,11 @@
+{
+  "info.mffs.field_permission.use_blocks.tooltip": "플레이어가 블록을 사용하고 블록의 화면을 열 수 있습니다.",
+  "info.mffs.field_permission.configure_security_center.tooltip": "플레이어가 생체 인식기를 설정할 수 있습니다.",
+  "info.mffs.show_details": "%s 키를 누르고 있으면 자세한 정보를 표시합니다",
+  "block.mffs.biometric_identifier": "생체 인식기",
+  "item.mffs.remote_controller.description": "기계에 원격으로 접근합니다. 웅크린 채 기계에 사용하면 연결됩니다.",
+  "item.mffs.custom_mode.too_far": "선택한 위치가 너무 멉니다! 최대 %s블록 이내여야 합니다.",
+  "item.mffs.anti_spawn_module": "스폰 차단 모듈",
+  "item.mffs.id_card.description": "생체 인식기에서 플레이어에게 권한을 줍니다. 웅크린 채 사용하면 신원을 설정합니다",
+  "screen.mffs.master.tooltip": "소유자 카드에 등록된 플레이어가 생체 인식기의 소유자가 됩니다."
+}
