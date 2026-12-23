@@ -1,20 +1,20 @@
 # 품질 재검수 인수인계서
 
-작성일: 2026-12-23. 마지막 작업은 41-3(Macaw's). 새 세션이 41-4부터 이어서 할 수 있게 지금 상태와 문서에 흩어져 있던
+작성일: 2026-12-23. 마지막 작업은 41-4(Chipped·Chisel·Rechiseled)이고, 이것으로 1~41순위를 모두 한 번씩 마쳤어요. 지금 상태와 문서에 흩어져 있던
 요령을 모았어요. 규칙은 `AGENTS.md`, 순서와 절차는 [재검수 계획](QUALITY_REREVIEW_PLAN.md)이 원본이고, 다르면 그쪽을 따라요.
 
 ## 1. 새 세션에서 할 말
 
-> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 41-4 묶음 재검수 시작해줘. 끝나면 게임에 적용하고 되돌릴 만한 변경을 표로 보여줘.
+> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 stable.26 배포판 만들어줘.
 
-41순위가 마지막 순위이고 네 묶음으로 나눠서 해요(3장). 41-4까지 끝나면 다음 배포판을 만들지 사용자에게 물어봐요.
+순위가 있는 재검수는 남지 않았어요. 다음 배포판을 만들지는 사용자가 정해요.
 
 ## 2. 지금 상태
 
 - 단계 B(7~17순위) 검수, 1~9순위 재점검, 단계 C의 18순위 Silent Gear, 19순위 Just Dire Things, 20순위 Ars Nouveau 계열, 21순위 Iron's Spells 계열, 22순위 The Twilight Forest, 23순위 Ice and Fire, 24순위 차원·보스 6종, 25순위 Occultism, 26순위 Immersive Engineering, 27순위 PneumaticCraft, 28순위 Industrial Foregoing, 29순위 Oritech, 30순위 Integrated Dynamics 계열, 단계 D의 31순위 소형 자동화, 32순위 Theurgy·Mahou Tsukai, 33순위 기타 마법, 34순위 8.1 신규 콘텐츠, 35순위 MineColonies 계열, 36순위 음식·농업, 37순위 기타 기술, 38순위 SecurityCraft·Supplementaries, 39순위 생물 군계·구조물·몹, 단계 E의 40순위 클라이언트 설정 UI가 끝났고 모두 게임에 적용했어요.
-- 최신 배포판은 8.1-stable.25예요. 40순위까지 고친 내용이 모두 들어 있어요. 41-1~41-3에서 고친 1,466키는 게임에만 적용했고 배포판에는 아직 없어요. 다음 배포판(stable.26)은 사용자가 만들자고 할 때만 만들어요.
+- 최신 배포판은 8.1-stable.25예요. 40순위까지 고친 내용이 모두 들어 있어요. 41-1~41-4에서 고친 5,873키는 게임에만 적용했고 배포판에는 아직 없어요. 다음 배포판(stable.26)은 사용자가 만들자고 할 때만 만들어요.
   지난 배포 뒤 바뀐 양과 이름은 `temp/rereview/rel_stats.py <지난 배포 커밋>`으로 셀 수 있어요.
-- 41-1([보고](../versions/8.1/reports/quality_rereview_building_biblio.md)), 41-2([보고](../versions/8.1/reports/quality_rereview_building_furniture.md)), 41-3([보고](../versions/8.1/reports/quality_rereview_building_macaws.md))은 끝났고 41-4는 시작하지 않았어요. 범위 파일도 만들지 않았어요.
+- 41-1([보고](../versions/8.1/reports/quality_rereview_building_biblio.md)), 41-2([보고](../versions/8.1/reports/quality_rereview_building_furniture.md)), 41-3([보고](../versions/8.1/reports/quality_rereview_building_macaws.md)), 41-4([보고](../versions/8.1/reports/quality_rereview_building_chisel.md))가 모두 끝났어요.
 - stable.23은 [번역 누락 보충](../versions/8.1/reports/missing_translation.md)을 담은 배포예요.
   번역 원본은 `working/missing_translation/`, 도구는 `scripts/missing_languages.py`와 `scripts/missing_guides.py`예요.
   이 모드들의 값을 고칠 때는 산출물과 번역 원본을 함께 고쳐요. 안내서는 검증기가 둘이 같은지 봐요.
@@ -37,16 +37,17 @@
   SecurityCraft 설명서와 블록 설정 화면, Supplementaries 설정 화면과 스피커 블록, 우민 구조물 이름, Living Things 안내서,
   비디오 설정의 Sodium Extra 항목, Iris 셰이더 팩 화면, FancyMenu 편집기의 긴 메뉴 이름,
   BiblioCraft의 시계 설정 화면과 타자기, FramedBlocks 툴팁과 프레임 절단기 화면, 구리 광산 수레와 구리 도구 이름,
-  Macaw's 문 도안과 창턱, 축제 장식의 가랜드 이름.
+  Macaw's 문 도안과 창턱, 축제 장식의 가랜드 이름,
+  Chipped 작업대 화면과 무늬 블록 이름, Rechiseled 끌 화면의 `모든 모양에 적용` 문구.
 - 사용자에게 의견을 물어 둔 이름은 [되돌릴 만한 이름](REVERT_CANDIDATES.md)에 원문, 기존 이름과 함께 모아 두었어요. 답이 오면 되돌리거나 유지하고 그 줄을 지워요.
 
 ## 3. 다음 할 일
 
 | 차례 | 계열 | 분량 | 참고 |
 |---:|---|---|---|
-| 1 | 41-4 Chipped·Chisel·Rechiseled | 재검수 계획 3장 | 아래 4장과 8장의 41순위 줄도 함께. 무늬 이름이 대부분 |
+| 1 | 배포판 stable.26 | 41순위 전체 | 사용자가 만들자고 할 때만. 41순위에서 이름이 바뀐 블록이 많으니 이름 변경표는 무늬 단위로 묶어요 |
 
-41순위는 31개 모드 45,467키라 네 묶음으로 나눴어요. 사용자가 고른 묶음만 해요.
+41순위는 31개 모드 45,467키라 네 묶음으로 나눠서 했어요. 큰 계열을 다시 볼 때 참고하도록 방법을 남겨요.
 사용자가 "일반적으로 재검수하던 대로" 하라고 정했어요. 이름이 규칙적이어도 낱말표나 프로그램 대조로 대신하지 말고,
 워커가 전체 문구를 영어 원문과 나란히 읽고 오케스트레이터가 고친 키를 모두 확인해요.
 41-1 도구는 `temp/rereview/c9/`에 있어요. `pairs.py`(대조 파일: 같은 영어는 한 번만, 재료별로 묶어 `영어 | 한국어` 한 줄씩),
@@ -56,14 +57,16 @@
 `pairs.py`가 더해졌어요. 워커를 부르기 전에 `temp/rereview/c9/vanfast.py`로 바닐라 이름과 다른 곳을 먼저 찾으면 큰 묶음이 바로 드러나요(모드 목록은 `temp/rereview/dec.py`).
 워커는 규칙적인 이름을 거의 고치지 않으니, 형태 이름과 문장은 오케스트레이터가 한 번 더 읽어요.
 41-3 도구는 `temp/rereview/c11/`에 있고 41-4에는 이쪽을 복사해 써요. `temp/rereview/c10/forms.py`는 색·나무·돌을 뺀 형태 이름표를 뽑고(모드 목록은 `dec.py`),
-`c11/look.py`는 JAR의 그림을 한 장(`sheet.png`)에 모아 보여 줘요. 41-4의 무늬 이름은 이름만 보고 정하지 말고 그림을 같이 봐요.
+`c11/look.py`는 JAR의 그림을 한 장(`sheet.png`)에 모아 보여 줘요. 무늬 이름은 이름만 보고 정하지 말고 그림을 같이 봐요.
+41-4 도구는 `temp/rereview/c12/`에 있어요. `core.py`가 무늬마다 한국어 틀(`TPL`)을 두고 재료를 끼워 넣고, `sheet.py`가 Chipped 그림을 모아 보여 줘요.
+`scripts/chipped_family.py`와 `working/chipped/`의 낱말표는 처음 번역 때의 것이라 다시 돌리면 옛 이름으로 되돌아가요.
 
 | 묶음 | 모드 | 키 | 볼 것 |
 |---|---|---:|---|
 | 41-1 (완료) | `bibliocraft`, `bibliowoods`, `bibliobiomes` | 22,431 | 488키 수정. 이름은 대부분 이미 맞았음 |
 | 41-2 (완료) | 가구·색 블록·조명·유리 13개 | 5,642 | 553키 수정. 구리 산화 단계, 압력판, 레일 같은 바닐라 이름이 많았음 |
 | 41-3 (완료) | Macaw's 11개(`mcw~`) | 3,456 | 417키 수정. 그림과 모형을 보고 `창턱`, `막힌줄눈`처럼 뜻이 틀린 이름을 고침 |
-| 41-4 | `chipped`, `chisel`, `rechiseled`, `rechiseledcreate` | 13,938 | 무늬 이름. 뜻이 모호한 창작 이름이 많아 판단이 가장 많이 필요. `노출된`/`풍화된` 구리는 `약간 녹슨`/`녹슨`으로 |
+| 41-4 (완료) | `chipped`, `chisel`, `rechiseled`, `rechiseledcreate` | 13,938 | 4,407키 수정. 무늬 이름을 그림으로 확인해 뜻이 틀린 것, 바닐라와 다른 것, 어순을 고침 |
 
 한 번에 한 계열만 하고 보고한 뒤 멈춰요. 사용자가 계열마다 결과를 보고 고칠 곳을 정해요.
 사용자가 여러 순위를 한꺼번에 하자고 하면 멈추지 않고 이어서 해요. 27~30순위, 31~34순위, 35~37순위, 38~39순위가 그 예예요.
@@ -178,7 +181,6 @@ KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고
 |---:|---|
 | 12 | Refined Storage 퀘스트의 `처리 패턴` |
 | 14 | Productive Bees `업그레이드 기반`→`업그레이드 베이스`(발전 과제와 퀘스트), `엔드 스톤`(바닐라 `엔드 돌`), `패트릭(Patrick) 벌`과 ATM의 `뚱이 별` |
-| 41 | Chipped의 `노출된`·`풍화된` 구리(41-4). `감압판`은 41-2, 벽걸이 랜턴 비교는 41-3에서 끝냄 |
 | - | 이미 끝난 계열에 남은 색 이름 `흰색`→`하얀색`: Immersive Engineering 31, AE2 8, Corail Tombstone 4, Waystones 1, Productive Bees 1. 다음에 그 모드를 고칠 때 함께 |
 
 `개체`, `재사용 대기 시간` 같은 옛 용어는 아직 검수하지 않은 모드에

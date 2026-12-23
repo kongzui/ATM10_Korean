@@ -961,6 +961,14 @@
 | Door Print / Trapdoor Print | 문 도안 / 다락문 도안 | 제작 재료 이름 | Macaw's Doors, Trapdoors | 확정 | `양식` X |
 | Garland / Stocking | 가랜드 / 크리스마스 양말 | 장식 이름 | Merrymaking, Macaw's Holidays | 확정 | `화환`, `긴 양말` X. Wreath는 `리스` |
 | Covered Desk | 옆판 책상 | 가구 이름 | Macaw's Furniture | 확정 | 양옆이 판으로 막힌 책상. `덮개형 책상` X |
+| ~ Bricks (무늬 블록) | ~ 벽돌 | 이름 규칙 | Chipped, Chisel, Rechiseled | 확정 | 돌은 `석재 벽돌`. 재료가 이미 벽돌이면 `벽돌무늬 ~ 벽돌`. 그 밖의 `~ 벽돌무늬` X |
+| Smooth / Cut / Chiseled / Cracked ~ | 매끄러운 / 깎인 / 조각된 / 금 간 ~ | 이름 규칙 | 전체 프로젝트 | 확정 | 바닐라 표기. `매끈한`, `절단형`, `정으로 다듬은`, `금이 간` X |
+| Bordered / Edged / Encased ~ | 테두리 두른 / 가장자리를 두른 / 틀을 두른 ~ | 무늬 이름 | Chipped, Chisel, Rechiseled | 확정 | 서로 다른 무늬라 구별 |
+| Carved / Etched / Layered ~ | 무늬를 새긴 / 선을 새긴 / 층진 ~ | 무늬 이름 | Chipped, Chisel, Rechiseled | 확정 | `에칭`, `층층`, `단층` X |
+| Cobbled ~ | ~ 조약돌 | 이름 규칙 | 전체 프로젝트 | 확정 | `조약돌형 ~` X |
+| Loded ~ | 자석석 무늬 ~ | 무늬 이름 | Chipped | 확정 | lodestone 그림. `자철석` X |
+| Angry / Sad / Glad / Crying / Duh ~ | 화난 / 슬픈 / 기쁜 / 우는 / 멍한 얼굴 ~ | 무늬 이름 | Chipped | 확정 | 호박과 잭오랜턴에는 `얼굴`을 붙이지 않음 |
+| Paving / Paneling | 포장재 / 판벽 | 블록 이름 | Macaw's Paths, Rechiseled / Chisel | 확정 | Panel은 `패널` |
 
 ### 번역 누락 보충 · 2026-12-22
 

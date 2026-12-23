@@ -22,6 +22,16 @@
 | Macaw's Furniture | ~ Covered Desk | ~ 덮개형 책상 | ~ 옆판 책상 | 양옆이 판으로 막힌 책상 |
 | Macaw's Holidays | ~ Garland | ~ 화환 | ~ 가랜드 | Merrymaking과 통일 |
 | Macaw's Holidays | ~ Stocking | ~ 긴 양말 | ~ 크리스마스 양말 | Merrymaking과 통일 |
+| Chipped | Angry / Glad / Sad ~ | 화난 / 기쁜 / 슬픈 ~ | 화난 / 기쁜 / 슬픈 얼굴 ~ | 얼굴 무늬인지 안 보임. 대신 이름이 길어짐 |
+| Chipped | Pointless ~ Trapdoor | 뾰족하지 않은 ~ 다락문 | 쓸모없는 ~ 다락문 | 가운데가 뚫린 농담용 다락문 |
+| Chipped | Raster ~ | 래스터 ~ | 격자살 ~ | 음역은 뜻이 안 통함 |
+| Chipped | Tripped ~ | 단차형 ~ | 엇갈린 줄무늬 ~ | 그림에 단차가 없음 |
+| Chipped | Curly ~ Pillar | 곱슬형 ~ 기둥 | 소용돌이 무늬 ~ 기둥 | 그림이 소용돌이 무늬 |
+| Chipped | Prismal ~ Remnants | 프리즘형 ~ 부스러기 | 프리즘형 ~ 파편 | 부스러기 모양이 아님 |
+| Chipped | Boo Carved Pumpkin | 부 조각된 호박 | BOO 조각된 호박 | 호박에 BOO 글자가 새겨짐 |
+| Chisel | Encased ~ | 테두리 두른 ~ | 틀을 두른 ~ | 다른 무늬 Bordered와 겹침 |
+| Chisel | Legacy ~ Wool | 구형 ~ 양털 | 옛 무늬 ~ 양털 | 공 모양으로 읽힘 |
+| Chisel | ~ Paneling | ~ 패널형 | ~ 판벽 | `돌 패널`(Stone Panel)과 구별 |
 
 ## 40순위
 
