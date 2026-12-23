@@ -1,5 +1,5 @@
 {
-  "name": "출산율 증가",
+  "name": "번식력 증가",
   "icon": "minecraft:egg",
   "category": "naturesaura:effects",
   "advancement": "naturesaura:positive_imbalance",
@@ -10,12 +10,12 @@
     },
     {
       "type": "text",
-      "text": "또한 한동안 땅에 아이템으로 누워 있던 $(item)계란$()는 던질 필요 없이 $(thing)해치$()를 닭 안으로 넣습니다. $(p) 해당 지역에 충분한 동물이 존재하면 이 두 효과는 모두 중단되어 인구 과잉을 방지합니다."
+      "text": "또한 한동안 땅에 아이템으로 놓여 있던 $(item)달걀$()은 던지지 않아도 닭으로 $(thing)부화$()합니다.$(p)두 효과 모두 지역에 동물이 충분히 많아지면 더는 일어나지 않아, 동물이 지나치게 불어나는 것을 막아 줍니다."
     },
     {
       "type": "naturesaura:tree_ritual",
       "recipe": "naturesaura:animal_powder",
-      "text": "$(l:effects/effect_powder)다산의 가루$()를 생성합니다."
+      "text": "$(l:effects/effect_powder)다산의 가루$() 제작"
     }
   ]
 }

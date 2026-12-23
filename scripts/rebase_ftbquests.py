@@ -77,6 +77,9 @@ VALIDATION_ERROR_EXCEPTIONS = {
     "quest.521656D425E2FDBA.quest_desc": {"숫자 불일치"},
     "quest.5B9F933ECD6B24FD.quest_desc": {"숫자 불일치"},
     "quest.61B479079DC1C69C.quest_desc": {"숫자 불일치"},
+    # 색상 코드 &3·&9 바로 뒤에 `2티어`, `5티어`가 와서 32, 95로 읽힌다. 숫자는 원문과 같다.
+    "quest.050CD33E92601651.title": {"숫자 불일치"},
+    "quest.15849165CA8C00F9.title": {"숫자 불일치"},
 }
 
 

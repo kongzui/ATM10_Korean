@@ -3,16 +3,16 @@
     "자, 또 &l멀티블록&r이에요! 이번 건 어느 해군 기지보다도 포트(항구)가 많이 필요하네요!\\n\\n&3유체 입력&f·&3출력&r 해치와 &6아이템 입력&f·&6출력&r 해치가 필요합니다.\\n\\n과정이 조금 길어지니 차근차근 따라오세요!\\n\\n먼저 Soul Tree에 유체 추출기(&lIF&r)를 사용해 &7정제되지 않은 액체 영혼&r을 얻습니다.\\n\\n다음으로 &9마나 응축기&r로 &d액화 마나&r를 만듭니다. &9마나 응축기&r는 주변 마나 단지의 마나를 끌어와 &d액화 마나&r로 바꿉니다!\\n\\n그다음 &b&l룬 도가니&r에서 영혼, &7정제되지 않은 액체 영혼&r, &d액화 마나&r를 합쳐 액체 영혼을 만듭니다!\\n\\n마지막으로 액체 영혼, &d액화 마나&r와 &l&5Mekanism&r 아이템 몇 가지로 &5흑요석강&r을 제작합니다.",
     "{@pagebreak}",
     "{image:atm:textures/questpics/chap3/creative_crucible1.png width:125 height:100 align:center}",
-    "&l&b룬 도가니&r의 첫 번째 층 중앙에는 &6금박 조각된 광택 다크스톤&r을 놓고, 그 둘레에 &9광택 다크스톤&r을 놓습니다. 옆면에는 뒤집은 &9광택 다크스톤 계단&r을, 모서리에는 &7룬 블록&r을 놓으세요.",
+    "&l&b룬 도가니&r의 첫 번째 층 중앙에는 &6금박을 입힌 조각된 윤나는 다크스톤&r을 놓고, 그 둘레에 &9윤나는 다크스톤&r을 놓습니다. 옆면에는 뒤집은 &9윤나는 다크스톤 계단&r을, 모서리에는 &7룬 블록&r을 놓으세요.",
     "{image:atm:textures/questpics/chap3/creative_crucible2.png width:125 height:100 align:center}",
-    "정중앙에는 &b비전 수정&r을 놓고 &9광택 다크스톤 계단&r으로 둘러쌉니다. 옆면에는 &6비전 광택 다크스톤 기둥&r, 나중에 해치로 바꿀 &9광택 다크스톤&r, &6비전 광택 다크스톤&r을 놓습니다.",
+    "정중앙에는 &b비전 수정&r을 놓고 &9윤나는 다크스톤 계단&r으로 둘러쌉니다. 옆면에는 &6비전 윤나는 다크스톤 기둥&r, 나중에 해치로 바꿀 &9윤나는 다크스톤&r, &6비전 윤나는 다크스톤&r을 놓습니다.",
     "{image:atm:textures/questpics/chap3/creative_crucible3.png width:125 height:100 align:center}",
     "각 모서리에 &b비전 수정 블록&r만 놓으면 이 층은 끝입니다!",
     "{image:atm:textures/questpics/chap3/creative_crucible4.png width:125 height:100 align:center}",
     "마지막으로 한 칸을 띄우고 중앙의 &b비전 수정 블록&r 위에 &7양자 주입기&r를 놓으세요.",
     "{image:atm:textures/questpics/chap3/creative_crucible5.png width:150 height:100 align:center}",
     "{image:atm:textures/questpics/chap3/creative_crucible6.png width:150 height:100 align:center}",
-    "가운데 층의 &9광택 다크스톤 블록&r 자리에 해치를 놓습니다!"
+    "가운데 층의 &9윤나는 다크스톤 블록&r 자리에 해치를 놓습니다!"
   ],
   "quest.0EF9C391EE42824A.quest_desc": [
     "조금 더 비싸지만 만드는 과정도 재미있는 프리즘이에요. \\n\\n&b다이아몬드&r는 사실상 어느 모드로든 얻을 수 있습니다. \\n\\n&7부싯돌&r은 자갈을 압착·분쇄·농축하는 등 여러 방법으로 얻을 수 있습니다. \\n\\n점적석과 점적석 블록(점적석 4개일 뿐입니다)은 추출기나 혼합기로 만들 수 있지만, 둘 다 더 만들려면 시작할 점적석이 필요합니다."
@@ -32,7 +32,7 @@
     "{image:atm:textures/questpics/chap3/creative_enchanter1.png width:125 height:100 align:center}",
     "&5&l룬 마법 부여기&r의 바닥에는 거의 모든 재료가 들어갑니다! 수많은 &9다크스톤&r, 책장, &7룬 블록&r과 &b비전 수정 블록&r이 필요합니다!",
     "{image:atm:textures/questpics/chap3/creative_enchanter2.png width:125 height:100 align:center}",
-    "비슷하게 이어서 &7룬 블록&r과 &b비전 수정 블록&r을 &6금박 조각된 광택 다크스톤&r과 &6다크스톤 기둥&r으로 바꾸세요. 맞아요, 새로 보이는 저 웃기게 생긴 네모가 &6다크스톤 기둥&r의 윗면이에요!",
+    "비슷하게 이어서 &7룬 블록&r과 &b비전 수정 블록&r을 &6금박을 입힌 조각된 윤나는 다크스톤&r과 &6다크스톤 기둥&r으로 바꾸세요. 맞아요, 새로 보이는 저 웃기게 생긴 네모가 &6다크스톤 기둥&r의 윗면이에요!",
     "{image:atm:textures/questpics/chap3/creative_enchanter3.png width:125 height:100 align:center}",
     "걱정 마세요, 점점 쉬워져요! 책장을 조금 더 놓고 &6다크스톤 받침대&r와 &5마법 부여대&r를 추가하세요.",
     "{image:atm:textures/questpics/chap3/creative_enchanter4.png width:125 height:100 align:center}",

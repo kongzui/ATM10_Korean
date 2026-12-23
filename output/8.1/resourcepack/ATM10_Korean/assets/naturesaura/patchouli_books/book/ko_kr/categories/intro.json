@@ -1,6 +1,6 @@
 {
   "name": "소개",
-  "description": "이전에 $(aura)의 기능을 사용해 본 적이 없는 사람에게는 이 기능을 사용하는 것이 어려운 작업일 수 있습니다.$(br2)이 소개 항목에서는 이 기능이 작동하는 방법, 이유, 위치에 대한 간략한 개요를 제공합니다.",
+  "description": "$(aura)의 힘을 한 번도 써 보지 않았다면 처음에는 막막할 수 있습니다.$(br2)이 입문 항목에서는 오라가 어디에서, 어떻게, 왜 작용하는지 간단히 살펴봅니다.",
   "icon": "naturesaura:textures/gui/patchouli/categories/intro.png",
   "sortnum": 0
 }

@@ -1,0 +1,152 @@
+{
+  "family": "기타 마법",
+  "rank": 33,
+  "status": "completed",
+  "baseline_commit": "338f448e",
+  "quest_files": [
+    "chapters/forbidden__arcanus.snbt",
+    "chapters/evilcraft.snbt",
+    "chapters/natures_aura.snbt"
+  ],
+  "language_namespaces": [
+    "forbidden_arcanus",
+    "evilcraft",
+    "evilcraftcompat",
+    "naturesaura",
+    "rootsclassic",
+    "reliquary"
+  ],
+  "language_sources": {
+    "forbidden_arcanus": [
+      "working/forbidden_arcanus/forbidden_arcanus/ko_kr.json"
+    ],
+    "evilcraft": [
+      "working/evilcraft/evilcraft/ko_kr.json"
+    ],
+    "evilcraftcompat": [
+      "working/evilcraft/evilcraftcompat/ko_kr.json"
+    ],
+    "naturesaura": [
+      "working/natures_aura/naturesaura/ko_kr.json"
+    ],
+    "rootsclassic": [
+      "working/roots_classic/rootsclassic/ko_kr.json"
+    ],
+    "reliquary": [
+      "working/reliquary/reliquary/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [
+    "client_scripts/tooltips.js"
+  ],
+  "guide_roots": {
+    "naturesaura": {
+      "output": "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr",
+      "working": "",
+      "english": "assets/naturesaura/patchouli_books/book/en_us",
+      "jar": "NaturesAura-*.jar"
+    }
+  },
+  "guide_files": [
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/categories/creating.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/categories/devices.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/categories/effects.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/categories/intro.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/categories/items.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/categories/practices.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/categories/using.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/creating/ancient_tree.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/creating/animal_generator.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/creating/chorus_generator.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/creating/end_flower.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/creating/firework_generator.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/creating/flower_generator.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/creating/generator_limit_remover.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/creating/moss_generator.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/creating/oak_generator.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/creating/on_generating.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/creating/potion_generator.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/creating/projectile_generator.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/creating/slime_split_generator.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/devices/animal_container.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/devices/aura_detector.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/devices/aura_timer.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/devices/auto_crafter.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/devices/grated_chute.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/devices/item_distributor.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/devices/mover_cart.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/devices/pickup_stopper.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/devices/powder_placer.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/effects/anger.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/effects/animal.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/effects/breathlessness.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/effects/cache_recharge.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/effects/decay.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/effects/effect_powder.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/effects/explosions.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/effects/nether_decay.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/effects/nether_grass.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/effects/ore_spawn.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/effects/plant_boost.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/intro/aura.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/intro/baubles.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/intro/botany.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/intro/intro.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/aura_cache.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/aura_trove.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/break_prevention.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/cave_finder.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/color_changer.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/crimson_meal.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/death_ring.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/depth_armor.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/depth_ingot.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/depth_tools.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/end_city_finder.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/ender_access.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/eye.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/eye_improved.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/fortress_finder.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/infused_iron_armor.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/infused_iron_tools.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/light_staff.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/loot_finder.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/netherite_finder.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/outpost_finder.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/pet_reviver.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/range_visualizer.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/shockwave_creator.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/sky_armor.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/items/sky_tools.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/practices/aura_bottle.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/practices/aura_plants.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/practices/gold_trees.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/practices/offering.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/practices/tree_ritual.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/altar.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/animal_spawner.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/aura_mending.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/aura_mending_enchantability.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/blast_furnace_booster.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/chunk_loader.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/conversion_catalyst.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/crushing_catalyst.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/dimension_rail.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/ender_crate.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/field_creator.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/furnace_heater.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/hopper_upgrade.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/lower_limiter.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/placer.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/rf_converter.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/snow_creator.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/spawn_lamp.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/spring.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/time_changer.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/entries/using/weather_changer.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/templates/altar.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/templates/animal_spawner.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/templates/offering.json",
+    "resourcepack/ATM10_Korean/assets/naturesaura/patchouli_books/book/ko_kr/templates/tree_ritual.json"
+  ]
+}

@@ -1,12 +1,12 @@
 {
-  "name": "초식흡수체",
+  "name": "초식 흡수기",
   "icon": "naturesaura:flower_generator",
   "category": "naturesaura:creating",
   "advancement": "naturesaura:infused_materials",
   "pages": [
     {
       "type": "text",
-      "text": "상당히 높은 자연 수준의 $(aura)를 확실히 보유하고 있는 세상적인 아이템은 $(item)꽃$()로 알려져 있습니다. 이것은 세계에 배치될 때 가까운 곳에 있는 작은 꽃을 소비하고 그 에너지를 $(aura)로 변환하는 $(item)초식흡수체$()를 사용하여 활용할 수 있습니다."
+      "text": "세상의 물건 가운데 천연 $(aura)를 꽤 많이 품은 것으로는 $(item)꽃$()이 잘 알려져 있습니다. $(item)초식 흡수기$()를 설치하면 이를 활용할 수 있습니다. 가까이에 있는 작은 꽃을 삼켜 그 에너지를 $(aura)로 바꿉니다."
     },
     {
       "type": "text",
@@ -14,12 +14,12 @@
     },
     {
       "type": "text",
-      "text": "또한, 자연적으로 공급되는 꽃은 $(thing)세상의$() 영역에만 나타나기 때문에 이 장치가 작동하는 유일한 영역이기도 합니다. 예를 들어 더 많은 $(thing)지옥 같은$() 지역과 같은 다른 영역에서는 이 시스템이 아무런 영향을 미치지 않습니다."
+      "text": "흡수기에 넣어 줄 꽃은 원래 $(thing)오버월드$()에서만 자라므로, 이 장치도 그곳에서만 작동합니다. 다른 세계, 예를 들어 $(thing)지옥 같은$() 곳에서는 아무 효과가 없습니다."
     },
     {
       "type": "crafting",
       "recipe": "naturesaura:flower_generator",
-      "text": "$(item)초식흡수체$() 생성"
+      "text": "$(item)초식 흡수기$() 제작"
     }
   ]
 }

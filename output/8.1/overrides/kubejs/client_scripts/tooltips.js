@@ -57,10 +57,10 @@ ItemEvents.modifyTooltips(allthemods => {
     //Forbidden Arcanus
     allthemods.add('forbidden_arcanus:hephaestus_forge_tier_1',[
         Text.of("§c§lShift+우클릭§r§c으로 §c§l대장장이 작업대§r§c에 §l문다비투르 가루§r§c를 사용하세요"),
-        Text.of("§c█ = 금박 조각된 광택 다크스톤 위에 대장장이 작업대"),
-        Text.of("§7█ = 광택 다크스톤"),
-        Text.of("§5█§7 = 금박 조각된 광택 다크스톤"),
-        Text.of("§6█§7 = 조각된 비전 광택 다크스톤"),
+        Text.of("§c█ = 금박을 입힌 조각된 윤나는 다크스톤 위에 대장장이 작업대"),
+        Text.of("§7█ = 윤나는 다크스톤"),
+        Text.of("§5█§7 = 금박을 입힌 조각된 윤나는 다크스톤"),
+        Text.of("§6█§7 = 조각된 비전 윤나는 다크스톤"),
         Text.of("§0███§7███§0███"),
         Text.of("§0█§7███§5█§7███§0█"),
         Text.of("§0█§7█§5█§7███§5█§7█§0█"),
@@ -74,8 +74,8 @@ ItemEvents.modifyTooltips(allthemods => {
     ])
     allthemods.add('forbidden_arcanus:clibano_core',[
         Text.of("§c§lShift+우클릭§r§c으로 §c§l클리바노 코어§r§c에 §c§l문다비투르 가루§r§c를 사용하세요"),
-        Text.of("§5█§7 = 광택 다크스톤"),
-        Text.of("§7█ = 광택 다크스톤 벽돌"),
+        Text.of("§5█§7 = 윤나는 다크스톤"),
+        Text.of("§7█ = 윤나는 다크스톤 벽돌"),
         Text.of("§6█§7 = 클리바노 코어"),
         Text.of("§7오른쪽에서 왼쪽 -> 아래에서 위"),
         Text.of("§5█§7█§5█§0█§7███§0█§5█§7█§5█"),
@@ -128,10 +128,10 @@ ItemEvents.modifyTooltips(allthemods => {
         Text.of("§c획득할 수 없습니다"),
     ])
     allthemods.add('forbidden_arcanus:crimson_stone',[
-        Text.of("§a약탈자 전초기지에서 찾을 수 있습니다"),
+        Text.of("§a약탈자 전초 기지에서 찾을 수 있습니다"),
     ])
     allthemods.add('forbidden_arcanus:soul_crimson_stone',[
-        Text.of("§c한 번 사용하면 크림슨 돌로 바뀝니다"),
+        Text.of("§c한 번 사용하면 진홍빛 돌로 바뀝니다"),
     ])
     allthemods.add('forbidden_arcanus:elementarium',[
         Text.of("§a정글 사원, 사막 피라미드, 해저 폐허에서 찾을 수 있습니다"),

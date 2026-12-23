@@ -1,12 +1,12 @@
 {
-  "name": "슈팅마크",
+  "name": "사격 표적",
   "icon": "naturesaura:projectile_generator",
   "category": "naturesaura:creating",
   "advancement": "naturesaura:infused_materials",
   "pages": [
     {
       "type": "text",
-      "text": "$(thing)발사체$()의 힘은 어떤 경우에는 생명체를 관통할 수 있을 만큼 강력하고 순간이동을 통해 이동시킬 수도 있습니다. 하지만 이 힘은 $(aura)를 생성하는 데에도 사용될 수 있습니다. $(item)슈팅마크$()는 발사된 발사체의 에너지를 $(aura)로 변환하여 환경으로 확산시킵니다."
+      "text": "날아가는 $(thing)발사체$()의 힘은 때로 생명체를 꿰뚫거나, 순간이동으로 생명체를 옮길 만큼 강합니다. 이 힘으로 $(aura)를 만들 수도 있습니다. $(item)사격 표적$()은 자신에게 쏜 발사체의 에너지를 $(aura)로 바꿔 주변에 퍼뜨립니다."
     },
     {
       "type": "text",
@@ -15,7 +15,7 @@
     {
       "type": "crafting",
       "recipe": "naturesaura:projectile_generator",
-      "text": "$(item)슈팅마크$() 생성"
+      "text": "$(item)사격 표적$() 제작"
     }
   ]
 }

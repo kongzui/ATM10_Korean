@@ -93,7 +93,7 @@
   "quest.505799C894C771B2.quest_desc": [
     "&5&lMekanism&r의 &5기계&r 중 일부는 &9&l금속공학 주입기&r나 &d&l농축기&r처럼 업그레이드할 수 있습니다. 하지만 그렇지 않은 기계도 있습니다. 이런 기계는 &8업그레이드&r 카드만 받을 수 있습니다.\\n&6&lATM 개발자&r는 이 점을 보고, 플레이어가 &9&l전해 분리기&r를 50대 만드는 대신 멀티블록 1개를 만들 수 있게 했습니다!\\n\\n다만 이 멀티블록을 제작하려면 먼저 다른 멀티블록이 필요합니다. 바로 &c&l자동 헤파이스토스 대장간&r입니다.\\n\\n&a챕터 4&r: &d크리에이티브&r에 그 퀘스트가 있으니 거기서 확인하세요!\\n\\n모든 멀티블록은 제어기만 다르고 구조는 같습니다. 짓는 방법은 다음 페이지에서 확인하세요!",
     "{@pagebreak}",
-    "첫 번째 층이 가장 복잡합니다. &c기계 케이싱&r이 모두 여기에 들어가기 때문입니다. 여러 종류의 &c기계 케이싱&r이 가운데에 놓이고, &9다크스톤 계단&f과 &9블록&r, &6금박 조각된 광택 다크스톤&r이 그 주위를 둘러쌉니다.",
+    "첫 번째 층이 가장 복잡합니다. &c기계 케이싱&r이 모두 여기에 들어가기 때문입니다. 여러 종류의 &c기계 케이싱&r이 가운데에 놓이고, &9다크스톤 계단&f과 &9블록&r, &6금박을 입힌 조각된 윤나는 다크스톤&r이 그 주위를 둘러쌉니다.",
     "{image:atm:textures/questpics/mek/mek_multi_runic1.png width:150 height:100 align:center}",
     "두 번째 층은 &9다크스톤 벽돌&r과 &9계단&r을 더 얹어 첫 번째 층을 마무리합니다. 이번에는 &9다크스톤 반 블록&r과 &7룬 블록&r도 들어갑니다!",
     "{image:atm:textures/questpics/mek/mek_multi_runic2.png width:150 height:100 align:center}",
@@ -101,7 +101,7 @@
     "{image:atm:textures/questpics/mek/mek_multi_runic3.png width:150 height:100 align:center}",
     "제 말이 맞죠, 더 간단해지진 않아요. 똑같은 정도로 간단할 뿐이죠! 이전 단계를 반복하세요.",
     "{image:atm:textures/questpics/mek/mek_multi_runic4.png width:150 height:100 align:center}",
-    "마무리로 &9다크스톤 기둥&r 위에 &b비전 수정 블록&r을, 덮이지 않은 &7룬 블록&r 위에 &8Quantum 주입기&r를 올립니다.",
+    "마무리로 &9다크스톤 기둥&r 위에 &b비전 수정 블록&r을, 덮이지 않은 &7룬 블록&r 위에 &8양자 주입기&r를 올립니다.",
     "{image:atm:textures/questpics/mek/mek_multi_runic5.png width:150 height:100 align:center}",
     "하지만 &5&l멀티블록 기계&r가 작동하려면 해치가 필요합니다! 추가하려면 첫 번째 층의 &9다크스톤 벽돌&r을 해치로 교체하세요."
   ],

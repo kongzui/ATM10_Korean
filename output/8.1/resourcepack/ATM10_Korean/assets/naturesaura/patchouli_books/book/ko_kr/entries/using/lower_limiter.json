@@ -1,5 +1,5 @@
 {
-  "name": "오라 불균형 와드",
+  "name": "오라 불균형 방지기",
   "icon": "naturesaura:lower_limiter",
   "category": "naturesaura:using",
   "advancement": "naturesaura:vacuum_bottle",
@@ -7,12 +7,12 @@
   "pages": [
     {
       "type": "text",
-      "text": "모든 마법 식물학자가 알고 있듯이, 부정적인 $(aura) 불균형 효과를 일으키는 것은 상당히 위험할 수 있으며, 특히 $(aura)를 수동적으로 소비하는 장치를 사용할 때 특히 그렇습니다. $(br)이와 같은 경우 $(item)오라 불균형 와드$()는 모든 위험으로부터 보호해 줍니다. $(aura)를 사용하는 장치 옆에 배치하면 장치가 작동을 멈추고 주변의 $(aura) 레벨이 너무 낮습니다. $(br)이것은 대가 없이 제공됩니다."
+      "text": "마법 식물학자라면 다 알듯이, 마이너스 $(aura) 불균형 효과를 일으키는 것은 꽤 위험합니다. 특히 $(aura)를 저절로 소모하는 장치를 쓸 때는 더욱 그렇습니다.$(br)이럴 때 $(item)오라 불균형 방지기$()가 위험을 막아 줍니다. $(aura)를 쓰는 장치 옆에 놓으면, 주변 $(aura) 수치가 너무 낮은 동안 그 장치가 작동을 멈춥니다.$(br)대가는 전혀 들지 않습니다."
     },
     {
       "type": "crafting",
       "recipe": "naturesaura:lower_limiter",
-      "text": "$(item)오라 불균형 와드$() 제작"
+      "text": "$(item)오라 불균형 방지기$() 제작"
     }
   ]
 }

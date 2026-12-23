@@ -10,7 +10,7 @@
     },
     {
       "type": "crafting",
-      "text": "$(item)오라 저장고$() 생성",
+      "text": "$(item)오라 저장고$() 제작",
       "recipe": "naturesaura:aura_trove"
     }
   ]

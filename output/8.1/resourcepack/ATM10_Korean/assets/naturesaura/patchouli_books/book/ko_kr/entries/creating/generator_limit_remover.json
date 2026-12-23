@@ -1,5 +1,5 @@
 {
-  "name": "생성 촉매",
+  "name": "창조의 촉매",
   "icon": "naturesaura:generator_limit_remover",
   "category": "naturesaura:creating",
   "advancement": "naturesaura:offering",
@@ -7,16 +7,16 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(l:creating/on_generating)오라 생성에 대하여$() 섹션에 설명된 대로 대부분의 $(thing)창조 장치$()에는 특정 지점 이상으로 $(aura)를 생성하는 기능이 부족합니다. $(item)생성 촉매$()는 이 문제를 쉽게 해결합니다. 생성 장치 바로 아래에 배치하면 제한이 해제되어 이전에 언급한 지점보다 훨씬 더 $(aura)를 생성할 수 있습니다. $(br)이것은 대가 없이 제공됩니다."
+      "text": "$(l:creating/on_generating)오라 생성에 대하여$() 항목에서 설명했듯, 대부분의 $(thing)생성 장치$()는 일정 수치를 넘어서는 $(aura)를 만들지 못합니다. $(item)창조의 촉매$()가 이 문제를 간단히 해결합니다. 생성 장치 바로 아래에 놓으면 한계가 풀려, 앞에서 말한 수치를 훨씬 넘는 $(aura)를 만들 수 있습니다.$(br)대가는 전혀 없습니다."
     },
     {
       "type": "text",
-      "text": "$(aura)를 무기한 생성하는 것은 일부 마법 식물학자들에게는 흥미로운 전망일 수 있지만, $(l:intro/aura#fizzling)오라가 반짝반짝$()로 인해 그렇게 하는 것이 거의 쓸모가 없다는 사실도 최근에 발견되었습니다. 이 점을 염두에 두고 $(l:devices/aura_detector)오라 감지기$()와 같은 장치를 사용하여 완화해야 합니다."
+      "text": "$(aura)를 끝없이 만든다니 마법 식물학자에게는 솔깃한 이야기일 수 있지만, 최근에는 $(l:intro/aura#fizzling)오라 소실$() 때문에 별 쓸모가 없을 수도 있다는 사실이 밝혀졌습니다. 이 점을 염두에 두고 $(l:devices/aura_detector)오라 감지기$() 같은 장치로 대비하세요."
     },
     {
       "type": "crafting",
       "recipe": "naturesaura:generator_limit_remover",
-      "text": "토큰을 사용하여 $(item)생성 촉매$() 제작"
+      "text": "토큰을 사용한 $(item)창조의 촉매$() 제작"
     }
   ]
 }

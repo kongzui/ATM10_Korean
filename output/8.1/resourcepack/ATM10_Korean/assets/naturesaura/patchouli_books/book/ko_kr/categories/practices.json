@@ -1,6 +1,6 @@
 {
-  "name": "자연 관행",
-  "description": "$(aura)와 관련되지만 반드시 수집 및 저장과 관련이 있는 것은 아니지만 장기적으로 도움이 될 수 있는 다른 관행이 있을 수 있습니다. 이 카테고리는 어떤 관행이 존재하고 어떻게 실행하는지에 대한 정보를 제공합니다.",
+  "name": "자연의 비법",
+  "description": "$(aura)와 관련은 있지만 꼭 수집하거나 저장하는 일이 아니어도, 오래 두고 보면 도움이 되는 비법들이 있습니다. 이 분류에서는 어떤 비법이 있고 어떻게 행하는지 알려 줍니다.",
   "icon": "naturesaura:textures/gui/patchouli/categories/practices.png",
   "sortnum": 5
 }

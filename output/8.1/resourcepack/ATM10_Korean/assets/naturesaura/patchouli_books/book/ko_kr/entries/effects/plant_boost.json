@@ -1,12 +1,12 @@
 {
-  "name": "식물의 증가",
+  "name": "식물 생장 촉진",
   "icon": "minecraft:wheat_seeds",
   "category": "naturesaura:effects",
   "advancement": "naturesaura:positive_imbalance",
   "pages": [
     {
       "type": "text",
-      "text": "한 지역의 $(aura) 양이 불안정해질 정도로 높으면 가까운 식물, 특히 $(item)밀$(), $(item)감자$() 등과 같은 식물의 일부로 이동하기 시작합니다. 이로 인해 $(thing)급격한 성장$()가 발생하는 동시에 해당 영역의 $(aura)가 결과적으로 약간 감소합니다."
+      "text": "지역의 $(aura)가 불안정해질 만큼 많아지면 가까운 식물, 특히 $(item)밀$()이나 $(item)감자$() 같은 작물에 스며들기 시작합니다. 그러면 작물이 $(thing)부쩍 자라고$(), 그만큼 지역의 $(aura)는 조금 줄어듭니다."
     },
     {
       "type": "text",
