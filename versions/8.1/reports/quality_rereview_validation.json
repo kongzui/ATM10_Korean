@@ -3,25 +3,25 @@
   "counts": {
     "quality_rereview_ae2": {
       "language_keys": 3895,
-      "quest_keys": 266,
+      "quest_keys": 270,
       "kubejs_files": 0,
       "guide_files": 223
     },
     "quality_rereview_ae2_2": {
       "language_keys": 2099,
-      "quest_keys": 266,
+      "quest_keys": 270,
       "kubejs_files": 0,
       "guide_files": 223
     },
     "quality_rereview_apotheosis": {
       "language_keys": 1547,
-      "quest_keys": 267,
+      "quest_keys": 268,
       "kubejs_files": 0,
       "guide_files": 126
     },
     "quality_rereview_ars_nouveau": {
       "language_keys": 4274,
-      "quest_keys": 840,
+      "quest_keys": 841,
       "kubejs_files": 0,
       "guide_files": 3
     },
@@ -105,7 +105,7 @@
     },
     "quality_rereview_dimensions": {
       "language_keys": 17750,
-      "quest_keys": 1765,
+      "quest_keys": 1769,
       "kubejs_files": 0,
       "guide_files": 0
     },
@@ -129,13 +129,13 @@
     },
     "quality_rereview_final_audit": {
       "language_keys": 20885,
-      "quest_keys": 998,
+      "quest_keys": 1003,
       "kubejs_files": 0,
       "guide_files": 0
     },
     "quality_rereview_final_names": {
       "language_keys": 37962,
-      "quest_keys": 2146,
+      "quest_keys": 2178,
       "kubejs_files": 0,
       "guide_files": 0
     },
@@ -159,7 +159,7 @@
     },
     "quality_rereview_industrial_foregoing": {
       "language_keys": 692,
-      "quest_keys": 106,
+      "quest_keys": 112,
       "kubejs_files": 0,
       "guide_files": 80
     },
@@ -189,7 +189,7 @@
     },
     "quality_rereview_justdirethings": {
       "language_keys": 490,
-      "quest_keys": 946,
+      "quest_keys": 975,
       "kubejs_files": 0,
       "guide_files": 165
     },
@@ -213,7 +213,7 @@
     },
     "quality_rereview_missing_translation": {
       "language_keys": 24492,
-      "quest_keys": 667,
+      "quest_keys": 695,
       "kubejs_files": 4,
       "guide_files": 195
     },
@@ -249,7 +249,7 @@
     },
     "quality_rereview_oritech": {
       "language_keys": 3453,
-      "quest_keys": 866,
+      "quest_keys": 894,
       "kubejs_files": 0,
       "guide_files": 185
     },
@@ -261,19 +261,19 @@
     },
     "quality_rereview_other_tech": {
       "language_keys": 6495,
-      "quest_keys": 117,
+      "quest_keys": 138,
       "kubejs_files": 0,
       "guide_files": 267
     },
     "quality_rereview_pack_progress": {
       "language_keys": 13,
-      "quest_keys": 2023,
+      "quest_keys": 2024,
       "kubejs_files": 2,
       "guide_files": 0
     },
     "quality_rereview_pack_progress_2": {
       "language_keys": 242,
-      "quest_keys": 2023,
+      "quest_keys": 2024,
       "kubejs_files": 6,
       "guide_files": 0
     },
@@ -291,9 +291,15 @@
     },
     "quality_rereview_productive": {
       "language_keys": 5464,
-      "quest_keys": 721,
+      "quest_keys": 750,
       "kubejs_files": 0,
       "guide_files": 112
+    },
+    "quality_rereview_quest_titles": {
+      "language_keys": 0,
+      "quest_keys": 1610,
+      "kubejs_files": 0,
+      "guide_files": 0
     },
     "quality_rereview_refined_storage": {
       "language_keys": 1490,
@@ -345,13 +351,13 @@
     },
     "quality_rereview_user_feedback": {
       "language_keys": 0,
-      "quest_keys": 467,
+      "quest_keys": 473,
       "kubejs_files": 0,
       "guide_files": 0
     },
     "quality_rereview_user_feedback_2": {
       "language_keys": 14372,
-      "quest_keys": 815,
+      "quest_keys": 843,
       "kubejs_files": 0,
       "guide_files": 2
     }
@@ -361,9 +367,10 @@
     "project/working/quality_rereview/ae2/quests/applied_energistics_2.json": "2f562b1422d478add4d22e82b0a0025135fbabc94ebf9cf5e9aa4088f0cea9f5",
     "instance/config/ftbquests/quests/lang/en_us/chapters/applied_energistics_2.snbt_merged": "3d065ace89dbbb337c8b67cc46b8b7d4104e2acfa3d987b062904cedb951a001",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/applied_energistics_2.snbt": "8192a04404650b2c60d340cbcae8c8d1553398d113726c1ecfe2c34f270e7cee",
+    "instance/config/ftbquests/quests/lang/en_us.snbt": "8bd762a220cd5854589a5e3ca789d4e0cb0ce15baf049fca9bd377c03362f408",
     "project/working/quality_rereview/ae2/quests/extended__advanced_ae.json": "c5c022f9c4479c42fe72f0240bee5928d64467cb7370011a7a4ea31e892a42db",
     "instance/config/ftbquests/quests/lang/en_us/chapters/extended__advanced_ae.snbt_merged": "7d37df42a027bf68649fb3f93ce8ce86ab4f10432bbea3b9113bbf0bb8a3351f",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/extended__advanced_ae.snbt": "ca5761ad5583a4261b0a6f701a7e14722b6c91fe732e0c07c553cc2e8b1ca9dc",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/extended__advanced_ae.snbt": "04876c743d8affd090ae3d933c93c3eb71d346cd086c21e53ac45947177b5d56",
     "output/resourcepack/ATM10_Korean/assets/ae2/lang/ko_kr.json": "083d974ec6db5ac30f6f089e24d753b5e87d8b31f811da742f72e868f58b4611",
     "output/resourcepack/ATM10_Korean/assets/ae2wtlib/lang/ko_kr.json": "2d0170735148d7f7eb6f4fbdef54aa13b2990644940c41a6acfb5c3d7a82add6",
     "output/resourcepack/ATM10_Korean/assets/advanced_ae/lang/ko_kr.json": "bccab4c4791d2e732e4372d254a660068b6446c0fecfced236d75688077bcbf4",
@@ -614,7 +621,7 @@
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/apotheosis_2.snbt": "dbce73b621383c2ec711b8a8b14d9e2bd2bb8ccb96e505057ca20298528b9c61",
     "project/working/quality_rereview/apotheosis/quests/apotheosis_gear.json": "56b9efa28f676034911e612911a7012dc54b4377a35a00d4dba35fde487b0320",
     "instance/config/ftbquests/quests/lang/en_us/chapters/apotheosis_gear.snbt_merged": "4e035d99684f4d8a6633f8aa10adbbff2f1b5d6d41028f997e46e96a79fcb468",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/apotheosis_gear.snbt": "076d8140206037b7a41c9025af52f2aa25d46aec3f26eb21d42163e431c0fcbc",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/apotheosis_gear.snbt": "ce21c631d31e3256b6bd26ef92d984ba9194a6d7d7a09e504d30b281ed7fb6e2",
     "project/working/quality_rereview/apotheosis/quests/apothic_enchanting.json": "3df9a653425c376f9eb62d91dae5e0035e3f6d7fabbb327dddbe8177a3043ea1",
     "instance/config/ftbquests/quests/lang/en_us/chapters/apothic_enchanting.snbt_merged": "a5246fcc63be44aab83964e4fdc485803d5dde7a8802b661aa5c14cc472403cc",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/apothic_enchanting.snbt": "dc9598aeb32eeb72458d89a695ef11f5d10ac945f7014ca1ee7b84b100375cf4",
@@ -752,7 +759,7 @@
     "project/working/quality_rereview/apotheosis/scope.json": "21e44e8f3bf61c7bced69fc8d06028d97739ccf860c3916c1a2ebce1556b6a01",
     "project/working/quality_rereview/ars_nouveau/quests/ars_nouveau.json": "e0fdc07e8f3372c8a1e9256772fd530e695b1c419a853a5411910a90ae3a7b9f",
     "instance/config/ftbquests/quests/lang/en_us/chapters/ars_nouveau.snbt_merged": "60beacccd626db6f613ebf3aa479189efd5e82d7ea059ca96ccd18f16bfb2445",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/ars_nouveau.snbt": "168a378939e6ea9f6241e012dff4ac459fb404229f0f200006eb08b9bc83b964",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/ars_nouveau.snbt": "a7ba61a24456ed5d7c9ea24b6a2baf741ab85b54b02926cbe5637db77b4cf64d",
     "project/working/quality_rereview/ars_nouveau/quests/basic_armor.json": "fb31c0e38868e52f4a7d0403f29ef158bef8029ce3cc254c9af963ca61ff7591",
     "instance/config/ftbquests/quests/lang/en_us/chapters/basic_armor.snbt_merged": "e4224ecc5c5fd3891b49c60cbdb0f6b49394246825b1a1d98d93a24cabda7d42",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/basic_armor.snbt": "7862eb1d05639f06a01a8b6d1d68a9d88608003677e809d7b3fdaa79b602637c",
@@ -962,7 +969,7 @@
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/aether.snbt": "43a7cfccda960f704b62ce1c73489cd5c5429f2db9c8230a0f910b0b3fc7db44",
     "project/working/quality_rereview/dimensions/quests/bumblezone.json": "075d31951cb69448d09a552233748423ec64443cff2f5d93053c56dbab0d74e9",
     "instance/config/ftbquests/quests/lang/en_us/chapters/bumblezone.snbt_merged": "154017840077a294df5509ad46a689dd3ba898d8e59515d3610d17c9f419e026",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/bumblezone.snbt": "a5a6f45cce5c0e3ea11bab4b9d7f28f2ef097134e00192bdab1d8b84933b901a",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/bumblezone.snbt": "210b20facf019acbb3426f1b4d06d2a4fbbf5e02401aa50468901e7b8fd44db8",
     "project/working/quality_rereview/dimensions/quests/eternal_starlight.json": "9909dbe4de5dac8c4053d95dcce3c819e353b2088701fe8f1b38e72715bf3a0c",
     "instance/config/ftbquests/quests/lang/en_us/chapters/eternal_starlight.snbt_merged": "fe8c13b84c7b986c24f35a57b67806244ae01043833787fe4676252fb54a560a",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/eternal_starlight.snbt": "da23dbbf744612d40e3598dd671067ed792b243952ef2cd3a4d42dcb6b8b59d4",
@@ -1055,7 +1062,7 @@
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/iron_spells_and_spellbooks.snbt": "fc60a071b7526529d30262bf83e75cdd6098ca214ece176dfd29a61652cf916b",
     "project/working/quality_rereview/final_names/quests/productive_bees.json": "d359dfeb764bdbb6fb099ca0383946422628d6abc75467e61d93967c86b58cfb",
     "instance/config/ftbquests/quests/lang/en_us/chapters/productive_bees.snbt_merged": "5197e33f6ac3f47714f9b18814fa66e70c7916478cda4ceb4409d45689790d86",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/productive_bees.snbt": "73135a9f4afee99741446cecf9c54b5d5dd46232ed6601a3e78e3ff94fdaaf66",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/productive_bees.snbt": "072c70deb6be67caf6bd832768189411f20070599e168e9b8806515cbfc14c69",
     "project/working/quality_rereview/final_names/quests/refined_storage.json": "7ff5865ed063be9645495c703678fa7edb5cc5b8a1ef62f119a29251f1931982",
     "instance/config/ftbquests/quests/lang/en_us/chapters/refined_storage.snbt_merged": "3a58b5e7a967104fc9dd90df8f4372c0176552e97d852d34c27bc51e52d3ec4d",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/refined_storage.snbt": "7327918d95d83ccfa4853f46ff086d643f600e9cd5fa4d07da38e50f4d911764",
@@ -1290,7 +1297,7 @@
     "project/working/quality_rereview/immersive_engineering/scope.json": "911a3037fed4458a6262e3ec7513fa9e224ffc409721e14826e1e4e5f54c2a36",
     "project/working/quality_rereview/industrial_foregoing/quests/industrial_foregoing.json": "18dff73ac60b1e6763c2afa99c8ebc5b4b7bf29376b54a5020721685352a0535",
     "instance/config/ftbquests/quests/lang/en_us/chapters/industrial_foregoing.snbt_merged": "ecfcfee546395bcd42893e53c9e41202aeec22e56f923700bcb5cb08e4a07f2f",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/industrial_foregoing.snbt": "258b50748cbb6aad007ad92b6ba782791abc6348c0f54018b33bc238ad145821",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/industrial_foregoing.snbt": "b63ae27da4e014303e3a6c3850ec60cb7bbab345f4f22d5e1394043949086893",
     "output/resourcepack/ATM10_Korean/assets/industrialforegoing/lang/ko_kr.json": "8be3e0b68358aa79b671880fc75dea49f946732f99eb6ec5cf02b4fbddc8013e",
     "output/resourcepack/ATM10_Korean/assets/industrialforegoingsouls/lang/ko_kr.json": "b565d49dd6c4e906c4ea8a0a55ee0fd2358b8baff294146ace19384043053ddc",
     "output/resourcepack/ATM10_Korean/assets/industrialforegoing/patchouli_books/industrial_foregoing/ko_kr/categories/agriculture_husbandry.json": "19cdafd36485e037fc200defc7bde2aeec73f82de315f6ded0afc7f92a0ef4d6",
@@ -1414,7 +1421,7 @@
     "project/working/quality_rereview/irons_spells/scope.json": "06a09b1068de1e05aca62164b30cd7c6b088b107f9209aabeda7b850f1c4faa6",
     "project/working/quality_rereview/justdirethings/quests/justdirethings.json": "847f15f361e1b829c4321373d7d803563d147eaeb6f87b94a96a7ed6a1851e12",
     "instance/config/ftbquests/quests/lang/en_us/chapters/justdirethings.snbt_merged": "b25b90c83b3f9fa88bd38a6cb3d0072c2531d3820ed78ff048ec003af85bcdba",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/justdirethings.snbt": "eaccfad364f6b545ca059bacefc3794008e22ee05db3e80301e04187f0602844",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/justdirethings.snbt": "4ab2ee7f2be1fc087cc1d1451784884733d14a467063b5d70aa4224c974491f4",
     "project/working/quality_rereview/justdirethings/quests/productive_bees.json": "80aa54c700e9e858b5687f040d8bd05b127dbb1c4f58c483e16c763d4311c0be",
     "project/working/quality_rereview/justdirethings/quests/chapter_2_the_star.json": "4fb337222aa982724f0d3a4e05f7a8ed616177ab9bd7ea38d1d0b2a7645e7fd0",
     "output/resourcepack/ATM10_Korean/assets/justdirethings/lang/ko_kr.json": "808801d9030082189d10d082c06ca20e430b2a11fd4e08352b98a10fcd3726a0",
@@ -2415,7 +2422,7 @@
     "project/working/quality_rereview/other_magic/scope.json": "0359483558e6ade81f94679678d33901516659c61574a6fa59e622d72c6816e5",
     "project/working/quality_rereview/other_tech/quests/railcraft.json": "9fa4524661bda7542c2989dd56d1eee17be5c9b053f980a06108cdc4f9d94dac",
     "instance/config/ftbquests/quests/lang/en_us/chapters/railcraft.snbt_merged": "b17e0e4b81e2ed2a4c3bc39726fe2e6be1f05d4e8fcb2dd91b991b597e8e116f",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/railcraft.snbt": "dbe0c5ca1bbc7ba5bede0a03e6be26eb1c789183169a65dc6f4a46c472f82a72",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/railcraft.snbt": "e8f0681a302a96552bd7e8d164b227c3bc022936c15c42b60a37a43439a6607c",
     "output/resourcepack/ATM10_Korean/assets/stevescarts/lang/ko_kr.json": "40a8036caeb51cca65a924c25ba180b9833b2e4370356c54052e030f02af5ada",
     "output/resourcepack/ATM10_Korean/assets/rftoolsbuilder/lang/ko_kr.json": "9b51c99d50086c6068f75257a75e9be51f1d33ad9d3016ef0474dc5ba80b8669",
     "output/resourcepack/ATM10_Korean/assets/rftoolspower/lang/ko_kr.json": "6551ed3ba707368503eafe70a3d8af5af8f254a946958fb012b17efa4e441132",
@@ -2711,7 +2718,7 @@
     "output/overrides/config/ftbquests/quests/lang/ko_kr/reward_table.snbt": "025694f42a3a77e9c7b89781e49fefff30aea1117264f34aac4162ba6cdac7c4",
     "project/working/quality_rereview/pack_progress/quests/welcome.json": "df96029553e285b480af94456c1637beb2fafc6cdd2949d12ecf64379e26ee47",
     "instance/config/ftbquests/quests/lang/en_us/chapters/welcome.snbt_merged": "71ef8ef8e9c7ede8208bad3b37c666077e5656a267299670d2a5312b7465e1ee",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/welcome.snbt": "091115341c1c271051fa98d3ad625832052d0ee58dc8e98e6bc8db0361b8c14a",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/welcome.snbt": "dbaadfe118c04ad103a5b1b2446c8ff769a06f6805a5b1269db73f8dabc8d7f4",
     "project/working/quality_rereview/pack_progress/quests/mainquestline_part_1.json": "b520ce5d426f452000d4f81d97e4a1dc2bc8e78a9d0b34a337d13f8320194133",
     "instance/config/ftbquests/quests/lang/en_us/chapters/mainquestline_part_1.snbt_merged": "439a2456683815f331c581cdff11a3179a5c5dbd4824520857bf00953f876dee",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/mainquestline_part_1.snbt": "b94a1e12c4593417c6be6cebd3f2ca9c5d08d89f709ee1522bfd5f840378adbf",
@@ -3136,7 +3143,7 @@
     "project/working/quality_rereview/productive/quests/productive_bees.json": "1b766da58c583ea5146021902489c1e6b61b11312c7a7182ef851aeb42142cd9",
     "project/working/quality_rereview/productive/quests/productive_trees.json": "6cf1afebb07fbe40f8d8b11448978cf903251eee230c9ed55fd3963a4f6b5779",
     "instance/config/ftbquests/quests/lang/en_us/chapters/productive_trees.snbt_merged": "078374ae05c5b6bd9c5e9787830802d5024b61e2f0722d07d624b5192ccb4a26",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/productive_trees.snbt": "31c1c6c8c4e79e086d0fffd658fe09c54cdf8e7794a3eb5466e34a5dc8b4d8d4",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/productive_trees.snbt": "d86aedd6a8f7498d04c81cb3a9442467984c88d14c4f81f0bca0ca47b0c0c2a0",
     "output/resourcepack/ATM10_Korean/assets/sgearmetalworks/lang/ko_kr.json": "f685878fda8e716cfbe45f303b3769a8cb6de300e51adf8d68b236956f812fbd",
     "output/resourcepack/ATM10_Korean/assets/productivebees/patchouli_books/guide/ko_kr/categories/bees.json": "e153ef0753eb3b3b37b8ac1529d3304668cba7b1ec287f76c7a6dc9f24d57b21",
     "output/resourcepack/ATM10_Korean/assets/productivebees/patchouli_books/guide/ko_kr/categories/bees_hive.json": "f57e781e8547b863e3a51e333093ea524621d38102402fea84c1902b727abf69",
@@ -3251,6 +3258,17 @@
     "output/resourcepack/ATM10_Korean/assets/productivetrees/patchouli_books/guide/ko_kr/entries/treetap/maple_syrup.json": "5c4cd8fd8e281ae95b89693d088c855135a4d3f163ef81da54a91df7517db7eb",
     "output/resourcepack/ATM10_Korean/assets/productivetrees/patchouli_books/guide/ko_kr/entries/treetap_missing/missing.json": "e39e704e05ab294cb2cc96a515ab5ffe41925e8a4cf0e5a62d78fc6bce3f5e33",
     "project/working/quality_rereview/productive/scope.json": "62d65f50376b84cce953c3f6b9fb1c23ad32a163d3162ad47779dbdc61d69537",
+    "project/working/quality_rereview/quest_titles/quests/apotheosis_gear.json": "ec4b4ba41a25149192a0937aee809a6e3de3ba8ee129ab96811a68c2c60814b3",
+    "project/working/quality_rereview/quest_titles/quests/ars_nouveau.json": "3f46eabfc28ead2595e5744fd796c4fa0c3036d4bf9cde4dbffe2bfe27be0506",
+    "project/working/quality_rereview/quest_titles/quests/bumblezone.json": "f846f57761eb7c30924789ae6e1bf76d75cc038d8b421eca114e42fb7e11c8a6",
+    "project/working/quality_rereview/quest_titles/quests/extended__advanced_ae.json": "e027a06cc5e0a19e89ea115ad28b7c985c989b273891fb71d757158a7e1606eb",
+    "project/working/quality_rereview/quest_titles/quests/industrial_foregoing.json": "aa8e044e8d5c4f1bb1de79c33b291e750452f8834bbbb8679a680e83e5c27bb5",
+    "project/working/quality_rereview/quest_titles/quests/justdirethings.json": "f360946e5a1dd866367c9c92fb7e31bda8592ddfbe5eb4620759d786f1828ce1",
+    "project/working/quality_rereview/quest_titles/quests/productive_bees.json": "5c49efe8562799ff6832451a1b2ac0f49da6da83f706f7c5c5ebec29b91a59ae",
+    "project/working/quality_rereview/quest_titles/quests/productive_trees.json": "5b7dd5d1e559de9a3029f7ffeed7b63c26c7f99da623b20be0bd2450efd7e201",
+    "project/working/quality_rereview/quest_titles/quests/railcraft.json": "bd7b448e6e47f141f803fcff50a86ab67537694489a4c5e24d08ff31a4276b67",
+    "project/working/quality_rereview/quest_titles/quests/welcome.json": "a70ae04c0526d843103b6a824e6b5f44a2f911752030de0740d054cf05f881d3",
+    "project/working/quality_rereview/quest_titles/scope.json": "b5300dabc487a8b7d9a2d3df2dda811b7e1927ad9cd85bf84c26fe60d92963cf",
     "project/working/quality_rereview/refined_storage/quests/refined_storage.json": "ea77e6a750fa8896e1375c3d6e832eab0fe44c39730ea7c80e0fe53f46d19a87",
     "output/resourcepack/ATM10_Korean/assets/refinedstorage/lang/ko_kr.json": "610668d65549ada7f2f5d896d3e248db258ea5c2ffa9b2d801f399482c341f04",
     "output/resourcepack/ATM10_Korean/assets/extradisks/lang/ko_kr.json": "826a12ee09dda1842f6bc2061c0bd4f2012bb71c7bb7358bc40713660d619036",
@@ -3470,6 +3488,6 @@
     "project/working/quality_rereview/user_feedback_2/quests/pneumaticcraft.json": "f46eaaaea094050a5b5e2a230ae0df20d3fd1016a348bda003630d92a5779c63",
     "project/working/quality_rereview/user_feedback_2/quests/productive_bees.json": "e36835433fc32342fe094f169193ec0ab2a4b3074650446d0c30213dc6c78154",
     "project/working/quality_rereview/user_feedback_2/scope.json": "b0ebcee1868180d9cfe9ae101aba2b698562f4a2cb6f2dd3e8ffc044c7651a54",
-    "project/working/ftbquests/8.1_overrides.json": "0c6e8f00e90fbb8028b743b51a2e2dfd698a36534b2446d942eba3f09f5c3090"
+    "project/working/ftbquests/8.1_overrides.json": "38f28514287f51a89e3141d5788025f7510da5b8843614369dd35799093531d3"
   }
 }

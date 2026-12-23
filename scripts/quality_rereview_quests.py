@@ -11,7 +11,9 @@ from typing import Any
 from build_ae2_quests import TranslationValue
 from build_ae2_quests import parse_language_snbt
 from build_ae2_quests import validate_value
+from ftbquests_layout import added_quest_english
 from ftbquests_layout import split_locale_files
+from ftbquests_layout import with_added_english
 from local_paths import resolve_source_root
 from rebase_ftbquests import MANUAL_OVERRIDES
 from rebase_ftbquests import OUTPUT_SPLIT_ROOT
@@ -110,7 +112,8 @@ def main() -> int:
     outputs: dict[Path, str] = {}
     for relative in scope:
         english_path = english_files[english_by_relative[relative]]
-        english = parse_language_snbt(english_path)
+        english = with_added_english(relative, parse_language_snbt(english_path))
+        added = added_quest_english(relative)
         output_path = OUTPUT_SPLIT_ROOT / relative
         current = parse_language_snbt(output_path)
         baseline = git_language_snbt(
@@ -133,7 +136,7 @@ def main() -> int:
             if key not in english:
                 errors.append(f"{relative}: 영어 원문에 없는 키 {key}")
                 continue
-            if key not in current:
+            if key not in current and key not in added:
                 errors.append(f"{relative}: 기존 산출물에 없는 키 {key}")
                 continue
             ignored = VALIDATION_ERROR_EXCEPTIONS.get(key, set())
@@ -142,7 +145,7 @@ def main() -> int:
                 for error in validate_value(key, english[key], value)
                 if not any(error.endswith(reason) for reason in ignored)
             )
-            if value != current[key]:
+            if value != current.get(key):
                 updated[key] = value
                 changed.append(key)
 

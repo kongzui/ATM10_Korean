@@ -251,12 +251,13 @@
 
 #### Task 제목과 자동 fallback
 
-- ItemTask의 아이템명이 리소스팩에서 정상 번역되면 단순 아이템명을 `task.title`로
-  중복 지정하지 않는다.
-- 영어 원본에 `task.title`이 있어도 구체적인 단일 아이템명을 그대로 반복한 제목은
-  제거하고, Smart Filter·태그·복수 아이템·범주형 제목은 유지한다.
-- `task.title`은 행동, 조건, 여러 아이템 묶음처럼 별도 설명이 필요한 작업에만 사용하며,
+- 영어 원본에 `task.title`이 있으면 한국어 제목도 반드시 넣는다. 한국어 키를 빼면 아이템의 한국어
+  이름이 아니라 영어 제목이 나온다. 단일 아이템명을 반복한 제목은 리소스팩의 아이템 이름과 똑같이 쓴다.
+- 영어 원본에 `task.title`이 없는 단일 ItemTask는 아이템 이름이 그대로 나오므로 제목을 새로 지정하지
+  않는다. 새 `task.title`은 행동, 조건, 여러 아이템 묶음처럼 별도 설명이 필요한 작업에만 사용하며,
   퀘스트 자체의 `quest.title`과 구분한다.
+- 그림에 마우스를 올리면 나오는 `image.<ID>.title`도 번역한다. 분할 영어 파일에 없고 게임의 병합본
+  `lang/en_us.snbt`에만 있는 키가 있으므로 두 곳을 모두 확인한다.
 - 퀘스트에 명시적 `title`이 없으면 첫 번째 Task 제목을 대신 쓰는지 검사한다.
 - Task에 명시적 `title`이 없으면 아이템 이름이나 다른 fallback 제목을 쓰는지 검사한다.
 - 언어 파일의 명시적 키만 비교하지 않고 `chapter/group title`, `quest title`, `quest subtitle`, `quest description`, `task title`, 아이템 hover name, 아이템 `custom_name` 또는 literal component와 첫 Task를 이용한 quest fallback title을 모두 확인한다.

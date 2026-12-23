@@ -16,6 +16,7 @@ from build_ae2_quests import serialize_snbt
 from build_ae2_quests import validate_value
 from ftbquests_layout import output_merged_locale_file
 from ftbquests_layout import split_locale_files
+from ftbquests_layout import with_added_english
 from local_paths import resolve_source_root
 from version_context import active_manifest_dir
 from version_context import active_output_root
@@ -90,7 +91,10 @@ def load_split(
     values: dict[str, TranslationValue] = {}
     key_files: dict[str, str] = {}
     for relative, path in split_locale_files(instance, locale).items():
-        for key, value in parse_language_snbt(path).items():
+        entries = parse_language_snbt(path)
+        if locale == "en_us":
+            entries = with_added_english(relative, entries)
+        for key, value in entries.items():
             if key in values:
                 raise ValueError(
                     f"{locale} 키가 여러 파일에 있습니다: "
@@ -125,7 +129,9 @@ def write_outputs(
     OUTPUT_SPLIT_ROOT.mkdir(parents=True, exist_ok=True)
     expected_paths: set[Path] = set()
     for relative, english_path in english_files.items():
-        english_entries = parse_language_snbt(english_path)
+        english_entries = with_added_english(
+            relative, parse_language_snbt(english_path)
+        )
         translated = [
             (key, selected[key]) for key in english_entries if key in selected
         ]

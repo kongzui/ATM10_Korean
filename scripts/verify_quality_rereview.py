@@ -8,6 +8,7 @@ import re
 import subprocess
 import tempfile
 import zipfile
+from functools import lru_cache
 from pathlib import Path
 
 from build_ae2_guide import FRONT_MATTER_RE
@@ -19,7 +20,10 @@ from build_ae2_guide import NAVIGATION_TITLE_RE
 from build_ae2_guide import TAG_RE
 from build_ae2_quests import parse_language_snbt
 from build_ae2_quests import validate_value
+from ftbquests_layout import added_quest_english
+from ftbquests_layout import merged_locale_file
 from ftbquests_layout import split_locale_files
+from ftbquests_layout import with_added_english
 from local_paths import PROJECT_ROOT, resolve_source_root
 from missing_guides import translated_files
 from rebase_ftbquests import MANUAL_OVERRIDES
@@ -125,6 +129,12 @@ def git_language_snbt(commit: str, relative: str) -> dict:
         return parse_language_snbt(path)
 
 
+@lru_cache(maxsize=1)
+def merged_english(instance: Path) -> dict:
+    """게임이 실제로 읽는 병합본 영어를 한 번만 읽어요."""
+    return parse_language_snbt(merged_locale_file(instance, "en_us"))
+
+
 def verify_quests(name: str, scope: dict, instance: Path, record) -> int:
     english_files = {
         relative.removesuffix("_merged"): path
@@ -134,13 +144,25 @@ def verify_quests(name: str, scope: dict, instance: Path, record) -> int:
     revision_root = REREVIEW_ROOT / name / "quests"
     keys = 0
     for relative in scope.get("quest_files", []):
-        english = parse_language_snbt(english_files[relative])
+        added = added_quest_english(relative)
+        english = with_added_english(
+            relative, parse_language_snbt(english_files[relative])
+        )
+        # 새로 넣은 키의 영어 원문은 게임이 읽는 병합본 영어와 같아야 해요.
+        if added:
+            merged = merged_english(instance)
+            if any(
+                english[key] != source or merged.get(key) != source
+                for key, source in added.items()
+            ):
+                raise ValueError(f"{relative}: 추가한 키의 영어 원문이 현재와 달라요")
+            record(merged_locale_file(instance, "en_us"), instance, "instance")
         output_path = OUTPUT / QUEST_LANG / relative
         current = parse_language_snbt(output_path)
         baseline = git_language_snbt(
             scope["baseline_commit"], f"{QUEST_LANG}/{relative}"
         )
-        if set(current) != set(baseline):
+        if set(current) != set(baseline) | set(added):
             raise ValueError(f"{relative}: 기준 대비 퀘스트 키가 추가·삭제됐어요")
         if set(current) - set(english):
             raise ValueError(f"{relative}: 현재 영어에 없는 키가 있어요")
@@ -156,7 +178,7 @@ def verify_quests(name: str, scope: dict, instance: Path, record) -> int:
             ]
             if errors:
                 raise ValueError("; ".join(errors))
-            if value != baseline[key] and manual.get(key) != value:
+            if value != baseline.get(key) and manual.get(key) != value:
                 raise ValueError(f"{relative}:{key}: 8.1 수동 검수 목록과 불일치")
             keys += 1
         stem = Path(relative).stem

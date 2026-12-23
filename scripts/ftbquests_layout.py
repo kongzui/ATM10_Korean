@@ -2,13 +2,34 @@
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 from version_context import active_output_root
+from version_context import active_pack_version
 
 LANG_RELATIVE_ROOT = Path("config/ftbquests/quests/lang")
 OUTPUT_LANG_ROOT = active_output_root() / "overrides" / LANG_RELATIVE_ROOT
 SUPPORTED_SUFFIXES = (".snbt", ".snbt_merged")
+ADDED_ENGLISH = (
+    Path(__file__).resolve().parents[1]
+    / "working/ftbquests"
+    / f"{active_pack_version()}_added_english.json"
+)
+
+
+def added_quest_english(relative: str) -> dict[str, str]:
+    """재검수에서 새로 넣은 퀘스트 키의 영어 원문을 분할 파일별로 반환한다."""
+    if not ADDED_ENGLISH.is_file():
+        return {}
+    data = json.loads(ADDED_ENGLISH.read_text(encoding="utf-8"))
+    return data.get(relative.removesuffix("_merged"), {})
+
+
+def with_added_english(relative: str, english: dict) -> dict:
+    """분할 영어 파일에 없고 병합본 en_us.snbt에만 있는 키를 영어 원문에 더한다."""
+    added = added_quest_english(relative)
+    return {key: value for key, value in added.items() if key not in english} | english
 
 
 def language_root(instance: Path) -> Path:

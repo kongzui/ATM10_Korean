@@ -1,0 +1,166 @@
+{
+  "family": "quest_titles",
+  "files": {
+    "chapters/apotheosis_gear.snbt": {
+      "english_keys": 66,
+      "translated_keys": 66,
+      "revised": 1,
+      "kept": 65,
+      "revised_keys": [
+        "image.3C3379E5F1EAFA42.title"
+      ]
+    },
+    "chapters/ars_nouveau.snbt": {
+      "english_keys": 76,
+      "translated_keys": 76,
+      "revised": 1,
+      "kept": 75,
+      "revised_keys": [
+        "task.03EB390E79866058.title"
+      ]
+    },
+    "chapters/bumblezone.snbt": {
+      "english_keys": 193,
+      "translated_keys": 193,
+      "revised": 4,
+      "kept": 189,
+      "revised_keys": [
+        "image.2E3B64A3459636ED.title",
+        "image.36D97B079C7993E6.title",
+        "image.53C3BFD4A1F6325E.title",
+        "image.710F5ED7842DA33F.title"
+      ]
+    },
+    "chapters/extended__advanced_ae.snbt": {
+      "english_keys": 95,
+      "translated_keys": 95,
+      "revised": 4,
+      "kept": 91,
+      "revised_keys": [
+        "image.048293DFFD5281CB.title",
+        "image.2D721B3A7B146C0E.title",
+        "image.50CD1A2ED2D4668D.title",
+        "image.6B700EACC7EA1FBB.title"
+      ]
+    },
+    "chapters/industrial_foregoing.snbt": {
+      "english_keys": 112,
+      "translated_keys": 112,
+      "revised": 6,
+      "kept": 106,
+      "revised_keys": [
+        "image.16FA386FCDA61612.title",
+        "image.18EA0F3B83A084F9.title",
+        "image.19EC5CD7D0AF16E0.title",
+        "image.6642B93346786401.title",
+        "image.688F0AA24BFE978D.title",
+        "image.6DE84CA2AE7FB527.title"
+      ]
+    },
+    "chapters/justdirethings.snbt": {
+      "english_keys": 166,
+      "translated_keys": 166,
+      "revised": 1,
+      "kept": 165,
+      "revised_keys": [
+        "image.546EF27DA4FA47B5.title"
+      ]
+    },
+    "chapters/productive_bees.snbt": {
+      "english_keys": 564,
+      "translated_keys": 564,
+      "revised": 28,
+      "kept": 536,
+      "revised_keys": [
+        "task.065E5450AC87F1D5.title",
+        "task.0F2BCC279B5731AB.title",
+        "task.17B0E19125FCFA1A.title",
+        "task.17C7DC04BC22C0D7.title",
+        "task.181135E3A83C5B9E.title",
+        "task.263F0E416A8E1110.title",
+        "task.299DE26FF7293F34.title",
+        "task.2CC38211F4C54ED8.title",
+        "task.2EA19C4E46380CDA.title",
+        "task.345245C32DB7B4D4.title",
+        "task.3B35F86B42989063.title",
+        "task.4203F7ED807F3D30.title",
+        "task.429FA8057B666565.title",
+        "task.4471A530B55D4140.title",
+        "task.46C7D666D3A4A3D9.title",
+        "task.47BAD4AA76F9CF82.title",
+        "task.4DA6445DB5F3B85E.title",
+        "task.4EF5B261BAD2AC7D.title",
+        "task.4FCEB24FC83D22A9.title",
+        "task.50823C029014781A.title",
+        "task.55F718D796CEB1B1.title",
+        "task.5B5DBA0A7644A551.title",
+        "task.5BFAA4BB6651F71A.title",
+        "task.5C358DFF9CD0D1D9.title",
+        "task.5E017E6B7E3F56B7.title",
+        "task.6D4F62833424ADC0.title",
+        "task.79AEDC66EB312BCA.title",
+        "task.7B7C1C5BFEC92058.title"
+      ]
+    },
+    "chapters/productive_trees.snbt": {
+      "english_keys": 186,
+      "translated_keys": 186,
+      "revised": 1,
+      "kept": 185,
+      "revised_keys": [
+        "image.76F33E878433CDFC.title"
+      ]
+    },
+    "chapters/railcraft.snbt": {
+      "english_keys": 138,
+      "translated_keys": 138,
+      "revised": 21,
+      "kept": 117,
+      "revised_keys": [
+        "image.011AE317A00FAEC2.title",
+        "image.01B6DA9C6EADCC81.title",
+        "image.033B4CD443828A50.title",
+        "image.045CCA290D3F131C.title",
+        "image.0C06804A3EA4EEF1.title",
+        "image.0CCACCE1E214BD50.title",
+        "image.102378826D63FA73.title",
+        "image.21E9E7BFED2119F7.title",
+        "image.29171BC4A419AF98.title",
+        "image.2BB040B067887567.title",
+        "image.2C377E5306A947D2.title",
+        "image.376A6E16DE0B672B.title",
+        "image.38E8251AE836CA7E.title",
+        "image.3B886C63187CEB56.title",
+        "image.42E28596EEFCCE35.title",
+        "image.541E80FC662C5F95.title",
+        "image.6344FCFFE0F2B7CE.title",
+        "image.6B2FEE97BCB09F73.title",
+        "image.6DBE4B3AD2794A34.title",
+        "image.734E878FF0563CA9.title",
+        "image.7F6CF5A58EE416FC.title"
+      ]
+    },
+    "chapters/welcome.snbt": {
+      "english_keys": 14,
+      "translated_keys": 14,
+      "revised": 1,
+      "kept": 13,
+      "revised_keys": [
+        "image.6E849F45599AD9BD.title"
+      ]
+    }
+  },
+  "english_keys": 1610,
+  "translated_keys": 1610,
+  "revised": 68,
+  "kept": 1542,
+  "remaining_style_signals": {
+    "chapters/bumblezone.snbt:quest.253957D992A88C88.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/bumblezone.snbt:quest.6434796EAAF2A4EC.quest_desc": [
+      "것입니다"
+    ]
+  },
+  "errors": []
+}

@@ -147,6 +147,8 @@
 - 한국어가 없던 모드의 번역 원본은 `working/missing_translation/`이에요. 산출물과 함께 고쳐요.
 - 새 키는 `lang/<네임스페이스>.json`에 번역을, `added_english.json`에 `{네임스페이스: {키: 영어}}`를 적어야 검증기가 받아들여요.
   파일이 아예 없던 모드는 `new_language_namespaces`에도 적어요.
+- 새 퀘스트 키는 `quests/<챕터>.json`에 번역을, `working/ftbquests/8.1_added_english.json`에 `{챕터 파일: {키: 영어}}`를 적어요.
+  영어는 게임이 읽는 병합본 `lang/en_us.snbt`의 값과 같아야 해요. 그림 제목 39개는 분할 영어 파일에 없고 병합본에만 있었어요.
 - `scripts/chipped_family.py`처럼 처음 번역 때 쓴 `*_family.py`를 다시 돌리면 옛 이름으로 되돌아가요. 검증 용도로만 써요.
 
 **파일 다루기**

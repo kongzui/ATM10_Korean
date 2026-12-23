@@ -1,0 +1,19 @@
+{
+  "family": "영어로 남은 퀘스트 제목",
+  "rank": null,
+  "status": "completed",
+  "baseline_commit": "45fed266",
+  "quest_files": [
+    "chapters/apotheosis_gear.snbt",
+    "chapters/ars_nouveau.snbt",
+    "chapters/bumblezone.snbt",
+    "chapters/extended__advanced_ae.snbt",
+    "chapters/industrial_foregoing.snbt",
+    "chapters/justdirethings.snbt",
+    "chapters/productive_bees.snbt",
+    "chapters/productive_trees.snbt",
+    "chapters/railcraft.snbt",
+    "chapters/welcome.snbt"
+  ],
+  "language_namespaces": []
+}
