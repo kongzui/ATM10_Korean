@@ -61,6 +61,12 @@
       "kubejs_files": 0,
       "guide_files": 0
     },
+    "quality_rereview_building_macaws": {
+      "language_keys": 3456,
+      "quest_keys": 254,
+      "kubejs_files": 0,
+      "guide_files": 0
+    },
     "quality_rereview_client_ui": {
       "language_keys": 4235,
       "quest_keys": 0,
@@ -734,7 +740,7 @@
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/basic_armor.snbt": "7862eb1d05639f06a01a8b6d1d68a9d88608003677e809d7b3fdaa79b602637c",
     "project/working/quality_rereview/ars_nouveau/quests/building_tips.json": "b9038b11f07838b89001f75ad1f81e9a1ca789516347f37551da6021adf977c6",
     "instance/config/ftbquests/quests/lang/en_us/chapters/building_tips.snbt_merged": "29e12c23a4ea29ffd2e0191f1e3c309ccc0aefccc86899d8855bd44be5c26e87",
-    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/building_tips.snbt": "18ccfc273aacc62e6000a49c24bbe05c9ae9aca6e1a4fe2bb470ce1e0dd666e7",
+    "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/building_tips.snbt": "9d1bb53420cd0534cf4c88d3922658ac05154b416985a6b07c671b175d493c39",
     "project/working/quality_rereview/ars_nouveau/quests/occultism.json": "adc94b7583c9895278318ac222ec742ee73b84e53ec281b737b9b0e2f0235d1b",
     "instance/config/ftbquests/quests/lang/en_us/chapters/occultism.snbt_merged": "b5d0f5c751b548360769d34038d50346c2c97904a7f8766b187949aaa1f4e6b2",
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/occultism.snbt": "718dcd4a2ba08aed40515e14da85c5b4312ecfbf17e7dcca46252399dd50724d",
@@ -879,6 +885,19 @@
     "output/resourcepack/ATM10_Korean/assets/factory_blocks/lang/ko_kr.json": "4c2640e8f238c4b80228685559105e2c5ba7cbe32e3eb87c122890489b49b4b4",
     "output/resourcepack/ATM10_Korean/assets/create/lang/ko_kr.json": "0f47a7cf87584ccc5bf0761022286b879e16eb1e401b97bdce85860bc2f766b1",
     "project/working/quality_rereview/building_furniture/scope.json": "3dfa6e06fce56a9479ce00384d6604990581fa47afacf0f6bfc8b7d1c4fb5122",
+    "project/working/quality_rereview/building_macaws/quests/building_tips.json": "743eba4ed3c53f660005aeb3c4a49532831b9f154b8e161696fc51de39406a5e",
+    "output/resourcepack/ATM10_Korean/assets/mcwdoors/lang/ko_kr.json": "dd9ce3af5deb688d8a4cd5ac780c5b335ae15e30a4b8b43b6e34e75338a45ce4",
+    "output/resourcepack/ATM10_Korean/assets/mcwbridges/lang/ko_kr.json": "4bb3da705757a3e74254a146d8c09ccb92e41b13c0d95c2280d2eb03309032fe",
+    "output/resourcepack/ATM10_Korean/assets/mcwroofs/lang/ko_kr.json": "434b5a38e50b97a94cb22ceffe0851403b554bb0a8b7e108d3bf7c844dc9436e",
+    "output/resourcepack/ATM10_Korean/assets/mcwholidays/lang/ko_kr.json": "2fab3d44b39424d2f91c8e64991cd0b6bd4a5fb67c90432162ad1299ffb52853",
+    "output/resourcepack/ATM10_Korean/assets/mcwlights/lang/ko_kr.json": "1b7626c85e4563a1371d9ce23b63e075609b7389269d3dd1e056562072f15b13",
+    "output/resourcepack/ATM10_Korean/assets/mcwfences/lang/ko_kr.json": "85e1fbcf5aacb7e0909ca11a83b8bd2f9133aa276d2c844df8b779025743eb7f",
+    "output/resourcepack/ATM10_Korean/assets/mcwpaths/lang/ko_kr.json": "e3b23e6a7be934d036e37fd175adc36055e25c76a618b8c1b4dd5996ade10ec4",
+    "output/resourcepack/ATM10_Korean/assets/mcwwindows/lang/ko_kr.json": "fa3fe3a1e477f820fefdb6c9d871e5bbbdeea90776df3d11e13f06725553c68a",
+    "output/resourcepack/ATM10_Korean/assets/mcwfurnitures/lang/ko_kr.json": "c97642b33eacde8dd2e27a5393cc5e4e4de5fc965e87b024de72c5ca3f7af32f",
+    "output/resourcepack/ATM10_Korean/assets/mcwstairs/lang/ko_kr.json": "572736604c2c40bcf3d4e88d07fc3f6b2ed0aa38c68f2e4d0d07ded2f0314d92",
+    "output/resourcepack/ATM10_Korean/assets/mcwtrpdoors/lang/ko_kr.json": "981235c8d9fbf45be41ec631e2eeae31e2b6dc0c3cac08642e9dc985c2126f83",
+    "project/working/quality_rereview/building_macaws/scope.json": "b1f5085fbd149d6f13accd8a448cfdf072c9e601581a486ea2f17a5a4e37394a",
     "output/resourcepack/ATM10_Korean/assets/fancymenu/lang/ko_kr.json": "c3ce3c9d4ea84eef290adce6633a777bb7c8f76f81e5fc13cb9956fa72e2b0bc",
     "output/resourcepack/ATM10_Korean/assets/sodium-extra/lang/ko_kr.json": "c797e7ae48b07c9a956b32b4f69693bfe914318ff174e7068eca867c94a93bb2",
     "output/resourcepack/ATM10_Korean/assets/iris/lang/ko_kr.json": "c586e3c55425907c4786927409b11a235cc52ae75efc2dff6bf94622ecf0aa34",
@@ -3408,6 +3427,6 @@
     "project/working/quality_rereview/user_feedback_2/quests/pneumaticcraft.json": "f46eaaaea094050a5b5e2a230ae0df20d3fd1016a348bda003630d92a5779c63",
     "project/working/quality_rereview/user_feedback_2/quests/productive_bees.json": "e36835433fc32342fe094f169193ec0ab2a4b3074650446d0c30213dc6c78154",
     "project/working/quality_rereview/user_feedback_2/scope.json": "b0ebcee1868180d9cfe9ae101aba2b698562f4a2cb6f2dd3e8ffc044c7651a54",
-    "project/working/ftbquests/8.1_overrides.json": "396986edd4e1b3e6cf63b1500e000220f11b3c4945f54b8fc84bf6560f71e74c"
+    "project/working/ftbquests/8.1_overrides.json": "aae892c96a6f8ea6215979b501f02afd9e1f9feb346d0c15ef68c83593128139"
   }
 }

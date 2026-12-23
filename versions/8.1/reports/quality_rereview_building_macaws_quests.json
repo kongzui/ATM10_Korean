@@ -1,0 +1,20 @@
+{
+  "family": "building_macaws",
+  "files": {
+    "chapters/building_tips.snbt": {
+      "english_keys": 255,
+      "translated_keys": 254,
+      "revised": 1,
+      "kept": 253,
+      "revised_keys": [
+        "quest.156605859D553276.quest_desc"
+      ]
+    }
+  },
+  "english_keys": 255,
+  "translated_keys": 254,
+  "revised": 1,
+  "kept": 253,
+  "remaining_style_signals": {},
+  "errors": []
+}

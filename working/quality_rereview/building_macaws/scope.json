@@ -1,0 +1,57 @@
+{
+  "family": "건축·장식 대량 변형 3부(Macaw's)",
+  "rank": 41,
+  "status": "completed",
+  "baseline_commit": "c72d00e3",
+  "quest_files": [
+    "chapters/building_tips.snbt"
+  ],
+  "language_namespaces": [
+    "mcwdoors",
+    "mcwbridges",
+    "mcwroofs",
+    "mcwholidays",
+    "mcwlights",
+    "mcwfences",
+    "mcwpaths",
+    "mcwwindows",
+    "mcwfurnitures",
+    "mcwstairs",
+    "mcwtrpdoors"
+  ],
+  "language_sources": {
+    "mcwdoors": [
+      "working/macaws_family/mcwdoors_ko_kr.json"
+    ],
+    "mcwbridges": [
+      "working/macaws_family/mcwbridges_ko_kr.json"
+    ],
+    "mcwroofs": [
+      "working/macaws_family/mcwroofs_ko_kr.json"
+    ],
+    "mcwholidays": [
+      "working/macaws_family/mcwholidays_ko_kr.json"
+    ],
+    "mcwlights": [
+      "working/macaws_family/mcwlights_ko_kr.json"
+    ],
+    "mcwfences": [
+      "working/macaws_family/mcwfences_ko_kr.json"
+    ],
+    "mcwpaths": [
+      "working/macaws_family/mcwpaths_ko_kr.json"
+    ],
+    "mcwwindows": [
+      "working/macaws_family/mcwwindows_ko_kr.json"
+    ],
+    "mcwfurnitures": [
+      "working/macaws_family/mcwfurnitures_ko_kr.json"
+    ],
+    "mcwstairs": [
+      "working/macaws_family/mcwstairs_ko_kr.json"
+    ],
+    "mcwtrpdoors": [
+      "working/macaws_family/mcwtrpdoors_ko_kr.json"
+    ]
+  }
+}
