@@ -10,7 +10,7 @@
     {
       "type": "spotlight",
       "item": "livingthings:ostrich_egg",
-      "text": "$(br)$(bold)용도:$()$(br)타조 둥지에 놓아 아기 타조를 부화시킬 수 있습니다"
+      "text": "$(br)$(bold)용도:$()$(br)타조 둥지에 놓으면 아기 타조가 부화합니다"
     }
   ]
 }

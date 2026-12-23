@@ -1,5 +1,5 @@
 {
-  "name": "생타조고기",
+  "name": "익히지 않은 타조고기",
   "icon": "livingthings:ostrich",
   "category": "livingthings:item_category",
   "pages": [
@@ -10,7 +10,7 @@
     {
       "type": "spotlight",
       "item": "livingthings:ostrich",
-      "text": "$(br)$(bold)용도:$()$(li)먹을 수 있습니다$(li)제련하여 익힌 타조고기를 만들 수 있습니다"
+      "text": "$(br)$(bold)용도:$()$(li)먹을 수 있습니다$(li)구우면 익힌 타조고기가 됩니다"
     }
   ]
 }

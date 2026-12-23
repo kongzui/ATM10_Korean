@@ -1,0 +1,9 @@
+{
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.resummonedDragonDropsEgg.@Tooltip": "엔더 드래곤을 처치할 때마다 드래곤 알을 떨어뜨리게 할지 정합니다",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.useVanillaSpawnPlatform.@Tooltip": "엔드에 새로 꾸민 발판 대신 바닐라 흑요석 발판을 생성할지 정합니다",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.useVanillaEndGateways.@Tooltip": "엔드에 새로 꾸민 관문 대신 바닐라 엔드 관문을 생성할지 정합니다",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.playBellSound.@Tooltip": "엔더 드래곤이 처음 소환되기 전과 다시 소환되는 동안 종소리를 낼지 정합니다",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.spawnCentralTowerInitially.@Tooltip": "월드가 처음 만들어질 때 엔드에 중앙 탑을 생성할지 정합니다",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.spawnCentralTowerOnResummon": "재소환할 때 중앙 탑 재생성",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.spawnCentralTowerOnResummon.@Tooltip": "엔더 드래곤을 다시 소환할 때 엔드의 중앙 탑을 다시 생성할지 정합니다"
+}

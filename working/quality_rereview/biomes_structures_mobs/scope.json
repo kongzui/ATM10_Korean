@@ -1,0 +1,170 @@
+{
+  "family": "생물 군계·구조물·몹",
+  "rank": 39,
+  "status": "completed",
+  "baseline_commit": "b34c8b82",
+  "quest_files": [],
+  "language_namespaces": [
+    "biomeswevegone",
+    "regions_unexplored",
+    "dungeons_arise",
+    "betterdungeons",
+    "bettermineshafts",
+    "betterdeserttemples",
+    "betterendisland",
+    "betterwitchhuts",
+    "betterfortresses",
+    "betterstrongholds",
+    "betteroceanmonuments",
+    "betterjungletemples",
+    "repurposed_structures",
+    "mvs",
+    "mns",
+    "mss",
+    "mes",
+    "endermanoverhaul",
+    "creeperoverhaul",
+    "livingthings",
+    "variantsandventures",
+    "bibliobiomes",
+    "create_dragons_plus",
+    "explorerscompass",
+    "productivebees"
+  ],
+  "language_sources": {
+    "biomeswevegone": [
+      "working/biomes_regions/biomeswevegone/ko_kr.json"
+    ],
+    "regions_unexplored": [
+      "working/biomes_regions/regions_unexplored/ko_kr.json"
+    ],
+    "dungeons_arise": [
+      "working/dungeons_arise/ko_kr.json"
+    ],
+    "betterdungeons": [
+      "working/yungs_structures/betterdungeons/ko_kr.json"
+    ],
+    "bettermineshafts": [
+      "working/yungs_structures/bettermineshafts/ko_kr.json"
+    ],
+    "betterdeserttemples": [
+      "working/yungs_structures/betterdeserttemples/ko_kr.json"
+    ],
+    "betterendisland": [
+      "working/yungs_structures/betterendisland/ko_kr.json"
+    ],
+    "betterwitchhuts": [
+      "working/yungs_structures/betterwitchhuts/ko_kr.json"
+    ],
+    "betterfortresses": [
+      "working/yungs_structures/betterfortresses/ko_kr.json"
+    ],
+    "betterstrongholds": [
+      "working/yungs_structures/betterstrongholds/ko_kr.json"
+    ],
+    "betteroceanmonuments": [
+      "working/yungs_structures/betteroceanmonuments/ko_kr.json"
+    ],
+    "betterjungletemples": [
+      "working/yungs_structures/betterjungletemples/ko_kr.json"
+    ],
+    "repurposed_structures": [
+      "working/repurposed_structures/ko_kr.json"
+    ],
+    "mvs": [
+      "working/moogs_structures/mvs/ko_kr.json"
+    ],
+    "mns": [
+      "working/moogs_structures/mns/ko_kr.json"
+    ],
+    "mss": [
+      "working/moogs_structures/mss/ko_kr.json"
+    ],
+    "mes": [
+      "working/moogs_structures/mes/ko_kr.json"
+    ],
+    "endermanoverhaul": [
+      "working/mob_expansion/endermanoverhaul/ko_kr.json"
+    ],
+    "creeperoverhaul": [
+      "working/mob_expansion/creeperoverhaul/ko_kr.json"
+    ],
+    "livingthings": [
+      "working/mob_expansion/livingthings/ko_kr.json",
+      "working/missing_translation/lang/livingthings.json"
+    ],
+    "variantsandventures": [
+      "working/mob_expansion/variantsandventures/ko_kr.json"
+    ],
+    "bibliobiomes": [
+      "working/bibliocraft_family/bibliobiomes_ko_kr.json"
+    ],
+    "create_dragons_plus": [
+      "working/create/create_dragons_plus/ko_kr.json"
+    ],
+    "explorerscompass": [
+      "working/common_ui/compass/explorerscompass/ko_kr.json"
+    ],
+    "productivebees": [
+      "working/productivebees/productivebees/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [],
+  "guide_roots": {
+    "livingthings": {
+      "output": "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr",
+      "working": "",
+      "english": "assets/livingthings/patchouli_books/lexicon/en_us",
+      "jar": "livingthings-*.jar"
+    }
+  },
+  "guide_files": [
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/categories/hostile_mobs_category.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/categories/item_category.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/categories/neutral_mobs_category.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/categories/passive_mobs_category.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/hostile_mobs/ancient_blaze.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/hostile_mobs/baby_ender_dragon.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/hostile_mobs/lion.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/hostile_mobs/nether_knight.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/hostile_mobs/shark.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/items/ancient_helmet.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/items/banana.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/items/cooked_crab.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/items/cooked_elephant.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/items/cooked_giraffe.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/items/cooked_lion.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/items/cooked_ostrich.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/items/crab.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/items/crab_shell.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/items/elephant.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/items/giraffe.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/items/lion.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/items/ostrich.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/items/ostrich_egg.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/items/ostrich_nest.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/items/seahorse_bucket.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/items/shark_tooth.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/neutral_mobs/crab.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/neutral_mobs/elephant.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/neutral_mobs/giraffe.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/neutral_mobs/monkey.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/neutral_mobs/raccoon.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/passive_mobs/flamingo.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/passive_mobs/koala.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/passive_mobs/mantaray.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/passive_mobs/ostrich.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/passive_mobs/owl.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/passive_mobs/peacock.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/passive_mobs/penguin.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/passive_mobs/seahorse.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/passive_mobs/shroomie.json",
+    "resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/passive_mobs/snail.json"
+  ],
+  "name_sync_only": [
+    "bibliobiomes",
+    "create_dragons_plus",
+    "explorerscompass",
+    "productivebees"
+  ]
+}

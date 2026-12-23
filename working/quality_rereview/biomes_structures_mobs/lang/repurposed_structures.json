@@ -1,0 +1,16 @@
+{
+  "Bastions, Evil, and Bones...": "보루와 악, 그리고 뼈...",
+  "Skyward Cities": "하늘로 솟은 도시",
+  "Toiling in the Mines": "광산의 고된 노동",
+  "Ocean Ancient City Map": "바다 고대 도시 지도",
+  "Unknown Ocean Structure Map": "알 수 없는 바다 구조물 지도",
+  "structure.repurposed_structures.ancient_city_ocean": "바다 고대 도시",
+  "structure.repurposed_structures.mineshaft_ocean": "바다 폐광",
+  "structure.repurposed_structures.pyramid_ocean": "바다 피라미드",
+  "structure.repurposed_structures.ruined_portal_end": "엔드의 무너진 차원문",
+  "structure.repurposed_structures.temple_ocean": "바다 사원",
+  "structure.repurposed_structures.village_ocean": "바다 마을",
+  "repurposed_structures.midnightconfig.blacklistedRSLoottablesFromImportingModdedItems": "모드 아이템을 가져오지 않을 RS 전리품 표",
+  "repurposed_structures.midnightconfig.importModdedItems.tooltip": "바닐라 구조물의 전리품 표에 있는 모드 전리품을 가져와\nRepurposed Structures 구조물의 전리품 표에 추가합니다.\n예: 눈 덮인 피라미드에 바닐라 사막 피라미드에서 얻을 수 있는\n모든 모드 아이템이 추가됩니다",
+  "repurposed_structures.midnightconfig.blacklistedRSLoottablesFromImportingModdedItems.tooltip": "모드 아이템을 자동으로 가져오지 않을 Repurposed Structures\n전리품 표의 식별자를 적으세요.\n여러 항목은 쉼표로 구분하세요.\n예:\n\"repurposed_structures:chests/mansions/birch,\nrepurposed_structures:chests/mineshafts/jungle\""
+}

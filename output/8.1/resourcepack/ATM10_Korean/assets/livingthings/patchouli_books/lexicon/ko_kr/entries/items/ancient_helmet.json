@@ -10,7 +10,7 @@
     {
       "type": "spotlight",
       "item": "livingthings:ancient_helmet",
-      "text": "$(br)$(bold)용도:$()$(li)착용하면 화염 저항 효과를 부여합니다"
+      "text": "$(br)$(bold)용도:$()$(li)쓰고 있으면 화염 저항 효과를 받습니다"
     }
   ]
 }
