@@ -115,7 +115,7 @@
   "tooltip.glassential.dark": "빛을 막습니다.",
   "tooltip.glassential.dark_pane": "빛을 일부 막습니다.",
   "tooltip.glassential.ethereal": "플레이어가 통과할 수 있습니다.",
-  "tooltip.glassential.ethereal_reverse": "플레이어에게만 고체로 작용합니다.",
+  "tooltip.glassential.ethereal_reverse": "플레이어만 통과할 수 없습니다.",
   "tooltip.glassential.ghostly": "엔티티가 통과할 수 있습니다.",
   "tooltip.glassential.light": "빛을 냅니다.",
   "tooltip.glassential.redstone": "레드스톤 신호를 냅니다.",

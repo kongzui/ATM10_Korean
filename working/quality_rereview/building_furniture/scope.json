@@ -1,0 +1,77 @@
+{
+  "family": "건축·장식 대량 변형 2부(가구·색 블록·조명·유리)",
+  "rank": 41,
+  "status": "completed",
+  "baseline_commit": "f97a2930",
+  "quest_files": [],
+  "language_namespaces": [
+    "handcrafted",
+    "refurbished_furniture",
+    "dyenamics",
+    "dyenamicsandfriends",
+    "framedblocks",
+    "xtonesreworked",
+    "everythingcopper",
+    "luminax",
+    "simplylight",
+    "additional_lights",
+    "glassential",
+    "connectedglass",
+    "factory_blocks",
+    "create",
+    "create_dragons_plus"
+  ],
+  "language_sources": {
+    "handcrafted": [
+      "working/furniture/handcrafted/ko_kr.json"
+    ],
+    "refurbished_furniture": [
+      "working/furniture/refurbished_furniture/ko_kr.json"
+    ],
+    "dyenamics": [
+      "working/copper_dyenamics/dyenamics/ko_kr.json"
+    ],
+    "dyenamicsandfriends": [
+      "working/copper_dyenamics/dyenamicsandfriends/ko_kr.json",
+      "working/missing_translation/lang/dyenamicsandfriends.json"
+    ],
+    "framedblocks": [
+      "working/framedblocks/ko_kr.json"
+    ],
+    "xtonesreworked": [
+      "working/xtones_reworked/ko_kr.json"
+    ],
+    "everythingcopper": [
+      "working/copper_dyenamics/everythingcopper/ko_kr.json"
+    ],
+    "luminax": [
+      "working/lighting_glass/luminax/ko_kr.json"
+    ],
+    "simplylight": [
+      "working/lighting_glass/simplylight/ko_kr.json"
+    ],
+    "additional_lights": [
+      "working/lighting_glass/additional_lights/ko_kr.json"
+    ],
+    "glassential": [
+      "working/lighting_glass/glassential/ko_kr.json"
+    ],
+    "connectedglass": [
+      "working/lighting_glass/connectedglass/ko_kr.json"
+    ],
+    "factory_blocks": [
+      "working/factory_sticks/factory_blocks/ko_kr.json"
+    ],
+    "create": [
+      "working/create/create/ko_kr.json"
+    ],
+    "create_dragons_plus": [
+      "working/create/create_dragons_plus/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [],
+  "name_sync_only": [
+    "create",
+    "create_dragons_plus"
+  ]
+}
