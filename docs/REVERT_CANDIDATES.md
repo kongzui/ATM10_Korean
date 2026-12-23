@@ -15,6 +15,13 @@
 | Additional Lights | ~ Lamp | ~ 전등 | ~ 램프 | 다른 모드와 통일 |
 | Refurbished Furniture | ~ Storage Cabinet | ~ 보관 캐비닛 | ~ 수납 캐비닛 | 주방 수납 캐비닛과 통일 |
 | FramedBlocks | Framing Saw Pattern | 프레임 절단기 형판 | 프레임 절단기 패턴 | AE2 패턴과 비슷한 아이템 |
+| Macaw's Windows | ~ Arrow Slit | ~ 화살표형 틈새형 | ~ 화살 구멍 | 화살표 모양으로 읽힘 |
+| Macaw's Paths | ~ Dumble Paving | ~ 덤블 포장재 | ~ 아령형 포장재 | 음역은 뜻이 안 통함 |
+| Macaw's Doors, Trapdoors | ~ Print | ~ 양식 | ~ 도안 | 제작에 쓰는 종이 |
+| Macaw's Doors | ~ Stable Horse Door | ~ 마구간 목장형 문 | ~ 말 마구간 문 | 말 머리 구멍이 있는 문 |
+| Macaw's Furniture | ~ Covered Desk | ~ 덮개형 책상 | ~ 옆판 책상 | 양옆이 판으로 막힌 책상 |
+| Macaw's Holidays | ~ Garland | ~ 화환 | ~ 가랜드 | Merrymaking과 통일 |
+| Macaw's Holidays | ~ Stocking | ~ 긴 양말 | ~ 크리스마스 양말 | Merrymaking과 통일 |
 
 ## 40순위
 

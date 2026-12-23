@@ -955,6 +955,12 @@
 | Fire Pit | 화로대 | 블록 이름 | Supplementaries, Additional Lights | 확정 | `화덕` X |
 | Storage Cabinet | 수납 캐비닛 | 가구 이름 | Refurbished Furniture | 확정 | `보관 캐비닛` X |
 | Camo | 위장 | 기능 이름 | FramedBlocks | 확정 | 프레임 블록에 입히는 다른 블록의 모습 |
+| Cobbled Deepslate / End Stone Bricks | 심층암 조약돌 / 엔드 석재 벽돌 | Minecraft 공식 이름 | 전체 프로젝트 | 확정 | `조약돌형 심층암`, `엔드 벽돌` X |
+| Parapet / Arrow Slit | 창턱 / 화살 구멍 | 블록 이름 | Macaw's Windows | 확정 | 창문 아래의 낮은 선반과 화살을 쏘는 틈. `난간벽`, `화살표형 틈새형` X |
+| Running Bond / Dumble Paving | 막힌줄눈 쌓기 / 아령형 포장재 | 무늬 이름 | Macaw's Paths | 확정 | `통줄눈`은 줄눈이 일직선인 반대 방식 |
+| Door Print / Trapdoor Print | 문 도안 / 다락문 도안 | 제작 재료 이름 | Macaw's Doors, Trapdoors | 확정 | `양식` X |
+| Garland / Stocking | 가랜드 / 크리스마스 양말 | 장식 이름 | Merrymaking, Macaw's Holidays | 확정 | `화환`, `긴 양말` X. Wreath는 `리스` |
+| Covered Desk | 옆판 책상 | 가구 이름 | Macaw's Furniture | 확정 | 양옆이 판으로 막힌 책상. `덮개형 책상` X |
 
 ### 번역 누락 보충 · 2026-12-22
 
