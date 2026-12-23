@@ -1,0 +1,11 @@
+{
+  "commands.rooms.compactmachines.spawn_changed_successfully": "방 [%s]의 스폰 지점을 변경했습니다.",
+  "gamerule.compactmachines.allow_creative_oob": "크리에이티브 모드 플레이어의 경계 이탈 허용",
+  "gamerule.compactmachines.allow_creative_oob.description": "크리에이티브 모드 플레이어가 경계 밖으로 나갈 수 있게 합니다",
+  "gamerule.compactmachines.allow_survival_oob": "서바이벌 모드 플레이어의 경계 이탈 허용",
+  "gamerule.compactmachines.allow_survival_oob.description": "서바이벌 모드 플레이어가 경계 밖으로 나갈 수 있게 합니다",
+  "jei.compactmachines.machines": "머신으로 주머니 차원을 만듭니다. 머신을 제작해 월드에 설치한 뒤 개인 축소 장치를 사용하면 안으로 들어갈 수 있습니다.",
+  "jei.compactmachines.shrinking_device": "머신에 개인 축소 장치(PSD)를 사용하면 컴팩트 공간에 들어갈 수 있습니다.",
+  "messages.compactmachines.solid_wall": "경고! 크리에이티브 모드가 아니면 부술 수 없습니다!",
+  "rooms.compactmachines.spawnpoint_set": "새 스폰 지점을 설정했습니다."
+}

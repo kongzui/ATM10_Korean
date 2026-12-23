@@ -1,5 +1,5 @@
 {
-  "name": "펌프 카드",
+  "name": "형상 카드(펌프)",
   "icon": "rftoolsbuilder:shape_card_pump",
   "category": "rftoolsbase:category_rftoolsbuilder_shape_cards",
   "extra_recipe_mappings": {
@@ -10,7 +10,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "펌프 카드를 사용하면 빌더가 선택한 영역에서 유체를 수집할 수 있습니다. 펌핑된 유체는 빌더에 연결된 탱크에 보관되어야 합니다."
+      "text": "펌프 카드를 넣으면 빌더가 선택한 영역의 유체를 퍼냅니다. 퍼낸 유체는 빌더에 연결한 탱크에 저장되어야 합니다."
     },
     {
       "type": "crafting",
@@ -18,7 +18,7 @@
     },
     {
       "type": "text",
-      "text": "일반 펌프 카드는 제거된 유체를 구성된 필러로 교체합니다. 지우기 변형은 대신 빈 공간을 남깁니다."
+      "text": "일반 펌프 카드는 퍼낸 자리를 설정한 채움 블록으로 메웁니다. 제거형은 대신 빈 공간을 남깁니다."
     },
     {
       "type": "crafting",

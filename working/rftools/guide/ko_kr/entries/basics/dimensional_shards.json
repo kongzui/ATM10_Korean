@@ -11,14 +11,14 @@
   "pages": [
     {
       "type": "text",
-      "text": "$(item)차원 조각 광석$()은 여러 차원의 지하에서 작은 광맥으로 생성됩니다. $(thing)행운$() 마법부여가 적용되며 채굴하면 $(item)차원 조각$()을 떨어뜨립니다.$(br2)복잡한 조합법에 쓰고 $(l:rftoolsbase:machines/infusing)기계 주입$()에도 사용합니다."
+      "text": "$(item)차원 조각 광석$()은 여러 차원의 지하에서 작은 광맥으로 발견됩니다. $(thing)행운$()의 영향을 받으며, 캐면 $(item)차원 조각$()이 떨어집니다. $(br2)여러 복잡한 제작법에 쓰이고, $(l:rftoolsbase:machines/infusing)기계 주입$()에도 쓸 수 있습니다."
     },
     {
       "type": "image",
       "images": [
         "rftoolsbase:textures/manual/image_ore.png"
       ],
-      "text": "오버월드 지하에 있는 일부 차원 조각 광석."
+      "text": "오버월드 지하에 있는 차원 조각 광석입니다."
     },
     {
       "type": "crafting",

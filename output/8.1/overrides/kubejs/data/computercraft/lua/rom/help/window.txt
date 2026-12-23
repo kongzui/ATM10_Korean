@@ -1,7 +1,7 @@
-창 API의 함수:
+window API의 함수:
 window.create( parent, x, y, width, height, visible )
 
-윈도우 API로 생성된 윈도우에는 다음과 같은 메서드가 있습니다.
+window API로 만든 창에는 다음과 같은 메서드가 있습니다.
 write( text )
 blit( text, textColor, backgroundColor )
 clear()

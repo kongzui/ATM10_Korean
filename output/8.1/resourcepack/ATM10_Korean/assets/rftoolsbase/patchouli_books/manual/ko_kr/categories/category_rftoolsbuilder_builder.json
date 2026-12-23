@@ -1,6 +1,6 @@
 {
   "name": "빌더",
-  "description": "빌더(빌더)는 건설, 채석, 수집이 가능한 매우 다재다능한 블록입니다.",
+  "description": "빌더는 건설, 채석, 수집까지 해내는 아주 다재다능한 블록입니다.",
   "parent": "rftoolsbase:category_rftoolsbuilder",
   "icon": "rftoolsbuilder:builder",
   "sortnum": 20

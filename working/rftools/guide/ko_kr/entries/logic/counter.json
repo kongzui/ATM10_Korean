@@ -1,5 +1,5 @@
 {
-  "name": "계수기",
+  "name": "카운터",
   "icon": "rftoolsutility:counter",
   "category": "rftoolsbase:category_rftoolsutility_logic",
   "extra_recipe_mappings": {
@@ -12,7 +12,7 @@
     },
     {
       "type": "crafting",
-      "heading": "계수기",
+      "heading": "카운터",
       "recipe": "rftoolsutility:counter",
       "text": "현재값이 최댓값과 같아지면 레드스톤 신호를 냅니다. 다음 레드스톤 펄스를 받으면 신호를 끄고 카운터를 0으로 초기화합니다."
     }

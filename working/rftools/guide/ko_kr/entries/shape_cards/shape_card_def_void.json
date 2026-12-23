@@ -1,5 +1,5 @@
 {
-  "name": "무효 카드",
+  "name": "형상 카드(제거)",
   "icon": "rftoolsbuilder:shape_card_void",
   "category": "rftoolsbase:category_rftoolsbuilder_shape_cards",
   "extra_recipe_mappings": {
@@ -9,7 +9,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "보이드 카드를 사용하면 빌더는 드롭을 생성하지 않고 선택한 영역의 블록을 제거할 수 있습니다. 공간을 빠르게 비울 때 사용하세요."
+      "text": "제거 카드를 넣으면 빌더가 선택한 영역의 블록을 드롭 없이 없앱니다. 공간을 빨리 비울 때 쓰세요."
     },
     {
       "type": "crafting",

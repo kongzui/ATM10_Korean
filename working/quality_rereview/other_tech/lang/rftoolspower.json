@@ -1,0 +1,18 @@
+{
+  "item.rftoolspower.blazing_rod": "가열된 블레이즈 막대기",
+  "message.rftoolspower.powercell_card.header": "차원 셀끼리 연결할 때 사용합니다",
+  "message.rftoolspower.blazing_rod.header": "블레이징 교반기에서 만들며, 블레이징 발전기에 넣어 전력을 생산합니다",
+  "message.rftoolspower.blazing_rod.infused": "주입: ",
+  "message.rftoolspower.cell1.header": "전력을 저장하며 다른 셀과 합쳐 큰 멀티블록을 만들 수 있습니다. 렌치로 우클릭하면 그 면의 입력/출력 모드가 바뀝니다",
+  "message.rftoolspower.cell2.header": "전력을 저장하며 다른 셀과 합쳐 큰 멀티블록을 만들 수 있습니다. 렌치로 우클릭하면 그 면의 입력/출력 모드가 바뀝니다",
+  "message.rftoolspower.cell3.header": "전력을 저장하며 다른 셀과 합쳐 큰 멀티블록을 만들 수 있습니다. 렌치로 우클릭하면 그 면의 입력/출력 모드가 바뀝니다",
+  "message.rftoolspower.power_level.header": "대상의 전력량을 숫자로 보여 주는 블록입니다. 같은 값의 레드스톤 신호도 냅니다",
+  "message.rftoolspower.blazing_generator.header": "블레이즈 막대기로 전력을 생산합니다. 막대기는 먼저 블레이징 교반기에서 교반해야 합니다",
+  "message.rftoolspower.blazing_generator.gold": "주입 보너스: 발전량 증가",
+  "message.rftoolspower.blazing_agitator.header": "블레이즈 막대기를 '교반'해 블레이징 발전기에 쓸 수 있게 만드는 장치입니다",
+  "message.rftoolspower.blazing_agitator.gold": "주입 보너스: 가열된 블레이즈 막대기 품질 향상",
+  "message.rftoolspower.blazing_infuser.header": "이 장치는 가열된 블레이즈 막대기에 차원 조각, 레드스톤 또는 발광석 가루를 주입합니다. 블레이징 발전기에서 사용할 때 발전량이나 발전 지속 시간이 늘어납니다.",
+  "message.rftoolspower.ender_monitor.header": "인접한 엔더제닉 발전기의 여러 변화를 감지해 레드스톤 신호를 냅니다",
+  "message.rftoolspower.coalgenerator.header": "석탄이나 숯으로 RF/FE를 생산하는 기계입니다",
+  "message.rftoolspower.coalgenerator.gold": "주입 보너스: 발전량 증가, 연료 하나로 더 오래 작동"
+}

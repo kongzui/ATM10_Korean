@@ -12,7 +12,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "차원 셀은 여러 차원에 걸쳐 연결할 수 있는 전력 저장 장치입니다. $(l:rftoolsbase:powerstorage/powercell)파워셀$(/l)처럼 FE를 저장하고 전송하지만, 연결된 셀끼리는 맞닿지 않아도 전력을 공유합니다."
+      "text": "차원 셀은 여러 차원에 걸친 전력 저장 장치입니다. $(l:rftoolsbase:powerstorage/powercell)파워셀$(/l)처럼 FE를 저장하고 전송하지만, 연결한 셀끼리는 맞닿지 않아도 전력을 공유합니다."
     },
     {
       "type": "text",
@@ -24,11 +24,11 @@
     },
     {
       "type": "text",
-      "text": "없음, 입력, 출력 버튼은 모든 면을 FE 무시, 수신, 전송으로 설정합니다. 각 면은 $(l:rftoolsbase:tools/smartwrench)스마트 렌치$(/l)로도 바꿀 수 있습니다. 파란색은 입력, 노란색은 출력, 빈 면은 비활성화입니다."
+      "text": "없음(None), 입력(In), 출력(Out) 버튼은 모든 면을 FE 무시, 수신, 전송으로 바꿉니다. $(l:rftoolsbase:tools/smartwrench)스마트 렌치$(/l)로 면마다 따로 바꿀 수도 있습니다. 파란색은 입력, 노란색은 출력, 빈 면은 꺼짐입니다."
     },
     {
       "type": "text",
-      "text": "차원 셀을 $(thing)출력 모드$()로 쓰면 원격 셀에서 RF를 가져올 때 소량의 비용이 듭니다. 보통 몇 퍼센트에 불과하지만 누적될 수 있습니다. 차원 셀을 $(l:rftoolsbase:machines/infusing)주입$()하면 이 비용이 줄어듭니다."
+      "text": "하지만 차원 셀에는 단점이 있습니다. $(thing)출력 모드$()로 설정하면 원격 셀에서 RF를 끌어올 때 약간의 비용이 듭니다. 보통 몇 퍼센트에 불과하지만 쌓이면 무시할 수 없습니다. 다행히 차원 셀을 $(l:rftoolsbase:machines/infusing)주입$()하면 이 비용이 줄어듭니다."
     },
     {
       "type": "crafting",

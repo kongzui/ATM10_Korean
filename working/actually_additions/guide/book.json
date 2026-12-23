@@ -4,7 +4,7 @@
   "custom_book_item": "actuallyadditions:booklet",
   "dont_generate_book": true,
   "i18n": true,
-  "landing_text": "<i>솔직히 말하면 Actually Additions에 이렇게 콘텐츠가 많은 줄 저도 몰랐습니다.<r><n> - Ellpeck",
+  "landing_text": "<i>솔직히 말하면 Actually Additions에 이렇게 콘텐츠가 많은 줄 저도 몰랐어요.<r><n> - Ellpeck",
   "macros": {
     "<i>": "$(o)",
     "<imp>": "$(2)",

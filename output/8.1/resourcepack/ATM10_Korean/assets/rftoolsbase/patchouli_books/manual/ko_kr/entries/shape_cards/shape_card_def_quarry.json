@@ -1,5 +1,5 @@
 {
-  "name": "채석장 카드",
+  "name": "형상 카드(채석기)",
   "icon": "rftoolsbuilder:shape_card_quarry",
   "category": "rftoolsbase:category_rftoolsbuilder_shape_cards",
   "extra_recipe_mappings": {
@@ -14,7 +14,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "채석장 카드는 빌더가 선택한 영역의 모든 블록을 채굴하도록 합니다. 일반 채석장 카드는 채굴된 블록을 구성된 필러 블록으로 대체합니다."
+      "text": "채석기 형상 카드를 넣으면 빌더가 선택한 영역의 모든 블록을 채굴합니다. 일반 채석기 카드는 캐낸 자리를 설정한 채움 블록으로 메웁니다."
     },
     {
       "type": "crafting",
@@ -26,7 +26,7 @@
     },
     {
       "type": "text",
-      "text": "투명 변형은 필러 대신 공기를 남깁니다. 섬세한 손길 변형은 블록을 보존하는 반면 행운 변형은 가능한 경우 드롭을 향상시킵니다."
+      "text": "제거형은 채움 블록 대신 빈 공간을 남깁니다. 섬세한 손길형은 블록을 그대로 캐고, 행운형은 가능하면 드롭을 늘립니다."
     },
     {
       "type": "crafting",

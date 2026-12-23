@@ -1,11 +1,11 @@
 {
-  "achievement.ae2.Fluix.desc": "플루익스 수정 만들기",
-  "achievement.ae2.QNB.desc": "양자 연결 챔버 제작",
+  "achievement.ae2.Fluix.desc": "플루익스 수정을 만드세요",
+  "achievement.ae2.QNB.desc": "양자 연결 챔버를 만드세요",
   "ae2.rei_jei_integration.incompatible_recipe": "호환되지 않는 제작법",
   "ae2.rei_jei_integration.missing_id": "제작법을 식별할 수 없음",
   "ae2.rei_jei_integration.transform_category": "월드 내 변환",
   "chat.ae2.TestWorldNotInSuperflat": "테스트 월드는 완전한 평지 월드에서만 설정할 수 있습니다!",
-  "chat.ae2.TestWorldSetupComplete": "테스트 월드 설정이 %s에 완료되었습니다",
+  "chat.ae2.TestWorldSetupComplete": "테스트 월드를 %s 만에 설정했습니다",
   "chat.ae2.TestWorldSetupFailed": "테스트 월드 설정에 실패했습니다: %s",
   "chat.ae2.UnknownHotkey": "알 수 없는 단축키: ",
   "gui.ae2.InWorldCrafting": "AE2 월드 내 제작",
@@ -24,5 +24,5 @@
   "gui.tooltips.ae2.InventoryTweaks": "Inventory Tweaks",
   "gui.tooltips.ae2.Blocking": "인벤토리에 패턴 입력이 있으면 제작 재료를 밀어 넣지 않습니다.",
   "gui.ae2.inWorldCraftingPresses": "각인기 프레스는 신비한 큐브를 부수어 얻을 수 있습니다. 신비한 큐브는 월드 곳곳의 운석 중심부에서 찾을 수 있으며, 운석 나침반으로 위치를 파악할 수 있습니다.",
-  "gui.ae2.TransparentFacadesHint": "네트워크 도구가 단축 바에 있을 때 덮개의 가시성을 제어합니다."
+  "gui.ae2.TransparentFacadesHint": "네트워크 도구를 단축 바에 두었을 때 덮개를 투명하게 표시할지 정합니다."
 }

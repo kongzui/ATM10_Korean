@@ -11,7 +11,7 @@ EVERY 20 TICKS DO
     INPUT WITH #ingots FROM chest
     INPUT WITH TAG *:ingots FROM chest
 
-    -- 일부 태그는 경로 요소가 여러 개입니다
+    -- 경로가 여러 단계인 태그도 있습니다
     INPUT WITH TAG refinedstorage:disks/items/* FROM chest
     INPUT WITH #tools/*/*_matter FROM chest
 
@@ -39,16 +39,16 @@ EVERY 20 TICKS DO
     INPUT WITH NOT #needs_stone_tool FROM chest
 
     INPUT
-        -- 여기에는 sfm:item:*:*가 암시되어 있습니다
+        -- 여기에는 sfm:item:*:*가 생략되어 있습니다
         WITH
             NOT #needs_stone_tool
             AND #ores/*
-    FROM chest -- 입력 아이템은 ores/* 태그가 있고 needs_stone_tool 태그가 없습니다
+    FROM chest -- ores/* 태그가 있고 needs_stone_tool 태그가 없는 아이템만 입력합니다
 
-    -- WITHOUT는 식 전체를 부정합니다
+    -- WITHOUT은 식 전체를 부정합니다
     INPUT WITHOUT #needs_stone_tool AND #ores/* FROM chest
     INPUT WITH NOT (#needs_stone_tool AND #ores/*) FROM chest
-    -- 두 태그를 모두 갖지 않은 아이템을 입력합니다
+    -- 두 태그가 다 있는 아이템만 빼고 입력합니다
     -- 다음 표현과는 다릅니다
     INPUT WITH NOT #ores/* AND #needs_stone_tool FROM chest
 

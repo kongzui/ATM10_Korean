@@ -1,12 +1,12 @@
 {
-  "name": "타겟팅",
+  "name": "작업 영역 지정",
   "icon": "minecraft:compass",
   "category": "rftoolsbase:category_rftoolsbuilder_builder",
   "sortnum": 20,
   "pages": [
     {
       "type": "text",
-      "text": "빌더가 영향을 미칠 대상 영역을 제어하는 방법에는 여러 가지가 있습니다."
+      "text": "빌더가 작업할 영역을 지정하는 방법은 여러 가지입니다."
     },
     {
       "type": "text",

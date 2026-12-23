@@ -38,7 +38,15 @@ PATCHOULI_TAG_RE = re.compile(r"\$\([^)]*\)")
 PATCHOULI_TOOLTIP_RE = re.compile(r"\$\(t:[^)]*\)")
 PATCHOULI_MARK_RE = re.compile(r"\$\([^)]*\)|/\$")
 # 설치된 JAR 원문과 비교하는 가이드에서 번역할 수 있는 JSON 필드예요. 나머지는 원문과 같아야 해요.
-GUIDE_TEXT_FIELDS = {"name", "text", "title", "description", "header", "link_text"}
+GUIDE_TEXT_FIELDS = {
+    "name",
+    "text",
+    "title",
+    "description",
+    "header",
+    "heading",
+    "link_text",
+}
 MDX_PATTERNS = (
     ("링크", re.compile(r"\]\(([^)]+)\)")),
     ("태그", re.compile(r"</?[A-Za-z][^>]*>")),
@@ -363,30 +371,51 @@ def verify_jar_guides(scope: dict, instance: Path, record) -> None:
     for root in scope.get("guide_roots", {}).values():
         if "jar" not in root:
             continue
-        jars = sorted((instance / "mods").glob(root["jar"]))
-        if len(jars) != 1:
-            raise ValueError(f"{root['jar']}: 원본 JAR {len(jars)}개")
+        # 책 하나를 여러 모드 JAR이 나눠 담으면 JAR 이름을 목록으로 적어요.
+        patterns = root["jar"] if isinstance(root["jar"], list) else [root["jar"]]
+        targets = {
+            f"{root['english']}/{relative.removeprefix(root['output'] + '/')}"
+            for relative in scope["guide_files"]
+            if relative.startswith(f"{root['output']}/")
+        }
+        sources: dict[str, bytes] = {}
+        for pattern in patterns:
+            jars = sorted((instance / "mods").glob(pattern))
+            if len(jars) != 1:
+                raise ValueError(f"{pattern}: 원본 JAR {len(jars)}개")
+            with zipfile.ZipFile(jars[0]) as archive:
+                for name in archive.namelist():
+                    if name not in targets:
+                        continue
+                    if name in sources:
+                        raise ValueError(f"{name}: 원문이 여러 JAR에 있어요")
+                    sources[name] = archive.read(name)
         errors = []
-        with zipfile.ZipFile(jars[0]) as archive:
-            for relative in scope["guide_files"]:
-                if not relative.startswith(f"{root['output']}/"):
-                    continue
-                inner = relative.removeprefix(f"{root['output']}/")
-                english = archive.read(f"{root['english']}/{inner}").decode("utf-8-sig")
-                path = OUTPUT / relative
-                text = path.read_text(encoding="utf-8")
-                if relative.endswith(".mdx"):
-                    errors += mdx_guide_errors(text, english, relative)
-                else:
-                    errors += english_guide_errors(
-                        json.loads(text),
-                        json.loads(english),
-                        relative,
-                        inner.endswith("_meta.json"),
-                    )
-                record(path, OUTPUT, "output")
+        for relative in scope["guide_files"]:
+            if not relative.startswith(f"{root['output']}/"):
+                continue
+            inner = relative.removeprefix(f"{root['output']}/")
+            english = sources[f"{root['english']}/{inner}"].decode("utf-8-sig")
+            path = OUTPUT / relative
+            text = path.read_text(encoding="utf-8")
+            if relative.endswith(".mdx"):
+                errors += mdx_guide_errors(text, english, relative)
+            else:
+                errors += english_guide_errors(
+                    json.loads(text),
+                    json.loads(english),
+                    relative,
+                    inner.endswith("_meta.json"),
+                )
+            record(path, OUTPUT, "output")
         if errors:
             raise ValueError("\n".join(errors))
+
+
+def sfml_code(text: str) -> list[str]:
+    """SFM 예제에서 번역할 수 있는 주석과 이름을 지운 나머지 코드를 돌려줘요."""
+    lines = (re.sub(r"--.*$", "--", line) for line in text.splitlines())
+    return [re.sub(r'(?i)^(\s*name\s+)".*"', r'\1""', line) for line in lines]
 
 
 def verify_guides(scope: dict, instance: Path, record) -> int:
@@ -406,6 +435,9 @@ def verify_guides(scope: dict, instance: Path, record) -> int:
             )
             if errors:
                 raise ValueError("\n".join(errors))
+        elif relative.endswith(".sfml"):
+            if sfml_code(text) != sfml_code(baseline):
+                raise ValueError(f"{relative}: 주석·이름 밖의 코드가 바뀌었어요")
         else:
             same_guide_shape(json.loads(text), json.loads(baseline), relative)
         record(path, OUTPUT, "output")

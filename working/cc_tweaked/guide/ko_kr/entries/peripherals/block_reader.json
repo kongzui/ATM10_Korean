@@ -1,5 +1,5 @@
 {
-  "name": "블록 리더",
+  "name": "블록 판독기",
   "icon": "advancedperipherals:block_reader",
   "category": "advancedperipherals:peripherals",
   "pages": [
@@ -25,7 +25,7 @@
           ]
         ]
       },
-      "text": "블록 리더를 컴퓨터와 조사할 블록에 맞닿게 연결해 사용하세요!"
+      "text": "블록 판독기를 컴퓨터와 조사할 블록에 맞닿게 연결해 사용하세요!"
     }
   ]
 }

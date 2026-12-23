@@ -49,7 +49,7 @@ NAME_TRANSLATIONS = {
     "Redstone item movement": "레드스톤 아이템 이동",
     "Redstone signals": "레드스톤 신호",
     "Fluids and other resource types": "유체 및 기타 자원 유형",
-    "Round Robin": "라운드 로빈",
+    "Round Robin": "순환 분배",
     "Slots and sides": "슬롯과 면",
     "Tag Matching": "태그 일치",
     "Thank you!": "감사합니다!",
@@ -57,6 +57,7 @@ NAME_TRANSLATIONS = {
 }
 
 COMMENT_TRANSLATIONS = {
+    "1 private sponsor <3": "비공개 후원자 1명 <3",
     "on their own, input statements do nothing": "입력 명령문만으로는 아무 작업도 하지 않습니다",
     "there is no item buffer": "별도의 아이템 버퍼는 없습니다",
     "all the magic happens here": "실제 이동은 여기에서 이루어집니다",
@@ -127,7 +128,7 @@ COMMENT_TRANSLATIONS = {
         "a has eq 5 stone           - FALSE (기본 동작은 'overall'입니다)"
     ),
     "Official SFM Discord:": "SFM 공식 Discord:",
-    "Official SFM issue tracker:": "SFM 공식 문제 추적기:",
+    "Official SFM issue tracker:": "SFM 공식 이슈 트래커:",
     "JEI support is missing from some versions": "일부 버전에는 JEI 지원이 없습니다",
     "Sometimes managers stop working for 'no reason'": (
         "가끔 공장 관리자가 '이유 없이' 작동을 멈춥니다"
@@ -141,7 +142,7 @@ COMMENT_TRANSLATIONS = {
     "If it happens once, it will probably come back :(": (
         "한 번 발생했다면 다시 발생할 가능성이 높습니다 :("
     ),
-    "I have no idea why this happens": "이 문제가 발생하는 이유는 아직 밝혀지지 않았습니다",
+    "I have no idea why this happens": "왜 이런 일이 생기는지는 저도 모르겠습니다",
     "If you can reproduce this, pls tell me how": (
         "재현할 수 있다면 재현 방법을 알려 주세요"
     ),
@@ -181,7 +182,7 @@ COMMENT_TRANSLATIONS = {
         "모든 유체를 이동하려면 다음처럼 작성합니다"
     ),
     "this expands to INPUT sfm:fluid:*:* FROM a": (
-        "이는 INPUT sfm:fluid:*:* FROM a로 확장됩니다"
+        "INPUT sfm:fluid:*:* FROM a와 같은 뜻입니다"
     ),
     "these are equivalent": "다음 표현은 서로 같습니다",
     'older versions used to default to "minecraft" for items': (
@@ -197,14 +198,14 @@ COMMENT_TRANSLATIONS = {
     "(this example is generated so it's always up to date)": (
         "(이 예제는 자동 생성되므로 항상 최신 상태입니다)"
     ),
-    "you probably don't need round robin": "대부분은 라운드 로빈이 필요하지 않습니다",
+    "you probably don't need round robin": "대부분은 순환 분배가 필요하지 않습니다",
     "instead, try retain!": "대신 retain을 사용해 보세요!",
     'don\'t put more than 1 bucket of water in each block labelled "thingy"': (
         '"thingy" 라벨이 붙은 각 블록에 물을 1양동이보다 많이 넣지 않습니다'
     ),
     "don't take the last 5 stone": "마지막 돌 5개는 가져오지 않습니다",
     "alternatively, there is some round robin support": (
-        "다른 방법으로 라운드 로빈 기능을 사용할 수 있습니다"
+        "그래도 필요하면 순환 분배 기능을 쓸 수 있습니다"
     ),
     "it will rotate the each time the statement ticks, so it isn't the fastest": (
         "명령문이 실행될 때마다 대상을 순환하므로 가장 빠른 방식은 아닙니다"
@@ -227,19 +228,19 @@ COMMENT_TRANSLATIONS = {
     "you can omit the namespace to match all namespaces": (
         "모든 네임스페이스와 일치시키려면 네임스페이스를 생략할 수 있습니다"
     ),
-    "some tags have multiple path elements": "일부 태그는 경로 요소가 여러 개입니다",
+    "some tags have multiple path elements": "경로가 여러 단계인 태그도 있습니다",
     "block tags work for items too": "블록 태그는 아이템에도 적용됩니다",
     "matching all remaining segments is possible": "남은 경로 전체와 일치시킬 수도 있습니다",
     "should match:": "다음 태그와 일치합니다:",
     "combine with other stuff too": "다른 조건과 함께 사용할 수도 있습니다",
     "you can exclude tags as well": "태그를 제외할 수도 있습니다",
-    "there is an implicit sfm:item:*:* here": "여기에는 sfm:item:*:*가 암시되어 있습니다",
+    "there is an implicit sfm:item:*:* here": "여기에는 sfm:item:*:*가 생략되어 있습니다",
     "inputted items will have ores/* and will not have needs_stone_tool": (
-        "입력 아이템은 ores/* 태그가 있고 needs_stone_tool 태그가 없습니다"
+        "ores/* 태그가 있고 needs_stone_tool 태그가 없는 아이템만 입력합니다"
     ),
-    "WITHOUT will negate the entire expression": "WITHOUT는 식 전체를 부정합니다",
+    "WITHOUT will negate the entire expression": "WITHOUT은 식 전체를 부정합니다",
     "this will input stuff that doesn't have both tags": (
-        "두 태그를 모두 갖지 않은 아이템을 입력합니다"
+        "두 태그가 다 있는 아이템만 빼고 입력합니다"
     ),
     "which is not the same as": "다음 표현과는 다릅니다",
     'Note that EXCEPT (see "Filtering" example) is statement-wide.': (
@@ -250,7 +251,7 @@ COMMENT_TRANSLATIONS = {
         "WITH 절에는 명령문 전체에 적용되는 제외 기능이 없습니다."
     ),
     "The manager's internal clock starts at zero when placed": (
-        "공장 관리자를 설치하면 내부 시계가 영에서 시작합니다"
+        "공장 관리자를 설치하면 내부 시계가 처음부터 돌기 시작합니다"
     ),
     "It is also randomly initialized after being unloaded": (
         "청크가 언로드되었다가 다시 로드되면 임의 값으로 초기화됩니다"
@@ -311,7 +312,7 @@ def translate_line(filename: str, raw_line: str) -> str:
         )
 
     comment = COMMENT_RE.fullmatch(line)
-    if not comment or filename in PRESERVED_COMMENT_FILES:
+    if not comment:
         return raw_line
     body = comment.group("body")
     stripped = body.strip()
@@ -319,6 +320,9 @@ def translate_line(filename: str, raw_line: str) -> str:
         not stripped
         or stripped.startswith(("http://", "https://"))
         or stripped in PRESERVED_COMMENT_BODIES
+        or (
+            filename in PRESERVED_COMMENT_FILES and stripped not in COMMENT_TRANSLATIONS
+        )
     ):
         return raw_line
     translated = COMMENT_TRANSLATIONS[stripped]

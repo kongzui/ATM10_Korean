@@ -1,4 +1,4 @@
-주변 장치 API는 외부 주변 장치와 상호작용하기 위한 것입니다. 사용 가능한 주변 장치에 대해 알아보려면 "help peripherals"를 입력하세요.
+peripheral API는 외부 주변 장치를 제어합니다. 사용할 수 있는 주변 장치는 "help peripherals"를 입력해 확인하세요.
 
 주변 장치 API의 함수:
 peripheral.getNames()
@@ -11,6 +11,6 @@ peripheral.wrap( name )
 peripheral.find( type, [fnFilter] )
 
 주변 장치 API에서 발생하는 이벤트:
-새 주변 장치가 연결된 경우 "peripheral". 인수는 이름입니다.
-주변 장치가 제거된 경우 "peripheral_detach". 인수는 이름입니다.
+"peripheral": 새 주변 장치가 연결되면 발생합니다. 인수는 이름입니다.
+"peripheral_detach": 주변 장치가 제거되면 발생합니다. 인수는 이름입니다.
 이벤트 시스템에 대해 알아보려면 "help events"를 입력하세요.

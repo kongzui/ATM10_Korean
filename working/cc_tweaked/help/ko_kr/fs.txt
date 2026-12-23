@@ -16,25 +16,25 @@ fs.delete( path )
 fs.combine( path, localpath )
 fs.open( path, mode )
 fs.complete( path, location )
-사용 가능한 fs.open() 모드는 "r", "w", "a", "rb", "wb" 및 "ab".
+사용할 수 있는 fs.open() 모드는 "r", "w", "a", "rb", "wb", "ab"입니다.
 
-"r" 모드로 열린 파일에 대한 기능:
+"r" 모드로 연 파일의 함수:
 readLine()
 readAll()
 close()
 read( number )
 
-"w" 또는 "a" 모드로 열린 파일의 기능:
+"w" 또는 "a" 모드로 연 파일의 함수:
 write( string )
 writeLine( string )
 flush()
 close()
 
-"rb" 모드로 열린 파일에 대한 기능:
+"rb" 모드로 연 파일의 함수:
 read()
 close()
 
-"wb" 또는 "ab" 모드로 열린 파일의 기능:
+"wb" 또는 "ab" 모드로 연 파일의 함수:
 write( byte )
 flush()
 close()

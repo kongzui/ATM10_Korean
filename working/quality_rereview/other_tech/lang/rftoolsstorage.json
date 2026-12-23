@@ -1,0 +1,17 @@
+{
+  "item.rftoolsstorage.storage_module0": "1등급 저장 모듈",
+  "item.rftoolsstorage.storage_module1": "2등급 저장 모듈",
+  "item.rftoolsstorage.storage_module2": "3등급 저장 모듈",
+  "item.rftoolsstorage.storage_module3": "4등급 저장 모듈",
+  "message.rftoolsstorage.crafting_manager.header": "개발 중! 제작 관리자는 개발 중입니다!",
+  "message.rftoolsstorage.tablet_scanner.header": "원격 GUI와 정보를 확인할 수 있는 태블릿",
+  "message.rftoolsstorage.tablet_scanner.gold": "저장소 스캐너에 연결된 태블릿: 우클릭하면 스캐너 GUI, 웅크린 채 우클릭하면 태블릿 GUI가 열립니다",
+  "message.rftoolsstorage.storage_scanner.header": "주변의 모든 인벤토리를 검색해 목록으로 보여 주는 기계입니다. 그 인벤토리의 아이템을 검색하고 꺼낼 수 있습니다",
+  "message.rftoolsstorage.storage_control_module.header": "저장소 스캐너를 통해 아이템을 최대 9종까지 감시하는 화면 모듈입니다. 태블릿과 결합하면 저장소 스캐너가 관리하는 시스템에 원격으로 접속할 수 있습니다",
+  "message.rftoolsstorage.storage_control_module.gold": "저장소 스캐너를 웅크린 채 우클릭해 이 모듈의 대상을 설정하세요",
+  "message.rftoolsstorage.dump_module.header": "연결한 저장소 스캐너에 아이템을 한꺼번에 넣는 화면 모듈입니다",
+  "message.rftoolsstorage.dump_module.gold": "저장소 스캐너를 웅크린 채 우클릭해 이 비우기 모듈의 대상을 설정하세요",
+  "message.rftoolsstorage.storage_module.header": "모듈식 저장소 블록에 쓰는 저장 모듈입니다",
+  "message.rftoolsstorage.storage_module.gold": "원격 인벤토리를 지원합니다. 원격 저장소 블록에 있는 다른 저장 모듈과 연결하세요",
+  "message.rftoolsstorage.modular_storage.header": "아이템을 많이 보관하고 쉽게 검색·필터링하는 모듈식 저장소입니다. 사용하려면 먼저 저장 모듈을 넣으세요"
+}

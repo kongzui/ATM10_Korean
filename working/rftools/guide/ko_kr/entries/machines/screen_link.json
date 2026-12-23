@@ -1,5 +1,5 @@
 {
-  "name": "화면 링크",
+  "name": "화면 연결기",
   "icon": "rftoolsutility:screen_link",
   "category": "rftoolsbase:category_rftoolsutility_machines",
   "extra_recipe_mappings": {
@@ -12,13 +12,13 @@
     },
     {
       "type": "crafting",
-      "heading": "화면 링크",
+      "heading": "화면 연결기",
       "recipe": "rftoolsutility:screen_link"
     },
     {
       "type": "text",
       "title": "연결",
-      "text": "화면 링크가 있는 화면을 우클릭하여 저장하세요. 화면이 아닌 블록을 우클릭하면 저장된 대상이 지워집니다."
+      "text": "화면 연결기를 들고 화면을 우클릭하면 저장됩니다. 화면이 아닌 블록을 우클릭하면 저장한 대상이 지워집니다."
     },
     {
       "type": "text",

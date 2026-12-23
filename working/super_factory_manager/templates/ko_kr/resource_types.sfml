@@ -9,7 +9,7 @@ EVERY 20 TICKS DO
     -- 모든 유체를 이동하려면 다음처럼 작성합니다
     INPUT fluid:: from a
     OUTPUT fluid:: to b
-    -- 이는 INPUT sfm:fluid:*:* FROM a로 확장됩니다
+    -- INPUT sfm:fluid:*:* FROM a와 같은 뜻입니다
 
     -- 다음 표현은 서로 같습니다
     INPUT fluid::water FROM a

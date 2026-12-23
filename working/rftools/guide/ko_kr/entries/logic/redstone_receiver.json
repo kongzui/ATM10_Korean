@@ -8,11 +8,11 @@
   "pages": [
     {
       "type": "text",
-      "text": "연결된 레드스톤 송신기의 신호를 받습니다. 이 수신기를 들고 송신기나 연결된 다른 수신기를 우클릭하면 같은 채널에 연결됩니다. 아날로그 모드를 켜면 송신한 신호 강도를 그대로 출력합니다."
+      "text": "연결된 레드스톤 송신기가 보낸 신호를 받는 블록입니다. 송신기(또는 이미 연결된 수신기)를 이 블록을 든 채 우클릭하면 연결됩니다. '아날로그 모드'를 켜면 보낸 신호의 세기가 받는 쪽에서도 그대로 유지됩니다."
     },
     {
       "type": "text",
-      "text": "$(l:rftoolsbase:logic/redstone_transmitter)레드스톤 송신기$(/l) 또는 $(l:rftoolsbase:machines/screen)화면$(/l)으로 레드스톤 신호를 보내세요."
+      "text": "$(l:rftoolsbase:logic/redstone_transmitter)레드스톤 송신기$(/l)나 $(l:rftoolsbase:machines/screen)화면$(/l)에 넣은 버튼 화면 모듈로 레드스톤 신호를 보내세요."
     }
   ]
 }

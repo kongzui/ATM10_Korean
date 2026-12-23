@@ -1,5 +1,5 @@
 {
-  "name": "유체카드",
+  "name": "형상 카드(유체 설치)",
   "icon": "rftoolsbuilder:shape_card_liquid",
   "category": "rftoolsbase:category_rftoolsbuilder_shape_cards",
   "extra_recipe_mappings": {
@@ -9,7 +9,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "유체 형상 카드는 빌더가 유체를 선택한 모양에 배치하도록 합니다. 빌더에 연결된 탱크를 통해 유체를 공급합니다."
+      "text": "유체 설치 카드를 넣으면 빌더가 선택한 형상에 유체를 설치합니다. 빌더에 연결한 탱크로 유체를 공급하세요."
     },
     {
       "type": "crafting",

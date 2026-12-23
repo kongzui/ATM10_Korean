@@ -1,5 +1,5 @@
 {
-  "name": "손가락",
+  "name": "숫자 표시기",
   "icon": "rftoolsutility:digit",
   "category": "rftoolsbase:category_rftoolsutility_logic",
   "extra_recipe_mappings": {
@@ -8,11 +8,11 @@
   "pages": [
     {
       "type": "text",
-      "text": "이 블록은 단순히 입력 신호의 강도에 해당하는 0부터 F(16진수)까지의 숫자를 표시합니다."
+      "text": "이 블록은 입력 신호의 세기에 해당하는 0부터 F까지의 숫자(십육진수)를 표시할 뿐입니다."
     },
     {
       "type": "crafting",
-      "heading": "손가락",
+      "heading": "숫자 표시기",
       "recipe": "rftoolsutility:digit"
     }
   ]
