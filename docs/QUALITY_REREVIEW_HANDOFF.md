@@ -12,7 +12,7 @@
 ## 2. 지금 상태
 
 - 단계 B(7~17순위) 검수, 1~9순위 재점검, 단계 C의 18순위 Silent Gear, 19순위 Just Dire Things, 20순위 Ars Nouveau 계열, 21순위 Iron's Spells 계열, 22순위 The Twilight Forest, 23순위 Ice and Fire, 24순위 차원·보스 6종, 25순위 Occultism, 26순위 Immersive Engineering, 27순위 PneumaticCraft, 28순위 Industrial Foregoing, 29순위 Oritech, 30순위 Integrated Dynamics 계열, 단계 D의 31순위 소형 자동화, 32순위 Theurgy·Mahou Tsukai, 33순위 기타 마법, 34순위 8.1 신규 콘텐츠, 35순위 MineColonies 계열, 36순위 음식·농업, 37순위 기타 기술, 38순위 SecurityCraft·Supplementaries, 39순위 생물 군계·구조물·몹, 단계 E의 40순위 클라이언트 설정 UI가 끝났고 모두 게임에 적용했어요.
-- 최신 배포판은 8.1-stable.24예요. 34순위까지 고친 내용이 들어 있어요. 35~40순위는 게임에만 적용했고 배포판에는 아직 없어요. 다음 배포판(stable.25)은 사용자가 만들자고 할 때만 만들어요.
+- 최신 배포판은 8.1-stable.25예요. 40순위까지 고친 내용이 모두 들어 있어요. 다음 배포판(stable.26)은 사용자가 만들자고 할 때만 만들어요.
   지난 배포 뒤 바뀐 양과 이름은 `temp/rereview/rel_stats.py <지난 배포 커밋>`으로 셀 수 있어요.
 - 41순위는 시작하지 않았어요. 범위 파일도 만들지 않았어요.
 - stable.23은 [번역 누락 보충](../versions/8.1/reports/missing_translation.md)을 담은 배포예요.
@@ -43,6 +43,17 @@
 | 차례 | 계열 | 분량 | 참고 |
 |---:|---|---|---|
 | 1 | 41순위 건축·장식 대량 변형 | 재검수 계획 3장 | 아래 4장과 8장의 41순위 줄도 함께. 색·재료 조합 이름이 대부분 |
+
+41순위는 31개 모드 45,467키라 한 번에 하지 않고 아래 네 묶음으로 나누는 안을 냈어요. 사용자가 고른 묶음만 해요.
+문구를 전부 읽지 말고 영어 낱말별 한국어 표를 만들어 확정한 뒤 스크립트로 대조하고, 어긋난 이름과 문장만 봐요.
+분량은 `temp/rereview/survey41.py`, 낱말별 흔들림은 `survey41b.py`로 셌어요.
+
+| 묶음 | 모드 | 키 | 볼 것 |
+|---|---|---:|---|
+| 41-1 | `bibliocraft`, `bibliowoods`, `bibliobiomes` | 22,431 | 낱말이 가장 적음. 나무 이름이 원래 모드와 같은지, `Polished`(`광택 낸`/`윤나는`), 문장 24개 |
+| 41-2 | `handcrafted`, `refurbished_furniture`, `dyenamics`, `dyenamicsandfriends`, `framedblocks`, `xtonesreworked`, `everythingcopper`, `luminax`, `simplylight`, `additional_lights`, `glassential`, `connectedglass`, `factory_blocks` | 5,642 | 문장이 가장 많음(89개). 8장에 적은 `감압판` |
+| 41-3 | Macaw's 11개(`mcw~`) | 3,456 | 같은 형태를 다르게 부른 이름, `벽걸이 랜턴` |
+| 41-4 | `chipped`, `chisel`, `rechiseled`, `rechiseledcreate` | 13,938 | 무늬 이름. 뜻이 모호한 창작 이름이 많아 판단이 가장 많이 필요 |
 
 한 번에 한 계열만 하고 보고한 뒤 멈춰요. 사용자가 계열마다 결과를 보고 고칠 곳을 정해요.
 사용자가 여러 순위를 한꺼번에 하자고 하면 멈추지 않고 이어서 해요. 27~30순위, 31~34순위, 35~37순위, 38~39순위가 그 예예요.

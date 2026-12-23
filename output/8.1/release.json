@@ -7,6 +7,6 @@
   "status": "compatibility_ready",
   "full_apply_allowed": true,
   "baseline_commit": "5011ad5",
-  "note": "8.1-stable.24: 기술·자동화·마법 모드의 문장과 이름을 다듬은 품질 개선판. PneumaticCraft·Industrial Foregoing·Oritech·Integrated Dynamics 계열, 소형 자동화 모드, Theurgy·Mahou Tsukai, 기타 마법 모드와 8.1 신규 콘텐츠의 언어 8,572키, 퀘스트 559키, 안내서를 고침. stable.23까지의 번역과 글자 셰이더, 보조 번역 실행 코드 제외 방침 유지. 파일 검증과 실제 게임 화면 검증은 구분하며 적용 결과는 별도 보고서에 기록한다.",
-  "release_id": "8.1-stable.24"
+  "note": "8.1-stable.25: 마을·음식·탐험 모드와 설정 화면의 문장과 이름을 다듬은 품질 개선판. MineColonies 계열, 음식·농업, 기타 기술, SecurityCraft·Supplementaries, 생물 군계·구조물·몹, 클라이언트 설정 UI의 언어 8,422키, 퀘스트 83키, 안내서를 고침. stable.24까지의 번역과 글자 셰이더, 보조 번역 실행 코드 제외 방침 유지. 파일 검증과 실제 게임 화면 검증은 구분하며 적용 결과는 별도 보고서에 기록한다.",
+  "release_id": "8.1-stable.25"
 }

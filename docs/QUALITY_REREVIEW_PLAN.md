@@ -118,7 +118,7 @@ Mekanism 1,821키, Twilight Forest 1,764키, JourneyMap 1,371키, Mahou Tsukai 1
 | 순위 | 계열 | 언어 키 | 퀘스트 키 | 노출·중요 | 위험·비고 |
 |---:|---|---:|---:|:---:|---|
 | 40 | 클라이언트 설정 UI | 4,235 | — | 1·2 | FancyMenu 편집기 3,368키 대부분 |
-| 41 | 건축·장식 대량 변형 | 43,523 | — | 2·1 | 재료명×형태명 규칙 검사와 표본 검수 |
+| 41 | 건축·장식 대량 변형 | 45,467 | — | 2·1 | 재료명×형태명 규칙 검사와 표본 검수 |
 
 41번은 BiblioWoods·BiblioBiomes·Chipped처럼 `재료 + 형태` 조합 이름이 대부분이에요. 모든 키를
 사람이 한 줄씩 다시 쓰는 대신, 재료명·형태명 사전을 먼저 확정하고 전체 키를 프로그램으로 대조한 뒤
@@ -391,8 +391,8 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 제보 | 사용자 제보 수정 | 완료(stable.19). 계열 순서와 별개 |
 | B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~17 완료(stable.21). AE2·Mekanism·Mystical Agriculture 퀘스트 재점검 완료(stable.21) |
 | C | 18~30 | 18~26 완료(stable.22), 27~30 완료(stable.24) |
-| D | 31~39 | 31~34 완료(stable.24), 35~39 완료(게임 적용, 배포 전) |
-| E | 40~41 | 40 완료(게임 적용, 배포 전), 41 미착수 |
+| D | 31~39 | 31~34 완료(stable.24), 35~39 완료(stable.25) |
+| E | 40~41 | 40 완료(stable.25), 41 미착수 |
 
 ### 계열별 기록
 
@@ -445,12 +445,12 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 32 | Theurgy·Mahou Tsukai | 언어 4,667키, 퀘스트 157키 | 언어 3,048, 퀘스트 91 | 언어 1,619, 퀘스트 66 | 8.1-stable.24 | [보고](../versions/8.1/reports/quality_rereview_theurgy_mahou.md) |
 | 33 | 기타 마법 | 언어 6개 2,221키, 퀘스트 264키, 안내서 100파일 | 언어 616, 퀘스트 124(+이름 맞춤 8), 안내서 96파일, KubeJS 8줄 | 언어 1,605, 퀘스트 140, 안내서 4파일 | 8.1-stable.24 | [보고](../versions/8.1/reports/quality_rereview_other_magic.md) |
 | 34 | 8.1 신규 콘텐츠 | 언어 5개 4,717키, 퀘스트 151키, 안내서 81파일 | 언어 1,262, 퀘스트 31, 안내서 81파일 | 언어 3,455, 퀘스트 120 | 8.1-stable.24 | [보고](../versions/8.1/reports/quality_rereview_new_content_8_1.md) |
-| 35 | MineColonies 계열 | 언어 4개 4,356키 | 언어 2,148 | 언어 2,208 | 게임 적용, 배포 전 | [보고](../versions/8.1/reports/quality_rereview_minecolonies.md) |
-| 36 | 음식·농업 | 언어 12개 4,337키, 퀘스트 92키, 안내서 79파일 | 언어 810, 퀘스트 6, 안내서 54파일 | 언어 3,527, 퀘스트 86, 안내서 25파일 | 게임 적용, 배포 전 | [보고](../versions/8.1/reports/quality_rereview_food_farming.md) |
-| 37 | 기타 기술 | 언어 16개 4,823키, 퀘스트 117키, 안내서 255파일, SFM 예제 17개, 위키 225문장 | 언어 1,113(+이름 맞춤 2), 퀘스트 74, 안내서 176파일, SFM 예제 5개, 위키 8문장 | 언어 3,710, 퀘스트 43, 안내서 79파일, SFM 예제 12개, 위키 217문장 | 게임 적용, 배포 전 | [보고](../versions/8.1/reports/quality_rereview_other_tech.md) |
-| 38 | SecurityCraft·Supplementaries | 언어 3개 3,027키 | 언어 1,454(+이름 맞춤 18) | 언어 1,573 | 게임 적용, 배포 전 | [보고](../versions/8.1/reports/quality_rereview_security_supplementaries.md) |
-| 39 | 생물 군계·구조물·몹 | 언어 21개 2,948키, 안내서 41파일 | 언어 633(+이름 맞춤 636), 안내서 39파일 | 언어 2,315, 안내서 2파일 | 게임 적용, 배포 전 | [보고](../versions/8.1/reports/quality_rereview_biomes_structures_mobs.md) |
-| 40 | 클라이언트 설정 UI | 언어 9개 4,235키 | 언어 1,585 | 언어 2,650 | 게임 적용, 배포 전 | [보고](../versions/8.1/reports/quality_rereview_client_ui.md) |
+| 35 | MineColonies 계열 | 언어 4개 4,356키 | 언어 2,148 | 언어 2,208 | 8.1-stable.25 | [보고](../versions/8.1/reports/quality_rereview_minecolonies.md) |
+| 36 | 음식·농업 | 언어 12개 4,337키, 퀘스트 92키, 안내서 79파일 | 언어 810, 퀘스트 6, 안내서 54파일 | 언어 3,527, 퀘스트 86, 안내서 25파일 | 8.1-stable.25 | [보고](../versions/8.1/reports/quality_rereview_food_farming.md) |
+| 37 | 기타 기술 | 언어 16개 4,823키, 퀘스트 117키, 안내서 255파일, SFM 예제 17개, 위키 225문장 | 언어 1,113(+이름 맞춤 2), 퀘스트 74, 안내서 176파일, SFM 예제 5개, 위키 8문장 | 언어 3,710, 퀘스트 43, 안내서 79파일, SFM 예제 12개, 위키 217문장 | 8.1-stable.25 | [보고](../versions/8.1/reports/quality_rereview_other_tech.md) |
+| 38 | SecurityCraft·Supplementaries | 언어 3개 3,027키 | 언어 1,454(+이름 맞춤 18) | 언어 1,573 | 8.1-stable.25 | [보고](../versions/8.1/reports/quality_rereview_security_supplementaries.md) |
+| 39 | 생물 군계·구조물·몹 | 언어 21개 2,948키, 안내서 41파일 | 언어 633(+이름 맞춤 636), 안내서 39파일 | 언어 2,315, 안내서 2파일 | 8.1-stable.25 | [보고](../versions/8.1/reports/quality_rereview_biomes_structures_mobs.md) |
+| 40 | 클라이언트 설정 UI | 언어 9개 4,235키 | 언어 1,585 | 언어 2,650 | 8.1-stable.25 | [보고](../versions/8.1/reports/quality_rereview_client_ui.md) |
 | 의견 2 | 사용자 의견: 녹은 ~, 석류석, 나뭇잎 문장 | 언어 16개, 퀘스트 2개, 안내서 2파일 | 언어 352, 퀘스트 18(+숨김 라이선스 1), 안내서 2파일 | - | 8.1-stable.22 | [보고](../versions/8.1/reports/quality_rereview_user_feedback_2.md) |
 
 ### 단계 B에 남은 일
@@ -464,7 +464,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 - 10~17순위와 아홉 재점검(1~9순위)은 8.1-stable.21로 묶어 배포했어요.
 - 18~26순위와 사용자 의견 반영 2는 8.1-stable.22로 묶어 배포했어요.
 - 27~30순위와 31~34순위는 사용자 요청으로 네 계열씩 한 번에 검수했고, 8.1-stable.24로 묶어 배포했어요.
-- 35~37순위와 38~39순위는 묶어서, 40순위는 따로 검수해 게임에 적용했어요. 배포판에는 아직 넣지 않았어요.
+- 35~37순위와 38~39순위는 묶어서, 40순위는 따로 검수했고, 8.1-stable.25로 묶어 배포했어요.
 - 재검수와 별개로 한국어가 없던 부분을 채워 8.1-stable.23으로 배포했어요. [번역 누락 보충 보고서](../versions/8.1/reports/missing_translation.md)를 봐요.
 
 계열 작업 자료는 `working/quality_rereview/<계열>/`에 두고, 퀘스트 수정본은

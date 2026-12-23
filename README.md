@@ -9,7 +9,7 @@ All the Mods 10을 모드별로 완성도 있게 한글화하고, 게임팩 버�
 관리합니다. 모드 언어 파일뿐 아니라 관련 FTB Quests와 KubeJS 표시 문구도 함께 다루며,
 원본 모드 JAR은 수정하지 않아요.
 
-## 현재 배포: 8.1-stable.24 / 7.1-stable.1
+## 현재 배포: 8.1-stable.25 / 7.1-stable.1
 
 7.1 검수 번역을 유지하고 ATM10 8.1의 변경분을 보완한 호환판이에요. 신규 모드 전체 번역은
 누적 업데이트로 더하며 Auroral 언어 148키·가이드 29페이지와 Neo Vitae 언어 3,114키를 포함해요.
@@ -25,19 +25,20 @@ stable.21은 AE2·Mekanism·Create·Productive Bees 등 자주 쓰는 모드의 
 stable.22는 Ars Nouveau·Iron's Spells·The Twilight Forest·Occultism·Immersive Engineering 등 마법·모험·차원 모드의 문장과 이름, 안내서를 같은 기준으로 고쳤어요.
 stable.23은 영어로 남아 있던 모드와 설정 화면 문구, Ice and Fire 괴물 도감 등 안내서 8종을 번역했어요.
 stable.24는 PneumaticCraft·Oritech·Integrated Dynamics 등 기술 모드와 Theurgy·Mahou Tsukai·Neo Vitae 등 마법 모드의 문장과 이름, 안내서를 고쳤어요.
+stable.25는 MineColonies·음식 모드·Railcraft·SecurityCraft·생물 군계 모드와 Sodium Extra·Iris 등 설정 화면의 문장과 이름을 고쳤어요.
 **Modern UI 사용 시 주의**: Modern UI와 AE2 가이드를 한국어와 함께 쓰면 가이드 글자가 겹칠 수 있어요(글꼴 렌더링 호환 문제).
 두 안정판 모두 화면·툴팁·채팅 보조 번역 실행 코드를 제외했어요.
 일반 번역은 유지하며 해당 보조 문구는 원래 표시를 사용해요. 사용자가 이전 stable.1의 정상 작동을
 확인했으며 이후 새 모드 번역의 화면 확인은 대기 중이에요.
 화면·버전별 상세 확인 목록은 별도로 받지 않았어요.
 
-- [8.1 설치·업데이트 안내](docs/releases/8.1-stable.24.md)
+- [8.1 설치·업데이트 안내](docs/releases/8.1-stable.25.md)
 - [7.1 설치·업데이트 안내](docs/releases/7.1-stable.1.md)
 - [8.1 누적 번역 업데이트 순서](docs/ATM10_VERSION_TRANSLATION_UPGRADE_PLAN.md)
 - [7.1 단축키를 8.1로 한 번에 옮기기](docs/KEYBIND_MIGRATION.md)
 - [보조 번역 제외 범위와 향후 검토](docs/AUXILIARY_TRANSLATION_SCRIPTS.md)
 - [완료 현황과 검증 범위](versions/8.1/reports/upgrade_progress.md)
-- 배포 파일: `temp/releases/8.1-stable.24/`와 `temp/releases/7.1-stable.1/`에 ZIP 두 개씩
+- 배포 파일: `temp/releases/8.1-stable.25/`와 `temp/releases/7.1-stable.1/`에 ZIP 두 개씩
 - 리소스팩 ZIP은 `resourcepacks/`에 넣고 활성화해요. override ZIP은 인스턴스 루트에
   `config/`와 `kubejs/`를 병합하는 용도예요. 두 ZIP의 설치 위치가 달라요.
 

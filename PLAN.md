@@ -11,13 +11,21 @@
 
 1~40순위가 끝났어요. 다음은 마지막 41순위 건축·장식 대량 변형이에요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
 
+## 마을·음식·탐험 모드와 설정 화면 묶음 배포 · 8.1-stable.25
+
+- [x] 재검수 35~40순위를 stable.25로 묶고 안내, 이름 변경표 작성.
+- [x] 누적 전체 검증, ZIP 두 개 생성, 게임에 버전 표시 적용.
+- [ ] 단계 E 41순위 건축·장식 대량 변형 재검수.
+
+[배포 안내](docs/releases/8.1-stable.25.md).
+
 ## 재검수 40순위 · 클라이언트 설정 UI
 
 - [x] FancyMenu 편집기: 용어와 말투를 통일하고 언어 1,441키 수정.
 - [x] Sodium Extra·Iris·Fzzy Config 등 설정 화면 모드: 언어 144키 수정.
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 7파일 선택 적용.
 - [ ] 게임 화면 확인(비디오 설정의 Sodium Extra 항목, Iris 셰이더 팩 화면, FancyMenu 편집기의 긴 이름).
-- [ ] 다음 배포판에 포함.
+- [x] 8.1-stable.25에 포함.
 
 재검수 보고: [클라이언트 설정 UI](versions/8.1/reports/quality_rereview_client_ui.md).
 
@@ -28,7 +36,7 @@
 - [x] 바뀐 이름을 BiblioBiomes, Dyenamics and Friends 등 다른 모드 5개에도 맞춤(654키).
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 68파일 선택 적용.
 - [ ] 게임 화면 확인(SecurityCraft 설명서와 블록 설정 화면, Supplementaries 설정, 나침반 구조물 이름, Living Things 안내서).
-- [ ] 다음 배포판에 포함.
+- [x] 8.1-stable.25에 포함.
 
 재검수 보고: [SecurityCraft·Supplementaries](versions/8.1/reports/quality_rereview_security_supplementaries.md),
 [생물 군계·구조물·몹](versions/8.1/reports/quality_rereview_biomes_structures_mobs.md).
@@ -41,7 +49,7 @@
 - [x] 바뀐 이름을 Theurgy, Auroral, Mekanism, Ender IO 등 다른 모드와 퀘스트 3챕터에도 맞춤. BiblioWoods에는 옛 이름이 없음을 확인.
 - [x] 재검수·누적 전체 검증, 게임 종료 상태에서 291파일 선택 적용.
 - [ ] 게임 화면 확인(MineColonies 주민 대사와 연구 화면, Railcraft 탱크 이름, RFTools 안내서, CC 도움말).
-- [ ] 다음 배포판에 포함.
+- [x] 8.1-stable.25에 포함.
 
 재검수 보고: [MineColonies 계열](versions/8.1/reports/quality_rereview_minecolonies.md), [음식·농업](versions/8.1/reports/quality_rereview_food_farming.md),
 [기타 기술](versions/8.1/reports/quality_rereview_other_tech.md).
@@ -52,7 +60,7 @@
 - [x] 누적 전체 검증, ZIP 두 개 생성, 게임에 버전 표시 적용.
 - [x] 단계 D 35순위 MineColonies 계열 재검수.
 
-[배포 안내](docs/releases/8.1-stable.24.md).
+[배포 안내](docs/archive/releases/8.1-stable.24.md).
 
 ## 재검수 31~34순위 · 소형 자동화, Theurgy·Mahou Tsukai, 기타 마법, 8.1 신규 콘텐츠
 
