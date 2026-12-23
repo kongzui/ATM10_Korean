@@ -1,0 +1,27 @@
+{
+  "family": "건축·장식 대량 변형 4부(Chipped·Chisel·Rechiseled)",
+  "rank": 41,
+  "status": "completed",
+  "baseline_commit": "695522f3",
+  "quest_files": [],
+  "language_namespaces": [
+    "chipped",
+    "chisel",
+    "rechiseled",
+    "rechiseledcreate"
+  ],
+  "language_sources": {
+    "chipped": [
+      "working/chipped/ko_kr.json"
+    ],
+    "chisel": [
+      "working/chisel_rechiseled/chisel_ko_kr.json"
+    ],
+    "rechiseled": [
+      "working/chisel_rechiseled/rechiseled_ko_kr.json"
+    ],
+    "rechiseledcreate": [
+      "working/chisel_rechiseled/rechiseledcreate_ko_kr.json"
+    ]
+  }
+}

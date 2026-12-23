@@ -55,6 +55,12 @@
       "kubejs_files": 0,
       "guide_files": 0
     },
+    "quality_rereview_building_chisel": {
+      "language_keys": 13938,
+      "quest_keys": 0,
+      "kubejs_files": 0,
+      "guide_files": 0
+    },
     "quality_rereview_building_furniture": {
       "language_keys": 9633,
       "quest_keys": 0,
@@ -870,6 +876,11 @@
     "output/resourcepack/ATM10_Korean/assets/bibliocraft/lang/ko_kr.json": "2fc3b99ac975b5c60e29f5f7f8fddfe5d7f063ca9a59aaab65606ad7511dab39",
     "output/resourcepack/ATM10_Korean/assets/bibliowoods/lang/ko_kr.json": "3f5d005be287f904918cdec12dbbf33e52113102feb21d19953ac6c48d2a474b",
     "project/working/quality_rereview/building_biblio/scope.json": "1b0c9a118e3480f283171a7c6f002d1ad6969b0cecc0b84dcd4d0fce8946d426",
+    "output/resourcepack/ATM10_Korean/assets/chipped/lang/ko_kr.json": "fddaf12f481000c284539969bed9b97aa00b94288718812ff939a264834d1c4c",
+    "output/resourcepack/ATM10_Korean/assets/chisel/lang/ko_kr.json": "f950c41135b559061edd21e0c827f631fbc796019149bb5ed92c457d7ece9a47",
+    "output/resourcepack/ATM10_Korean/assets/rechiseled/lang/ko_kr.json": "cc5530c6f101315ac6e3fd5cc840197585d2fe90cfd4dd9bd1ea9e349bca5f88",
+    "output/resourcepack/ATM10_Korean/assets/rechiseledcreate/lang/ko_kr.json": "ee3da2fe95bb98b919acc1be314e2715231082e78d317c1e1fc9983d07ae0595",
+    "project/working/quality_rereview/building_chisel/scope.json": "0e2b6aaf25457d80d70875fa1d5aee192827d2a77387234b72cb061b61f9436b",
     "output/resourcepack/ATM10_Korean/assets/handcrafted/lang/ko_kr.json": "f3d2bc9a385c45d2f05ebc1d3f25a0cce3315e98e370de87ba276c7a9ae69dd6",
     "output/resourcepack/ATM10_Korean/assets/refurbished_furniture/lang/ko_kr.json": "48f5b35ea3e64361dedae0dcdb1e24f8b0cdabee2b2aacd20b9dccc32b32cf24",
     "output/resourcepack/ATM10_Korean/assets/dyenamics/lang/ko_kr.json": "87b22164fb5a57b62ed2d760b5140a983d40ea2c071261c2e1b44dadf0365263",
