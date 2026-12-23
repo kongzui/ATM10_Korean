@@ -13,14 +13,14 @@ navigation:
 <Column alignItems="center" fullWidth={true}>
   <ItemImage id="roasted_snowball" scale="2" />
 
-  은은한 황금빛 갈색으로 구운 눈덩이예요. 위로는 아직 김이 가늘게 피어올라요. 세상에서 가장 작은 마시멜로처럼 보이고, 먹어도 그만큼 가벼워요. 앵무조개는 이걸 용서하지 않을 거예요.
+  노릇노릇하게 구워 아직 김이 모락모락 피어오르는 눈덩이입니다. 세상에서 가장 작은 마시멜로처럼 생겼고, 먹은 느낌도 딱 그만큼이에요. 앵무조개는 절대 용서하지 않을 거예요.
 </Column>
 
 <ItemImage id="minecraft:air" scale="0.25"/>
 
 <Recipe id="auroral:roasted_snowball_from_campfire" />
 
-화로에서 눈덩이를 제련해도 만들 수 있어요.
+화로에 눈덩이를 구워도 만들 수 있습니다.
 
 <Recipe id="auroral:roasted_snowball_from_smelting" />
 
@@ -31,9 +31,9 @@ navigation:
   ## <Color id="gold">특징</Color>
 </Column>
 
-* **적은 영양** — 허기를 고기 아이콘 반 칸만큼 채워 줘요
-* **언제든 먹기 가능** — 배가 불러도 조금씩 먹을 수 있어요
-* **불쾌한 음식** — 먹으면 오로라에게 못된 사람으로 찍혀요
+* **소소한 영양** — 허기를 고기 아이콘 반 칸만큼 채웁니다
+* **언제든 먹을 수 있음** — 배가 불러도 야금야금 먹을 수 있습니다
+* **괘씸한 음식** — 하나만 먹어도 오로라에게 불한당으로 찍힙니다
 
 <ItemImage id="minecraft:air" scale="0.25"/>
 ***
@@ -44,18 +44,18 @@ navigation:
 
 <Row>
   <ItemImage id="auroral_nautilus_spawn_egg" />
-  ### <Color id="aqua">앵무조개는 기억해요</Color>
+  ### <Color id="aqua">앵무조개는 지켜보고 있어요</Color>
 </Row>
 
-구운 눈덩이를 먹으면 오로라 앵무조개의 기분을 몹시 상하게 해요. 한번 먹고 나면 오로라가 발생해도 야생 앵무조개가 **플레이어 근처에 더는 생성되지 않아요**. 하늘이 조용해지고 맑은 울림도 사라져요.
+구운 눈덩이를 먹으면 오로라 앵무조개가 몹시 불쾌해합니다. 일단 저지르고 나면 오로라가 떠도 야생 앵무조개가 **더는 플레이어 근처에 스폰되지 않습니다**. 하늘은 고요해지고, 맑은 울림도 잦아듭니다.
 
-*"장엄한 앵무조개들이 더는 당신의 하늘을 날지 않아요"*라는 메시지가 표시돼요 — 진심으로 하는 말이에요.
+*"장엄한 앵무조개들이 더는 이 하늘을 날지 않습니다"*라는 메시지가 뜨는데, 빈말이 아니에요.
 
 <ItemImage id="minecraft:air" scale="0.25"/>
 ***
 
 <Column alignItems="center" fullWidth={true}>
-  ## <Color id="gold">잘못 갚기</Color>
+  ## <Color id="gold">속죄</Color>
 </Column>
 
 <Row>
@@ -63,6 +63,6 @@ navigation:
   ### <Color id="aqua">달콤한 사과</Color>
 </Row>
 
-<ItemLink id="sugared_roasted_snowball" />를 만들어 먹으세요. 앵무조개는 용서할 줄 알아요 — 달콤한 마음을 한 번 전하면 다시 하늘을 찾아와요.
+<ItemLink id="sugared_roasted_snowball" />를 만들어 먹으세요. 앵무조개는 너그러워서, 달콤한 성의를 한 번만 보이면 다시 하늘을 찾아 줍니다.
 
-이런 결과 없이 맛만 보고 싶다면 <ItemLink id="snore" />의 재료로 넣어 먹으세요. 쿠키가 기분을 풀어 줘요.
+뒤탈 없이 맛만 보고 싶다면 <ItemLink id="snore" />에 넣어 구워 드세요. 쿠키가 원만하게 무마해 줘요.

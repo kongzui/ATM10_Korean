@@ -1,0 +1,136 @@
+{
+  "family": "8.1 신규 콘텐츠",
+  "rank": 34,
+  "status": "completed",
+  "baseline_commit": "338f448e",
+  "quest_files": [
+    "chapters/neo_vitae.snbt",
+    "chapters/auroral.snbt"
+  ],
+  "language_namespaces": [
+    "neovitae",
+    "auroral",
+    "ad_astra",
+    "ad_astra_giselle_addon",
+    "logisticsnetworks"
+  ],
+  "language_sources": {
+    "neovitae": [
+      "working/neovitae/ko_kr.json"
+    ],
+    "auroral": [
+      "working/auroral/ko_kr.json"
+    ],
+    "ad_astra": [
+      "working/ad_astra/ko_kr.json"
+    ],
+    "ad_astra_giselle_addon": [
+      "working/ad_astra_giselle_addon/ko_kr.json"
+    ],
+    "logisticsnetworks": [
+      "working/logisticsnetworks/ko_kr.json"
+    ]
+  },
+  "kubejs_files": [],
+  "guide_roots": {
+    "ad_astra": {
+      "output": "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr",
+      "working": "working/ad_astra/guide/ko_kr",
+      "english": "assets/ad_astra/patchouli_books/astrodux/en_us",
+      "jar": "adastra-*.jar"
+    },
+    "auroral": {
+      "output": "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr",
+      "working": "working/auroral/guide/ko_kr",
+      "english": "assets/auroral/auroral"
+    },
+    "logisticsnetworks": {
+      "output": "resourcepack/ATM10_Korean/assets/logisticsnetworks/guides/logisticsnetworks/guide/_ko_kr",
+      "working": "working/logisticsnetworks/guide/ko_kr",
+      "english": "assets/logisticsnetworks/guides/logisticsnetworks/guide"
+    }
+  },
+  "guide_files": [
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/categories/surviving_mars.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/categories/the_first_launch.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/categories/the_hot_planets.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/categories/the_moon.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/surviving_mars/better_fuel.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/surviving_mars/detection.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/surviving_mars/energizer.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/surviving_mars/flags.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/surviving_mars/fluid_pipes.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/surviving_mars/industrial_lamps.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/surviving_mars/netherite_space_suit.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/surviving_mars/sliding_doors.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/surviving_mars/trophies.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/surviving_mars/venus_and_mercury.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_first_launch/creating_plates.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_first_launch/fuel.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_first_launch/generating_energy.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_first_launch/making_steel.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_first_launch/oxygen.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_first_launch/portable_resources.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_first_launch/preparing_to_launch.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_first_launch/radio.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_first_launch/the_moon.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_first_launch/your_first_rocket.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_hot_planets/jet_suit.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_hot_planets/proxima_centauri.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_moon/cables.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_moon/gravity_normalizer.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_moon/lunarians.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_moon/mars.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_moon/oxygen_distributor.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_moon/rover.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_moon/solar_panel.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_moon/space_station.json",
+    "resourcepack/ATM10_Korean/assets/ad_astra/patchouli_books/astrodux/ko_kr/entries/the_moon/ti_69.json",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/aurora/aurora_events.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/aurora/creatures.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/decorations/aurora_lantern.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/decorations/hearthwood_log.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/decorations/snow_angel.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/flora/aurora_blooms.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/flora/ender_bloom.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/flora/glow_leeks.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/flora/shimmering_ice.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/food/frosted_cookies.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/food/hot_cocoa.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/food/index.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/food/roasted_snowball.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/food/snore.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/food/sugared_roasted_snowball.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/getting_started/first_steps.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/getting_started/introduction.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/index.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/shimmersteel/armor_trims.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/shimmersteel/bow.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/shimmersteel/cold_brewing_stand.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/shimmersteel/glacial_basin.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/shimmersteel/ingots.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/shimmersteel/tools.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/shimmerweave/fabric.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/shimmerweave/goggles.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/shimmerweave/leggings.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/shimmerweave/skates.md",
+    "resourcepack/ATM10_Korean/assets/auroral/auroral/_ko_kr/shimmerweave/tunic.md",
+    "resourcepack/ATM10_Korean/assets/logisticsnetworks/guides/logisticsnetworks/guide/_ko_kr/computer/index.md",
+    "resourcepack/ATM10_Korean/assets/logisticsnetworks/guides/logisticsnetworks/guide/_ko_kr/computer/io-monitor.md",
+    "resourcepack/ATM10_Korean/assets/logisticsnetworks/guides/logisticsnetworks/guide/_ko_kr/computer/network-directory.md",
+    "resourcepack/ATM10_Korean/assets/logisticsnetworks/guides/logisticsnetworks/guide/_ko_kr/computer/node-table.md",
+    "resourcepack/ATM10_Korean/assets/logisticsnetworks/guides/logisticsnetworks/guide/_ko_kr/filters/index.md",
+    "resourcepack/ATM10_Korean/assets/logisticsnetworks/guides/logisticsnetworks/guide/_ko_kr/index.md",
+    "resourcepack/ATM10_Korean/assets/logisticsnetworks/guides/logisticsnetworks/guide/_ko_kr/links.md",
+    "resourcepack/ATM10_Korean/assets/logisticsnetworks/guides/logisticsnetworks/guide/_ko_kr/nodes/channel-settings.md",
+    "resourcepack/ATM10_Korean/assets/logisticsnetworks/guides/logisticsnetworks/guide/_ko_kr/nodes/filters-upgrades.md",
+    "resourcepack/ATM10_Korean/assets/logisticsnetworks/guides/logisticsnetworks/guide/_ko_kr/nodes/header.md",
+    "resourcepack/ATM10_Korean/assets/logisticsnetworks/guides/logisticsnetworks/guide/_ko_kr/nodes/index.md",
+    "resourcepack/ATM10_Korean/assets/logisticsnetworks/guides/logisticsnetworks/guide/_ko_kr/nodes/upgrades-performance.md",
+    "resourcepack/ATM10_Korean/assets/logisticsnetworks/guides/logisticsnetworks/guide/_ko_kr/nodes/upgrades-special.md",
+    "resourcepack/ATM10_Korean/assets/logisticsnetworks/guides/logisticsnetworks/guide/_ko_kr/wrench/copy-paste.md",
+    "resourcepack/ATM10_Korean/assets/logisticsnetworks/guides/logisticsnetworks/guide/_ko_kr/wrench/index.md",
+    "resourcepack/ATM10_Korean/assets/logisticsnetworks/guides/logisticsnetworks/guide/_ko_kr/wrench/mass-placement.md",
+    "resourcepack/ATM10_Korean/assets/logisticsnetworks/guides/logisticsnetworks/guide/_ko_kr/wrench/wrench-mode.md"
+  ]
+}

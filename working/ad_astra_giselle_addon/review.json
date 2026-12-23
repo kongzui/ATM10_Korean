@@ -54,21 +54,21 @@
     {
       "key": "item.ad_astra_giselle_addon.fuel_loader.tooltip",
       "english": "Give fuel to near Rover or Rocket",
-      "translation": "주변 로버나 로켓에 연료를 채워요",
+      "translation": "주변의 로버나 로켓에 연료를 채웁니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "item.ad_astra_giselle_addon.gravity_normalizer.tooltip",
       "english": "Normalize living's gravity within range",
-      "translation": "범위 내 생명체의 중력을 정규화해요",
+      "translation": "범위 안 생명체의 중력을 정규화합니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "item.ad_astra_giselle_addon.rocket_sensor.tooltip",
       "english": "Output near Rocket's state as redstone signal through Comparator",
-      "translation": "비교기를 통해 주변 로켓의 상태를 레드스톤 신호로 출력해요",
+      "translation": "주변 로켓의 상태를 비교기를 통해 레드스톤 신호로 출력합니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -110,7 +110,7 @@
     {
       "key": "enchantment.ad_astra_giselle_addon.space_breathing.desc",
       "english": "Can breath in Ad Astra dimensions\nRequire 'Oxygen Can' in inventory",
-      "translation": "Ad Astra 차원에서 호흡할 수 있어요\n인벤토리에 '산소 캔'이 필요해요",
+      "translation": "Ad Astra 차원에서 숨을 쉴 수 있습니다\n인벤토리에 '산소 캔'이 필요합니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -124,7 +124,7 @@
     {
       "key": "enchantment.ad_astra_giselle_addon.space_fire_proof.desc",
       "english": "Don't set fire to player in Ad Astra dimensions\nUses energy or durability",
-      "translation": "Ad Astra 차원에서 플레이어에게 불이 붙지 않아요\n에너지나 내구도를 소모해요",
+      "translation": "Ad Astra 차원에서 플레이어에게 불이 붙지 않습니다\n에너지나 내구도를 소모합니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -138,7 +138,7 @@
     {
       "key": "enchantment.ad_astra_giselle_addon.acid_rain_proof.desc",
       "english": "Don't damage from acid rain in Ad Astra dimensions\nUses energy or durability",
-      "translation": "Ad Astra 차원에서 산성비로 인한 피해를 입지 않아요\n에너지나 내구도를 소모해요",
+      "translation": "Ad Astra 차원에서 산성비 피해를 받지 않습니다\n에너지나 내구도를 소모합니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -152,7 +152,7 @@
     {
       "key": "enchantment.ad_astra_giselle_addon.gravity_normalizing.desc",
       "english": "Normalize gravity like overworld in Ad Astra dimensions\nUses energy or durability",
-      "translation": "Ad Astra 차원에서 중력을 오버월드처럼 정규화해요\n에너지나 내구도를 소모해요",
+      "translation": "Ad Astra 차원에서 중력을 오버월드처럼 정규화합니다\n에너지나 내구도를 소모합니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -278,21 +278,21 @@
     {
       "key": "chargemode.ad_astra_giselle_addon.none",
       "english": "Disabled",
-      "translation": "비활성화",
+      "translation": "꺼짐",
       "reviewed": true,
       "origin": "jar_reused"
     },
     {
       "key": "chargemode.ad_astra_giselle_addon.armors",
       "english": "Enabled: All Armor",
-      "translation": "활성화: 모든 갑옷",
+      "translation": "켜짐: 모든 갑옷",
       "reviewed": true,
       "origin": "jar_reused"
     },
     {
       "key": "chargemode.ad_astra_giselle_addon.all",
       "english": "Enabled: All Inventory",
-      "translation": "활성화: 인벤토리 전체",
+      "translation": "켜짐: 인벤토리 전체",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -320,7 +320,7 @@
     {
       "key": "rocket_sensing_type.ad_astra_giselle_addon.disabled",
       "english": "Disabled",
-      "translation": "비활성화",
+      "translation": "꺼짐",
       "reviewed": true,
       "origin": "jar_reused"
     },
@@ -390,7 +390,7 @@
     {
       "key": "rocket_sensing_type.ad_astra_giselle_addon.launch_countdown.desc2",
       "english": "Output 0 at first, increases as countdown lower",
-      "translation": "처음에는 0을 출력하며, 카운트다운이 줄어들수록 출력 증가",
+      "translation": "처음에는 0을 출력하고, 카운트다운이 줄어들수록 출력이 커집니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -418,21 +418,21 @@
     {
       "key": "jei.info.ad_astra_giselle_addon.fuel_loader",
       "english": "Can receive '%2$s' tagged fluid.\nThen give fuel to Rover or Rocket within %1$s blocks.",
-      "translation": "'%2$s' 태그가 있는 유체를 받을 수 있어요.\n%1$s블록 이내의 로버나 로켓에 연료를 채워요.",
+      "translation": "'%2$s' 태그가 있는 유체를 받습니다.\n%1$s블록 이내의 로버나 로켓에 연료를 채웁니다.",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "jei.info.ad_astra_giselle_addon.gravity_normalizer",
       "english": "Normalize living's gravity like to overworld in working area.\nMaximum length is %1$s.",
-      "translation": "동작 범위 내 생명체의 중력을 오버월드처럼 정규화해요.\n최대 길이는 %1$s예요.",
+      "translation": "동작 범위 안 생명체의 중력을 오버월드처럼 정규화합니다.\n최대 길이는 %1$s입니다.",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "jei.info.ad_astra_giselle_addon.rocket_sensor",
       "english": "Find Rocket within %1$s blocks.\nThen output that Rocket's state as redstone signal through Comparator.\nSignal type can be changed in the GUI.",
-      "translation": "%1$s블록 이내의 로켓을 찾아요.\n비교기를 통해 해당 로켓의 상태를 레드스톤 신호로 출력해요.\n화면에서 신호 유형을 바꿀 수 있어요.",
+      "translation": "%1$s블록 이내의 로켓을 찾습니다.\n해당 로켓의 상태를 비교기를 통해 레드스톤 신호로 출력합니다.\n화면에서 신호 유형을 바꿀 수 있습니다.",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -446,7 +446,7 @@
     {
       "key": "description.ad_astra_giselle_addon.space_breathing_unit",
       "english": "Can breath in Ad Astra dimensions\nWill also fill held item with oxygen when in rain, water\nRequire 'Oxygen Can' in inventory",
-      "translation": "Ad Astra 차원에서 호흡할 수 있어요\n비를 맞거나 물속에 있으면 들고 있는 아이템에도 산소를 채워요\n인벤토리에 '산소 캔'이 필요해요",
+      "translation": "Ad Astra 차원에서 숨을 쉴 수 있습니다\n비를 맞거나 물속에 있으면 들고 있는 아이템에도 산소를 채웁니다\n인벤토리에 '산소 캔'이 필요합니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -460,7 +460,7 @@
     {
       "key": "description.ad_astra_giselle_addon.space_fire_proof_unit",
       "english": "Don't set fire to player in Ad Astra dimensions",
-      "translation": "Ad Astra 차원에서 플레이어에게 불이 붙지 않아요",
+      "translation": "Ad Astra 차원에서 플레이어에게 불이 붙지 않습니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -474,7 +474,7 @@
     {
       "key": "description.ad_astra_giselle_addon.acid_rain_proof_unit",
       "english": "Don't damage from acid rain in Ad Astra dimensions",
-      "translation": "Ad Astra 차원에서 산성비로 인한 피해를 입지 않아요",
+      "translation": "Ad Astra 차원에서 산성비 피해를 받지 않습니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -488,7 +488,7 @@
     {
       "key": "description.ad_astra_giselle_addon.gravity_normalizing_unit",
       "english": "Normalize gravity like overworld in Ad Astra dimensions",
-      "translation": "Ad Astra 차원에서 중력을 오버월드처럼 정규화해요",
+      "translation": "Ad Astra 차원에서 중력을 오버월드처럼 정규화합니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -593,7 +593,7 @@
     {
       "key": "modifier.ad_astra_giselle_addon.space_breathing.description",
       "english": "Can breath in Ad Astra dimensions\nRequire 'Oxygen Can' in inventory",
-      "translation": "Ad Astra 차원에서 호흡할 수 있어요\n인벤토리에 '산소 캔'이 필요해요",
+      "translation": "Ad Astra 차원에서 숨을 쉴 수 있습니다\n인벤토리에 '산소 캔'이 필요합니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -614,7 +614,7 @@
     {
       "key": "modifier.ad_astra_giselle_addon.space_fire_proof.description",
       "english": "Don't set fire to player in Ad Astra dimensions",
-      "translation": "Ad Astra 차원에서 플레이어에게 불이 붙지 않아요",
+      "translation": "Ad Astra 차원에서 플레이어에게 불이 붙지 않습니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -635,7 +635,7 @@
     {
       "key": "modifier.ad_astra_giselle_addon.acid_rain_proof.description",
       "english": "Don't damage from acid rain in Ad Astra dimensions",
-      "translation": "Ad Astra 차원에서 산성비로 인한 피해를 입지 않아요",
+      "translation": "Ad Astra 차원에서 산성비 피해를 받지 않습니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -656,7 +656,7 @@
     {
       "key": "modifier.ad_astra_giselle_addon.gravity_normalizing.description",
       "english": "Normalize gravity like overworld in Ad Astra dimensions",
-      "translation": "Ad Astra 차원에서 중력을 오버월드처럼 정규화해요",
+      "translation": "Ad Astra 차원에서 중력을 오버월드처럼 정규화합니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -880,7 +880,7 @@
     {
       "key": "config.ad_astra_giselle_addon.enchantments.tooltip_enabled.comment",
       "english": "Show tooltip on this mod's enchanted book",
-      "translation": "이 모드의 마법이 부여된 책에 툴팁을 표시해요",
+      "translation": "이 모드의 마법이 부여된 책에 툴팁을 표시합니다",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -894,7 +894,7 @@
     {
       "key": "config.ad_astra_giselle_addon.enchantments.tooltip_ignore.comment",
       "english": "Tooltip will don't show when 'Enchantment Descriptions' or 'Enchantment Lore' or 'CoFH Core' installed.\nbut, if this set 'true' show tooltip with ignore that mods.",
-      "translation": "'Enchantment Descriptions', 'Enchantment Lore', 'CoFH Core' 중 하나가 설치되어 있으면 툴팁을 표시하지 않아요.\n이 값을 'true'로 설정하면 해당 모드를 무시하고 툴팁을 표시해요.",
+      "translation": "'Enchantment Descriptions', 'Enchantment Lore', 'CoFH Core' 중 하나가 설치되어 있으면 툴팁을 표시하지 않습니다.\n이 값을 'true'로 설정하면 해당 모드를 무시하고 툴팁을 표시합니다.",
       "reviewed": true,
       "origin": "jar_corrected"
     },

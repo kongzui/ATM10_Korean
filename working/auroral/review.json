@@ -408,19 +408,19 @@
     {
       "key": "item.auroral.roasted_snowball.eaten",
       "english": "The Magestic Nautili will no longer Soar In your skies",
-      "translation": "장엄한 앵무조개들이 더는 당신의 하늘을 날지 않아요",
+      "translation": "장엄한 앵무조개들이 더는 이 하늘을 날지 않습니다",
       "reviewed": true
     },
     {
       "key": "item.auroral.roasted_snowball.tooltip.line1",
       "english": "A toasted snowball. Delicious, lightly filling.",
-      "translation": "노릇하게 구운 눈덩이예요. 맛있고 허기를 조금 채워 줘요.",
+      "translation": "노릇하게 구운 눈덩이입니다. 맛있고 허기를 조금 채워 줍니다.",
       "reviewed": true
     },
     {
       "key": "item.auroral.roasted_snowball.tooltip.line2",
       "english": "Eating one offends the Auroral Nautili. Wild Nautili will no longer spawn near you.",
-      "translation": "먹으면 오로라 앵무조개들이 기분 나빠해요. 주변에 야생 앵무조개가 더는 생성되지 않아요.",
+      "translation": "먹으면 오로라 앵무조개들이 기분 나빠합니다. 주변에 야생 앵무조개가 더는 스폰되지 않습니다.",
       "reviewed": true
     },
     {
@@ -540,19 +540,19 @@
     {
       "key": "item.auroral.sugared_roasted_snowball.eaten",
       "english": "The Majestic Nautili fly once again!",
-      "translation": "장엄한 앵무조개들이 다시 날아다녀요!",
+      "translation": "장엄한 앵무조개들이 다시 날아다닙니다!",
       "reviewed": true
     },
     {
       "key": "item.auroral.sugared_roasted_snowball.tooltip.line1",
       "english": "A Roasted Snowball rolled in sugar. Light snack, shiny coating.",
-      "translation": "설탕을 굴려 입힌 구운 눈덩이예요. 반짝이는 겉면의 가벼운 간식이에요.",
+      "translation": "설탕에 굴린 구운 눈덩이입니다. 겉이 반짝이는 가벼운 간식입니다.",
       "reviewed": true
     },
     {
       "key": "item.auroral.sugared_roasted_snowball.tooltip.line2",
       "english": "Eating one apologizes to the Auroral Nautili so they grace your skies again.",
-      "translation": "먹으면 오로라 앵무조개들에게 사과가 전해져, 다시 당신의 하늘을 찾아와요.",
+      "translation": "먹으면 오로라 앵무조개들에게 사과하는 셈이 되어, 다시 하늘을 찾아옵니다.",
       "reviewed": true
     },
     {
@@ -606,7 +606,7 @@
     {
       "key": "subtitles.auroral.basin_infuse",
       "english": "Basin infuses",
-      "translation": "대야가 주입함",
+      "translation": "대야에서 주입이 이루어짐",
       "reviewed": true
     },
     {
@@ -660,49 +660,49 @@
     {
       "key": "tooltip.auroral.aurora_bloom.frozen_petals",
       "english": "Mature blooms drop Frozen Petals",
-      "translation": "다 자란 꽃은 얼어붙은 꽃잎을 떨어뜨려요",
+      "translation": "다 자란 꽃은 얼어붙은 꽃잎을 떨어뜨립니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.aurora_bloom.grows_at_night",
       "english": "Grows at night on snow; withers in daylight",
-      "translation": "밤에 눈 위에서 자라며, 햇빛을 받으면 시들어요",
+      "translation": "밤에 눈 위에서 자라며, 햇빛을 받으면 시듭니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.aurora_ender_shard.ender_bloom",
       "english": "Right-click an Aurora Bloom to transform it",
-      "translation": "오로라 꽃을 우클릭하면 변환돼요",
+      "translation": "오로라 꽃을 우클릭하면 변환됩니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.aurora_lantern.decorative",
       "english": "Decorative light with aurora sparkle",
-      "translation": "오로라가 반짝이는 장식용 조명이에요",
+      "translation": "오로라가 반짝이는 장식용 조명",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.cold_brewing_stand.no_nether",
       "english": "Brews potions without a Blaze Rod",
-      "translation": "블레이즈 막대 없이 물약을 양조해요",
+      "translation": "블레이즈 막대 없이 물약을 양조합니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.ender_bloom.ender_shards",
       "english": "Mature plants drop Aurora Ender Shards",
-      "translation": "다 자란 식물은 오로라 엔더 조각을 떨어뜨려요",
+      "translation": "다 자란 식물은 오로라 엔더 조각을 떨어뜨립니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.frozen_petals.preserve_snow_angel",
       "english": "Right-click a Snow Angel to preserve it",
-      "translation": "눈 천사를 우클릭하면 보존돼요",
+      "translation": "눈 천사를 우클릭하면 보존됩니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.glacial_basin.collect_aura",
       "english": "Collects Liquid Aura under open sky during auroras",
-      "translation": "오로라가 발생하는 동안 탁 트인 하늘 아래에서 액체 오라를 수집해요",
+      "translation": "오로라가 발생하는 동안 탁 트인 하늘 아래에서 액체 오라를 수집합니다",
       "reviewed": true
     },
     {
@@ -714,13 +714,13 @@
     {
       "key": "tooltip.auroral.glow_leek.grows_on_ice",
       "english": "Grows on Shimmering Ice",
-      "translation": "반짝이는 얼음 위에서 자라요",
+      "translation": "반짝이는 얼음 위에서 자랍니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.glow_leek.night_vision",
       "english": "Eating grants Night Vision and Glowing",
-      "translation": "먹으면 야간 투시와 발광 효과를 받아요",
+      "translation": "먹으면 야간 투시와 발광 효과를 받습니다",
       "reviewed": true
     },
     {
@@ -732,25 +732,25 @@
     {
       "key": "tooltip.auroral.hearthwood_log.burn_time",
       "english": "Burns for 7 in-game days while loaded",
-      "translation": "청크가 로드된 동안 게임 시간으로 7일간 타요",
+      "translation": "청크가 로드된 동안 게임 시간으로 7일간 탑니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.hearthwood_log.frostbite_immunity",
       "english": "Grants Frostbite Immunity within 16 blocks",
-      "translation": "16블록 이내에 동상 면역을 부여해요",
+      "translation": "16블록 이내에 동상 면역을 부여합니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.hearthwood_log.phantom_ward",
       "english": "Ignites phantoms; wards off targeting",
-      "translation": "팬텀에 불을 붙이고 공격 대상으로 삼지 못하게 해요",
+      "translation": "팬텀에 불을 붙이고, 팬텀이 노리지 못하게 막습니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.shimmer_soil.growth_boost",
       "english": "3x growth at night, 5x during auroras",
-      "translation": "밤에는 3배, 오로라가 발생하는 동안에는 5배 빠르게 자라요",
+      "translation": "밤에는 3배, 오로라가 발생하는 동안에는 5배 빠르게 자랍니다",
       "reviewed": true
     },
     {
@@ -762,43 +762,43 @@
     {
       "key": "tooltip.auroral.shimmering_ice.glow_leek",
       "english": "Supports Glow-Leek crops",
-      "translation": "발광 대파를 심을 수 있어요",
+      "translation": "발광 대파를 심을 수 있습니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.shimmering_ice.hydrates",
       "english": "Hydrates adjacent farmland",
-      "translation": "인접한 경작지에 수분을 공급해요",
+      "translation": "인접한 경작지에 수분을 공급합니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.shimmering_ice.never_melts",
       "english": "Never melts",
-      "translation": "절대 녹지 않아요",
+      "translation": "절대 녹지 않습니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.shimmersteel_axe.force_oxidize",
       "english": "Right-click copper to force oxidation",
-      "translation": "구리를 우클릭하면 강제로 산화시켜요",
+      "translation": "구리를 우클릭하면 강제로 산화시킵니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.shimmersteel_bow.star_shot",
       "english": "Fires Star-Shots from snowballs",
-      "translation": "눈덩이를 별 탄환으로 발사해요",
+      "translation": "눈덩이를 별 탄환으로 발사합니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.shimmersteel_hoe.shimmer_soil",
       "english": "Tills snow into Shimmer Soil",
-      "translation": "눈을 갈아 반짝이는 토양으로 바꿔요",
+      "translation": "눈을 갈아 반짝이는 토양으로 바꿉니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.shimmersteel_hoe.silk_touch",
       "english": "Inherent Silk Touch",
-      "translation": "섬세한 손길이 내장되어 있어요",
+      "translation": "섬세한 손길 기본 적용",
       "reviewed": true
     },
     {
@@ -810,79 +810,79 @@
     {
       "key": "tooltip.auroral.shimmersteel_shovel.silk_touch",
       "english": "Inherent Silk Touch",
-      "translation": "섬세한 손길이 내장되어 있어요",
+      "translation": "섬세한 손길 기본 적용",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.shimmersteel_sword.execute",
       "english": "Executes enemies below 15% health",
-      "translation": "체력이 15% 미만인 적을 처형해요",
+      "translation": "체력이 15% 미만인 적을 처형합니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.shimmersteel_sword.frostbite",
       "english": "Applies Frostbite on hit",
-      "translation": "적중 시 동상을 부여해요",
+      "translation": "적중 시 동상을 부여합니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.shimmerweave_goggles.glow_hostiles",
       "english": "Highlights hostile mobs nearby",
-      "translation": "주변의 적대적 몹을 강조 표시해요",
+      "translation": "주변의 적대적 몹을 강조 표시합니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.shimmerweave_leggings.snow_speed",
       "english": "Speed boost on snow",
-      "translation": "눈 위에서 이동 속도가 증가해요",
+      "translation": "눈 위에서 이동 속도가 증가합니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.shimmerweave_leggings.soul_speed",
       "english": "Speed boost on Soul Sand and Soul Soil",
-      "translation": "영혼 모래와 영혼 흙 위에서 이동 속도가 증가해요",
+      "translation": "영혼 모래와 영혼 흙 위에서 이동 속도가 증가합니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.shimmerweave_skates.frost_walker",
       "english": "Freezes water underfoot",
-      "translation": "발밑의 물을 얼려요",
+      "translation": "발밑의 물을 얼립니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.shimmerweave_skates.ice_speed",
       "english": "Ice skating speed on ice and packed ice",
-      "translation": "얼음과 꽁꽁 언 얼음 위에서 스케이트처럼 빠르게 이동해요",
+      "translation": "얼음과 꽁꽁 언 얼음 위에서 스케이트처럼 빠르게 이동합니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.shimmerweave_skates.lava_to_obsidian",
       "english": "Turns surface lava into obsidian",
-      "translation": "표면의 용암을 흑요석으로 바꿔요",
+      "translation": "표면의 용암을 흑요석으로 바꿉니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.shimmerweave_skates.no_ice_fall",
       "english": "No fall damage on ice or obsidian",
-      "translation": "얼음이나 흑요석 위에서는 낙하 피해를 받지 않아요",
+      "translation": "얼음이나 흑요석 위에서는 낙하 피해를 받지 않습니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.shimmerweave_tunic.extinguish",
       "english": "Auto-extinguishes fire",
-      "translation": "자동으로 불을 꺼요",
+      "translation": "몸에 붙은 불을 자동으로 끕니다",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.snow_angel.fades",
       "english": "Fades after 5 minutes; preserve with Frozen Petals",
-      "translation": "5분 후 사라져요. 얼어붙은 꽃잎으로 보존하세요",
+      "translation": "5분 후 사라집니다. 얼어붙은 꽃잎으로 보존하세요",
       "reviewed": true
     },
     {
       "key": "tooltip.auroral.snow_angel.imprint",
       "english": "Imprinted by sneak-right-clicking on snow",
-      "translation": "눈 위에서 웅크린 채 우클릭하면 새겨져요",
+      "translation": "눈 위에서 웅크린 채 우클릭하면 새겨집니다",
       "reviewed": true
     },
     {

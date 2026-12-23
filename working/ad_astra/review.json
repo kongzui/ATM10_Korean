@@ -5,7 +5,7 @@
     {
       "key": "advancements.ad_astra.ad_astra.description",
       "english": "Welcome to Ad Astra!",
-      "translation": "Ad Astra에 오신 것을 환영해요!",
+      "translation": "Ad Astra에 오신 것을 환영합니다!",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -684,7 +684,7 @@
     {
       "key": "block.ad_astra.calorite_sliding_door",
       "english": "Calorite Sliding Door",
-      "translation": "칼로라이트 미닫이 문",
+      "translation": "칼로라이트 미닫이문",
       "reviewed": true,
       "origin": "jar_reused"
     },
@@ -845,49 +845,49 @@
     {
       "key": "block.ad_astra.cracked_glacio_stone_bricks",
       "english": "Cracked Glacio Stone Bricks",
-      "translation": "금이 간 글라시오 암석 벽돌",
+      "translation": "금 간 글라시오 암석 벽돌",
       "reviewed": true,
       "origin": "jar_reused"
     },
     {
       "key": "block.ad_astra.cracked_mars_stone_bricks",
       "english": "Cracked Mars Stone Bricks",
-      "translation": "금이 간 화성 암석 벽돌",
+      "translation": "금 간 화성 암석 벽돌",
       "reviewed": true,
       "origin": "jar_reused"
     },
     {
       "key": "block.ad_astra.cracked_mercury_stone_bricks",
       "english": "Cracked Mercury Stone Bricks",
-      "translation": "금이 간 수성 암석 벽돌",
+      "translation": "금 간 수성 암석 벽돌",
       "reviewed": true,
       "origin": "jar_reused"
     },
     {
       "key": "block.ad_astra.cracked_moon_stone_bricks",
       "english": "Cracked Moon Stone Bricks",
-      "translation": "금이 간 월석 벽돌",
+      "translation": "금 간 월석 벽돌",
       "reviewed": true,
       "origin": "jar_reused"
     },
     {
       "key": "block.ad_astra.cracked_permafrost_bricks",
       "english": "Cracked Permafrost Bricks",
-      "translation": "금이 간 영구동토 벽돌",
+      "translation": "금 간 영구동토 벽돌",
       "reviewed": true,
       "origin": "jar_reused"
     },
     {
       "key": "block.ad_astra.cracked_venus_sandstone_bricks",
       "english": "Cracked Venus Sandstone Bricks",
-      "translation": "금이 간 금성 사암 벽돌",
+      "translation": "금 간 금성 사암 벽돌",
       "reviewed": true,
       "origin": "jar_reused"
     },
     {
       "key": "block.ad_astra.cracked_venus_stone_bricks",
       "english": "Cracked Venus Stone Bricks",
-      "translation": "금이 간 금성 암석 벽돌",
+      "translation": "금 간 금성 암석 벽돌",
       "reviewed": true,
       "origin": "jar_reused"
     },
@@ -1034,7 +1034,7 @@
     {
       "key": "block.ad_astra.desh_sliding_door",
       "english": "Desh Sliding Door",
-      "translation": "데시 미닫이 문",
+      "translation": "데시 미닫이문",
       "reviewed": true,
       "origin": "jar_reused"
     },
@@ -1146,7 +1146,7 @@
     {
       "key": "block.ad_astra.fuel_refinery",
       "english": "Fuel Refinery",
-      "translation": "연료 정제소",
+      "translation": "연료 정제기",
       "reviewed": true,
       "origin": "jar_reused"
     },
@@ -1503,7 +1503,7 @@
     {
       "key": "block.ad_astra.iron_sliding_door",
       "english": "Iron Sliding Door",
-      "translation": "철 미닫이 문",
+      "translation": "철 미닫이문",
       "reviewed": true,
       "origin": "jar_reused"
     },
@@ -2021,7 +2021,7 @@
     {
       "key": "block.ad_astra.ostrum_sliding_door",
       "english": "Ostrum Sliding Door",
-      "translation": "오스트럼 미닫이 문",
+      "translation": "오스트럼 미닫이문",
       "reviewed": true,
       "origin": "jar_reused"
     },
@@ -2119,133 +2119,133 @@
     {
       "key": "block.ad_astra.polished_conglomerate",
       "english": "Polished Conglomerate",
-      "translation": "윤이 나는 역암",
+      "translation": "윤나는 역암",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "block.ad_astra.polished_glacio_stone",
       "english": "Polished Glacio Stone",
-      "translation": "윤이 나는 글라시오 암석",
+      "translation": "윤나는 글라시오 암석",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "block.ad_astra.polished_glacio_stone_slab",
       "english": "Polished Glacio Stone Slab",
-      "translation": "윤이 나는 글라시오 암석 반 블록",
+      "translation": "윤나는 글라시오 암석 반 블록",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "block.ad_astra.polished_glacio_stone_stairs",
       "english": "Polished Glacio Stone Stairs",
-      "translation": "윤이 나는 글라시오 암석 계단",
+      "translation": "윤나는 글라시오 암석 계단",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "block.ad_astra.polished_mars_stone",
       "english": "Polished Mars Stone",
-      "translation": "윤이 나는 화성 암석",
+      "translation": "윤나는 화성 암석",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "block.ad_astra.polished_mars_stone_slab",
       "english": "Polished Mars Stone Slab",
-      "translation": "윤이 나는 화성 암석 반 블록",
+      "translation": "윤나는 화성 암석 반 블록",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "block.ad_astra.polished_mars_stone_stairs",
       "english": "Polished Mars Stone Stairs",
-      "translation": "윤이 나는 화성 암석 계단",
+      "translation": "윤나는 화성 암석 계단",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "block.ad_astra.polished_mercury_stone",
       "english": "Polished Mercury Stone",
-      "translation": "윤이 나는 수성 암석",
+      "translation": "윤나는 수성 암석",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "block.ad_astra.polished_mercury_stone_slab",
       "english": "Polished Mercury Stone Slab",
-      "translation": "윤이 나는 수성 암석 반 블록",
+      "translation": "윤나는 수성 암석 반 블록",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "block.ad_astra.polished_mercury_stone_stairs",
       "english": "Polished Mercury Stone Stairs",
-      "translation": "윤이 나는 수성 암석 계단",
+      "translation": "윤나는 수성 암석 계단",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "block.ad_astra.polished_moon_stone",
       "english": "Polished Moon Stone",
-      "translation": "윤이 나는 월석",
+      "translation": "윤나는 월석",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "block.ad_astra.polished_moon_stone_slab",
       "english": "Polished Moon Stone Slab",
-      "translation": "윤이 나는 월석 반 블록",
+      "translation": "윤나는 월석 반 블록",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "block.ad_astra.polished_moon_stone_stairs",
       "english": "Polished Moon Stone Stairs",
-      "translation": "윤이 나는 월석 계단",
+      "translation": "윤나는 월석 계단",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "block.ad_astra.polished_permafrost",
       "english": "Polished Permafrost",
-      "translation": "윤이 나는 영구동토",
+      "translation": "윤나는 영구동토",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "block.ad_astra.polished_permafrost_slab",
       "english": "Polished Permafrost Slab",
-      "translation": "윤이 나는 영구동토 반 블록",
+      "translation": "윤나는 영구동토 반 블록",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "block.ad_astra.polished_permafrost_stairs",
       "english": "Polished Permafrost Stairs",
-      "translation": "윤이 나는 영구동토 계단",
+      "translation": "윤나는 영구동토 계단",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "block.ad_astra.polished_venus_stone",
       "english": "Polished Venus Stone",
-      "translation": "윤이 나는 금성 암석",
+      "translation": "윤나는 금성 암석",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "block.ad_astra.polished_venus_stone_slab",
       "english": "Polished Venus Stone Slab",
-      "translation": "윤이 나는 금성 암석 반 블록",
+      "translation": "윤나는 금성 암석 반 블록",
       "reviewed": true,
       "origin": "jar_corrected"
     },
     {
       "key": "block.ad_astra.polished_venus_stone_stairs",
       "english": "Polished Venus Stone Stairs",
-      "translation": "윤이 나는 금성 암석 계단",
+      "translation": "윤나는 금성 암석 계단",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -2525,7 +2525,7 @@
     {
       "key": "block.ad_astra.steel_sliding_door",
       "english": "Steel Sliding Door",
-      "translation": "강철 미닫이 문",
+      "translation": "강철 미닫이문",
       "reviewed": true,
       "origin": "jar_reused"
     },
@@ -2847,7 +2847,7 @@
     {
       "key": "config.ad_astra.description",
       "english": "Live long and prosper, and may the force be with you.",
-      "translation": "오래오래 번영하시고, 포스가 함께하기를.",
+      "translation": "장수와 번영을, 그리고 포스가 함께하기를.",
       "reviewed": true,
       "origin": "new"
     },
@@ -3575,231 +3575,231 @@
     {
       "key": "info.ad_astra.cable",
       "english": "Transfers energy. Right-click with a wrench to change the distribution mode.",
-      "translation": "에너지를 전달해요. 렌치를 들고 우클릭하면 분배 모드를 바꿀 수 있어요.",
+      "translation": "에너지를 전달합니다. 렌치를 들고 우클릭하면 분배 모드를 바꿉니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.cable_duct",
       "english": "Works like cables, but fully-conceals oxygen, preventing leaks.",
-      "translation": "케이블처럼 작동하지만 산소가 새지 않도록 완전히 밀폐해요.",
+      "translation": "케이블처럼 작동하지만 산소가 새지 않도록 완전히 밀폐합니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.coal_generator",
       "english": "The simplest of generators. Generates energy from burnable materials.",
-      "translation": "가장 간단한 발전기예요. 태울 수 있는 재료로 에너지를 생산해요.",
+      "translation": "가장 간단한 발전기입니다. 태울 수 있는 재료로 에너지를 만듭니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.compressor",
       "english": "Compresses materials into plates.",
-      "translation": "재료를 판으로 압축해요.",
+      "translation": "재료를 판으로 압축합니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.cryo_freezer",
       "english": "Converts ice materials into cryo fuel.",
-      "translation": "얼음 재료를 극저온 연료로 바꿔요.",
+      "translation": "얼음 재료를 극저온 연료로 바꿉니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.energizer",
       "english": "Stores a large amount of energy. Right-click with an item to charge it. Retains its charge when broken.",
-      "translation": "대량의 에너지를 저장해요. 아이템을 들고 우클릭하면 충전할 수 있어요. 부숴도 저장한 에너지가 유지돼요.",
+      "translation": "대량의 에너지를 저장합니다. 아이템을 들고 우클릭하면 충전합니다. 부숴도 저장한 에너지가 유지됩니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.etrionic_blast_furnace",
       "english": "Smelts ores into ingots like a blast furnace, but uses energy and has 4 slots. Has two modes: blasting and alloying.",
-      "translation": "용광로처럼 광석을 주괴로 제련하지만, 에너지를 사용하고 슬롯이 4개예요. 제련과 합금 두 가지 모드가 있어요.",
+      "translation": "용광로처럼 광석을 주괴로 제련하지만, 에너지를 쓰고 슬롯이 4개입니다. 제련과 합금 두 가지 모드가 있습니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.etrionic_capacitor",
       "english": "Stores energy. Right-click to toggle. Shift-right-click to change the distribution mode.",
-      "translation": "에너지를 저장해요. 우클릭하면 켜거나 끄고, Shift+우클릭하면 분배 모드를 바꿀 수 있어요.",
+      "translation": "에너지를 저장합니다. 우클릭하면 켜거나 끄고, Shift+우클릭하면 분배 모드를 바꿉니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.flag",
       "english": "A flag with your face on it. Right-click to add an image from a URL.",
-      "translation": "자신의 얼굴이 그려진 깃발이에요. 우클릭하면 URL로 이미지를 추가할 수 있어요.",
+      "translation": "자신의 얼굴이 그려진 깃발입니다. 우클릭하면 URL로 이미지를 추가합니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.fluid_duct",
       "english": "Works like fluid pipes, but fully-conceals oxygen, preventing leaks.",
-      "translation": "유체 파이프처럼 작동하지만 산소가 새지 않도록 완전히 밀폐해요.",
+      "translation": "유체 파이프처럼 작동하지만 산소가 새지 않도록 완전히 밀폐합니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.fluid_pipe",
       "english": "Transfers fluids. Right-click with a wrench to change the distribution mode.",
-      "translation": "유체를 전달해요. 렌치를 들고 우클릭하면 분배 모드를 바꿀 수 있어요.",
+      "translation": "유체를 전달합니다. 렌치를 들고 우클릭하면 분배 모드를 바꿉니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.fuel_refinery",
       "english": "Refines fuel from oil.",
-      "translation": "원유를 연료로 정제해요.",
+      "translation": "원유를 연료로 정제합니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.gas_tank",
       "english": "Stores fluids and gases. Right-click to distribute into your inventory.",
-      "translation": "액체와 기체를 저장해요. 우클릭하면 인벤토리의 아이템에 공급해요.",
+      "translation": "액체와 기체를 저장합니다. 우클릭하면 인벤토리의 아이템에 나눠 채웁니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.globe",
       "english": "Right-click to spin the globe. Power it with redstone to make it constantly spin.",
-      "translation": "우클릭하면 모형이 회전해요. 레드스톤 신호를 주면 계속 회전해요.",
+      "translation": "우클릭하면 행성 모형이 돕니다. 레드스톤 신호를 주면 계속 돕니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.gravity_normalizer",
       "english": "Allows you to control gravity in the local area. Should be used in a completely sealed structure.",
-      "translation": "주변의 중력을 조절할 수 있어요. 완전히 밀폐된 구조물 안에서 사용해야 해요.",
+      "translation": "주변의 중력을 조절합니다. 완전히 밀폐된 구조물 안에서 사용해야 합니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.jet_suit",
       "english": "Works like the Netherite Space Suit, with jets installed to propel the wearer forward with extreme force.",
-      "translation": "네더라이트 우주복에 제트 추진기를 더해 착용자가 강한 추진력으로 앞으로 나아갈 수 있어요.",
+      "translation": "네더라이트 우주복의 기능에 더해, 장착된 제트 추진기로 착용자를 강하게 앞으로 밀어냅니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.launch_pad",
       "english": "Launches rockets. Power with redstone to automatically launch placed rockets.",
-      "translation": "로켓을 발사해요. 레드스톤 신호를 주면 놓인 로켓을 자동으로 발사해요.",
+      "translation": "로켓을 발사합니다. 레드스톤 신호를 주면 놓인 로켓을 자동으로 발사합니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.nasa_workbench",
       "english": "Used to craft rockets.",
-      "translation": "로켓을 제작할 때 사용해요.",
+      "translation": "로켓을 제작할 때 사용합니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.netherite_space_suit",
       "english": "Works like the Space Suit, with the added advantage of protecting the wearer from extreme heat.",
-      "translation": "우주복의 기능에 더해 착용자를 극심한 고온으로부터 보호해요.",
+      "translation": "우주복의 기능에 더해 착용자를 극심한 고온에서 보호합니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.oxygen_distributor",
       "english": "Distributes oxygen and regulates the temperature. Use it to create livable environments. Should be used in a completely sealed structure.",
-      "translation": "산소를 분배하고 온도를 조절해 살 수 있는 환경을 조성해요. 완전히 밀폐된 구조물 안에서 사용해야 해요.",
+      "translation": "산소를 분배하고 온도를 조절해 살 수 있는 환경을 만듭니다. 완전히 밀폐된 구조물 안에서 사용해야 합니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.oxygen_loader",
       "english": "Converts water into oxygen. Use it to fill up space suits and gas tanks.",
-      "translation": "물을 산소로 바꿔요. 우주복과 가스 탱크에 산소를 채울 때 사용해요.",
+      "translation": "물을 산소로 바꿉니다. 우주복과 가스 탱크에 산소를 채울 때 사용합니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.oxygen_sensor",
       "english": "Emits a redstone signal when oxygen is detected. shift-right-click to invert the signal. Right-click to change what it detects.",
-      "translation": "산소를 감지하면 레드스톤 신호를 내보내요. Shift+우클릭하면 신호를 반전하고, 우클릭하면 감지 대상을 바꿀 수 있어요.",
+      "translation": "산소를 감지하면 레드스톤 신호를 내보냅니다. Shift+우클릭하면 신호를 반전하고, 우클릭하면 감지 대상을 바꿉니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.radio",
       "english": "Plays real internet-streamed radio stations.",
-      "translation": "인터넷으로 스트리밍되는 실제 라디오 방송을 재생해요.",
+      "translation": "인터넷으로 스트리밍되는 실제 라디오 방송을 재생합니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.rocket",
       "english": "A rocket used for interplanetary travel. Must be placed on a launch pad. Shift-right-click to access its fuel and inventory.",
-      "translation": "행성 간 이동에 사용하는 로켓이에요. 로켓 발사대에 놓아야 해요. Shift+우클릭하면 연료와 인벤토리를 확인할 수 있어요.",
+      "translation": "행성 간 이동에 쓰는 로켓입니다. 로켓 발사대에 놓아야 합니다. Shift+우클릭하면 연료와 인벤토리를 확인합니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.rover",
       "english": "An all-terrain vehicle. Shift-right-click to access its inventory. Click on the screen to access the rover's radio. This radio can play real radio stations.",
-      "translation": "다양한 지형을 달릴 수 있는 차량이에요. Shift+우클릭하면 인벤토리를 열어요. 화면을 클릭하면 로버의 라디오를 열어 실제 라디오 방송을 들을 수 있어요.",
+      "translation": "어떤 지형이든 달릴 수 있는 차량입니다. Shift+우클릭하면 인벤토리를 엽니다. 화면을 클릭하면 로버의 라디오가 열리며, 실제 라디오 방송을 들을 수 있습니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.sliding_door",
       "english": "A large 3x3 door. Shift-right-click with a wrench to lock it. Locked doors can only be opened with redstone.",
-      "translation": "크기가 3x3인 대형 문이에요. 렌치를 들고 Shift+우클릭하면 잠가요. 잠긴 문은 레드스톤으로만 열 수 있어요.",
+      "translation": "3x3 크기의 대형 문입니다. 렌치를 들고 Shift+우클릭하면 잠급니다. 잠긴 문은 레드스톤으로만 열 수 있습니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.solar_panel",
       "english": "Generates energy from the sun during the dat. Note that the energy generated is dependent on the planet.",
-      "translation": "낮 동안 태양으로부터 에너지를 생산해요. 생산량은 행성에 따라 달라져요.",
+      "translation": "낮 동안 햇빛으로 에너지를 만듭니다. 생산량은 행성에 따라 달라집니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.space_suit",
       "english": "Supplies the wearer with oxygen and protects them from the extreme-cold of space.",
-      "translation": "착용자에게 산소를 공급하고 우주의 극심한 추위로부터 보호해요.",
+      "translation": "착용자에게 산소를 공급하고 우주의 극심한 추위에서 보호합니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.ti_69",
       "english": "Displays local oxygen, temperature, and gravity information.",
-      "translation": "주변의 산소, 온도, 중력 정보를 표시해요.",
+      "translation": "주변의 산소, 온도, 중력 정보를 표시합니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.vent",
       "english": "Allows oxygen to flow through.",
-      "translation": "산소가 통과할 수 있어요.",
+      "translation": "산소가 통과합니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.water_pump",
       "english": "Pumps water. Ensure a water source is below the pump for it to function.",
-      "translation": "물을 끌어올려요. 작동하려면 펌프 아래에 물 공급원이 있어야 해요.",
+      "translation": "물을 끌어올립니다. 작동하려면 펌프 아래에 물 공급원이 있어야 합니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.wrench",
       "english": "Used to configure pipes and various other blocks.",
-      "translation": "파이프와 여러 블록을 설정할 때 사용해요.",
+      "translation": "파이프와 여러 블록을 설정할 때 사용합니다.",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "info.ad_astra.zip_gun",
       "english": "Propels you forward. Use a second one in your offhand to propel even further. Excellent for maneuvering in zero-gravity.",
-      "translation": "앞으로 추진해요. 보조 손에도 하나 더 들면 더 멀리 나아갈 수 있어요. 무중력 상태에서 이동하기에 좋아요.",
+      "translation": "앞으로 추진합니다. 보조 손에도 하나 더 들면 더 멀리 나아갑니다. 무중력 상태에서 이동하기에 좋습니다.",
       "reviewed": true,
       "origin": "new"
     },
@@ -3813,7 +3813,7 @@
     {
       "key": "item.ad_astra.astrodux.landing",
       "english": "Welcome to your guide to the depths of Space.$(br2)Ad Astra is in development. Some features in the guide may be missing or incomplete.",
-      "translation": "깊은 우주로 안내하는 가이드에 오신 것을 환영해요.$(br2)Ad Astra는 개발 중이에요. 가이드에 나온 일부 기능은 없거나 미완성일 수 있어요.",
+      "translation": "깊은 우주를 안내하는 가이드에 오신 것을 환영합니다.$(br2)Ad Astra는 개발 중입니다. 가이드의 일부 기능은 빠져 있거나 미완성일 수 있습니다.",
       "reviewed": true,
       "origin": "new"
     },
@@ -4422,7 +4422,7 @@
     {
       "key": "message.ad_astra.flag.not_owner",
       "english": "You do not own this flag!",
-      "translation": "이 깃발의 소유자가 아니에요!",
+      "translation": "이 깃발의 소유자가 아닙니다!",
       "reviewed": true,
       "origin": "jar_corrected"
     },
@@ -4436,21 +4436,21 @@
     {
       "key": "message.ad_astra.invalid_launching_dimension",
       "english": "You cannot launch from this dimension!",
-      "translation": "이 차원에서는 발사할 수 없어요!",
+      "translation": "이 차원에서는 발사할 수 없습니다!",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "message.ad_astra.lander.onboard",
       "english": "Hold %1$s to Apply Boosters",
-      "translation": "추진기를 작동하려면 %1$s 키를 누르고 계세요",
+      "translation": "%1$s 키를 길게 눌러 추진기를 작동하세요",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "message.ad_astra.not_enough_fuel",
       "english": "Not enough fuel!",
-      "translation": "연료가 부족해요!",
+      "translation": "연료가 부족합니다!",
       "reviewed": true,
       "origin": "new"
     },
@@ -4898,14 +4898,14 @@
     {
       "key": "subtitles.ad_astra.block.sliding_door_close",
       "english": "Sliding door closes",
-      "translation": "미닫이 문이 닫힘",
+      "translation": "미닫이문이 닫힘",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "subtitles.ad_astra.block.sliding_door_open",
       "english": "Sliding door opens",
-      "translation": "미닫이 문이 열림",
+      "translation": "미닫이문이 열림",
       "reviewed": true,
       "origin": "new"
     },
@@ -5185,7 +5185,7 @@
     {
       "key": "tag.item.ad_astra.sliding_doors",
       "english": "Sliding Doors",
-      "translation": "미닫이 문",
+      "translation": "미닫이문",
       "reviewed": true,
       "origin": "new"
     },
@@ -5248,35 +5248,35 @@
     {
       "key": "text.ad_astra.detector.gravity_mode",
       "english": "Set to normal gravity detection mode",
-      "translation": "일반 중력 감지 모드로 설정했어요",
+      "translation": "일반 중력 감지 모드로 설정했습니다",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "text.ad_astra.detector.inverted_false",
       "english": "Set to normal",
-      "translation": "정상 출력으로 설정했어요",
+      "translation": "정상 출력으로 설정했습니다",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "text.ad_astra.detector.inverted_true",
       "english": "Set to inverted",
-      "translation": "반전 출력으로 설정했어요",
+      "translation": "반전 출력으로 설정했습니다",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "text.ad_astra.detector.oxygen_mode",
       "english": "Set to oxygen detection mode",
-      "translation": "산소 감지 모드로 설정했어요",
+      "translation": "산소 감지 모드로 설정했습니다",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "text.ad_astra.detector.temperature_mode",
       "english": "Set to safe temperature detection Mode",
-      "translation": "안전 온도 감지 모드로 설정했어요",
+      "translation": "안전 온도 감지 모드로 설정했습니다",
       "reviewed": true,
       "origin": "new"
     },
@@ -5311,7 +5311,7 @@
     {
       "key": "text.ad_astra.space_station.already_exists",
       "english": "A space station already exists at this location!",
-      "translation": "이 위치에는 이미 우주 정거장이 있어요!",
+      "translation": "이 위치에는 이미 우주 정거장이 있습니다!",
       "reviewed": true,
       "origin": "new"
     },
@@ -5416,14 +5416,14 @@
     {
       "key": "tooltip.ad_astra.change_mode.round_robin",
       "english": "Set capacitor mode to \"Round Robin\"",
-      "translation": "축전기 모드를 \"순환 분배\"로 설정했어요",
+      "translation": "축전기 모드를 \"순환 분배\"로 설정했습니다",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "tooltip.ad_astra.change_mode.sequential",
       "english": "Set capacitor mode to \"Sequential\"",
-      "translation": "축전기 모드를 \"순차 분배\"로 설정했어요",
+      "translation": "축전기 모드를 \"순차 분배\"로 설정했습니다",
       "reviewed": true,
       "origin": "new"
     },
@@ -5570,7 +5570,7 @@
     {
       "key": "tooltip.ad_astra.fluid_generation_per_iteration",
       "english": "Generates %s 🪣 per iteration",
-      "translation": "작업 회당 %s 🪣 생산",
+      "translation": "작업당 %s 🪣 생산",
       "reviewed": true,
       "origin": "new"
     },
@@ -5605,7 +5605,7 @@
     {
       "key": "tooltip.ad_astra.fluid_use_per_iteration",
       "english": "Uses %s 🪣 per iteration",
-      "translation": "작업 회당 %s 🪣 사용",
+      "translation": "작업당 %s 🪣 사용",
       "reviewed": true,
       "origin": "new"
     },
@@ -5689,28 +5689,28 @@
     {
       "key": "tooltip.ad_astra.pipe.extract",
       "english": "Set pipe to Extract",
-      "translation": "파이프를 추출 모드로 설정했어요",
+      "translation": "파이프를 추출 모드로 설정했습니다",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "tooltip.ad_astra.pipe.insert",
       "english": "Set pipe to Insert",
-      "translation": "파이프를 삽입 모드로 설정했어요",
+      "translation": "파이프를 삽입 모드로 설정했습니다",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "tooltip.ad_astra.pipe.none",
       "english": "Set pipe to None",
-      "translation": "파이프를 연결 없음으로 설정했어요",
+      "translation": "파이프를 연결 없음으로 설정했습니다",
       "reviewed": true,
       "origin": "new"
     },
     {
       "key": "tooltip.ad_astra.pipe.normal",
       "english": "Set pipe to Normal",
-      "translation": "파이프를 일반 모드로 설정했어요",
+      "translation": "파이프를 일반 모드로 설정했습니다",
       "reviewed": true,
       "origin": "new"
     },
@@ -5815,7 +5815,7 @@
     {
       "key": "tooltip.ad_astra.ticks_per_iteration",
       "english": "Takes %s ticks per iteration",
-      "translation": "작업마다 %s틱 소요",
+      "translation": "작업당 %s틱 소요",
       "reviewed": true,
       "origin": "new"
     }

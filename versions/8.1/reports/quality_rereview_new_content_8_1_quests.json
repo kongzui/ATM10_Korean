@@ -1,0 +1,62 @@
+{
+  "family": "new_content_8_1",
+  "files": {
+    "chapters/neo_vitae.snbt": {
+      "english_keys": 105,
+      "translated_keys": 105,
+      "revised": 18,
+      "kept": 87,
+      "revised_keys": [
+        "quest.02B5E57E9E803F78.quest_desc",
+        "quest.0BA0AA8A6F07D383.quest_desc",
+        "quest.19891A8F26FBAB0A.quest_desc",
+        "quest.1BBABB2106D321A4.quest_desc",
+        "quest.22CB17C102BB6773.quest_desc",
+        "quest.40C32A4F6DE4B782.quest_desc",
+        "quest.4393ADF3E4C8B0D4.quest_desc",
+        "quest.4840F41B536529E3.quest_desc",
+        "quest.4AE0C2D2D8D145F6.quest_desc",
+        "quest.4EE580588CC10C4E.quest_desc",
+        "quest.538E28637FF76912.quest_desc",
+        "quest.54AB11938676D4C7.quest_desc",
+        "quest.56F4E4845B8F12BB.quest_desc",
+        "quest.5AA17C1657E8E5DE.quest_desc",
+        "quest.5ACB4565C6B2466C.quest_desc",
+        "quest.602884068EC40EDB.quest_desc",
+        "quest.70D2718D54785867.quest_desc",
+        "quest.71E0D06EA65172CF.quest_desc"
+      ]
+    },
+    "chapters/auroral.snbt": {
+      "english_keys": 46,
+      "translated_keys": 46,
+      "revised": 13,
+      "kept": 33,
+      "revised_keys": [
+        "quest.0BBDB63F944F61A7.quest_desc",
+        "quest.11AD7F883D777339.quest_desc",
+        "quest.1EE5BFB935D345F3.quest_desc",
+        "quest.1F880C6A777B4199.quest_desc",
+        "quest.2AFAE2215A774DBA.quest_desc",
+        "quest.2FB85057F0F9CE7A.quest_desc",
+        "quest.584C5A1F7563F8C8.quest_desc",
+        "quest.5C2AE7715B3A8EED.quest_desc",
+        "quest.637EF6D9DFC59EE8.quest_desc",
+        "quest.6E911A8079A1B237.quest_desc",
+        "quest.7555F22D066BD4AB.quest_desc",
+        "quest.7758AC49F63ADC8A.quest_desc",
+        "quest.7D5E772B4FB4CC77.quest_desc"
+      ]
+    }
+  },
+  "english_keys": 151,
+  "translated_keys": 151,
+  "revised": 31,
+  "kept": 120,
+  "remaining_style_signals": {
+    "chapters/neo_vitae.snbt:quest.702FC3E5D0D6C31F.quest_subtitle": [
+      "여러분"
+    ]
+  },
+  "errors": []
+}

@@ -10,7 +10,7 @@ navigation:
 <Column alignItems="center" fullWidth={true}>
   <ItemImage id="frozen_petals" scale="2" />
 
-  천체 에너지, 신비로운 야금술과 특색 있는 생존을 중심으로 한 겨울 확장 모드예요. 오로라의 힘을 활용해 시머스틸 장비, 시머위브 방어구와 오로라 빛 아래에서만 피는 희귀한 꽃을 만들어 보세요.
+  천체의 에너지, 신비로운 야금술, 특별한 생존을 주제로 한 겨울 확장 모드입니다. 오로라의 힘으로 시머스틸 장비, 시머위브 방어구, 그리고 빛 아래에서만 피는 희귀한 꽃을 만들어 보세요.
 </Column>
 
 <ItemImage id="minecraft:air" scale="0.25"/>
@@ -24,7 +24,7 @@ navigation:
   ## <Color id="gold">여기서 시작하세요</Color>
 </Column>
 
-* <ItemImage id="frozen_petals" scale="0.75"/> [소개](getting_started/introduction.md) — Auroral이 추가하는 것과 전체 진행 과정
+* <ItemImage id="frozen_petals" scale="0.75"/> [소개](getting_started/introduction.md) — Auroral이 추가하는 것과 전체 진행 흐름
 * <ItemImage id="glacial_basin" scale="0.75"/> [첫걸음](getting_started/first_steps.md) — 첫 오로라, 첫 대야, 첫 주괴
 
 <ItemImage id="minecraft:air" scale="0.25"/>

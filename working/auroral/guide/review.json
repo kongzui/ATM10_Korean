@@ -5,7 +5,7 @@
     {
       "path": "aurora/aurora_events.md",
       "source_sha256": "1895ef5f299ea4bd00bff75f4bb11647a88c046f57f98ca23ae091ee7f570304",
-      "target_sha256": "2207be49148aebb81891188d1bc335183d6f338ed0453ccfc319cde0a3f9d6ea",
+      "target_sha256": "e0730b53ce6ca460d26c8e53a96430756e566f556651e62ba80707ce431a80bf",
       "visible_lines": 22,
       "validation_errors": [],
       "reviewed": true
@@ -13,7 +13,7 @@
     {
       "path": "aurora/creatures.md",
       "source_sha256": "17a8c805c03390f100ea43ed5ec8e84e86af848d131fa5cf717bf2ba648ef39f",
-      "target_sha256": "cc2bee0297909721b28e563fcd191b40813676ea5ff7c369e1dff29b1e97f66b",
+      "target_sha256": "3e8ed3fd6dbbd5d0c78083067290546a406283e20ee9ced4190d7932621487b3",
       "visible_lines": 38,
       "validation_errors": [],
       "reviewed": true
@@ -21,7 +21,7 @@
     {
       "path": "decorations/aurora_lantern.md",
       "source_sha256": "435b9270a0b280df47dd34b2bff9029548f62e6fb7f04dc9654a646b87e799f6",
-      "target_sha256": "354017ba21cfdf3fb0336fe28e557424e719e62f7f87fc3a60ea66fe973a2f3a",
+      "target_sha256": "e24e5f4e67fd2135b2cfff14c2ee3972447a034766b4d96238fc333fdf8a9ff9",
       "visible_lines": 16,
       "validation_errors": [],
       "reviewed": true
@@ -29,7 +29,7 @@
     {
       "path": "decorations/hearthwood_log.md",
       "source_sha256": "c98338f3b5d55ebda0c81314cc608861e64553604ca0586f9589eb19c6a20a98",
-      "target_sha256": "7916139e332fac49b8373b001551afba6e0723761c73568086fa48b551e62fbb",
+      "target_sha256": "fab42f0df696168a8d661f5fb26c1be5823ddf1d76f3289bf92ce7e2c56a083f",
       "visible_lines": 25,
       "validation_errors": [],
       "reviewed": true
@@ -37,7 +37,7 @@
     {
       "path": "decorations/snow_angel.md",
       "source_sha256": "ab2bbcbe623371ba004ab5c2d486d8208cf1289146c9772f539006bb64ac2c39",
-      "target_sha256": "52ba2e06570c72380a2eb946c2787398b2fe79b7875c727d9ab254774a88c6e8",
+      "target_sha256": "cbfffab2273cdb8dfaff78a16bf471c0f524f0475b6471e1446c060d2bef09a1",
       "visible_lines": 16,
       "validation_errors": [],
       "reviewed": true
@@ -45,7 +45,7 @@
     {
       "path": "flora/aurora_blooms.md",
       "source_sha256": "5a7e37f1bea2f1a2c5a2f99d2034d50b7e5871de74d34d556804497b78588b40",
-      "target_sha256": "6b332f62a4a600001cf0616462648e8c310e5c041431d6fec7309d083ff8ce84",
+      "target_sha256": "bb5a5bf43c04e30fe2520186534dd9c43227966381972864f95570e8f9c2fab5",
       "visible_lines": 34,
       "validation_errors": [],
       "reviewed": true
@@ -53,7 +53,7 @@
     {
       "path": "flora/ender_bloom.md",
       "source_sha256": "780dac00c38d6bc76b8671121b18ee9e1007be7d730faf771b5e70e00df8b436",
-      "target_sha256": "7e87929889256322ff026b5bc29fc1b3c67da17c54d9b872a0fd69e8be46b9f2",
+      "target_sha256": "b898464e0fb78a0dc5cd5bbac1c59a1b556b34da11e35d7310586c213d8837f7",
       "visible_lines": 22,
       "validation_errors": [],
       "reviewed": true
@@ -61,7 +61,7 @@
     {
       "path": "flora/glow_leeks.md",
       "source_sha256": "a3d9b3173394d409500df5b0c72513decc1426fa732e4d999762759021cd118c",
-      "target_sha256": "296feb2b7f4a3806ca900e662e415842528c90a21740335e06796f1f3f0e8e51",
+      "target_sha256": "adf5c7f0602b50c773c038fae1730d6a5e5d88724e63c7be0b3ac2d4206d7a6a",
       "visible_lines": 17,
       "validation_errors": [],
       "reviewed": true
@@ -69,7 +69,7 @@
     {
       "path": "flora/shimmering_ice.md",
       "source_sha256": "f443c4aa1cac1c74decc1f4de61a6dffa5d6fe341d316be027b20e74cc3d58e6",
-      "target_sha256": "e3f47ed2ec7c27c709398ae26511cfb477c60081d69ff66988a01ce98522b607",
+      "target_sha256": "67ad1b6cee05d9226c29ff06bc167d8bc3240708629a91cd5df552d1e4dd6a74",
       "visible_lines": 26,
       "validation_errors": [],
       "reviewed": true
@@ -77,7 +77,7 @@
     {
       "path": "food/frosted_cookies.md",
       "source_sha256": "f9bad3f0c8d3f6b4521082f217dd2bc8c368781c165c9a265fb5064ae65de9fc",
-      "target_sha256": "c5d503c6f868f95ae16fc6045cafa8f41e08e81c957a0a852231934db0d38d9a",
+      "target_sha256": "bcc31b8720c63b3b20b93d086154c724a187e309c68f7f0d85afbdbd0bf72bfb",
       "visible_lines": 12,
       "validation_errors": [],
       "reviewed": true
@@ -85,7 +85,7 @@
     {
       "path": "food/hot_cocoa.md",
       "source_sha256": "a72493f67cc1178c94bb7414c67169453b11f5ad816265de5bb68a9b321d31a9",
-      "target_sha256": "f857bbffc6a273288c3c4c8bda2e195763193df3082ecba5eb3e53039fd282d3",
+      "target_sha256": "953907994e07336b17b65ebec716a7e484a7506089809a42191f2be223cd4aa3",
       "visible_lines": 11,
       "validation_errors": [],
       "reviewed": true
@@ -93,7 +93,7 @@
     {
       "path": "food/index.md",
       "source_sha256": "a759c8f7bf7a5c13ee5f5a9e4997eb3bcebd2c5eb0862e682bf819f73acc5dad",
-      "target_sha256": "4fee1e5c4a4ce285520a898af841b5d0168ccb500a866c7ce4f6038888782ec0",
+      "target_sha256": "7388d8692297fbdcd66ef63d5b1285071d679aac71cfc21d88bf7d55c1438c13",
       "visible_lines": 12,
       "validation_errors": [],
       "reviewed": true
@@ -101,7 +101,7 @@
     {
       "path": "food/roasted_snowball.md",
       "source_sha256": "a5e782c9ba0b03b04901ed7cca80b91e971a09d3e636a5d7acf14be1931c1ffd",
-      "target_sha256": "0f45ac55f77108b0e9bc5f49d3cec557f222a33e3a365aded515304ecadc233d",
+      "target_sha256": "4828c38843263d4c941ef5158f16069c67d8ea0e0d40a702a8a2f6f5df8ec291",
       "visible_lines": 16,
       "validation_errors": [],
       "reviewed": true
@@ -109,7 +109,7 @@
     {
       "path": "food/snore.md",
       "source_sha256": "ce02f8f6ef9d5787d8d9dcddc2f2d3d86ace32608c3dbdce5a38b81dc85b7258",
-      "target_sha256": "cccd0bafe481d942d6c46e9ae2e3ebf24cb9a690c2019a651b6343326d77ba4a",
+      "target_sha256": "6ea5bea4f30a7d9e728dbe263c3c457f7d2e77764e425bad1e16c3b0af980cfb",
       "visible_lines": 12,
       "validation_errors": [],
       "reviewed": true
@@ -117,7 +117,7 @@
     {
       "path": "food/sugared_roasted_snowball.md",
       "source_sha256": "7ecd368090092656c684f73b8f22006687292e69dea312f57aef7817c5176df7",
-      "target_sha256": "594e4e5bd2985a507177448b72539672bc721001ed945978f8c4c9ad54a67a4b",
+      "target_sha256": "c78271c516070bf0a35233808d9499a68c35e5a275a764c6b424439fd21db556",
       "visible_lines": 15,
       "validation_errors": [],
       "reviewed": true
@@ -125,7 +125,7 @@
     {
       "path": "getting_started/first_steps.md",
       "source_sha256": "91a5b91fd36715fa21f16c67c0b853c035d3a73eff44c60e2f94faf8ecd1934e",
-      "target_sha256": "cb35fefdf5f21eb8f727c5e0772eb776f5c48b97cff5bb627fe1715f64e0a6b4",
+      "target_sha256": "24e68fa2e3a9d3ad64fe5ab1b4ff250fe7d4e76b6b41d25ac7f6df084bd85c43",
       "visible_lines": 20,
       "validation_errors": [],
       "reviewed": true
@@ -133,7 +133,7 @@
     {
       "path": "getting_started/introduction.md",
       "source_sha256": "5634273000e3672c02a37546a0a93da444f368445c02e9e6a7bdd2e69f6e60d2",
-      "target_sha256": "c227f52875168aadce0ad5b3a6b13b61b46827cec4b542ffd51b653d1f3915b9",
+      "target_sha256": "1bb79dfae2f8b44f77dcca0bc33868efd8980f1775f2290a901340e6799089cd",
       "visible_lines": 24,
       "validation_errors": [],
       "reviewed": true
@@ -141,7 +141,7 @@
     {
       "path": "index.md",
       "source_sha256": "8ba4d4224db6c224bda3af1b851d567ff113bb80ecad55d705a31e3fa64cd09d",
-      "target_sha256": "4811c9fdaf1a1a70a84f3f8001446c4eb0a1c579fc11605487827892dd8887f8",
+      "target_sha256": "b028a8bbe3834b1dbca0d6962c8fc8d9aedd302383b5cb0e4e8bd4b2d84a47fc",
       "visible_lines": 39,
       "validation_errors": [],
       "reviewed": true
@@ -149,7 +149,7 @@
     {
       "path": "shimmersteel/armor_trims.md",
       "source_sha256": "e7076487f5d27b21f0ee107a91458058a6f56a32ea73952cbdeb661b45202f07",
-      "target_sha256": "b3fbe7166fec7ba28a03c610abf33a30ddfb9422a86fe8f40e3e4b3962fd7cb9",
+      "target_sha256": "0a9bb9e217e7596d8a53663e19e737c36fc3bfcb4bcfb4438aebbf13116b6358",
       "visible_lines": 21,
       "validation_errors": [],
       "reviewed": true
@@ -157,7 +157,7 @@
     {
       "path": "shimmersteel/bow.md",
       "source_sha256": "56ae4be3e342ea7f7a71d9b2755ade24cbc542ace139c9f95764863c9cb70559",
-      "target_sha256": "067c066927a421a1ae35189587df79465bb62115c44c4e28e539e146becfd75b",
+      "target_sha256": "bf960437b79c1d19df1870619aaab04f5ff591d140a1bc903eb6f65016637fd6",
       "visible_lines": 14,
       "validation_errors": [],
       "reviewed": true
@@ -165,7 +165,7 @@
     {
       "path": "shimmersteel/cold_brewing_stand.md",
       "source_sha256": "33865350b1d1d9b52d95d4b4a61ae4058dacd75dc02725f34beff677afa1a96c",
-      "target_sha256": "7eee2b4ff396123b729e308218f6e017f826596f2b7ad7dbd2f14c6bf9935c8a",
+      "target_sha256": "59c4b46785105a581f1d20dd72e1b57a43e96e3cca481c2594161c5245d57873",
       "visible_lines": 18,
       "validation_errors": [],
       "reviewed": true
@@ -173,7 +173,7 @@
     {
       "path": "shimmersteel/glacial_basin.md",
       "source_sha256": "60f8eecee8fe401f219b94d945014ff421d2feb2d31379fe30efebe562f31ebe",
-      "target_sha256": "e4b89a62bb26a2e3ea2f4755117e684696a7c0ae6a89371e754aedbece295c95",
+      "target_sha256": "4d7921919dda237b83c157094989fe8e1603b5723516637588bf534c49efb5f6",
       "visible_lines": 17,
       "validation_errors": [],
       "reviewed": true
@@ -181,7 +181,7 @@
     {
       "path": "shimmersteel/ingots.md",
       "source_sha256": "09e03e8821f81919d25a1588c0de402c39e6b012021c0e995f7826c9ce834067",
-      "target_sha256": "dbd4231da9f93f756951a0a165f4c7342a1cd2506ec03dd69b9c5b831ae5e6c8",
+      "target_sha256": "97aa283297074545fa8bd788905c13e428127e37033f6b4d74633c990cacb1e1",
       "visible_lines": 22,
       "validation_errors": [],
       "reviewed": true
@@ -189,7 +189,7 @@
     {
       "path": "shimmersteel/tools.md",
       "source_sha256": "e15a6e4c588bbcf8a85498e9f911aa3e4f4363580b39bdbc5cca64c141a9d793",
-      "target_sha256": "4e582d920b2b07d18fdbed541cbc996b07226fdc8b9d8764b9b9f85dcc482980",
+      "target_sha256": "b19ada6f66c148e17eebe1c8f250a706de7f48b16cde92ce0f017bc5b8606099",
       "visible_lines": 38,
       "validation_errors": [],
       "reviewed": true
@@ -197,7 +197,7 @@
     {
       "path": "shimmerweave/fabric.md",
       "source_sha256": "6dad74e499219bb751c149f5714440c1818048d01ba2f7f2eac4399bc75f4bd3",
-      "target_sha256": "901d4dd889ddd27885412381a0626f411d9a110ab47d0ad2008b8f764ed59c18",
+      "target_sha256": "5f254b70d559290580794bb61a5730e8db7e65c276d4a42339d9dede48d69623",
       "visible_lines": 23,
       "validation_errors": [],
       "reviewed": true
@@ -205,7 +205,7 @@
     {
       "path": "shimmerweave/goggles.md",
       "source_sha256": "d9137e02e97a8bc02ae9508c8f7c1e23968e9599a709a76f7146ce316701889c",
-      "target_sha256": "29b1e71beaf3c30073cf1dc21e71a3de91367589ab3c31b82cc661fa6153471d",
+      "target_sha256": "32ce7f1092c1119e3867dcfc52f21896260f34eb05b09a578ab87eceef17612a",
       "visible_lines": 13,
       "validation_errors": [],
       "reviewed": true
@@ -213,7 +213,7 @@
     {
       "path": "shimmerweave/leggings.md",
       "source_sha256": "6fbae2cc60dbfe58514d52ed7fdcfd7c2be3b409f4720aca531fa3c090c47fb8",
-      "target_sha256": "c3a19cfbff14207eca0d047767813d6696d9afe80ee49bdaee73d69192ab7e96",
+      "target_sha256": "aab0231f95d5fe8673821167df9271bdacea4f728893559d856ca4d0036430a9",
       "visible_lines": 18,
       "validation_errors": [],
       "reviewed": true
@@ -221,7 +221,7 @@
     {
       "path": "shimmerweave/skates.md",
       "source_sha256": "0adfe87995d61f5380bacef43222992db06b39e94dafc7db20ee4999b6956abe",
-      "target_sha256": "dc0e8aff9b04af3cc9958a13a5d082ff13ad23372afe09ef34b273d0fd1e9836",
+      "target_sha256": "862b553361d5c52b9f5ec1ab98b9ca975bc2bb9e823b6393a9613a6c8b6b1bee",
       "visible_lines": 24,
       "validation_errors": [],
       "reviewed": true
@@ -229,7 +229,7 @@
     {
       "path": "shimmerweave/tunic.md",
       "source_sha256": "76c4ad23e4cecff01718fa149bf13740baeefcada3ff69497662f47e013cd660",
-      "target_sha256": "70138945b170278f21dca7e391b6ffd67af7a3c63257c3cb2e28d6798ea4590c",
+      "target_sha256": "72a4c1b64c3956d6c9b9222ba2b17a1a8fd8465b98c871addfe269599acf39e3",
       "visible_lines": 18,
       "validation_errors": [],
       "reviewed": true

@@ -6,7 +6,7 @@
   "structure_path": "config/ftbquests/quests/chapters/auroral.snbt",
   "structure_sha256": "5fcd87d5c018e6d0cc8cd84866cd4a9fbd8a061d21a259aeb5cd5b8bfcbdb754",
   "output_path": "overrides/config/ftbquests/quests/lang/ko_kr/chapters/auroral.snbt",
-  "output_sha256": "90538eafa5b8dd3f5ad987e6d6b85b671a9ebb6d5b6191d35e3c3192ccbaee20",
+  "output_sha256": "313c7d7b3935f95783e2c1ff1d37d5319735299d3d33383fa55ab3d47450dd51",
   "source_review": "8.1 최초 ftbquests_english_hashes.json와 분할 8922키 동일, 해당 46키 동일. 실행 후 .snbt_merged 경로 변화를 확인하고 내용의 기준 일치로 채택.",
   "entries": [
     {
@@ -15,7 +15,7 @@
         "Using an &3Ender Pearl&r on an &aAurora Bloom&r will change it into an &3Ender Bloom&r. \\n\\nWe can Harvest these for &3Aurora Ender Shards&r, which can be Crafted with another one to make an &3Ender Pearl&r. \\n\\n&3Ender Blooms&r will Drop as well but have to be Planted on &eEnd Stone&r to Grow them."
       ],
       "translation": [
-        "&a오로라 꽃&r에 &3엔더 진주&r를 사용하면 &3엔더 꽃&r으로 변합니다. \\n\\n다 자란 꽃에서는 &3오로라 엔더 조각&r을 수확할 수 있고, 파편 두 개를 조합하면 &3엔더 진주&r가 됩니다. \\n\\n&3엔더 꽃&r도 함께 떨어지지만 &e엔드 돌&r에 심어야 자랍니다."
+        "&a오로라 꽃&r에 &3엔더 진주&r를 사용하면 &3엔더 꽃&r으로 변합니다. \\n\\n다 자란 꽃에서는 &3오로라 엔더 조각&r을 수확할 수 있고, 조각 두 개를 조합하면 &3엔더 진주&r가 됩니다. \\n\\n&3엔더 꽃&r도 함께 떨어지지만 &e엔드 돌&r에 심어야 자랍니다."
       ],
       "reviewed": true
     },
@@ -47,7 +47,7 @@
         "The &bAu&aro&dra&r gives us another Mob, this one is a change with a Mob already given to us by &2&lVanilla&r. \\n\\nTake a Snow Golem (2 Blocks of Snow with a &6Carved Pumpkin&r on top) and hand them an &dAurora Shard&r to make an Auroral Snowlette. \\n\\nAuroral Snowlettes are tiny Purple Snowmen. They don't Shoot Mobs with Snowballs they just Follow you and Glow. \\n\\nYou can Shift Right Click to make them Sit still and Feed them Snowballs to Heal them."
       ],
       "translation": [
-        "&b오&a로&d라&r는 &2&l바닐라&r 몹을 변형한 또 다른 몹도 선사합니다. \\n\\n눈 골렘(눈 블록 2개 위에 &6조각된 호박&r을 올린 것)에게 &d오로라 조각&r을 주면 오로라 스노렛이 됩니다. \\n\\n오로라 스노렛은 작고 보라색인 눈사람입니다. 몹에게 눈덩이를 던지지는 않고 플레이어를 따라다니며 빛납니다. \\n\\nShift+우클릭하면 자리에 앉히거나 다시 따라오게 할 수 있고, 눈덩이를 먹이면 회복합니다."
+        "&b오&a로&d라&r는 &2&l바닐라&r 몹을 바꿔 만든 몹도 하나 선사합니다. \\n\\n눈 골렘(눈 블록 2개 위에 &6조각된 호박&r을 올린 것)에게 &d오로라 조각&r을 주면 오로라 스노렛이 됩니다. \\n\\n오로라 스노렛은 작고 보라색인 눈사람입니다. 몹에게 눈덩이를 던지지는 않고 플레이어를 따라다니며 빛납니다. \\n\\nShift+우클릭하면 제자리에 앉힐 수 있고, 눈덩이를 먹이면 회복합니다."
       ],
       "reviewed": true
     },
@@ -63,7 +63,7 @@
         "&bFrozen Petals&r are Dropped from mature &aAurora Blooms&r. We can do a ton with them! \\n\\nWe can Craft Food Items and &2Glow Leek Seeds&r. \\n\\n&dCold Brewing Stands&r are a Block we can make with them as well, plus we can use &bFrozen Petals&r to Brew Awkward Potions. \\n\\nWe can &bInfuse&r them to unlock even more Recipes and most importantly... \\n\\nIf you Shift Right Click on any Snow with 2 Empty Hands, you'll leave a Snow Angel in the Snow. Right Click the Snow Angel with a &bFrozen Petal&r and it won't disappear."
       ],
       "translation": [
-        "다 자란 &a오로라 꽃&r에서는 &b얼어붙은 꽃잎&r이 떨어집니다. 정말 많은 곳에 쓸 수 있습니다! \\n\\n음식과 &2발광 대파 씨앗&r을 제작할 수 있습니다. \\n\\n&d저온 양조기&r도 만들 수 있고, &b얼어붙은 꽃잎&r으로 어색한 물약을 양조할 수도 있습니다. \\n\\n꽃잎에 &b주입&r하면 더 많은 제작법이 열리며, 무엇보다도... \\n\\n빈손 2개로 눈을 Shift+우클릭하면 눈 위에 눈 천사 자국을 남깁니다. 눈 천사을 &b얼어붙은 꽃잎&r으로 우클릭하면 더는 사라지지 않습니다."
+        "다 자란 &a오로라 꽃&r에서는 &b얼어붙은 꽃잎&r이 떨어집니다. 정말 많은 곳에 쓸 수 있습니다! \\n\\n음식과 &2발광 대파 씨앗&r을 제작할 수 있습니다. \\n\\n&d저온 양조기&r도 만들 수 있고, &b얼어붙은 꽃잎&r으로 어색한 물약을 양조할 수도 있습니다. \\n\\n꽃잎을 &b주입&r하면 더 많은 제작법이 열리며, 무엇보다도... \\n\\n손 2개를 모두 비우고 눈을 Shift+우클릭하면 눈 위에 눈 천사가 남습니다. 눈 천사를 &b얼어붙은 꽃잎&r으로 우클릭하면 사라지지 않습니다."
       ],
       "reviewed": true
     },
@@ -79,7 +79,7 @@
         "&aAurora Blooms&r will Grow randomly during &bAu&aro&dras&r. \\n\\nThey can Grow on or in Snow, Layered Snow, Powdered Snow, and &bIce&r. \\n\\nWhen fully Grown you can Break them to get &bFrozen Petals&r and another &aAurora Bloom&r. \\n\\nOnce it is &eDaytime&r and the &bAu&aro&dra&r is over, the &aBlooms&r will all disappear, including ones you've Placed. \\n\\nUnless you've used Silk Touch to Harvest them. If you do you'll only get a Decorative Bloom which lasts forever but doesn't Drop &bPetals&r."
       ],
       "translation": [
-        "&a오로라 꽃&r은 &b오&a로&d라&r가 뜨는 동안 무작위로 자랍니다. \\n\\n눈, 겹눈, 가루눈, &b얼음&r의 위나 안에서 자랄 수 있습니다. \\n\\n완전히 자라면 부숴서 &b얼어붙은 꽃잎&r과 또 다른 &a오로라 꽃&r을 얻을 수 있습니다. \\n\\n&e낮&r이 되어 &b오&a로&d라&r가 끝나면 직접 놓은 것을 포함해 모든 &a꽃&r이 사라집니다. \\n\\n섬세한 손길로 수확한 꽃은 예외입니다. 이때는 영원히 남는 장식용 꽃만 얻으며 &b꽃잎&r은 떨어뜨리지 않습니다."
+        "&a오로라 꽃&r은 &b오&a로&d라&r가 뜨는 동안 무작위로 자랍니다. \\n\\n눈 블록, 쌓인 눈, 가루눈, &b얼음&r의 위나 안에서 자랄 수 있습니다. \\n\\n완전히 자라면 부숴서 &b얼어붙은 꽃잎&r과 또 다른 &a오로라 꽃&r을 얻을 수 있습니다. \\n\\n&e낮&r이 되어 &b오&a로&d라&r가 끝나면 직접 놓은 것을 포함해 모든 &a꽃&r이 사라집니다. \\n\\n섬세한 손길로 수확한 꽃은 예외입니다. 이때는 영원히 남는 장식용 꽃만 얻으며 &b꽃잎&r은 떨어뜨리지 않습니다."
       ],
       "reviewed": true
     },
@@ -111,7 +111,7 @@
         "&5Shimmerweave&r is made from &bInfusing Woven Leather&r in a &3Glacial Basin&r. \\n\\n&bWoven Leather&r is just Wool and Leather Crafted together. \\n\\nIt's only use is making the 4 Pieces of &5Shimmerweave Armor&r... not much else."
       ],
       "translation": [
-        "&3빙하 대야&r에서 &b엮은 가죽을 주입&r하면 &5시머위브&r가 됩니다. \\n\\n&b엮은 가죽&r은 양털과 가죽을 조합해 만듭니다. \\n\\n용도는 &5시머위브 방어구&r 4부위를 만드는 것뿐입니다... 그 외에는 별로 없습니다."
+        "&3빙하 대야&r에서 &b엮은 가죽에 오라를 주입&r하면 &5시머위브&r가 됩니다. \\n\\n&b엮은 가죽&r은 양털과 가죽을 조합해 만듭니다. \\n\\n용도는 &5시머위브 방어구&r 4부위를 만드는 것뿐입니다... 그 외에는 별로 없습니다."
       ],
       "reviewed": true
     },
@@ -143,7 +143,7 @@
         "&dAurora Shards&r are important Crafting Ingredients. \\n\\n&bInfusing Frozen Petals&r will give us &dAurora Shards&r. \\n\\nWe'll need them to Craft &bShimmer Smithing Templates&r, &5Hearthwood Logs&r, and &9Aurora Lanterns&r. \\n\\nThey're also used in Taming Mobs from the &b&lAu&aro&dral&r."
       ],
       "translation": [
-        "&d오로라 조각&r은 중요한 제작 재료입니다. \\n\\n&b얼어붙은 꽃잎을 주입&r하면 &d오로라 조각&r을 얻습니다. \\n\\n&b대장장이 형판&r, &5하스우드 원목&r, &9오로라 랜턴&r을 제작할 때 필요합니다. \\n\\n&b&l오&a로&d라&r의 몹을 길들일 때도 사용합니다."
+        "&d오로라 조각&r은 중요한 제작 재료입니다. \\n\\n&b얼어붙은 꽃잎에 오라를 주입&r하면 &d오로라 조각&r을 얻습니다. \\n\\n&b대장장이 형판&r, &5하스우드 원목&r, &9오로라 랜턴&r을 제작할 때 필요합니다. \\n\\n&b&l오&a로&d라&r의 몹을 길들일 때도 사용합니다."
       ],
       "reviewed": true
     },
@@ -191,7 +191,7 @@
         "We have 3 &bShimmersteel Weapons&r we can use: &bSword&f, &bSpear&f, and &bBow&r. \\n\\nThe &bSword&r will give Mobs Frostbite when you Hit them below a certain amount of Health. \\n\\nThe &bSpear&r will do the same just for any Hits regardless of the Mobs Health. Including a bonus Damage if there is an &bAu&aro&dra&r happening. \\n\\nThe &bBow&r doesn't use Arrows, instead it uses Snowballs! When Mobs are Hit with the Snowball they'll take Damage. If they are Hit or near the Snowball they'll get Effected with Blindness and Glowing."
       ],
       "translation": [
-        "사용할 수 있는 &b시머스틸 무기&r는 3가지입니다. &b검&f, &b창&f, &b활&r입니다. \\n\\n&b검&r은 일정 체력 아래의 몹을 공격하면 동상을 입힙니다. \\n\\n&b창&r은 몹의 체력과 상관없이 공격할 때마다 같은 효과를 줍니다. &b오&a로&d라&r가 뜬 동안에는 추가 피해도 줍니다. \\n\\n&b활&r은 화살 대신 눈덩이를 사용합니다! 눈덩이에 맞은 몹은 피해를 받습니다. 눈덩이에 맞거나 가까이 있던 몹은 실명과 발광 효과도 받습니다."
+        "사용할 수 있는 &b시머스틸 무기&r는 3가지입니다. &b검&f, &b창&f, &b활&r입니다. \\n\\n&b검&r은 체력이 일정 수준 아래인 몹을 공격하면 동상을 입힙니다. \\n\\n&b창&r은 몹의 체력과 상관없이 공격할 때마다 같은 효과를 줍니다. &b오&a로&d라&r가 뜬 동안에는 추가 피해도 줍니다. \\n\\n&b활&r은 화살 대신 눈덩이를 사용합니다! 눈덩이에 맞은 몹은 피해를 받습니다. 눈덩이에 맞거나 가까이 있던 몹은 실명과 발광 효과도 받습니다."
       ],
       "reviewed": true
     },
@@ -225,9 +225,9 @@
         "If you don't want &5Auroral Nautilus&r to Spawn you can make and Eat a Roasted Snowball. \\n\\nI'm not sure how you \"Roasted\" a Snowball, but its an affront to Physics that will piss off &5Nautilus&r. Pretty hypocritical coming from a Flying Nautilus. \\n\\nIf you regret your cuisinal choices and want &5Auroral Nautilus&r to Spawn again, just Eat a Sugared Roasted Snowball. \\n\\nOh, so they didn't care about the Physics just the taste of it... that makes more sense."
       ],
       "translation": [
-        "앵무조개는 &2&lMinecraft&r에 새로 등장한 몹이며, &b오&a로&d라&r에는 고유한 변종이 있습니다! \\n\\n드물게 &b오&a로&d라&r가 뜨는 동안 이 하늘을 나는 친구들이 생성됩니다. &b오&a로&d라&r가 끝나고 30초가 지나면 사라집니다. \\n\\n&d오로라 조각&r을 좋아하며 파편 하나로 길들일 확률은 1/3입니다. \\n\\n길들인 뒤 우클릭하면 평범한 앵무조개처럼 타고 하늘을 떠다닐 수 있습니다! Space를 누르고 있으면 가속할 수도 있습니다. \\n\\nShift+우클릭하면 머물기와 따라오기를 전환합니다. ",
+        "앵무조개는 &2&lMinecraft&r에 새로 등장한 몹이며, &b오&a로&d라&r에는 고유한 변종이 있습니다! \\n\\n드물게 &b오&a로&d라&r가 뜨는 동안 이 하늘을 나는 친구들이 스폰합니다. &b오&a로&d라&r가 끝나고 30초가 지나면 사라집니다. \\n\\n&d오로라 조각&r을 좋아하며 조각 하나로 길들일 확률은 1/3입니다. \\n\\n길들인 뒤 우클릭하면 평범한 앵무조개처럼 타고 하늘을 떠다닐 수 있습니다! Space를 누르고 있으면 가속할 수도 있습니다. \\n\\nShift+우클릭하면 머물기와 따라오기를 전환합니다. ",
         "{@pagebreak}",
-        "&5오로라 앵무조개&r가 생성되지 않게 하려면 구운 눈덩이를 만들어 먹으세요. \\n\\n눈덩이를 어떻게 \"구웠는지\"는 모르겠지만, 물리 법칙을 거스르는 행동이라 &5앵무조개&r를 화나게 합니다. 하늘을 나는 앵무조개가 할 말은 아닌 것 같지만요. \\n\\n그 요리 선택을 후회하고 &5오로라 앵무조개&r가 다시 생성되길 원한다면 설탕을 입힌 구운 눈덩이를 먹으세요. \\n\\n아, 물리 법칙에는 관심 없고 맛이 문제였군요... 그 편이 더 말이 되네요."
+        "&5오로라 앵무조개&r가 스폰하지 않게 하려면 구운 눈덩이를 만들어 먹으세요. \\n\\n눈덩이를 어떻게 \"구웠는지\"는 모르겠지만, 물리 법칙을 거스르는 행동이라 &5앵무조개&r를 화나게 합니다. 하늘을 나는 앵무조개가 할 말은 아닌 것 같지만요. \\n\\n그 요리 선택을 후회하고 &5오로라 앵무조개&r가 다시 스폰하길 원한다면 설탕을 입힌 구운 눈덩이를 먹으세요. \\n\\n아, 물리 법칙에는 관심 없고 맛이 문제였군요... 그 편이 더 말이 되네요."
       ],
       "reviewed": true
     },
@@ -243,7 +243,7 @@
         "Rarely at Nights in Snowy Biomes the &bAuroral Event&r will occur. \\n\\nThe Sky will brightly shine &bBlue&r, &dPink&r, and &aGreen&r and there'll be similar colored Particles everywhere. \\n\\nWhen the &bAu&aro&dra&r is here a few things will Spawn, from new Plants to Mobs. With these and a few &2&lVanilla&r Items we can make new Gear, Blocks, and Items all Winter related!"
       ],
       "translation": [
-        "눈 덮인 생물 군계에서는 밤에 드물게 &b오로라 현상&r이 일어납니다. \\n\\n하늘이 &b파란색&r, &d분홍색&r, &a초록색&r으로 밝게 빛나고 주변 곳곳에 비슷한 색의 입자가 나타납니다. \\n\\n&b오&a로&d라&r가 뜨면 새로운 식물부터 몹까지 여러 가지가 생성됩니다. 이것들과 몇 가지 &2&l바닐라&r 아이템으로 겨울과 관련된 새 장비, 블록, 아이템을 만들 수 있습니다!"
+        "눈 덮인 생물 군계에서는 밤에 드물게 &b오로라 현상&r이 일어납니다. \\n\\n하늘이 &b파란색&r, &d분홍색&r, &a초록색&r으로 밝게 빛나고 주변 곳곳에 비슷한 색의 입자가 나타납니다. \\n\\n&b오&a로&d라&r가 뜨면 새로운 식물부터 몹까지 여러 가지가 나타납니다. 이것들과 몇 가지 &2&l바닐라&r 아이템으로 겨울과 관련된 새 장비, 블록, 아이템을 만들 수 있습니다!"
       ],
       "reviewed": true
     },
@@ -259,7 +259,7 @@
         "&bInfused Ice&r gives us &bShimmering Ice&r! \\n\\n&bShimmering Ice&r is magical, it never Melts, gives off Light, and will even Hydrate Crops just like &9Water&r. \\n\\nWe'll also need it to Grow &2Glow Leeks&r, they will only Grow on &bShimmering Ice&r."
       ],
       "translation": [
-        "&b얼음에 주입&r하면 &b반짝이는 얼음&r을 얻습니다! \\n\\n&b반짝이는 얼음&r은 마법의 얼음이라 녹지 않고 빛을 내며, &9물&r처럼 농작물에 수분도 공급합니다. \\n\\n&2발광 대파&r를 기를 때도 필요하며, 발광 대파는 &b반짝이는 얼음&r 위에서만 자랍니다."
+        "&b얼음에 오라를 주입&r하면 &b반짝이는 얼음&r을 얻습니다! \\n\\n&b반짝이는 얼음&r은 마법의 얼음이라 녹지 않고 빛을 내며, &9물&r처럼 농작물에 수분도 공급합니다. \\n\\n&2발광 대파&r를 기를 때도 필요하며, 발광 대파는 &b반짝이는 얼음&r 위에서만 자랍니다."
       ],
       "reviewed": true
     },
@@ -275,7 +275,7 @@
         "&5Hearthwood Logs&r are Campfires which use &dAurora Shards&r instead of &0Coal&r. \\n\\nThey do a whole lot of Effects. \\n\\n1. Each of them will increase the chance of an &bAu&aro&dra&r Spawning by 15%. This can be stacked up to 3 of them for 45%. \\n\\n2. It will scare off Phantoms same way Cats do. \\n\\n3. It will negate Damage from Powdered Snow near it."
       ],
       "translation": [
-        "&5하스우드 원목&r은 &0석탄&r 대신 &d오로라 조각&r을 사용하는 모닥불입니다. \\n\\n여러 효과를 냅니다. \\n\\n1. 하나마다 &b오&a로&d라&r 생성 확률을 15% 높입니다. 최대 3개까지 중첩되어 45%가 됩니다. \\n\\n2. 고양이처럼 팬텀을 쫓아냅니다. \\n\\n3. 주변에서 가루눈으로 받는 피해를 무효화합니다."
+        "&5하스우드 원목&r은 &0석탄&r 대신 &d오로라 조각&r을 사용하는 모닥불입니다. \\n\\n여러 효과를 냅니다. \\n\\n1. 하나마다 &b오&a로&d라&r 발생 확률을 15% 높입니다. 최대 3개까지 중첩되어 45%가 됩니다. \\n\\n2. 고양이처럼 팬텀을 쫓아냅니다. \\n\\n3. 주변에서 가루눈으로 받는 피해를 무효화합니다."
       ],
       "reviewed": true
     },
@@ -291,7 +291,7 @@
         "&2Glow Leek Seeds&r are Crafted with &bFrozen Petals&r and &2Seeds&r. \\n\\nPlace them onto &bShimmering Ice&r to Grow them. \\n\\nEating them will give you Night Vision and Glowing Effects, Eating Candied versions will just give Night Vision plus a little extra Hunger Points. \\n\\nWe can also Brew Night Vision Potions with them!"
       ],
       "translation": [
-        "&2발광 대파 씨앗&r은 &b얼어붙은 꽃잎&r과 &2씨앗&r으로 제작합니다. \\n\\n&b반짝이는 얼음&r 위에 심어 기르세요. \\n\\n먹으면 야간 투시와 발광 효과를 얻습니다. 설탕에 절인 것은 야간 투시와 함께 허기를 조금 더 채워 줍니다. \\n\\n야간 투시 물약을 양조할 때도 사용할 수 있습니다!"
+        "&2발광 대파 씨앗&r은 &b얼어붙은 꽃잎&r과 &2씨앗&r으로 제작합니다. \\n\\n&b반짝이는 얼음&r 위에 심어 기르세요. \\n\\n먹으면 야간 투시와 발광 효과를 얻습니다. 설탕에 절인 것은 야간 투시와 함께 배고픔을 조금 더 채워 줍니다. \\n\\n야간 투시 물약을 양조할 때도 사용할 수 있습니다!"
       ],
       "reviewed": true
     },
@@ -343,11 +343,11 @@
         "This quest is intentionally hidden, if you're seeing this, you're in editing mode."
       ],
       "translation": [
-        "이 퀘스트는 &6AllTheMods 스태프&r 또는 AllTheMods 모드팩용 &2커뮤니티 기여자&r가 작성했습니다. ",
+        "이 퀘스트는 AllTheMods 모드팩에 쓰기 위해 &6AllTheMods 스태프&r 또는 &2커뮤니티 기여자&r가 작성했습니다.",
         "",
-        "모든 &6AllTheMods&r 팩은 &eAll Rights Reserved&r 라이선스를 따릅니다. 따라서 &6AllTheMods 팀&r이 출시하지 않은 공개 팩에서는 명시적인 허가 없이 이 퀘스트를 사용할 수 없습니다. ",
+        "모든 &6AllTheMods&r 모드팩은 &eAll Rights Reserved&r 라이선스를 따르므로, &6AllTheMods 팀&r이 배포하지 않은 공개 모드팩에서는 명시적인 허가 없이 이 퀘스트를 사용할 수 없습니다.",
         "",
-        "이 퀘스트는 의도적으로 숨겨져 있습니다. 이 문구가 보인다면 편집 모드입니다."
+        "이 퀘스트는 일부러 숨겨 두었습니다. 이 메시지가 보인다면 편집 모드인 상태입니다."
       ],
       "reviewed": true
     },

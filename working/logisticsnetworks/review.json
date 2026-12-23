@@ -26,7 +26,7 @@
     {
       "key": "gui.logisticsnetworks.computer.no_networks",
       "english": "No networks available",
-      "translation": "사용 가능한 네트워크가 없어요",
+      "translation": "사용 가능한 네트워크가 없습니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -96,7 +96,7 @@
     {
       "key": "gui.logisticsnetworks.computer.no_networks_online",
       "english": "No networks online",
-      "translation": "온라인 네트워크가 없어요",
+      "translation": "온라인 네트워크가 없습니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -124,7 +124,7 @@
     {
       "key": "gui.logisticsnetworks.computer.open_workstation",
       "english": "to open this workstation.",
-      "translation": "이 작업 화면이 열려요.",
+      "translation": "이 작업 화면이 열립니다.",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -187,7 +187,7 @@
     {
       "key": "gui.logisticsnetworks.computer.inspect_network",
       "english": "to inspect this network.",
-      "translation": "이 네트워크를 살펴볼 수 있어요.",
+      "translation": "이 네트워크를 살펴볼 수 있습니다.",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -313,14 +313,14 @@
     {
       "key": "gui.logisticsnetworks.computer.no_channels",
       "english": "No channels active.",
-      "translation": "활성 채널이 없어요.",
+      "translation": "활성 채널이 없습니다.",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.computer.enable_channels_hint",
       "english": "Enable channels to monitor.",
-      "translation": "채널을 켜면 모니터링할 수 있어요.",
+      "translation": "채널을 켜면 모니터링할 수 있습니다.",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -355,14 +355,14 @@
     {
       "key": "gui.logisticsnetworks.computer.no_nodes",
       "english": "No nodes in this network.",
-      "translation": "이 네트워크에는 노드가 없어요.",
+      "translation": "이 네트워크에는 노드가 없습니다.",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.computer.attach_device",
       "english": "Attach a device to populate the table.",
-      "translation": "장치를 연결하면 표에 표시돼요.",
+      "translation": "장치를 연결하면 표에 표시됩니다.",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -600,7 +600,7 @@
     {
       "key": "gui.logisticsnetworks.clipboard.visual_slots_hint",
       "english": "Visual slots: click item to set, empty hand to clear",
-      "translation": "가상 슬롯: 아이템을 든 채 클릭하면 설정하고, 빈손으로 클릭하면 지워요",
+      "translation": "가상 슬롯: 아이템을 든 채 클릭하면 설정하고, 빈손으로 클릭하면 지웁니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -663,7 +663,7 @@
     {
       "key": "gui.logisticsnetworks.mass_placement.requirement_empty",
       "english": "No extra filters or upgrades in clipboard",
-      "translation": "클립보드에 추가 필터나 업그레이드가 없어요",
+      "translation": "클립보드에 추가 필터나 업그레이드가 없습니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -691,7 +691,7 @@
     {
       "key": "gui.logisticsnetworks.mass_placement.hint",
       "english": "Right-click toggles one block. Ctrl + right-click toggles connected blocks.",
-      "translation": "우클릭하면 블록 하나의 선택을 전환해요. Ctrl + 우클릭하면 연결된 블록의 선택을 전환해요.",
+      "translation": "우클릭하면 블록 하나를 선택하거나 해제합니다. Ctrl + 우클릭하면 연결된 블록을 선택하거나 해제합니다.",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -712,7 +712,7 @@
     {
       "key": "gui.logisticsnetworks.no_networks",
       "english": "No networks yet",
-      "translation": "아직 네트워크가 없어요",
+      "translation": "아직 네트워크가 없습니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -726,35 +726,35 @@
     {
       "key": "gui.logisticsnetworks.no_node",
       "english": "No node found on this block",
-      "translation": "이 블록에 노드가 없어요",
+      "translation": "이 블록에 노드가 없습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.node_removed",
       "english": "Node removed",
-      "translation": "노드를 제거했어요",
+      "translation": "노드를 제거했습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.dimensional_upgrade_warning",
       "english": "This network has nodes in different dimensions. A Dimensional Upgrade is required on both nodes for inter-dimensional transfers.",
-      "translation": "이 네트워크에는 서로 다른 차원의 노드가 있어요. 차원 간에 전송하려면 양쪽 노드 모두 차원 업그레이드가 필요해요.",
+      "translation": "이 네트워크에는 서로 다른 차원의 노드가 있습니다. 차원 간에 전송하려면 양쪽 노드 모두 차원 업그레이드가 필요합니다.",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.blacklisted_resource_warning",
       "english": "Warning: The attached block contains blacklisted resources that will not be transferred.",
-      "translation": "경고: 연결된 블록에 전송할 수 없는 차단 목록의 자원이 들어 있어요.",
+      "translation": "경고: 연결된 블록에 차단 목록의 자원이 있습니다. 이 자원은 전송되지 않습니다.",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.filter_warning",
       "english": "Warning: Filter configuration issues detected:",
-      "translation": "경고: 필터 설정에서 문제가 발견됐어요:",
+      "translation": "경고: 필터 설정에서 문제가 발견되었습니다:",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -768,7 +768,7 @@
     {
       "key": "gui.logisticsnetworks.node.inventory",
       "english": "Inventory",
-      "translation": "보관함",
+      "translation": "인벤토리",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -1216,7 +1216,7 @@
     {
       "key": "gui.logisticsnetworks.filter.selector_hint",
       "english": "Insert item/fluid here to populate suggestions",
-      "translation": "여기에 아이템/유체를 넣으면 추천 목록이 표시돼요",
+      "translation": "여기에 아이템/유체를 넣으면 추천 목록이 표시됩니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -1335,7 +1335,7 @@
     {
       "key": "gui.logisticsnetworks.filter.nbt.current.none",
       "english": "No parsed NBT rule",
-      "translation": "해석된 NBT 규칙이 없어요",
+      "translation": "해석된 NBT 규칙이 없습니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -1398,14 +1398,14 @@
     {
       "key": "gui.logisticsnetworks.filter.amount.exp_hint",
       "english": "Exp: Leave source above limit.",
-      "translation": "송신: 공급처에서 기준값을 초과한 만큼만 보내요.",
+      "translation": "송신: 공급처에서 기준값을 초과한 만큼만 보냅니다.",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.filter.amount.imp_hint",
       "english": "Imp: Cap destination at limit.",
-      "translation": "수신: 목적지의 수량을 기준값까지 채워요.",
+      "translation": "수신: 목적지의 수량을 기준값까지만 채웁니다.",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -1426,7 +1426,7 @@
     {
       "key": "gui.logisticsnetworks.filter.durability.hint",
       "english": "Matches damageable items by remaining durability.",
-      "translation": "내구도가 있는 아이템을 남은 내구도에 따라 걸러내요.",
+      "translation": "내구도가 있는 아이템을 남은 내구도에 따라 걸러냅니다.",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -1447,42 +1447,42 @@
     {
       "key": "gui.logisticsnetworks.filter.amount.info.import.p1",
       "english": "This filter sets the maximum number of matching items allowed in the import destination.",
-      "translation": "이 필터는 수신 목적지에 보관할 수 있는 일치 아이템의 최대 수량을 설정해요.",
+      "translation": "이 필터는 수신 목적지에 둘 수 있는 일치 아이템의 최대 수량을 정합니다.",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.filter.amount.info.import.p2",
       "english": "If the destination is at or above the limit, this channel will not insert more of that item.",
-      "translation": "목적지의 수량이 기준값 이상이면 이 채널은 해당 아이템을 더 넣지 않아요.",
+      "translation": "목적지의 수량이 기준값 이상이면 이 채널은 해당 아이템을 더 넣지 않습니다.",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.filter.amount.info.import.p3",
       "english": "Use the arrow below to view export behavior.",
-      "translation": "아래 화살표를 누르면 송신 동작을 볼 수 있어요.",
+      "translation": "아래 화살표를 누르면 송신 동작을 볼 수 있습니다.",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.filter.amount.info.export.p1",
       "english": "This filter keeps a reserve in the export source.",
-      "translation": "이 필터는 송신 공급처에 여유 수량을 남겨요.",
+      "translation": "이 필터는 송신 공급처에 여유 수량을 남깁니다.",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.filter.amount.info.export.p2",
       "english": "Only items above the configured limit can be moved out.",
-      "translation": "설정한 기준값을 초과한 아이템만 내보낼 수 있어요.",
+      "translation": "설정한 기준값을 초과한 아이템만 내보낼 수 있습니다.",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.filter.amount.info.export.p3",
       "english": "Lower values export more aggressively. Higher values keep more stock.",
-      "translation": "값이 낮을수록 더 많이 내보내고, 높을수록 더 많은 재고를 남겨요.",
+      "translation": "값이 낮을수록 더 많이 내보내고, 높을수록 더 많은 재고를 남깁니다.",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -1538,119 +1538,119 @@
     {
       "key": "message.logisticsnetworks.block_blacklisted",
       "english": "This block is blacklisted",
-      "translation": "차단 목록에 있는 블록이에요",
+      "translation": "차단 목록에 있는 블록입니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.no_storage_capability",
       "english": "This block has no storage capability",
-      "translation": "이 블록에는 저장 기능이 없어요",
+      "translation": "이 블록에는 저장 기능이 없습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.node_already_exists",
       "english": "A node is already attached here",
-      "translation": "여기에는 이미 노드가 붙어 있어요",
+      "translation": "여기에는 이미 노드가 붙어 있습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.not_owner",
       "english": "You do not own this node",
-      "translation": "이 노드의 소유자가 아니에요",
+      "translation": "이 노드의 소유자가 아닙니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.node_removed",
       "english": "Node removed",
-      "translation": "노드를 제거했어요",
+      "translation": "노드를 제거했습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.clipboard.copied",
       "english": "Configuration copied to wrench clipboard",
-      "translation": "렌치 클립보드에 설정을 복사했어요",
+      "translation": "렌치 클립보드에 설정을 복사했습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.clipboard.empty",
       "english": "Clipboard is empty",
-      "translation": "클립보드가 비어 있어요",
+      "translation": "클립보드가 비어 있습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.clipboard.invalid",
       "english": "Clipboard data is invalid",
-      "translation": "클립보드 데이터가 올바르지 않아요",
+      "translation": "클립보드 데이터가 올바르지 않습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.clipboard.cleared",
       "english": "Clipboard cleared",
-      "translation": "클립보드를 비웠어요",
+      "translation": "클립보드를 비웠습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.clipboard.paste.success",
       "english": "Clipboard pasted successfully",
-      "translation": "클립보드 내용을 붙여넣었어요",
+      "translation": "클립보드 내용을 붙여넣었습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.clipboard.paste.connected.success",
       "english": "Clipboard pasted to %s connected nodes",
-      "translation": "연결된 노드 %s개에 클립보드 내용을 붙여넣었어요",
+      "translation": "연결된 노드 %s개에 클립보드 내용을 붙여넣었습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.clipboard.paste.connected.partial_missing",
       "english": "Pasted to %s connected nodes, then ran out of required items",
-      "translation": "연결된 노드 %s개에 붙여넣은 뒤 필요한 아이템이 부족해졌어요",
+      "translation": "연결된 노드 %s개에 붙여넣은 뒤 필요한 아이템이 부족해졌습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.clipboard.paste.connected.partial_no_space",
       "english": "Pasted to %s connected nodes, then inventory had no space for replaced items",
-      "translation": "연결된 노드 %s개에 붙여넣은 뒤 교체된 아이템을 담을 보관함 공간이 부족해졌어요",
+      "translation": "연결된 노드 %s개에 붙여넣은 뒤 교체된 아이템을 담을 인벤토리 공간이 부족해졌습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.clipboard.paste.connected.none",
       "english": "No connected nodes found",
-      "translation": "연결된 노드를 찾지 못했어요",
+      "translation": "연결된 노드를 찾지 못했습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.clipboard.paste.incompatible",
       "english": "Target node is incompatible with clipboard",
-      "translation": "대상 노드가 클립보드 내용과 호환되지 않아요",
+      "translation": "대상 노드가 클립보드 내용과 호환되지 않습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.clipboard.paste.missing_items",
       "english": "Missing required items for paste",
-      "translation": "붙여넣기에 필요한 아이템이 부족해요",
+      "translation": "붙여넣기에 필요한 아이템이 부족합니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.clipboard.paste.no_space",
       "english": "Not enough inventory space for replaced items",
-      "translation": "교체된 아이템을 담을 보관함 공간이 부족해요",
+      "translation": "교체된 아이템을 담을 인벤토리 공간이 부족합니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -1678,84 +1678,84 @@
     {
       "key": "message.logisticsnetworks.mass_placement.selected",
       "english": "Block selected. Total selected: %s",
-      "translation": "블록을 선택했어요. 총 선택: %s",
+      "translation": "블록을 선택했습니다. 총 선택: %s",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.mass_placement.connected_selected",
       "english": "Connected selection added: %s. Total selected: %s",
-      "translation": "연결된 블록 %s개를 선택했어요. 총 선택: %s",
+      "translation": "연결된 블록 %s개를 선택했습니다. 총 선택: %s",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.mass_placement.connected_deselected",
       "english": "Connected selection removed: %s. Total selected: %s",
-      "translation": "연결된 블록 %s개의 선택을 해제했어요. 총 선택: %s",
+      "translation": "연결된 블록 %s개의 선택을 해제했습니다. 총 선택: %s",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.mass_placement.deselected",
       "english": "Block removed. Total selected: %s",
-      "translation": "블록의 선택을 해제했어요. 총 선택: %s",
+      "translation": "블록의 선택을 해제했습니다. 총 선택: %s",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.mass_placement.selection_limit",
       "english": "Selection limit reached",
-      "translation": "선택 한도에 도달했어요",
+      "translation": "선택 한도에 도달했습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.mass_placement.invalid_air",
       "english": "You cannot select air",
-      "translation": "공기는 선택할 수 없어요",
+      "translation": "공기는 선택할 수 없습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.mass_placement.none_selected",
       "english": "No blocks selected",
-      "translation": "선택한 블록이 없어요",
+      "translation": "선택한 블록이 없습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.mass_placement.invalid_targets",
       "english": "Some selected blocks are no longer valid",
-      "translation": "선택한 블록 중 일부가 더 이상 유효하지 않아요",
+      "translation": "선택한 블록 중 일부가 더 이상 유효하지 않습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.mass_placement.missing_items",
       "english": "Missing required items for mass placement",
-      "translation": "대량 설치에 필요한 아이템이 부족해요",
+      "translation": "대량 설치에 필요한 아이템이 부족합니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.mass_placement.placed",
       "english": "Placed %s nodes",
-      "translation": "노드 %s개를 설치했어요",
+      "translation": "노드 %s개를 설치했습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.mass_placement.failed",
       "english": "Could not place any nodes",
-      "translation": "노드를 설치하지 못했어요",
+      "translation": "노드를 설치하지 못했습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.mass_placement.cleared",
       "english": "Selection cleared",
-      "translation": "선택을 모두 해제했어요",
+      "translation": "선택을 모두 해제했습니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -1846,56 +1846,56 @@
     {
       "key": "tooltip.logisticsnetworks.filter.base.desc",
       "english": "Filters items/fluids by exact match (%s slots)",
-      "translation": "정확히 일치하는 아이템/유체를 걸러내요 (슬롯 %s개)",
+      "translation": "정확히 일치하는 아이템/유체를 걸러냅니다 (슬롯 %s개)",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "tooltip.logisticsnetworks.filter.amount.desc",
       "english": "Sets a transfer threshold",
-      "translation": "전송 기준값을 설정해요",
+      "translation": "전송 기준값을 설정합니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "tooltip.logisticsnetworks.filter.durability.desc",
       "english": "Filters by remaining durability",
-      "translation": "남은 내구도에 따라 걸러내요",
+      "translation": "남은 내구도에 따라 걸러냅니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "tooltip.logisticsnetworks.filter.tag.desc",
       "english": "Filters items/fluids by tag",
-      "translation": "태그로 아이템/유체를 걸러내요",
+      "translation": "태그로 아이템/유체를 걸러냅니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "tooltip.logisticsnetworks.filter.nbt.desc",
       "english": "Filters by NBT data",
-      "translation": "NBT 데이터로 걸러내요",
+      "translation": "NBT 데이터로 걸러냅니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "tooltip.logisticsnetworks.filter.mod.desc",
       "english": "Filters by source mod",
-      "translation": "자원을 제공하는 모드로 걸러내요",
+      "translation": "자원이 속한 모드를 기준으로 걸러냅니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "tooltip.logisticsnetworks.filter.slot.desc",
       "english": "Restricts source/target inventory slots",
-      "translation": "공급처/목적지의 보관함 슬롯을 제한해요",
+      "translation": "공급처/목적지의 인벤토리 슬롯을 제한합니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "tooltip.logisticsnetworks.filter.deprecated",
       "english": "Warning: This filter's function is moved to normal filters, they will be removed",
-      "translation": "경고: 이 필터의 기능은 일반 필터로 옮겨졌으며, 이 필터는 제거될 예정이에요",
+      "translation": "경고: 이 필터의 기능은 일반 필터로 옮겨졌으며, 이 필터는 제거될 예정입니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -1909,7 +1909,7 @@
     {
       "key": "tooltip.logisticsnetworks.filter.name.desc",
       "english": "Filters resource names with safe regex syntax",
-      "translation": "안전한 정규식 문법으로 자원 이름을 걸러내요",
+      "translation": "안전한 정규식 문법으로 자원 이름을 걸러냅니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -1951,7 +1951,7 @@
     {
       "key": "gui.logisticsnetworks.filter.name.invalid_regex",
       "english": "Invalid regex syntax!",
-      "translation": "잘못된 정규식 문법이에요!",
+      "translation": "잘못된 정규식 문법입니다!",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -2007,21 +2007,21 @@
     {
       "key": "tooltip.logisticsnetworks.upgrade.dimensional",
       "english": "Enables cross-dimension transfers",
-      "translation": "차원 간 전송을 활성화해요",
+      "translation": "차원 간 전송을 활성화합니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.compatibility_blacklist",
       "english": "This block is from an incompatible mod",
-      "translation": "호환되지 않는 모드의 블록이에요",
+      "translation": "호환되지 않는 모드의 블록입니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.blacklist",
       "english": "This block is blacklisted",
-      "translation": "차단 목록에 있는 블록이에요",
+      "translation": "차단 목록에 있는 블록입니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -2035,7 +2035,7 @@
     {
       "key": "tooltip.logisticsnetworks.mekanism_chemical_upgrade",
       "english": "Unlocks Chemical channel transfer",
-      "translation": "화학 물질 채널 전송을 활성화해요",
+      "translation": "화학 물질 채널 전송을 활성화합니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -2056,7 +2056,7 @@
     {
       "key": "tooltip.logisticsnetworks.ars_source_upgrade",
       "english": "Unlocks Source channel transfer",
-      "translation": "마나 채널 전송을 활성화해요",
+      "translation": "마나 채널 전송을 활성화합니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -2098,7 +2098,7 @@
     {
       "key": "config.jade.plugin_logisticsnetworks.logistics_node_entity",
       "english": "Logistics Node Entity",
-      "translation": "물류 노드 개체",
+      "translation": "물류 노드 엔티티",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -2147,7 +2147,7 @@
     {
       "key": "gui.logisticsnetworks.pattern_setter.applied",
       "english": "Applied!",
-      "translation": "적용했어요!",
+      "translation": "적용했습니다!",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -2182,14 +2182,14 @@
     {
       "key": "message.logisticsnetworks.wrench_hud.enabled",
       "english": "Wrench HUD enabled (press %s to hide)",
-      "translation": "렌치 HUD를 켰어요 (%s 키로 숨기기)",
+      "translation": "렌치 HUD를 켰습니다 (%s 키로 숨기기)",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.wrench_hud.disabled",
       "english": "Wrench HUD disabled (press %s to show)",
-      "translation": "렌치 HUD를 껐어요 (%s 키로 표시)",
+      "translation": "렌치 HUD를 껐습니다 (%s 키로 표시)",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -2294,7 +2294,7 @@
     {
       "key": "tooltip.logisticsnetworks.filter.deprecated.line2",
       "english": "Left-click a filter slot to open",
-      "translation": "필터 슬롯을 좌클릭하면 열려요",
+      "translation": "필터 슬롯을 좌클릭하면 열립니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -2315,14 +2315,14 @@
     {
       "key": "gui.logisticsnetworks.node.tip.mode.import",
       "english": "Pull items into this node's inventory",
-      "translation": "이 노드에 연결된 보관함으로 아이템을 받아요",
+      "translation": "이 노드에 연결된 인벤토리로 아이템을 받습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.node.tip.mode.export",
       "english": "Push items from this node's inventory",
-      "translation": "이 노드에 연결된 보관함에서 아이템을 보내요",
+      "translation": "이 노드에 연결된 인벤토리에서 아이템을 보냅니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -2336,7 +2336,7 @@
     {
       "key": "gui.logisticsnetworks.node.tip.side",
       "english": "Which face of the block to access",
-      "translation": "블록의 어느 면에 접근할지 정해요",
+      "translation": "블록의 어느 면에 접근할지 정합니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -2378,42 +2378,42 @@
     {
       "key": "gui.logisticsnetworks.node.tip.distribution.priority",
       "english": "Fill highest priority first",
-      "translation": "우선순위가 높은 목적지부터 채워요",
+      "translation": "우선순위가 높은 목적지부터 채웁니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.node.tip.distribution.nearest_first",
       "english": "Fill closest target first",
-      "translation": "가장 가까운 목적지부터 채워요",
+      "translation": "가장 가까운 목적지부터 채웁니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.node.tip.distribution.farthest_first",
       "english": "Fill furthest target first",
-      "translation": "가장 먼 목적지부터 채워요",
+      "translation": "가장 먼 목적지부터 채웁니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.node.tip.distribution.round_robin",
       "english": "Cycle through targets evenly",
-      "translation": "목적지를 고르게 순환해요",
+      "translation": "목적지를 돌아가며 고르게 분배합니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.node.tip.distribution.random",
       "english": "Pick a random target each tick",
-      "translation": "매 틱 무작위 목적지를 선택해요",
+      "translation": "매 틱 무작위 목적지를 고릅니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.node.tip.priority",
       "english": "Higher priority channels run first",
-      "translation": "우선순위가 높은 채널부터 작동해요",
+      "translation": "우선순위가 높은 채널부터 작동합니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -2455,7 +2455,7 @@
     {
       "key": "advancement.logisticsnetworks.root.description",
       "english": "Hold 'G' over items for guide",
-      "translation": "아이템 위에서 'G' 키를 길게 누르면 가이드가 열려요",
+      "translation": "아이템에 커서를 올리고 'G' 키를 길게 눌러 가이드를 확인하세요",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -2707,7 +2707,7 @@
     {
       "key": "gui.logisticsnetworks.config.no_permission",
       "english": "You do not have permission to change this setting",
-      "translation": "이 설정을 변경할 권한이 없어요",
+      "translation": "이 설정을 변경할 권한이 없습니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -2735,14 +2735,14 @@
     {
       "key": "message.logisticsnetworks.ae2.linked",
       "english": "Linked wrench to ME Network at [%s, %s, %s]",
-      "translation": "%s, %s, %s 좌표의 ME 네트워크에 렌치를 연결했어요",
+      "translation": "%s, %s, %s 좌표의 ME 네트워크에 렌치를 연결했습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.ae2.unlinked",
       "english": "Unlinked wrench from ME Network",
-      "translation": "ME 네트워크에서 렌치 연결을 해제했어요",
+      "translation": "ME 네트워크에서 렌치 연결을 해제했습니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -2868,7 +2868,7 @@
     {
       "key": "gui.logisticsnetworks.node.filter.unfilterable",
       "english": "This channel type can't be filtered",
-      "translation": "이 채널 유형에는 필터를 사용할 수 없어요",
+      "translation": "이 채널 유형에는 필터를 사용할 수 없습니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -2903,7 +2903,7 @@
     {
       "key": "gui.logisticsnetworks.node.filter.add.done",
       "english": "Item added to filter",
-      "translation": "필터에 아이템을 추가했어요",
+      "translation": "필터에 아이템을 추가했습니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -2987,7 +2987,7 @@
     {
       "key": "gui.logisticsnetworks.filter.paste.empty",
       "english": "Paste filter (clipboard empty)",
-      "translation": "필터 붙여넣기 (클립보드가 비어 있어요)",
+      "translation": "필터 붙여넣기 (클립보드가 비어 있음)",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -3008,91 +3008,91 @@
     {
       "key": "message.logisticsnetworks.filter.copy.success",
       "english": "Filter copied",
-      "translation": "필터를 복사했어요",
+      "translation": "필터를 복사했습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.filter.copy.empty",
       "english": "Nothing to copy",
-      "translation": "복사할 내용이 없어요",
+      "translation": "복사할 내용이 없습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.filter.paste.success",
       "english": "Filter pasted",
-      "translation": "필터를 붙여넣었어요",
+      "translation": "필터를 붙여넣었습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.filter.paste.partial",
       "english": "Filter pasted: %s/%s slots copied",
-      "translation": "필터를 붙여넣었어요: 슬롯 %s/%s개 복사",
+      "translation": "필터를 붙여넣었습니다: 슬롯 %s/%s개 복사",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.filter.paste.empty",
       "english": "Filter clipboard is empty",
-      "translation": "필터 클립보드가 비어 있어요",
+      "translation": "필터 클립보드가 비어 있습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.filter.paste.incompatible",
       "english": "Clipboard does not match this filter type",
-      "translation": "클립보드 내용이 이 필터 유형과 맞지 않아요",
+      "translation": "클립보드 내용이 이 필터 유형과 맞지 않습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.filter.scan_storage.success",
       "english": "Added %s entries from attached storage",
-      "translation": "연결된 저장소에서 항목 %s개를 추가했어요",
+      "translation": "연결된 저장소에서 항목 %s개를 추가했습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.filter.scan_storage.full",
       "english": "Added %s entries; the filter is full",
-      "translation": "항목 %s개를 추가했어요. 필터가 가득 찼어요",
+      "translation": "항목 %s개를 추가했습니다. 필터가 가득 찼습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.filter.scan_storage.no_new_entries",
       "english": "No new contents found in attached storage",
-      "translation": "연결된 저장소에서 새 내용물을 찾지 못했어요",
+      "translation": "연결된 저장소에서 새 내용물을 찾지 못했습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.filter.scan_storage.unavailable",
       "english": "No compatible attached storage found",
-      "translation": "호환되는 연결된 저장소를 찾지 못했어요",
+      "translation": "호환되는 연결된 저장소를 찾지 못했습니다",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.filter.regex.invalid",
       "english": "Regex was not saved: invalid syntax",
-      "translation": "정규식을 저장하지 못했어요: 잘못된 문법",
+      "translation": "정규식을 저장하지 못했습니다: 잘못된 문법",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.filter.regex.unsupported",
       "english": "Regex was not saved: unsupported syntax",
-      "translation": "정규식을 저장하지 못했어요: 지원하지 않는 문법",
+      "translation": "정규식을 저장하지 못했습니다: 지원하지 않는 문법",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.filter.regex.too_long",
       "english": "Regex was not saved: maximum length is 128 characters",
-      "translation": "정규식을 저장하지 못했어요: 최대 길이는 128자예요",
+      "translation": "정규식을 저장하지 못했습니다: 최대 길이는 128자입니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -3120,14 +3120,14 @@
     {
       "key": "gui.logisticsnetworks.filter.name.unsafe_regex",
       "english": "Unsupported regex syntax!",
-      "translation": "지원하지 않는 정규식 문법이에요!",
+      "translation": "지원하지 않는 정규식 문법입니다!",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "gui.logisticsnetworks.filter.name.too_long",
       "english": "Regex exceeds 128 characters!",
-      "translation": "정규식이 128자를 초과해요!",
+      "translation": "정규식이 128자를 초과합니다!",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -3141,7 +3141,7 @@
     {
       "key": "gui.logisticsnetworks.filter.detail.nbt.strict.on",
       "english": "Strict NBT: exact item data required",
-      "translation": "엄격한 NBT: 아이템 데이터가 정확히 일치해야 해요",
+      "translation": "엄격한 NBT: 아이템 데이터가 정확히 일치해야 합니다",
       "reviewed": true,
       "status": "new_translation"
     },
@@ -3169,14 +3169,14 @@
     {
       "key": "message.logisticsnetworks.slot_numbers.enabled",
       "english": "Slot numbers shown (press %s to hide)",
-      "translation": "슬롯 번호를 표시해요 (%s 키로 숨기기)",
+      "translation": "슬롯 번호를 표시합니다 (%s 키로 숨기기)",
       "reviewed": true,
       "status": "new_translation"
     },
     {
       "key": "message.logisticsnetworks.slot_numbers.disabled",
       "english": "Slot numbers hidden (press %s to show)",
-      "translation": "슬롯 번호를 숨겨요 (%s 키로 표시)",
+      "translation": "슬롯 번호를 숨깁니다 (%s 키로 표시)",
       "reviewed": true,
       "status": "new_translation"
     }

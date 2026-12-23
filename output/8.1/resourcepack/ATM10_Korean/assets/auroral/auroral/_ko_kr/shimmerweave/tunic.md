@@ -13,7 +13,7 @@ navigation:
 <Column alignItems="center" fullWidth={true}>
   <ItemImage id="shimmerweave_tunic" scale="2" />
 
-  불길에 맞서는 마법 흉갑이에요. 착용자의 불을 자동으로 끄고 화염 피해를 막아 줘요.
+  불길을 도리어 잠재우는 마법 흉갑입니다. 착용자의 몸에 붙은 불을 저절로 끄고 화염 피해를 거뜬히 막아 냅니다.
 </Column>
 
 <ItemImage id="minecraft:air" scale="0.25"/>
@@ -34,9 +34,9 @@ navigation:
   ### <Color id="aqua">즉각적인 화염 보호</Color>
 </Row>
 
-* 착용자에게 불이 붙으면 자동으로 꺼요.
-* 착용 중에는 화염 피해를 받지 않아요.
-* 용암, 불 블록, 블레이즈 공격 등 모든 불의 원인에 작동해요.
+* 착용자에게 불이 붙으면 자동으로 끕니다.
+* 착용 중에는 화염 피해를 받지 않습니다.
+* 용암, 불 블록, 블레이즈 공격 등 모든 불에 효과가 있습니다.
 
 <ItemImage id="minecraft:air" scale="0.25"/>
 ***
@@ -45,7 +45,7 @@ navigation:
   ## <Color id="gold">냉각 오라</Color>
 </Column>
 
-오로라를 주입한 직물이 열기를 막아 주므로 다음 상황에서 튜닉이 큰 도움이 돼요:
+오로라의 힘이 깃든 직물이 열기를 밀어내므로, 튜닉은 다음과 같은 때에 큰 힘이 됩니다:
 
 * 네더 탐험
 * 블레이즈와의 전투
@@ -58,6 +58,6 @@ navigation:
   ## <Color id="gold">도움말</Color>
 </Column>
 
-* 안전한 네더 여행에 유용해요.
-* 닿은 용암을 흑요석으로 바꾸는 <ItemLink id="shimmerweave_skates" />와 잘 어울려요.
-* 화염 보호는 상시 효과라 따로 활성화할 필요가 없어요.
+* 네더를 안전하게 다니려면 꼭 필요합니다.
+* 닿은 용암을 흑요석으로 바꾸는 <ItemLink id="shimmerweave_skates" />와 궁합이 좋습니다.
+* 화염 보호는 항상 적용되므로 따로 켤 필요가 없습니다.
