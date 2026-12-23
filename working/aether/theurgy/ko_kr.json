@@ -1,7 +1,7 @@
 {
   "item.theurgy.alchemical_sulfur_skyroot": "연금술 유황 %s",
   "item.theurgy.alchemical_sulfur_skyroot.source": "스카이루트",
-  "item.theurgy.alchemical_sulfur_skyroot.tooltip": "%s %s %s에서 만든 연금술 유황입니다.",
-  "item.theurgy.alchemical_sulfur_skyroot.tooltip.extended": "유황은 물체의 '개념' 또는 '영혼'을 나타냅니다.",
-  "item.theurgy.alchemical_sulfur_skyroot.tooltip.usage": "유황은 스파지릭스 공정에 사용되는 핵심 원소입니다.\n\n§o힌트: 광석이나 주괴처럼 같은 재료의 서로 다른 상태로 만든 유황은 서로 바꿔 쓸 수 있습니다.§r"
+  "item.theurgy.alchemical_sulfur_skyroot.tooltip": "원료가 %s %s %s인 연금술 유황입니다.",
+  "item.theurgy.alchemical_sulfur_skyroot.tooltip.extended": "유황은 사물의 \"관념\" 또는 \"영혼\"을 나타냅니다.",
+  "item.theurgy.alchemical_sulfur_skyroot.tooltip.usage": "유황은 스파기리아 공정의 핵심 원소입니다.\n\n§o힌트: 같은 재료라면 광석이나 주괴처럼 상태가 달라도 거기서 얻은 유황은 서로 바꿔 쓸 수 있습니다.§r"
 }

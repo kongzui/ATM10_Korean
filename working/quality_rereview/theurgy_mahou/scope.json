@@ -1,0 +1,26 @@
+{
+  "family": "Theurgy·Mahou Tsukai",
+  "rank": 32,
+  "status": "completed",
+  "baseline_commit": "338f448e",
+  "quest_files": [
+    "chapters/theurgy.snbt",
+    "chapters/mahou_tsukai.snbt"
+  ],
+  "language_namespaces": [
+    "theurgy",
+    "mahoutsukai"
+  ],
+  "language_sources": {
+    "theurgy": [
+      "working/theurgy/theurgy/ko_kr.json",
+      "working/ae2/compat/theurgy/ko_kr.json",
+      "working/aether/theurgy/ko_kr.json"
+    ],
+    "mahoutsukai": [
+      "working/mahou_tsukai/mahoutsukai/ko_kr.json",
+      "working/missing_translation/lang/mahoutsukai.json"
+    ]
+  },
+  "kubejs_files": []
+}

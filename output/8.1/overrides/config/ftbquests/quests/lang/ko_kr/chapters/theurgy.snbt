@@ -1,134 +1,134 @@
 {
 	quest.02593CD4B4AE814C.quest_desc: [
-			"&b소금&r는 &eAl화학적 황&r를 배양하는 데 중요합니다! \\n\\n&b소금&r를 얻으려면 일부 아이템을 요리해야 합니다. 하지만 아이템마다 다른 &b소금&r가 만들어집니다. &b소금&r는 등급이 다르며 희귀할수록 등급이 높아집니다. \\n\\n&b소금&r를 요리하려면 아이템을 오븐에 넣고 열원을 사용하여 가열해야 합니다. 그런 다음 오븐에서 &b소금&r를 꺼내세요!"
-			"{image:atm:textures/questpics/theurgy/theurgy_oven.png 너비:100 높이:100 정렬:중앙}"
+			"&b소금&r은 &e연금술 유황&r을 배양할 때 꼭 필요합니다! \\n\\n&b소금&r을 얻으려면 아이템을 구워야 합니다. 아이템마다 나오는 &b소금&r이 다르죠. &b소금&r에는 등급이 있고, 희귀할수록 등급이 높아집니다. \\n\\n&b소금&r을 구워 내려면 아이템을 오븐에 넣고 열원으로 가열하세요. 그런 다음 오븐에서 &b소금&r을 꺼내면 됩니다!"
+			"{image:atm:textures/questpics/theurgy/theurgy_oven.png width:100 height:100 align:center}"
 		]
-	quest.02593CD4B4AE814C.title: "담수화 플랜트"
-	quest.0460DDEEFDEB0AAF.quest_desc: ["점술 막대는 특정 아이템을 찾기 위해 영혼과 접촉하는 데 사용하는 도구입니다. \\n\\n먼저 Shift 막대로 우클릭하거나 &e연금술 유황&r로 막대를 제작하여 블록이나 아이템을 선택해야 합니다!\\n\\n막대를 잡고 우클릭하면 선택된 아이템을 찾을 수 있습니다. 소리가 나고 블록이나 아이템이 얼마나 가까이 있는지에 따라 막대에 불이 들어옵니다. \\n\\n충분히 가까이 있으면 아이템으로 가는 길을 보여주는 구체가 나타날 수 있습니다."]
+	quest.02593CD4B4AE814C.title: "담수화 시설"
+	quest.0460DDEEFDEB0AAF.quest_desc: ["점술 막대는 영혼과 교신해 특정 아이템을 찾는 도구입니다. \\n\\n먼저 막대로 블록을 Shift 우클릭하거나, &e연금술 유황&r으로 막대를 제작해 찾을 블록이나 아이템을 정해야 합니다!\\n\\n막대를 들고 우클릭을 길게 누르면 지정한 것을 찾습니다. 소리가 나고, 블록이나 아이템이 얼마나 가까운지에 따라 막대에 불이 들어옵니다. \\n\\n충분히 가까우면 찾는 곳까지 길을 안내하는 구체가 나타나기도 합니다."]
 	quest.0460DDEEFDEB0AAF.title: "점술 막대"
-	quest.0542FE108089A0A2.quest_desc: ["&l&6Theurgy&r는 마법을 연금술에 사용하는 기술입니다! 또는 우리의 의미에서는 기계와 아이템을 사용하여 더 많거나 다른 아이템을 만드는 것입니다! \\n\\n&l&6Theurgy&r에 필요한 많은 기계에는 구리가 필요하므로 거기서 시작하세요!"]
-	quest.0542FE108089A0A2.title: "&l&6치료"
+	quest.0542FE108089A0A2.quest_desc: ["&l&6Theurgy&r는 마법으로 연금술을 하는 기술입니다! 여기서는 기계와 아이템으로 아이템을 더 많이 만들거나 다른 아이템으로 바꾸는 것을 말하죠! \\n\\n&l&6Theurgy&r에 필요한 기계는 구리가 들어가는 것이 많으니 구리부터 시작하세요!"]
+	quest.0542FE108089A0A2.title: "&l&6Theurgy"
 	quest.06AD25DB96F3A1CC.quest_desc: [
-			"온도계처럼 &c수은&r를 잡아줍니다! \\n\\n&c수은 수정&r 또는 &c조각&r 중 하나에 &c수은&r가 들어 있습니다."
-			"{image:atm:textures/questpics/theurgy/theurgy_vessel_1.png 너비:100 높이:125 정렬:중앙}"
+			"온도계처럼 &c수은&r을 담아 두죠! \\n\\n&c수은 결정&r이든 &c수은 조각&r이든 &c수은&r을 담습니다."
+			"{image:atm:textures/questpics/theurgy/theurgy_vessel_1.png width:100 height:125 align:center}"
 		]
-	quest.06AD25DB96F3A1CC.title: "&c머큐리&r 선박"
-	quest.0830195863384CF0.quest_desc: ["&b지층&r는 돌, 모래 또는 흑요석과 같은 일반 블록으로 제작된 최초이자 가장 기본적인 블록입니다. \\n\\n5개의 &b스트라타 소금&r를 사용하여 &b미네랄 소금&r를 제작할 수 있습니다."]
-	quest.0830195863384CF0.title: "&b스트라타 솔트"
-	quest.0854AD352218E1C3.quest_desc: ["이 모든 힘을 가지고 있지만 난방 장치가 없는 것이 싫지 않습니까? \\n\\n이제 열 플럭스 방출기로 이를 변경할 수 있습니다! Shift 우클릭하면 기계에 바인딩됩니다. 그런 다음 내려놓고 전원을 공급하여 열을 보냅니다. \\n\\n여러 기계에 설정할 수 없습니다!"]
+	quest.06AD25DB96F3A1CC.title: "배양기 &c수은&r 용기"
+	quest.0830195863384CF0.quest_desc: ["&b지층&r 소금은 가장 먼저 만드는 가장 기본적인 소금으로, 돌, 모래, 흑요석 같은 평범한 블록으로 만듭니다. \\n\\n&b지층 소금&r 5개로 &b광물 소금&r을 만들 수 있습니다."]
+	quest.0830195863384CF0.title: "&b지층 소금"
+	quest.0854AD352218E1C3.quest_desc: ["힘은 넘치는데 난방이 없어서 답답하지 않나요? \\n\\n이제 열 플럭스 방출기로 해결하세요! 방출기를 들고 기계를 Shift 우클릭하면 연결됩니다. 그런 다음 내려놓고 전력을 공급하면 열을 보냅니다. \\n\\n여러 기계에 동시에 연결할 수는 없습니다!"]
 	quest.0854AD352218E1C3.quest_subtitle: "어떻게?"
-	quest.0854AD352218E1C3.title: "무선 열"
+	quest.0854AD352218E1C3.title: "무선 가열"
 	quest.0EADCEA9AB001FC7.quest_desc: [
-			"매우 간단한 열원. 기계 아래에 놓고 용광로 연료(석탄, 통나무, 말린 다시마 블록)를 공급합니다."
-			"{image:atm:textures/questpics/theurgy/theurgy_brazier.png 너비:100 높이:100 정렬:중앙}"
+			"아주 간단한 열원입니다. 기계 아래에 놓고 화로 연료(석탄, 원목, 말린 켈프 블록)를 넣어 주세요."
+			"{image:atm:textures/questpics/theurgy/theurgy_brazier.png width:100 height:100 align:center}"
 		]
-	quest.0EADCEA9AB001FC7.title: "열과 같은 용광로"
+	quest.0EADCEA9AB001FC7.title: "화로 같은 열"
 	quest.0F7BB4ECCA5C082C.quest_desc: [
-			"여기에 &e연금술 유황&r를 넣을 곳입니다. \\n\\n&e연금술 유황&r에 있는 모든 아이템은 인큐베이션에서 해당 아이템으로 다시 전환됩니다!"
-			"{image:atm:textures/questpics/theurgy/theurgy_vessel_3.png 너비:100 높이:125 정렬:중앙}"
+			"&e연금술 유황&r을 넣는 곳입니다. \\n\\n&e연금술 유황&r에 담긴 아이템은 배양을 거치면 그 아이템으로 다시 돌아옵니다!"
+			"{image:atm:textures/questpics/theurgy/theurgy_vessel_3.png width:100 height:125 align:center}"
 		]
-	quest.0F7BB4ECCA5C082C.title: "&e황&r 용기"
+	quest.0F7BB4ECCA5C082C.title: "배양기 &e유황&r 용기"
 	quest.161E7D934A21F849.quest_desc: [
-			"재구성은 하나의 &e연금술 유황&r를 다른 것으로 바꾸거나 &3연금술 초석&r를 사용하여 더 많은 것으로 바꾸는 것입니다! \\n\\n첫 번째 단계는 소스 받침대입니다. 여기에는 다른 것으로 변경하려는 &e유황&r를 넣는 곳이 있습니다."
-			"{image:atm:textures/questpics/theurgy/theurgy_reform_1.png 너비:100 높이:100 정렬:중앙}"
+			"재구성은 &e연금술 유황&r을 다른 유황으로 바꾸거나, &3연금술 초석&r으로 더 많이 만드는 작업입니다! \\n\\n첫 단계는 재구성 원료 받침대입니다. 다른 것으로 바꿀 &e유황&r을 여기에 놓으세요."
+			"{image:atm:textures/questpics/theurgy/theurgy_reform_1.png width:100 height:100 align:center}"
 		]
-	quest.161E7D934A21F849.title: "1단계: 소스 받침대"
-	quest.16B88F46021E956D.quest_desc: ["&l&6Theurgy&r에는 기계가 있으므로 당연히 물류가 필요합니다!\\n\\n(물류에 대해 자세히 알아보려면 기본 물류 페이지를 확인하세요).\\n\\n&c수은&r를 사용하면 다음을 사용하여 아이템과 유체를 한 곳에서 다른 곳으로 이동할 수 있습니다. &c머큐리 와이어&r 및 기타 아이템! 와이어는 실제로 아이템을 이동시키는 것입니다."]
-	quest.16B88F46021E956D.title: "&c수은&r를 사용한 물류"
-	quest.19A2016B54C6FA34.quest_desc: ["&l&6Theurgy&r의 일부 기계를 시작하려면 열이 필요합니다! &l&6Theurgy&r는 기계가 열을 얻는 방식에 대해 매우 질투심을 갖고 있으며, 이 두 기계를 열원으로만 사용할 수 있습니다. \\n\\n(열을 사용하는 기계는 액화 가마솥, 하소 오븐, &c수은&r 증류기 및 배양기입니다.)"]
-	quest.19A2016B54C6FA34.quest_subtitle: "너 정말 섹시해!"
-	quest.19A2016B54C6FA34.title: "너 정말 섹시해!"
+	quest.161E7D934A21F849.title: "1단계: 재구성 원료 받침대"
+	quest.16B88F46021E956D.quest_desc: ["&l&6Theurgy&r에도 기계가 있으니 당연히 물류가 필요하죠!\\n\\n(물류를 더 알아보려면 기본 물류 페이지를 확인하세요.)\\n\\n&c수은&r을 쓰면 &c수은 구리선&r과 여러 아이템으로 아이템과 유체를 옮길 수 있습니다! 실제로 아이템을 옮기는 것은 전선입니다."]
+	quest.16B88F46021E956D.title: "&c수은&r 물류"
+	quest.19A2016B54C6FA34.quest_desc: ["&l&6Theurgy&r의 몇몇 기계는 열이 있어야 작동합니다! 그런데 &l&6Theurgy&r는 열을 받는 방식에 유난히 까다로워서, 이 두 가지만 열원으로 쓸 수 있습니다. \\n\\n(열을 쓰는 기계는 액화 가마솥, 하소 오븐, &c수은&r 증류기, 배양기입니다.)"]
+	quest.19A2016B54C6FA34.quest_subtitle: "이야, 정말 핫하시네요!"
+	quest.19A2016B54C6FA34.title: "이야, 정말 핫하시네요!"
 	quest.1A46A97A00A31C03.quest_desc: [
-			"두 번째 단계는 대상 받침대입니다. 여기에 첫 번째로 만들고 싶은 &e유황&r를 넣는 곳이 있습니다. \\n\\n또는 &3연금술 초석&r를 넣는 곳에도 있습니다."
-			"{image:atm:textures/questpics/theurgy/theurgy_reform_2.png 너비:100 높이:100 정렬:중앙}"
+			"두 번째 단계는 재구성 대상 받침대입니다. 첫 번째로 넣은 것을 바꿔 만들 &e유황&r을 여기에 놓습니다. \\n\\n&3연금술 초석&r을 놓는 곳도 여기입니다."
+			"{image:atm:textures/questpics/theurgy/theurgy_reform_2.png width:100 height:100 align:center}"
 		]
-	quest.1A46A97A00A31C03.title: "2단계: 대상 받침대"
+	quest.1A46A97A00A31C03.title: "2단계: 재구성 대상 받침대"
 	quest.1C829609915E0012.quest_desc: [
-			"&c수은&r를 넣고 \\n전원을 끕니다. \\n\\nMF는 &c수은&r 플럭스를 의미합니다. 금속 얼굴이나 누군가에게 전화하는 저속한 문구가 아닙니다!"
-			"{image:atm:textures/questpics/theurgy/theurgy_mercuryflux.png 너비:100 높이:100 정렬:중심}"
+			"&c수은&r을 넣으면 \\n전력이 나옵니다. \\n\\nMF는 &c수은&r 플럭스를 뜻합니다. 메탈 페이스도, 누군가를 부르는 험한 말도 아니에요!"
+			"{image:atm:textures/questpics/theurgy/theurgy_mercuryflux.png width:100 height:100 align:center}"
 		]
-	quest.1C829609915E0012.title: "&c수은로 전력 공급"
+	quest.1C829609915E0012.title: "&c수은으로 전력 만들기"
 	quest.20C3AADEE2D4800D.quest_desc: [
-			"&c수은&r를 사용하여 유체를 한 탱크에서 다른 탱크로 이동할 수도 있습니다. \\n\\n싱크대처럼 유체를 채취할 위치에 유체 추출기를 부착하세요. 그런 다음 &d염화 암모늄&r 어큐뮬레이터처럼 유체를 넣을 위치에 유체 삽입기를 놓습니다. 둘 다 전선으로 연결하면 움직여야 합니다!"
-			"{image:atm:textures/questpics/theurgy/theurgy_fluid.png 너비:200 높이:75 정렬:중심}"
+			"&c수은&r으로 탱크에서 탱크로 유체도 옮길 수 있습니다. \\n\\n싱크대처럼 유체를 가져올 곳에 수은 유체 추출기를 붙이세요. 그리고 &d염화 암모늄&r 농축기처럼 유체를 보낼 곳에 수은 유체 삽입기를 붙이세요. 둘을 전선으로 이으면 유체가 옮겨질 거예요!"
+			"{image:atm:textures/questpics/theurgy/theurgy_fluid.png width:200 height:75 align:center}"
 		]
 	quest.20C3AADEE2D4800D.title: "유체 이동"
-	quest.26B462F2F41A77C7.quest_desc: ["대자연이 주신 모든 선물은... 오븐에서 무자비하게 태워져 &b소금&r만 남게 됩니다! \\n\\n통나무, 나뭇잎, 작물은 &b식물 소금&r로 구워질 수 있습니다."]
+	quest.26B462F2F41A77C7.quest_desc: ["대자연이 준 모든 선물은... 오븐에서 무자비하게 태워 &b소금&r만 남길 수 있습니다! \\n\\n원목, 나뭇잎, 작물을 구우면 &b식물 소금&r이 됩니다."]
 	quest.26B462F2F41A77C7.title: "&b식물 소금"
 	quest.285B3FB38B12F8CA.quest_desc: [
-			"&d염화 암모늄&r를 만들려면 이 두 블록이 필요합니다(멀티 블록이라고 부르는 것처럼 느껴지지만 2블록을 멀티 블록으로 간주하지 않습니다). 바닥에 &d염화 암모늄 &r 탱크가 있고 그 위에 &d염화 암모늄 어큐뮬레이터&r가 있습니다. \\n\\n&d염화 암모늄 축압기&r는 ​​&9물&r와 &d수정&r가 갈 곳입니다. &9물&r 10,000mb 또는 버킷 10개와 &d염화 암모늄 결정&r 스택을 담을 수 있습니다. 탱크는 생성된 &d염화 암모늄&r를 보유하며 2,000mb 또는 2개의 버킷을 보유할 수 있습니다."
-			"{image:atm:textures/questpics/theurgy/theurgy_sal_front.png 너비:100 높이:200 정렬:중앙}"
+			"&d염화 암모늄&r을 만들려면 블록 두 개가 필요합니다(멀티블록이라고 부를까 했지만, 블록 2개는 멀티블록이라고 하기 어렵죠). 아래에 &d염화 암모늄&r 탱크를 놓고 그 위에 &d염화 암모늄 농축기&r를 올리세요. \\n\\n&d염화 암모늄 농축기&r에는 &9물&r과 &d결정&r을 넣습니다. &9물&r 10,000mb(양동이 10개)와 &d염화 암모늄 결정&r 한 스택까지 담을 수 있습니다. 만들어진 &d염화 암모늄&r은 탱크에 모이며, 탱크 용량은 2,000mb(양동이 2개)입니다."
+			"{image:atm:textures/questpics/theurgy/theurgy_sal_front.png width:100 height:200 align:center}"
 		]
-	quest.285B3FB38B12F8CA.title: "&d염화 암모늄 제조"
+	quest.285B3FB38B12F8CA.title: "&d염화 암모늄 만들기"
 	quest.2B29E9AB9447E1C6.quest_desc: [
-			"이제 이것은 멀티블록 머신입니다! \\n\\n&e연금술 유황&r에서 아이템을 되찾으려면 아이템을 인큐베이션해야 합니다. 이를 위해서는 3개의 용기가 모두 인접해 있는 배양기가 필요합니다. 아래쪽 절반에 닿기만 하면 순서는 중요하지 않습니다. \\n\\n용기의 모든 아이템과 가열이 완료되면 아이템 인큐베이션이 시작됩니다! 연기 입자가 나오면 작동하는 것을 알 수 있습니다."
-			"{image:atm:textures/questpics/theurgy/theurgy_incubator.png 너비:200 높이:200 정렬:중앙}"
+			"이건 멀티블록 기계입니다! \\n\\n&e연금술 유황&r에서 아이템을 되찾으려면 배양해야 합니다. 배양기 주위에 용기 3개를 모두 붙여 놓으세요. 아래쪽 절반에 닿아 있기만 하면 순서는 상관없습니다. \\n\\n용기에 재료를 모두 채우고 열을 주면 배양을 시작합니다! 연기 입자가 나오면 작동 중이라는 뜻입니다."
+			"{image:atm:textures/questpics/theurgy/theurgy_incubator.png width:200 height:200 align:center}"
 		]
-	quest.2F0D6267569F740B.quest_desc: ["일반 재료는 풍부보다 한 단계 더 높고 희귀합니다. 이들은 대부분 주괴이며 엔더 진주나 토끼 가죽과 같은 희귀한 몹 드롭입니다. \\n\\n다시 태그에서 전체 목록을 볼 수 있습니다."]
+	quest.2F0D6267569F740B.quest_desc: ["일반 재료는 풍부한 재료보다 한 단계 높고 더 희귀합니다. 대부분 주괴와, 엔더 진주나 토끼 가죽처럼 더 귀한 몹 전리품입니다. \\n\\n전체 목록은 이번에도 태그에서 확인할 수 있습니다."]
 	quest.36926B5EBFF6E55A.quest_desc: [
-			"&c수은&r는 &l&6Theurgy&r의 가장 중요한 재료 중 하나입니다! \\n\\n이를 얻으려면 &c수은&r 증류기에서 일부를 증류해야 합니다. 증류기에 아이템을 넣고 가열하세요! \\n\\n일부 아이템은 1개의 &c수은&r에 10개의 스톤이 필요한 스톤에 비해 1개의 다이아몬드에 10개의 &c수은&r를 제공하는 다이아몬드와 같이 더 많은 &c수은&r를 제공합니다."
-			"{image:atm:textures/questpics/theurgy/theurgy_distiller.png 너비:100 높이:150 정렬:중앙}"
+			"&c수은&r은 &l&6Theurgy&r에서 가장 중요한 재료 중 하나입니다! \\n\\n얻으려면 &c수은&r 증류기로 증류해야 합니다. 증류기에 아이템을 넣고 열을 주세요! \\n\\n&c수은&r이 더 많이 나오는 아이템도 있습니다. 다이아몬드는 1개에서 &c수은&r 10개가 나오지만, 돌은 10개를 넣어야 &c수은&r 1개가 나옵니다."
+			"{image:atm:textures/questpics/theurgy/theurgy_distiller.png width:100 height:150 align:center}"
 		]
 	quest.36926B5EBFF6E55A.title: "&c수은 만들기"
-	quest.393DA9C9D808A851.quest_desc: ["&l&6Theurgy의&r 렌치는 &c수은&r 지팡이입니다. Shift 및 스크롤을 사용하여 모드를 변경할 수 있습니다. \\n\\n기본적으로 전선 전송을 중지하려면 활성화/비활성화할 수 있습니다. \\n\\n아이템이 추출되거나 삽입되는 위치를 변경할 수 있습니다. \\n\\n그리고 주파수 채널을 변경할 수도 있습니다!"]
-	quest.393DA9C9D808A851.quest_subtitle: "마법모드인줄 알았는데..."
-	quest.393DA9C9D808A851.title: "물론 렌치도 있어요"
-	quest.3B6F723B03C4BF55.quest_desc: ["소화(매우 조악한 가공 형태)는 &3연금술 초석s&r를 다른 형태로 변경하는 방법입니다. \\n\\n먼저 금, &b연금술 소금&r 및 &9물&r를 소화조에 넣고 우클릭하여 발효조처럼 닫으면 정제된 금이 필요합니다. \\n\\n그런 다음 &3연금술 초석&r 중 4개를 정제된 금 및 &d염화 암모늄&r와 결합하여 더 높은 등급을 얻거나 그 반대로 더 낮은 등급을 얻을 수 있습니다."]
+	quest.393DA9C9D808A851.quest_desc: ["&l&6Theurgy&r의 렌치는 &c수은&r 지팡이입니다. Shift를 누른 채 스크롤하면 모드가 바뀝니다. \\n\\n활성화/비활성화로 전선의 전송을 멈출 수 있습니다. \\n\\n아이템을 추출하거나 삽입하는 면을 바꿀 수 있습니다. \\n\\n주파수 채널도 바꿀 수 있습니다!"]
+	quest.393DA9C9D808A851.quest_subtitle: "마법 모드인 줄 알았는데..."
+	quest.393DA9C9D808A851.title: "역시 렌치는 있죠"
+	quest.3B6F723B03C4BF55.quest_desc: ["소화(아주 원시적인 가공 방식이죠)는 &3연금술 초석&r을 다른 형태로 바꾸는 방법입니다. \\n\\n먼저 정제된 금이 필요합니다. 금, &b연금술 소금&r, &9물&r을 소화조에 넣고 발효조처럼 Shift 우클릭해 닫으면 만들어집니다. \\n\\n그런 다음 같은 &3연금술 초석&r 4개를 정제된 금, &d염화 암모늄&r과 결합하면 더 높은 등급이 되고, 거꾸로 하면 더 낮은 등급이 됩니다."]
 	quest.3B6F723B03C4BF55.title: "소화조"
-	quest.3C5734448FEC128B.quest_desc: ["가장 저렴한 점술 막대, 유리 점술 막대. \\n\\n돌 곡괭이로 채굴할 수 있는 모든 광석을 찾을 수 있습니다. 그래서 구리, 석탄, 철. 더 높은 것은 없습니다."]
+	quest.3C5734448FEC128B.quest_desc: ["가장 저렴한 점술 막대인 유리 점술 막대입니다. \\n\\n돌 곡괭이로 캘 수 있는 광석은 모두 찾을 수 있습니다. 구리, 석탄, 철까지이고 그 위는 찾지 못합니다."]
 	quest.3EB63AF53E70C931.quest_desc: [
-			"재구성에는 수은 플럭스가 필요합니다! 설정하려면 황산 방출기가 있는 받침대 3개를 모두 Shift 우클릭하여 설정해야 합니다. 그런 다음 이미터를 내려놓고 전원을 공급하십시오.\\n\\n그 후에는 재구성 준비가 완료되어야 합니다!"
-			"{image:atm:textures/questpics/theurgy/theurgy_reform_setup.png 너비:200 높이:50 정렬:중앙}"
+			"재구성에는 수은 플럭스가 필요합니다! 유황 플럭스 방출기를 들고 받침대 3개를 모두 Shift 우클릭해 지정하세요. 그런 다음 방출기를 놓고 전력을 공급하세요.\\n\\n이제 재구성할 준비가 끝났습니다!"
+			"{image:atm:textures/questpics/theurgy/theurgy_reform_setup.png width:200 height:50 align:center}"
 		]
-	quest.3EB63AF53E70C931.title: "4단계: 전원 공급"
-	quest.41ABC09C798CA8BE.quest_desc: ["이 퀘스트는 AllTheMods 모드팩에 사용하기 위해 &6AllTheMods Staff&r 또는 &2커뮤니티 기여자 &r가 작성했습니다. \\n\\n모든 &6AllTheMods&r 팩은 &eAll Rights Reserved&r에 따라 라이선스가 부여되므로 이 퀘스트는 명시적인 허가 없이 &6AllTheMods Team&r에서 출시하지 않은 공개 팩에 사용할 수 없습니다. \\n\\n이 퀘스트는 의도적으로 숨겨져 있습니다. 이 퀘스트가 보인다면 편집 모드에 있는 것입니다."]
-	quest.457CAE66B0FA4CCF.quest_desc: ["모든 &2바닐라&r 광석은 다이아몬드 점술 막대로 찾을 수 있습니다. 모든 플러스 네더라이트를 찾을 수 있다는 것!"]
-	quest.45996B848792379E.quest_desc: ["&2오버월드&r에서 &d염화 암모늄 결정&r를 채굴할 수 있지만 그렇게 쉽지는 않습니다. &9물&r와 &d염화 암모늄&r를 만들어 &eAl화학적 유황&r를 만드는 기계가 필요합니다. \\n\\n&d수정&r는 선택 사항이지만 많은 도움이 됩니다. 물만 있으면 1000mb의 &d염화 암모늄&r가 100mb로 변환됩니다. 1000mb의 &9물&r와 &d염화 암모늄 결정&r를 사용하면 대신 1000mb의 &d염화 암모늄&r를 얻을 수 있습니다. \\n\\n단일 아이템으로 생산량이 10배 더 커졌습니다!"]
-	quest.45996B848792379E.quest_subtitle: "채굴만 할 수 있는데 왜 기계가 필요한가요?"
-	quest.45996B848792379E.title: "왜 기계인가?"
-	quest.48EE6C807C1668D4.quest_desc: ["더 멀리 이동하거나 더 많은 장소에 연결하기 위해 와이어가 필요한 경우 커넥터 노드가 필요할 수 있습니다. \\n\\n그렇게 간단합니다!"]
-	quest.48EE6C807C1668D4.title: "전선은 여기로, 전선은 저기로 갑니다"
+	quest.3EB63AF53E70C931.title: "4단계: 전력 공급"
+	quest.41ABC09C798CA8BE.quest_desc: ["이 퀘스트는 AllTheMods 모드팩에 쓰기 위해 &6AllTheMods 스태프&r 또는 &2커뮤니티 기여자&r가 작성했습니다.\\n\\n모든 &6AllTheMods&r 모드팩은 &eAll Rights Reserved&r 라이선스를 따르므로, &6AllTheMods 팀&r이 배포하지 않은 공개 모드팩에서는 명시적인 허가 없이 이 퀘스트를 사용할 수 없습니다.\\n\\n이 퀘스트는 일부러 숨겨 두었습니다. 이 메시지가 보인다면 편집 모드인 상태입니다."]
+	quest.457CAE66B0FA4CCF.quest_desc: ["다이아몬드 점술 막대로는 모든 &2바닐라&r 광석을 찾을 수 있습니다. 네더라이트까지요!"]
+	quest.45996B848792379E.quest_desc: ["&d염화 암모늄 결정&r은 &2오버월드&r에서 채굴할 수 있지만 그리 쉽지 않습니다. &e연금술 유황&r을 만들 &d염화 암모늄&r을 얻으려면 여전히 &9물&r과 기계가 필요합니다. \\n\\n&d결정&r은 없어도 되지만 큰 도움이 됩니다. 물만 쓰면 1000mb가 &d염화 암모늄&r 100mb로 바뀝니다. &9물&r 1000mb에 &d염화 암모늄 결정&r을 넣으면 &d염화 암모늄&r 1000mb를 얻습니다. \\n\\n아이템 하나만 더 넣으면 생산량이 10배가 되는 거죠!"]
+	quest.45996B848792379E.quest_subtitle: "캐면 되는데 왜 기계가 필요하죠?"
+	quest.45996B848792379E.title: "왜 기계를 쓸까?"
+	quest.48EE6C807C1668D4.quest_desc: ["전선을 더 멀리 잇거나 더 여러 곳에 연결해야 한다면 수은 연결 노드가 필요할 수 있습니다. \\n\\n아주 간단해요!"]
+	quest.48EE6C807C1668D4.title: "전선은 이쪽으로, 저쪽으로"
 	quest.49D1B01E07ABA471.quest_desc: [
-			"&c수은&r를 사용하여 아이템을 전송할 수 있습니다. \\n아이템을 가져오려는 위치에 아이템 추출기를 연결하세요. 그런 다음 아이템을 넣을 위치에 아이템 삽입기를 부착합니다. &c수은 전선&r로 둘 다 연결하면 아이템이 움직이기 시작합니다! \\n\\n이는 자동화를 위해 &l&6Theurgy&r 기계와 함께 사용할 수 있습니다!"
-			"{image:atm:textures/questpics/theurgy/theurgy_item.png 너비:200 높이:75 정렬:중심}"
+			"&c수은&r으로 아이템을 옮길 수 있습니다. \\n아이템을 가져올 곳에 수은 아이템 추출기를 붙이세요. 그리고 아이템을 보낼 곳에 수은 아이템 삽입기를 붙이세요. 둘을 &c수은 구리선&r으로 이으면 아이템이 옮겨지기 시작합니다! \\n\\n&l&6Theurgy&r 기계와 함께 쓰면 자동화할 수 있습니다!"
+			"{image:atm:textures/questpics/theurgy/theurgy_item.png width:200 height:75 align:center}"
 		]
 	quest.49D1B01E07ABA471.title: "아이템 이동"
-	quest.4EE482B9D61B5933.quest_desc: ["물론 &2바닐라&r는 우리의 최대치가 아니며 모드 환경에는 훨씬 더 많고 훨씬 더 희귀합니다!"]
-	quest.54F0C5C48CFC94D0.quest_desc: ["물류에는 필터링이 필요합니다. 목록과 속성이라는 두 가지 필터가 있습니다. \\n목록 필터는 아이템을 추가하고 그것이 화이트리스트인지 블랙리스트인지, 그리고 NBT 데이터를 존중하는지 여부를 변경합니다. \\n\\n속성 필터는 참조 아이템을 선택한 다음 선택한 속성을 필터링합니다. 여기에는 태그 및 용광로 연료로 사용할 수 있는지 또는 전달될 수 있는지와 같은 기타 사항이 포함됩니다!"]
-	quest.55E321EFBE8956DE.quest_desc: ["발효 레시피를 저렴하게 사용하고 싶다면 발효 스타터가 적합합니다. \\n\\n발효의 다른 아이템을 매우 저렴하게 대체할 수 있습니다."]
+	quest.4EE482B9D61B5933.quest_desc: ["물론 &2바닐라&r가 끝은 아닙니다. 모드에는 훨씬 많고 훨씬 희귀한 것들이 있죠! "]
+	quest.54F0C5C48CFC94D0.quest_desc: ["물류에는 필터가 필요합니다. 필터는 목록 필터와 속성 필터 두 가지입니다. \\n목록 필터는 아이템을 넣고, 허용 목록인지 차단 목록인지와 NBT 데이터를 비교할지를 정합니다. \\n\\n속성 필터는 참조 아이템을 넣고 선택한 속성으로 걸러 냅니다. 태그는 물론, 화로 연료로 쓸 수 있는지, 길을 낼 수 있는지 같은 속성도 있습니다!"]
+	quest.55E321EFBE8956DE.quest_desc: ["발효 제작법을 싸게 돌리고 싶다면 발효 종균이 딱입니다. \\n\\n발효에 쓰는 다른 아이템을 아주 저렴하게 대신할 수 있습니다."]
 	quest.55E321EFBE8956DE.title: "더 쉬운 발효"
-	quest.5844DD2BEE5EC3DC.quest_desc: ["먹지 마세요! \\n\\n&c수은&r는 인큐베이션, 전력 생성, 물류의 3가지 용도로 사용할 수 있습니다!"]
-	quest.5844DD2BEE5EC3DC.quest_subtitle: "금성... 아니요 &c수은&r!"
+	quest.5844DD2BEE5EC3DC.quest_desc: ["먹지 마세요! \\n\\n&c수은&r은 배양, 전력 생산, 물류의 3가지 용도로 씁니다!"]
+	quest.5844DD2BEE5EC3DC.quest_subtitle: "금성... 말고 &c수은&r!"
 	quest.5844DD2BEE5EC3DC.title: "수은"
-	quest.616364E6AE05C341.quest_desc: ["&b미네랄 솔트&r는... 음 미네랄로 만들어집니다. \\n\\n어떤 형태로든 광석으로 채굴된 모든 것은 &b소금&r로 만들 수 있습니다. 원시 광석, 주괴, 보석은 모두 &b미네랄 솔트&r가 됩니다! \\n\\n언옵테이니움도 &b소금&r로 만들 수 있습니다! 제발 하지 마세요. 더 나은 대안이 너무 많습니다."]
-	quest.616364E6AE05C341.title: "&b미네랄 솔트"
-	quest.61DA3D61D7103647.quest_desc: ["&e연금술 유황&r는 실제로 무엇이든 만들 수 있으며 실제로 무엇이든 만들 수 있습니다! \\n\\n&e연금술 유황s&r에는 몇 가지 다른 아이템 그룹이 있으며 이는 다른 퀘스트에서 더 자세히 설명될 수 있습니다. \\n\\n&e연금술 유황s&r를 처리할 때 선택할 수 있는 3가지 경로가 있습니다. 1. 나이터를 만들기 위한 발효 및 소화. 2. 해당 아이템을 다시 제작하기 위한 인큐베이션과 3. 개편으로 아이템을 변경합니다."]
+	quest.616364E6AE05C341.quest_desc: ["&b광물 소금&r은... 그야 광물로 만들죠. \\n\\n광석 형태로 채굴되는 것은 무엇이든 &b소금&r으로 만들 수 있습니다. 원석, 주괴, 보석 모두 &b광물 소금&r이 됩니다! \\n\\nUnobtainium까지 &b소금&r으로 만들 수 있어요! 제발 그러지는 마세요. 더 좋은 방법이 얼마든지 있거든요."]
+	quest.616364E6AE05C341.title: "&b광물 소금"
+	quest.61DA3D61D7103647.quest_desc: ["&e연금술 유황&r은 거의 모든 것으로 만들 수 있고, 거의 모든 것으로 되돌릴 수 있습니다! \\n\\n&e연금술 유황&r에는 몇 가지 아이템 분류가 있으며, 다른 퀘스트에서 더 설명할 수도 있습니다. \\n\\n&e연금술 유황&r을 가공하는 길은 3가지입니다. 1. 발효와 소화로 초석 만들기. 2. 배양으로 아이템 다시 만들기. 3. 재구성으로 아이템 바꾸기."]
 	quest.61DA3D61D7103647.title: "&e연금술 유황"
 	quest.6A8E748B642DD16F.quest_desc: [
-			"이곳은 &b소금&r가 개최되는 곳입니다. \\n\\n&b소금&r의 유형은 무엇을 시도하고 인큐베이팅할지에 중요합니다. 언옵테이니움을 만들려면 &b미네랄 소금&r가 필요하고, 밀을 원한다면 &b식물 소금&r가 필요합니다."
-			"{image:atm:textures/questpics/theurgy/theurgy_vessel_2.png 너비:100 높이:125 정렬:중앙}"
+			"&b소금&r을 담아 두는 곳입니다. \\n\\n무엇을 배양할지에 따라 &b소금&r의 종류가 중요합니다. Unobtainium을 만들려면 &b광물 소금&r이, 밀을 만들려면 &b식물 소금&r이 필요한 식입니다."
+			"{image:atm:textures/questpics/theurgy/theurgy_vessel_2.png width:100 height:125 align:center}"
 		]
-	quest.6A8E748B642DD16F.title: "&b소금&r 용기"
-	quest.6C6F4EB5CBE2FBC2.quest_desc: ["철 점술 막대는 약간 더 높아서 철 곡괭이로 채굴할 수 있는 광석을 찾을 수 있습니다! 그래서 다이아몬드, 레드스톤, 골드입니다."]
+	quest.6A8E748B642DD16F.title: "배양기 &b소금&r 용기"
+	quest.6C6F4EB5CBE2FBC2.quest_desc: ["철 점술 막대는 한 단계 위라서 철 곡괭이로 캘 수 있는 광석을 찾습니다! 다이아몬드, 레드스톤, 금 같은 것들이죠."]
 	quest.6CAD27627A3F8FD7.quest_desc: [
-			"이제 마침내 Mod의 고기인 &e연금술 유황s&r에 도달했습니다! \\n\\n만들려면 액화 가마솥, 아이템, &d염화 암모늄&r 및 히터가 필요합니다. \\n\\n열은 다른 퀘스트에 설명되어 있지만 열을 가열하려면 가마솥 아래에 화염 화로나 칼로리 흐름 방출기가 필요합니다. \\n\\n그러면 액체 &d염화 암모늄&r가 들어있습니다. \\n\\n그리고 마지막으로 &e연금술 유황&r로 변환하려는 아이템입니다. \\n\\n거품이 터지면 작동하는지 알 수 있습니다."
-			"{image:atm:textures/questpics/theurgy/theurgy_lique.png 너비:100 높이:100 정렬:중심}"
+			"드디어 이 모드의 핵심, &e연금술 유황&r입니다! \\n\\n만들려면 액화 가마솥, 아이템, &d염화 암모늄&r, 열원이 필요합니다. \\n\\n열은 다른 퀘스트에서 설명하지만, 가마솥 아래에 화염 화로나 열 플럭스 방출기를 두어 가열해야 합니다. \\n\\n그다음 액체 &d염화 암모늄&r을 채우세요. \\n\\n마지막으로 &e연금술 유황&r으로 만들 아이템을 넣으세요. \\n\\n보글보글 끓으면 작동 중인 것입니다."
+			"{image:atm:textures/questpics/theurgy/theurgy_lique.png width:100 height:100 align:center}"
 		]
 	quest.6CAD27627A3F8FD7.title: "&e연금술 유황 만들기"
-	quest.7119F8C352D057BC.quest_desc: ["이제 우리는 재미있는 일을 시작하고 있습니다! 레어 아이템은 겉날개까지 올라갑니다! 네, 희귀보다 낫다고 생각하지만 이렇게 정렬하지는 않았습니다."]
-	quest.7198ED7E97A256A4.quest_desc: ["첫 번째 특별 제작된 점술 막대는 풍부한 재료 막대입니다! \\n\\n아이템의 &e연금술 유황&r로 막대를 제작하면 막대가 해당 아이템에 맞춰집니다. \\n\\n태그에서 풍부한 재료 목록을 볼 수 있는데, 퀘스트에서 읽기에는 너무 큽니다."]
+	quest.7119F8C352D057BC.quest_desc: ["이제 재미있는 것들이 나오기 시작합니다! 희귀 아이템에는 겉날개까지 있거든요! 저도 희귀보다 더 높아야 할 것 같지만, 제가 분류한 게 아니에요."]
+	quest.7198ED7E97A256A4.quest_desc: ["첫 번째 특수 점술 막대는 풍부한 재료 점술 막대입니다! \\n\\n어떤 아이템의 &e연금술 유황&r으로 막대를 제작하면 막대가 그 아이템에 조율됩니다. \\n\\n풍부한 재료 목록은 태그에서 볼 수 있습니다. 퀘스트에 다 적기에는 너무 많거든요.  "]
 	quest.72FADEAEE2DA03AF.quest_desc: [
-			"세 번째 단계는 새로 변경된 &e유황&r가 갈 곳인 결과 받침대입니다. 개편되면 여기로 갈 예정입니다."
-			"{image:atm:textures/questpics/theurgy/theurgy_reform_3.png 너비:100 높이:100 정렬:중앙}"
+			"세 번째 단계는 바뀐 &e유황&r이 놓이는 재구성 결과 받침대입니다. 재구성이 끝나면 여기에 나옵니다."
+			"{image:atm:textures/questpics/theurgy/theurgy_reform_3.png width:100 height:100 align:center}"
 		]
-	quest.72FADEAEE2DA03AF.title: "3단계: 결과 받침대"
-	quest.730F2D3329C4FF88.quest_desc: ["&n발효&r: \\n포도당과 같은 분자가 혐기성으로 분해되는 화학적 과정입니다. \\n\\n일명 &9물&r와 시간이 바뀌는 것! \\n\\n발효 통을 사용하려면 아이템과 액체를 통에 넣은 다음 Shift 우클릭하여 닫으세요. \\n\\n잠시 후에 발효되어야 합니다! 이것이 &e연금술 유황&r를 &3연금술 초석&r로 변환하여 더 많은 아이템으로 변환하는 방법입니다!"]
+	quest.72FADEAEE2DA03AF.title: "3단계: 재구성 결과 받침대"
+	quest.730F2D3329C4FF88.quest_desc: ["&n발효&r: \\n포도당 같은 분자를 산소 없이 분해하는 화학 과정입니다. \\n\\n한마디로 &9물&r과 시간이 바꿔 주는 거죠! \\n\\n발효조에 아이템과 유체를 넣고 Shift 우클릭해 닫으세요. \\n\\n잠시 뒤 발효가 됩니다! 이렇게 &e연금술 유황&r을 &3연금술 초석&r으로 바꾸면 더 많은 아이템을 만들 수 있습니다!"]
 	quest.730F2D3329C4FF88.title: "발효조"
-	quest.76F675A898EAB4E8.quest_desc: ["&d염화 암모늄&r는 아이템을 만들고 재현하는 데 사용할 &e연금술 유황&r의 중요한 부분입니다. \\n\\n&d염화 암모늄&r를 얻으려면 &9물&r가 필요합니다."]
+	quest.76F675A898EAB4E8.quest_desc: ["&d염화 암모늄&r은 아이템을 만들고 복제하는 데 쓰는 &e연금술 유황&r의 핵심 재료입니다. \\n\\n&d염화 암모늄&r을 얻으려면 &9물&r이 필요합니다. "]
 	quest.76F675A898EAB4E8.title: "&d염화 암모늄"
-	quest.7878F190BC8ADC82.quest_desc: ["최고 중의 최고. 다이아몬드부터 황천의 별, 올테모디움까지. 이 점봉는 최고의 아이템만을 찾아냅니다!"]
-	quest.7A1C117CA8FB7C31.quest_desc: ["이것은 독특합니다!\\n\\n광석을 찾는 대신 신진 자수정 블록을 찾을 것입니다!\\n\\n더 이상 정동석을 찾으려고 애쓰지 마세요 선생님!"]
-	quest.7A271F425C3934CE.quest_desc: ["현재 이것은 2개의 &b식물 소금&r를 요리하여 1개의 &b생물 소금&r로만 제작할 수 있습니다. \\n\\n최신 업데이트에서는 &b소금&r를 위해 더 많은 생명체를 죽일 수 있기를 바랍니다!"]
+	quest.7878F190BC8ADC82.quest_desc: ["최고 중의 최고입니다. 다이아몬드부터 네더의 별, Allthemodium까지, 이 점술 막대는 최고의 아이템만 찾습니다!"]
+	quest.7A1C117CA8FB7C31.quest_desc: ["이건 특별해요!\\n\\n광석 대신 싹 틔우는 자수정을 찾아 줍니다!\\n\\n이제 정동을 찾느라 헤매지 않으셔도 됩니다, 선생님!"]
+	quest.7A271F425C3934CE.quest_desc: ["지금은 &b식물 소금&r 2개를 구워 &b생물 소금&r 1개를 만드는 방법밖에 없습니다. \\n\\n업데이트되면 더 많은 생물을 잡아 &b소금&r을 얻을 수 있으면 좋겠네요!"]
 	quest.7A271F425C3934CE.title: "&b생물 소금"
 	task.339A5D32CC00D60C.title: "모든 권리 보유"
 	task.3489080F5FDE8B1B.title: "열"
