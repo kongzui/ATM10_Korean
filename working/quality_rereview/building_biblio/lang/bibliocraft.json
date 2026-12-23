@@ -1,0 +1,19 @@
+{
+  "config.bibliocraft.compatibility.jei.tooltip": "JEI 모드 호환성 설정입니다.",
+  "config.bibliocraft.compatibility.tooltip": "호환성 설정입니다.",
+  "config.bibliocraft.cosmetic.tooltip": "꾸미기 설정입니다.",
+  "gui.bibliocraft.clock.hours": "시",
+  "gui.bibliocraft.clock.time": "시각:",
+  "item.bibliocraft.lock_and_key.locked": "%s을(를) 잠갔습니다!",
+  "item.bibliocraft.lock_and_key.no_custom_name": "블록에 사용하려면 먼저 이 자물쇠와 열쇠의 이름을 바꿔야 합니다!",
+  "item.bibliocraft.lock_and_key.unlocked": "%s의 잠금을 풀었습니다!",
+  "item.bibliocraft.stockroom_catalog.remove_container": "이제 %s의 내용물을 창고 목록에 기록하지 않습니다!",
+  "item.bibliocraft.typewriter_page": "타자기 페이지",
+  "jei.bibliocraft.requires_experience": "이 제작법에는 경험치도 필요합니다!",
+  "subtitles.bibliocraft.clock.chime": "시계 종이 울림",
+  "subtitles.bibliocraft.typewriter.chime": "타자기 종이 울림",
+  "subtitles.bibliocraft.typewriter.take_page": "타자기에서 페이지를 꺼냄",
+  "tag.block.bibliocraft.fancy_armor_stands.wood": "화려한 나무 갑옷 거치대",
+  "tag.enchantment.bibliocraft.printing_table_cloning_blacklist": "인쇄대 복제 차단 목록",
+  "tag.item.bibliocraft.fancy_armor_stands.wood": "화려한 나무 갑옷 거치대"
+}

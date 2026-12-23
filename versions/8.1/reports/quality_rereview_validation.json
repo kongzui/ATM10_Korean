@@ -49,6 +49,12 @@
       "kubejs_files": 0,
       "guide_files": 41
     },
+    "quality_rereview_building_biblio": {
+      "language_keys": 22431,
+      "quest_keys": 0,
+      "kubejs_files": 0,
+      "guide_files": 0
+    },
     "quality_rereview_client_ui": {
       "language_keys": 4235,
       "quest_keys": 0,
@@ -849,6 +855,9 @@
     "output/resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/passive_mobs/shroomie.json": "4d64695cfe785f8f71718a8ebf788c82ce0152ce59f085c8d88ccdfcba8ce547",
     "output/resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/passive_mobs/snail.json": "a98b59380097853b5ae5ec442dbf4e0d63292f5bab86e122913563c8e2d69c4d",
     "project/working/quality_rereview/biomes_structures_mobs/scope.json": "bae7fd21c5959f6c6f7d46f42d7e90d0eaf82649ae2ea675c8eced9bc626d73c",
+    "output/resourcepack/ATM10_Korean/assets/bibliocraft/lang/ko_kr.json": "2fc3b99ac975b5c60e29f5f7f8fddfe5d7f063ca9a59aaab65606ad7511dab39",
+    "output/resourcepack/ATM10_Korean/assets/bibliowoods/lang/ko_kr.json": "3f5d005be287f904918cdec12dbbf33e52113102feb21d19953ac6c48d2a474b",
+    "project/working/quality_rereview/building_biblio/scope.json": "1b0c9a118e3480f283171a7c6f002d1ad6969b0cecc0b84dcd4d0fce8946d426",
     "output/resourcepack/ATM10_Korean/assets/fancymenu/lang/ko_kr.json": "c3ce3c9d4ea84eef290adce6633a777bb7c8f76f81e5fc13cb9956fa72e2b0bc",
     "output/resourcepack/ATM10_Korean/assets/sodium-extra/lang/ko_kr.json": "c797e7ae48b07c9a956b32b4f69693bfe914318ff174e7068eca867c94a93bb2",
     "output/resourcepack/ATM10_Korean/assets/iris/lang/ko_kr.json": "c586e3c55425907c4786927409b11a235cc52ae75efc2dff6bf94622ecf0aa34",
@@ -917,7 +926,6 @@
     "output/resourcepack/ATM10_Korean/assets/deeperdarker/lang/ko_kr.json": "fcf508b5b1df41fb4e509693793c304d3f964b2f3be6aa51418219e8b32addb5",
     "output/resourcepack/ATM10_Korean/assets/undergarden/lang/ko_kr.json": "6de1480e690cf0ffe7f7f8245d1757b47011725bca93a1c30e8010fdc419b608",
     "output/resourcepack/ATM10_Korean/assets/cataclysm/lang/ko_kr.json": "f816fe1eee0a164147b6f5ff45ec0db40cf0ee673e65c01f83d0802869fb4db6",
-    "output/resourcepack/ATM10_Korean/assets/bibliowoods/lang/ko_kr.json": "a837d7c0bac3251a0afda3848464e6a802fc08fd02f6cf603f0d445ef1528b04",
     "output/resourcepack/ATM10_Korean/assets/hostilenetworks/lang/ko_kr.json": "3ead8a1f5a1204056cb1bfd57922764fad1d3e82d03bb145b0c22d92c2e4370e",
     "project/working/quality_rereview/dimensions/scope.json": "8b578d3a7f87cbc423effacba6af8ac39c1164d610730dc445ba37af139ce6b9",
     "project/working/quality_rereview/draconic/quests/draconic_evolution.json": "f8df7185fd6c1b8da4d33b3061e6c8c016d4e8ab2cd23ea3712ae28a48f24183",

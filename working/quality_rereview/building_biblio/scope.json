@@ -1,0 +1,24 @@
+{
+  "family": "건축·장식 대량 변형 1부(BiblioCraft 계열)",
+  "rank": 41,
+  "status": "completed",
+  "baseline_commit": "cfc5d72d",
+  "quest_files": [],
+  "language_namespaces": [
+    "bibliocraft",
+    "bibliowoods",
+    "bibliobiomes"
+  ],
+  "language_sources": {
+    "bibliocraft": [
+      "working/bibliocraft_family/bibliocraft_ko_kr.json"
+    ],
+    "bibliowoods": [
+      "working/bibliocraft_family/bibliowoods_ko_kr.json"
+    ],
+    "bibliobiomes": [
+      "working/bibliocraft_family/bibliobiomes_ko_kr.json"
+    ]
+  },
+  "kubejs_files": []
+}
