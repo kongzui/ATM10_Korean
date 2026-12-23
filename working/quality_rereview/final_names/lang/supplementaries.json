@@ -1,0 +1,15 @@
+{
+  "block.supplementaries.blackstone_lamp": "흑암 램프",
+  "block.supplementaries.deepslate_lamp": "심층암 램프",
+  "block.supplementaries.end_stone_lamp": "엔드 돌 램프",
+  "block.supplementaries.stone_lamp": "돌 램프",
+  "supplementaries.configuration.building.deepslate_lamp": "심층암 램프",
+  "supplementaries.configuration.building.end_stone_lamp": "엔드 돌 램프",
+  "supplementaries.configuration.building.blackstone_lamp": "흑암 램프",
+  "supplementaries.configuration.building.stone_lamp": "돌 램프",
+  "block.supplementaries.stone_tile": "돌 타일",
+  "block.supplementaries.stone_tile_slab": "돌 타일 반 블록",
+  "block.supplementaries.stone_tile_stairs": "돌 타일 계단",
+  "block.supplementaries.stone_tile_wall": "돌 타일 담장",
+  "supplementaries.configuration.building.stone_tile": "돌 타일"
+}

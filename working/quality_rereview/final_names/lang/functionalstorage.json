@@ -1,0 +1,15 @@
+{
+  "block.functionalstorage.controller_extension": "제어기 접속 포인트",
+  "block.functionalstorage.framed_controller_extension": "프레임형 제어기 접속 포인트",
+  "block.functionalstorage.framed_storage_controller": "프레임형 저장소 제어기",
+  "block.functionalstorage.storage_controller": "저장소 제어기",
+  "linkingtool.controller": "제어기: ",
+  "linkingtool.controller.configured": "제어기가 연결 도구에 설정되었습니다.",
+  "linkingtool.linkingmode.single.desc": "서랍을 제어기에 연결합니다.",
+  "linkingtool.multiple_drawer.linked": "서랍들이 제어기에 연결되었습니다",
+  "linkingtool.multiple_drawer.removed": "서랍들이 제어기에서 제거되었습니다",
+  "linkingtool.single_drawer.linked": "서랍이 제어기에 연결되었습니다",
+  "linkingtool.single_drawer.removed": "서랍이 제어기에서 제거되었습니다",
+  "linkingtool.use": "* 빈 공간에서 웅크린 채 우클릭하면 모드를 바꾸거나 주파수를 지웁니다. \n* 엔더 서랍을 좌클릭하면 주파수를 저장합니다. \n* 빈 공간에서 우클릭하면 동작을 바꿉니다. \n\n제어기를 우클릭하여 도구를 설정한 다음 근처 서랍에 사용하여 연결합니다. \n\n도구를 들고 있는 동안 선택한 제어기에 연결된 서랍이 표시됩니다.",
+  "storageupgrade.obj.controller_range": "제어기 반경"
+}

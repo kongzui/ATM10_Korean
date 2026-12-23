@@ -1,0 +1,83 @@
+{
+  "family": "이름 통일과 퀘스트 색 강조 복원",
+  "rank": null,
+  "status": "completed",
+  "baseline_commit": "1504fa43",
+  "quest_files": [
+    "chapters/apothic_enchanting.snbt",
+    "chapters/basic_power.snbt",
+    "chapters/building_tips.snbt",
+    "chapters/bumblezone.snbt",
+    "chapters/chapter_2_the_star.snbt",
+    "chapters/create.snbt",
+    "chapters/iron_spells_and_spellbooks.snbt",
+    "chapters/productive_bees.snbt",
+    "chapters/refined_storage.snbt",
+    "chapters/storage.snbt"
+  ],
+  "language_namespaces": [
+    "actuallyadditions",
+    "ars_nouveau",
+    "bibliobiomes",
+    "bibliocraft",
+    "bibliowoods",
+    "functionalstorage",
+    "mcwfurnitures",
+    "mekanism",
+    "occultism",
+    "oritech",
+    "productivebees",
+    "productivelib",
+    "storagedelight",
+    "supplementaries",
+    "xycraft_core",
+    "xycraft_world"
+  ],
+  "language_sources": {
+    "actuallyadditions": [
+      "working/actually_additions/actuallyadditions/ko_kr.json"
+    ],
+    "ars_nouveau": [
+      "working/ars_nouveau/ars_nouveau/ko_kr.json"
+    ],
+    "bibliobiomes": [
+      "working/bibliocraft_family/bibliobiomes_ko_kr.json"
+    ],
+    "bibliocraft": [
+      "working/bibliocraft_family/bibliocraft_ko_kr.json"
+    ],
+    "bibliowoods": [
+      "working/bibliocraft_family/bibliowoods_ko_kr.json"
+    ],
+    "functionalstorage": [
+      "working/functional_storage/functionalstorage/ko_kr.json"
+    ],
+    "mcwfurnitures": [
+      "working/macaws_family/mcwfurnitures_ko_kr.json"
+    ],
+    "mekanism": [
+      "working/mekanism/mekanism/ko_kr.json"
+    ],
+    "occultism": [
+      "working/occultism/occultism/ko_kr.json"
+    ],
+    "oritech": [
+      "working/oritech/oritech/ko_kr.json"
+    ],
+    "productivebees": [
+      "working/productivebees/productivebees/ko_kr.json"
+    ],
+    "storagedelight": [
+      "working/missing_translation/lang/storagedelight.json"
+    ],
+    "supplementaries": [
+      "working/supplementaries_amendments/supplementaries/ko_kr.json"
+    ],
+    "xycraft_core": [
+      "working/xycraft/xycraft_core/ko_kr.json"
+    ],
+    "xycraft_world": [
+      "working/xycraft/xycraft_world/ko_kr.json"
+    ]
+  }
+}

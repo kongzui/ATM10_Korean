@@ -1,0 +1,222 @@
+{
+  "family": "final_names",
+  "files": {
+    "chapters/apothic_enchanting.snbt": {
+      "english_keys": 135,
+      "translated_keys": 135,
+      "revised": 2,
+      "kept": 133,
+      "revised_keys": [
+        "quest.06F70F6CA37168CC.quest_desc",
+        "quest.1617C1935F22FBD1.quest_desc"
+      ]
+    },
+    "chapters/basic_power.snbt": {
+      "english_keys": 95,
+      "translated_keys": 95,
+      "revised": 1,
+      "kept": 94,
+      "revised_keys": [
+        "quest.2D4749DF9642F334.quest_desc"
+      ]
+    },
+    "chapters/building_tips.snbt": {
+      "english_keys": 255,
+      "translated_keys": 254,
+      "revised": 1,
+      "kept": 253,
+      "revised_keys": [
+        "quest.5AD09CCEEDC0B50F.quest_desc"
+      ]
+    },
+    "chapters/bumblezone.snbt": {
+      "english_keys": 189,
+      "translated_keys": 189,
+      "revised": 2,
+      "kept": 187,
+      "revised_keys": [
+        "quest.0C9C5639D76FDF65.quest_desc",
+        "quest.6013C6B2E0B81D73.quest_desc"
+      ]
+    },
+    "chapters/chapter_2_the_star.snbt": {
+      "english_keys": 246,
+      "translated_keys": 245,
+      "revised": 1,
+      "kept": 244,
+      "revised_keys": [
+        "quest.71581992E8E4C43E.quest_desc"
+      ]
+    },
+    "chapters/create.snbt": {
+      "english_keys": 217,
+      "translated_keys": 189,
+      "revised": 81,
+      "kept": 108,
+      "revised_keys": [
+        "quest.0759CA52EECF3B49.quest_desc",
+        "quest.087F6C09CB5B2D1A.quest_desc",
+        "quest.09936F8FCEA72C5C.quest_desc",
+        "quest.0A4962728C98DAD9.quest_desc",
+        "quest.127F9EAC7C305BF5.quest_desc",
+        "quest.133CA315A1443A49.quest_desc",
+        "quest.13AEBC331F29BC3D.quest_desc",
+        "quest.16B0C1F7B951C19D.quest_desc",
+        "quest.18914FDF9CF9EEA8.quest_desc",
+        "quest.1B182A30604655E2.quest_desc",
+        "quest.1BA11428DF7541AD.quest_desc",
+        "quest.1C2309DB4B890E71.quest_desc",
+        "quest.1E9B2D814F50A265.quest_desc",
+        "quest.24E658BA47367A44.quest_desc",
+        "quest.29917E6196649F5D.quest_desc",
+        "quest.2AEA51044AD44BE8.quest_desc",
+        "quest.2BB3DB19D5EFC7E2.quest_desc",
+        "quest.2C2958E38293717E.quest_desc",
+        "quest.2D41B04C75FA02BC.quest_desc",
+        "quest.2D96965317D3CFEC.quest_desc",
+        "quest.3029E1E133B91ED8.quest_desc",
+        "quest.30AC43222FF9B18A.quest_desc",
+        "quest.3314FBC4FEAE1D08.quest_desc",
+        "quest.3697AAF8F281B247.quest_desc",
+        "quest.38CB5044AB3F859B.quest_desc",
+        "quest.39A7619B4C5592BE.quest_desc",
+        "quest.3A4C62865C7CC862.quest_desc",
+        "quest.3AF2BC9A0E298882.quest_desc",
+        "quest.3B3B38B17CF5D81C.quest_desc",
+        "quest.3C892B33758B7BA6.quest_desc",
+        "quest.3C99017FD32B6DE2.quest_desc",
+        "quest.3D2A03EB2B91E9C1.quest_desc",
+        "quest.3F02EF19112D23BE.quest_desc",
+        "quest.3F2C1A81C17D2D67.quest_desc",
+        "quest.3F663416E824720C.quest_desc",
+        "quest.3FBCBBEBB78B83FC.quest_desc",
+        "quest.4194397DFD0199C2.quest_desc",
+        "quest.4285510271B5223D.quest_desc",
+        "quest.459BA85E48B343AE.quest_desc",
+        "quest.45EC31812FB9934D.quest_desc",
+        "quest.476C7317510198D9.quest_desc",
+        "quest.47A6769B6BF1A46D.quest_desc",
+        "quest.483892F0A0F75B97.quest_desc",
+        "quest.48BE7DAC5082044D.quest_desc",
+        "quest.495B0CC178B4CFA9.quest_desc",
+        "quest.4C31649D721F76B5.quest_desc",
+        "quest.4C77ABCD41383F32.quest_desc",
+        "quest.4EE10B8E194F5CA9.quest_desc",
+        "quest.50DBB87E53017E60.quest_desc",
+        "quest.5134C81D96C55375.quest_desc",
+        "quest.54EC1C7FC1DA9107.quest_desc",
+        "quest.57A18F2E51952EB8.quest_desc",
+        "quest.57A7A5C79389A96A.quest_desc",
+        "quest.5979DE0E2BA3DAE5.quest_desc",
+        "quest.5B36DE3826F26963.quest_desc",
+        "quest.5DC892BA79EB52EC.quest_desc",
+        "quest.5DD6631F5996BA71.quest_desc",
+        "quest.6353A39CBEE599A0.quest_desc",
+        "quest.64860340A5BEBAB9.quest_desc",
+        "quest.64FF7118E29931C0.quest_desc",
+        "quest.672F9CF5B0E626F1.quest_desc",
+        "quest.67A46ED73E488CEE.quest_desc",
+        "quest.6893D537716AA748.quest_desc",
+        "quest.69EE22CB4FF1E591.quest_desc",
+        "quest.71B1B53A03A16296.quest_desc",
+        "quest.71B1B53A03A16296.title",
+        "quest.7242F591DA474B37.quest_desc",
+        "quest.72537968598AB884.quest_desc",
+        "quest.72C7698072BF0F1D.quest_desc",
+        "quest.72DCE154E1714890.quest_desc",
+        "quest.737DC37E4310090C.quest_desc",
+        "quest.754B8F1FBCD983C5.quest_desc",
+        "quest.75B14A09FE39EDDA.quest_desc",
+        "quest.75CBB5BD8C1DFEA1.quest_desc",
+        "quest.76CBFA38D021AC95.quest_desc",
+        "quest.77382D4114E901CB.quest_desc",
+        "quest.77BE3D9D274F72F1.quest_desc",
+        "quest.78656C89EEE80DB5.quest_desc",
+        "quest.7C8CDD259495A31A.quest_desc",
+        "quest.7F0F7111552F95A9.quest_desc",
+        "quest.7F8E50FA436DB4E6.quest_desc"
+      ]
+    },
+    "chapters/iron_spells_and_spellbooks.snbt": {
+      "english_keys": 213,
+      "translated_keys": 213,
+      "revised": 3,
+      "kept": 210,
+      "revised_keys": [
+        "quest.30B7AF815D9D7553.quest_desc",
+        "quest.395A33977B18B9AD.quest_desc",
+        "quest.7FC54AF87CBDD222.quest_desc"
+      ]
+    },
+    "chapters/productive_bees.snbt": {
+      "english_keys": 564,
+      "translated_keys": 536,
+      "revised": 1,
+      "kept": 535,
+      "revised_keys": [
+        "quest.66324D7D0C51AEAC.quest_desc"
+      ]
+    },
+    "chapters/refined_storage.snbt": {
+      "english_keys": 126,
+      "translated_keys": 126,
+      "revised": 1,
+      "kept": 125,
+      "revised_keys": [
+        "quest.253657BE5D9D9162.quest_desc"
+      ]
+    },
+    "chapters/storage.snbt": {
+      "english_keys": 164,
+      "translated_keys": 164,
+      "revised": 4,
+      "kept": 160,
+      "revised_keys": [
+        "quest.072FBEB0F6F1BC48.quest_desc",
+        "quest.61A22707DBC83818.quest_desc",
+        "quest.6FBAE89EE782DABA.quest_desc",
+        "task.301665A6315B569C.title"
+      ]
+    }
+  },
+  "english_keys": 2204,
+  "translated_keys": 2146,
+  "revised": 97,
+  "kept": 2049,
+  "remaining_style_signals": {
+    "chapters/bumblezone.snbt:quest.253957D992A88C88.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/bumblezone.snbt:quest.6434796EAAF2A4EC.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/chapter_2_the_star.snbt:quest.21AB14A8553896E9.quest_desc": [
+      "여러분"
+    ],
+    "chapters/iron_spells_and_spellbooks.snbt:quest.0436DF3308681913.quest_desc": [
+      "여러분"
+    ],
+    "chapters/iron_spells_and_spellbooks.snbt:quest.0474C15D3AE3C2C9.quest_desc": [
+      "여러분"
+    ],
+    "chapters/iron_spells_and_spellbooks.snbt:quest.1338EED4F26F3EFF.quest_desc": [
+      "여러분"
+    ],
+    "chapters/iron_spells_and_spellbooks.snbt:quest.2D84DA544D7A24FA.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/iron_spells_and_spellbooks.snbt:quest.555ED1E39131D91B.quest_desc": [
+      "여러분"
+    ],
+    "chapters/iron_spells_and_spellbooks.snbt:quest.59E68086A8B99EA7.quest_desc": [
+      "여러분"
+    ],
+    "chapters/iron_spells_and_spellbooks.snbt:quest.69763C2E2F454A73.quest_desc": [
+      "것입니다"
+    ],
+    "chapters/refined_storage.snbt:quest.65C8A43FEDBA3835.quest_desc": [
+      "것입니다"
+    ]
+  },
+  "errors": []
+}

@@ -1,0 +1,23 @@
+{
+  "block.actuallyadditions.lamp_controller": "램프 제어기",
+  "block.actuallyadditions.lamp_white": "하얀색 램프",
+  "block.actuallyadditions.lamp_orange": "주황색 램프",
+  "block.actuallyadditions.lamp_magenta": "자홍색 램프",
+  "block.actuallyadditions.lamp_yellow": "노란색 램프",
+  "block.actuallyadditions.lamp_light_blue": "하늘색 램프",
+  "block.actuallyadditions.lamp_blue": "파란색 램프",
+  "block.actuallyadditions.lamp_gray": "회색 램프",
+  "block.actuallyadditions.lamp_light_gray": "회백색 램프",
+  "block.actuallyadditions.lamp_green": "초록색 램프",
+  "block.actuallyadditions.lamp_black": "검은색 램프",
+  "block.actuallyadditions.lamp_brown": "갈색 램프",
+  "block.actuallyadditions.lamp_red": "빨간색 램프",
+  "block.actuallyadditions.lamp_lime": "연두색 램프",
+  "block.actuallyadditions.lamp_pink": "분홍색 램프",
+  "block.actuallyadditions.lamp_cyan": "청록색 램프",
+  "block.actuallyadditions.lamp_purple": "보라색 램프",
+  "booklet.actuallyadditions.chapter.lamps": "램프",
+  "booklet.actuallyadditions.chapter.lamps.text.1": "<item>램프<r>는 신비로운 발광석이나 횃불처럼 밝게 빛나는 블록입니다. <imp>제작할 때<r>나 바닥에 놓은 뒤 <imp>염료를 들고 우클릭<r>해서 <imp>16가지 색 중 아무 색으로나 염색<r>할 수 있습니다. <n>빈손으로 <imp>우클릭<r>하면 <imp>켜지고 꺼집니다<r>.",
+  "booklet.actuallyadditions.chapter.lamps.text.2": "<imp>레드스톤<r>으로 켜고 끄는 방법도 있습니다. <item>램프 제어기<r>가 램프를 향하게 설치하고 <imp>레드스톤 신호<r>를 주면 앞의 램프가 켜지거나 꺼집니다. <n>특히 확장하기 좋은 점은 <imp>그 램프에 인접한 모든 램프도 함께 전환되고<r>, 거기에 닿은 다른 램프까지 이어서 바뀐다는 것입니다. <n>즉, 거대한 램프판을 <imp>단 하나의<r> <item>램프 제어기<r>로 모두 켜고 끌 수 있습니다.",
+  "booklet.actuallyadditions.chapter.lensColor.text.1": "<item>색상의 렌즈<r>는 광선에 맞은 <imp>색유리와 색유리 판, 염색한 테라코타, 카펫, 염료, 램프, 양모<r>의 색을 바꿉니다. <n>렌즈가 없을 때와 달리 광선이 <imp>블록을 통과<r>하며, 맞은 블록만 변환합니다."
+}

@@ -1,0 +1,17 @@
+{
+  "quest.30B7AF815D9D7553.quest_desc": [
+    "&c&l화염술사&r의 &c불탄 탑&r. &c탑&r이 보일 만큼 가까이 왔다면 열기도 느껴질 거라고들 해요. \\n\\n&c화염술사 탑&r은 주로 돌 종류로 지은 불탄 탑이며, 안쪽은 가문비나무와 참나무입니다. &c탑&r 근처에는 같은 구조물에 속한 두 번째 건물도 있습니다. \\n\\n꼭대기에는 연기의 원인과 &5방어구 더미&r가 있습니다. \\n\\n&c&l화염술사&r를 만나려면 지하실로 내려가야 해요!",
+    "{image:atm:textures/questpics/iron_spells/spells_pyromancertower.png width:200 height:100 align:center}"
+  ],
+  "quest.395A33977B18B9AD.quest_desc": [
+    "&5방어구 더미&r를 캐려고 하면 안에 누가 들어 있는 것처럼 되살아나요. 생성기에서 나오기도 합니다. \\n\\n체력은 &4하트 60칸&r입니다. 마법을 쓰지 않는다는 점이 다른 보스와 다른데, 제 생각엔 마법으로 만들어진 것 같아요. 검을 휘두르거나 검을 들고 돌진해 공격합니다. \\n\\n제가 본 바로는 다른 &5&l기사&r 말고는 눈에 보이는 건 전부 공격해요! \\n\\n처치하면 네더라이트 파편과 &c잿불 정수&r를 떨어뜨립니다. 드물게 &5무기&r를 떨어뜨리고, &c성채&r의 기사는 낡은 열쇠를 떨어뜨립니다.",
+    "{image:atm:textures/questpics/iron_spells/spells_knight.png width:100 height:150 align:center}"
+  ],
+  "quest.7FC54AF87CBDD222.quest_desc": [
+    "&5고대 전장&r은 과거의 조각일 뿐이에요. \\n\\n무슨 일이 있었는지 누가 알겠어요. \\n\\n누가 누구와 싸웠는지 누가 알겠어요. 남은 건 벽의 일부와 이 &5방어구 더미&r뿐이에요. 곡괭이로 캐서 주워 가는 게 낫겠네요.",
+    "{image:atm:textures/questpics/iron_spells/spells_battleground.png width:200 height:100 align:center}"
+  ],
+  "quest.2D84DA544D7A24FA.quest_desc": [
+    "이 퀘스트는 AllTheMods 모드팩에서 쓰도록 &6AllTheMods Staff&r 또는 &2커뮤니티 기여자&r가 작성했습니다. \\n\\n모든 &6AllTheMods&r 팩은 &eAll Rights Reserved&r 라이선스이므로, &6AllTheMods Team&r이 출시하지 않은 공개 팩에서는 명시적인 허가 없이 이 퀘스트를 사용할 수 없습니다. \\n\\n이 퀘스트는 일부러 숨겨 둔 것입니다. 보인다면 편집 모드인 것입니다."
+  ]
+}
