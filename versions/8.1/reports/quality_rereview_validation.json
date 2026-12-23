@@ -49,6 +49,12 @@
       "kubejs_files": 0,
       "guide_files": 41
     },
+    "quality_rereview_client_ui": {
+      "language_keys": 4235,
+      "quest_keys": 0,
+      "kubejs_files": 0,
+      "guide_files": 0
+    },
     "quality_rereview_common_ui": {
       "language_keys": 2197,
       "quest_keys": 0,
@@ -843,6 +849,16 @@
     "output/resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/passive_mobs/shroomie.json": "4d64695cfe785f8f71718a8ebf788c82ce0152ce59f085c8d88ccdfcba8ce547",
     "output/resourcepack/ATM10_Korean/assets/livingthings/patchouli_books/lexicon/ko_kr/entries/passive_mobs/snail.json": "a98b59380097853b5ae5ec442dbf4e0d63292f5bab86e122913563c8e2d69c4d",
     "project/working/quality_rereview/biomes_structures_mobs/scope.json": "bae7fd21c5959f6c6f7d46f42d7e90d0eaf82649ae2ea675c8eced9bc626d73c",
+    "output/resourcepack/ATM10_Korean/assets/fancymenu/lang/ko_kr.json": "c3ce3c9d4ea84eef290adce6633a777bb7c8f76f81e5fc13cb9956fa72e2b0bc",
+    "output/resourcepack/ATM10_Korean/assets/sodium-extra/lang/ko_kr.json": "c797e7ae48b07c9a956b32b4f69693bfe914318ff174e7068eca867c94a93bb2",
+    "output/resourcepack/ATM10_Korean/assets/iris/lang/ko_kr.json": "c586e3c55425907c4786927409b11a235cc52ae75efc2dff6bf94622ecf0aa34",
+    "output/resourcepack/ATM10_Korean/assets/iris_search/lang/ko_kr.json": "4a83ab3a2313b9d516026f553bf90ba50b1976b3369004c4ccf28c5daa28cbb2",
+    "output/resourcepack/ATM10_Korean/assets/fzzy_config/lang/ko_kr.json": "6a00421e5425820d03e244577ed2bcccd6fc87c46ce6b4faa9dd4838ee2edc0e",
+    "output/resourcepack/ATM10_Korean/assets/extremesoundmuffler/lang/ko_kr.json": "ccd402a435bc58a66ffa20a8d3cad50e85ea2593e93eccf8ccc4648ab191a067",
+    "output/resourcepack/ATM10_Korean/assets/auroras/lang/ko_kr.json": "a89e79e38e58e61359fa4a1b3324574e906a9f7eedd74b329e8697baca75ef26",
+    "output/resourcepack/ATM10_Korean/assets/rainbows/lang/ko_kr.json": "6261deeb0290bf1a916c2a194655fefab0ccbe44250ef057738f965ca651edb9",
+    "output/resourcepack/ATM10_Korean/assets/mifa/lang/ko_kr.json": "d82372a8cdcbc7628785575e75f4028328748ea9eb7894c0f7c5a47696aca9b0",
+    "project/working/quality_rereview/client_ui/scope.json": "9246c3eea6ad3da2e338befc0171451e623e0c0b28730f3ce3d14f62a7a681b1",
     "output/resourcepack/ATM10_Korean/assets/jei/lang/ko_kr.json": "405a22f00026050f0890e64d8479c07f40b12661cbd3285bef52ee79dd5a5df3",
     "output/resourcepack/ATM10_Korean/assets/jade/lang/ko_kr.json": "fb79831ece9bd01202b1fdb6299dce23670cbe913d5fe44f9356964aa9d534f4",
     "output/resourcepack/ATM10_Korean/assets/ftbquests/lang/ko_kr.json": "15029f9b1655e39b5252b6402fedf240facb617be75ad1d53f3e47a0c1d3651c",
@@ -1160,7 +1176,6 @@
     "output/overrides/config/ftbquests/quests/lang/ko_kr/chapters/industrial_foregoing.snbt": "258b50748cbb6aad007ad92b6ba782791abc6348c0f54018b33bc238ad145821",
     "output/resourcepack/ATM10_Korean/assets/industrialforegoing/lang/ko_kr.json": "8be3e0b68358aa79b671880fc75dea49f946732f99eb6ec5cf02b4fbddc8013e",
     "output/resourcepack/ATM10_Korean/assets/industrialforegoingsouls/lang/ko_kr.json": "b565d49dd6c4e906c4ea8a0a55ee0fd2358b8baff294146ace19384043053ddc",
-    "output/resourcepack/ATM10_Korean/assets/mifa/lang/ko_kr.json": "a62db9d74fd90679b8bbaa7d3ff1ef2e1a65911619f6cb46b41cdb380825bb01",
     "output/resourcepack/ATM10_Korean/assets/industrialforegoing/patchouli_books/industrial_foregoing/ko_kr/categories/agriculture_husbandry.json": "19cdafd36485e037fc200defc7bde2aeec73f82de315f6ded0afc7f92a0ef4d6",
     "output/resourcepack/ATM10_Korean/assets/industrialforegoing/patchouli_books/industrial_foregoing/ko_kr/categories/basics.json": "d67084c0567d6ba1cb7497fcf16a749b4c7313699af81300dd5838552bdaa6b3",
     "output/resourcepack/ATM10_Korean/assets/industrialforegoing/patchouli_books/industrial_foregoing/ko_kr/categories/generators.json": "d03c2f0461983adfaef10ca2c0a1457b4856f5f72cc6c395bcbfaff177097b25",

@@ -1,0 +1,48 @@
+{
+  "family": "클라이언트 설정 UI",
+  "rank": 40,
+  "status": "completed",
+  "baseline_commit": "9edbb861",
+  "quest_files": [],
+  "language_namespaces": [
+    "fancymenu",
+    "sodium-extra",
+    "iris",
+    "iris_search",
+    "fzzy_config",
+    "extremesoundmuffler",
+    "auroras",
+    "rainbows",
+    "mifa"
+  ],
+  "language_sources": {
+    "fancymenu": [
+      "working/client_ui/fancymenu/ko_kr.json"
+    ],
+    "sodium-extra": [
+      "working/client_ui/sodium-extra/ko_kr.json"
+    ],
+    "iris": [
+      "working/client_ui/iris/ko_kr.json"
+    ],
+    "iris_search": [
+      "working/client_ui/iris_search/ko_kr.json"
+    ],
+    "fzzy_config": [
+      "working/client_ui/fzzy_config/ko_kr.json"
+    ],
+    "extremesoundmuffler": [
+      "working/client_ui/extremesoundmuffler/ko_kr.json"
+    ],
+    "auroras": [
+      "working/aether/auroras/ko_kr.json"
+    ],
+    "rainbows": [
+      "working/aether/rainbows/ko_kr.json"
+    ],
+    "mifa": [
+      "working/industrial_foregoing/mifa/ko_kr.json"
+    ]
+  },
+  "kubejs_files": []
+}
