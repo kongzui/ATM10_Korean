@@ -60,6 +60,7 @@ RELEASE_MODS = {
     "8.1-stable.25": ("auroral", "neovitae"),
     "8.1-stable.26": ("auroral", "neovitae"),
     "8.1-stable.27": ("auroral", "neovitae"),
+    "8.1-stable.28": ("auroral", "neovitae"),
 }
 # 품질 재검수 계열을 누적한 배포예요. 새 재검수 배포를 추가할 때 함께 늘려요.
 QUALITY_REREVIEW_RELEASES = {
@@ -83,6 +84,7 @@ QUALITY_REREVIEW_RELEASES = {
     "8.1-stable.25",
     "8.1-stable.26",
     "8.1-stable.27",
+    "8.1-stable.28",
 }
 # Hellish Trials 금고 열쇠 전리품 수정을 포함한 배포예요. 이후 배포를 추가할 때 함께 늘려요.
 HELLISH_KEY_LOOT_RELEASES = {
@@ -95,6 +97,7 @@ HELLISH_KEY_LOOT_RELEASES = {
     "8.1-stable.25",
     "8.1-stable.26",
     "8.1-stable.27",
+    "8.1-stable.28",
 }
 # 글꼴 축소 셰이더를 포함한 배포예요. 이후 배포를 추가할 때 함께 늘려요.
 TEXT_SHADER_RELEASES = {
@@ -106,6 +109,7 @@ TEXT_SHADER_RELEASES = {
     "8.1-stable.25",
     "8.1-stable.26",
     "8.1-stable.27",
+    "8.1-stable.28",
 }
 TEXT_SHADERS = (
     "assets/minecraft/shaders/core/rendertype_text_intensity.fsh",
@@ -121,6 +125,7 @@ PRODUCTIVELIB_RELEASES = {
     "8.1-stable.25",
     "8.1-stable.26",
     "8.1-stable.27",
+    "8.1-stable.28",
 }
 PRODUCTIVELIB_LANG = "assets/productivelib/lang/ko_kr.json"
 CHAPTERS = {"auroral": "auroral", "neovitae": "neo_vitae"}
