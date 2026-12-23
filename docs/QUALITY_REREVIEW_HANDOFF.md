@@ -1,20 +1,20 @@
 # 품질 재검수 인수인계서
 
-작성일: 2026-12-23. 마지막 작업은 35~37순위 묶음. 새 세션이 38순위부터 이어서 할 수 있게 지금 상태와 문서에 흩어져 있던
+작성일: 2026-12-23. 마지막 작업은 38~39순위 묶음. 새 세션이 40순위부터 이어서 할 수 있게 지금 상태와 문서에 흩어져 있던
 요령을 모았어요. 규칙은 `AGENTS.md`, 순서와 절차는 [재검수 계획](QUALITY_REREVIEW_PLAN.md)이 원본이고, 다르면 그쪽을 따라요.
 
 ## 1. 새 세션에서 할 말
 
-> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 38순위 SecurityCraft·Supplementaries 재검수 시작해줘. 끝나면 게임에 적용하고 되돌릴 만한 변경을 표로 보여줘.
+> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 40순위 클라이언트 설정 UI 재검수 시작해줘. 끝나면 게임에 적용하고 되돌릴 만한 변경을 표로 보여줘.
 
-다음 순위도 숫자와 이름만 바꿔 쓰면 돼요. 여러 순위를 한꺼번에 하고 싶으면 `38~39순위를 한꺼번에`처럼 말하면 돼요.
+다음 순위도 숫자와 이름만 바꿔 쓰면 돼요. 여러 순위를 한꺼번에 하고 싶으면 `40~41순위를 한꺼번에`처럼 말하면 돼요.
 
 ## 2. 지금 상태
 
-- 단계 B(7~17순위) 검수, 1~9순위 재점검, 단계 C의 18순위 Silent Gear, 19순위 Just Dire Things, 20순위 Ars Nouveau 계열, 21순위 Iron's Spells 계열, 22순위 The Twilight Forest, 23순위 Ice and Fire, 24순위 차원·보스 6종, 25순위 Occultism, 26순위 Immersive Engineering, 27순위 PneumaticCraft, 28순위 Industrial Foregoing, 29순위 Oritech, 30순위 Integrated Dynamics 계열, 단계 D의 31순위 소형 자동화, 32순위 Theurgy·Mahou Tsukai, 33순위 기타 마법, 34순위 8.1 신규 콘텐츠, 35순위 MineColonies 계열, 36순위 음식·농업, 37순위 기타 기술이 끝났고 모두 게임에 적용했어요.
-- 최신 배포판은 8.1-stable.24예요. 34순위까지 고친 내용이 들어 있어요. 35~37순위는 게임에만 적용했고 배포판에는 아직 없어요. 다음 배포판(stable.25)은 사용자가 만들자고 할 때만 만들어요.
+- 단계 B(7~17순위) 검수, 1~9순위 재점검, 단계 C의 18순위 Silent Gear, 19순위 Just Dire Things, 20순위 Ars Nouveau 계열, 21순위 Iron's Spells 계열, 22순위 The Twilight Forest, 23순위 Ice and Fire, 24순위 차원·보스 6종, 25순위 Occultism, 26순위 Immersive Engineering, 27순위 PneumaticCraft, 28순위 Industrial Foregoing, 29순위 Oritech, 30순위 Integrated Dynamics 계열, 단계 D의 31순위 소형 자동화, 32순위 Theurgy·Mahou Tsukai, 33순위 기타 마법, 34순위 8.1 신규 콘텐츠, 35순위 MineColonies 계열, 36순위 음식·농업, 37순위 기타 기술, 38순위 SecurityCraft·Supplementaries, 39순위 생물 군계·구조물·몹이 끝났고 모두 게임에 적용했어요.
+- 최신 배포판은 8.1-stable.24예요. 34순위까지 고친 내용이 들어 있어요. 35~39순위는 게임에만 적용했고 배포판에는 아직 없어요. 다음 배포판(stable.25)은 사용자가 만들자고 할 때만 만들어요.
   지난 배포 뒤 바뀐 양과 이름은 `temp/rereview/rel_stats.py <지난 배포 커밋>`으로 셀 수 있어요.
-- 38순위부터는 시작하지 않았어요. 범위 파일도 만들지 않았어요.
+- 40순위부터는 시작하지 않았어요. 범위 파일도 만들지 않았어요.
 - stable.23은 [번역 누락 보충](../versions/8.1/reports/missing_translation.md)을 담은 배포예요.
   번역 원본은 `working/missing_translation/`, 도구는 `scripts/missing_languages.py`와 `scripts/missing_guides.py`예요.
   이 모드들의 값을 고칠 때는 산출물과 번역 원본을 함께 고쳐요. 안내서는 검증기가 둘이 같은지 봐요.
@@ -33,18 +33,19 @@
   Mahou Tsukai의 책과 설정 화면, 왼쪽 위 `마력` 막대, Theurgy 책과 연금술 유황 이름, Modular Routers의 모듈 이름, LaserIO 설정 값(`켜짐`/`꺼짐`),
   EvilCraft 책, Nature's Aura 책 제목, Neo Vitae 책(등급 표기와 `Vitaemancy`), Logistics Networks 안내서,
   MineColonies의 주민 대사와 연구 화면, 건물 설정 화면, Railcraft의 탱크·돌 이름과 퀘스트 챕터, Actually Additions 책, RFTools 안내서,
-  CC: Tweaked의 `help` 명령 화면, SFM 예제 목록, Pam's HarvestCraft 2의 음식 이름.
+  CC: Tweaked의 `help` 명령 화면, SFM 예제 목록, Pam's HarvestCraft 2의 음식 이름,
+  SecurityCraft 설명서와 블록 설정 화면, Supplementaries 설정 화면과 스피커 블록, 우민 구조물 이름, Living Things 안내서.
 - 사용자에게 의견을 물어 둔 이름은 [되돌릴 만한 이름](REVERT_CANDIDATES.md)에 원문, 기존 이름과 함께 모아 두었어요. 답이 오면 되돌리거나 유지하고 그 줄을 지워요.
 
 ## 3. 다음 할 일
 
 | 차례 | 계열 | 분량 | 참고 |
 |---:|---|---|---|
-| 1 | 38순위 SecurityCraft·Supplementaries | 재검수 계획 3장 | 8장의 38순위 줄도 함께. 아래 4장 |
-| 2 | 39순위 생물 군계·구조물·몹 | 재검수 계획 3장 | 8장의 39순위 줄도 함께 |
+| 1 | 40순위 클라이언트 설정 UI | 재검수 계획 3장 | 아래 4장 |
+| 2 | 41순위 건축·장식 대량 변형 | 재검수 계획 3장 | 8장의 41순위 줄도 함께. 색·재료 조합 이름이 대부분 |
 
 한 번에 한 계열만 하고 보고한 뒤 멈춰요. 사용자가 계열마다 결과를 보고 고칠 곳을 정해요.
-사용자가 여러 순위를 한꺼번에 하자고 하면 멈추지 않고 이어서 해요. 27~30순위, 31~34순위, 35~37순위가 그 예예요.
+사용자가 여러 순위를 한꺼번에 하자고 하면 멈추지 않고 이어서 해요. 27~30순위, 31~34순위, 35~37순위, 38~39순위가 그 예예요.
 
 ## 4. 다음 계열을 시작할 때 알아 둘 것
 
@@ -142,7 +143,8 @@ KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고
 | `ie_pre.py`, `ie_pre2.py`, `ie_orch.py`, `ie_fix.py`, `ie_show.py`, `ie_put.py` | 26순위의 이름 선적용, 대조 자료, 병합, 보정, 검토용 출력, 설명서 쓰기. 설명서가 있는 계열의 최신 예 |
 | `c4/` | 27~30순위 도구. 이름표(`names.py`), 선적용과 대조 자료(`pre.py`), 워커 결과 검사(`check.py`), 비교(`show.py`), 병합(`merge.py`), 보정(`fix.py`), 이름 대조(`namecheck.py`, `idname.py`), 남은 옛 이름 찾기(`sync.py`), 번역투 찾기(`sig.py`) |
 | `c5/` | 31~34순위 도구. `c4/`를 고친 것으로 여러 계열을 함께 할 때의 최신 예. 계열 구성은 `cfg.py`에만 적음. 반영(`put.py`), 계열 밖 이름 맞춤(`ext.py`), 검수 기록 갱신(`evid.py`), 엄격 검사(`chkv.py`), md 안내서 비교(`mdview.py`)를 더함. `NOTE.md`에 워커 공통 지시 |
-| `c6/` | 35~37순위 도구. `c5/`를 고친 것으로 가장 최신 예. 유지 문구 보기(`kept.py`), 병합 상태 찾기(`mm.py`), 같은 영어 이름의 다른 표기 찾기(`xname.py dup`, `xname.py col`), 상태와 산출물 비교(`statecmp.py`)를 더함. `ext.py`의 치환 목록과 `split.py`의 분류는 계열마다 바꿔 씀 |
+| `c6/` | 35~37순위 도구. `c5/`를 고친 것으. 유지 문구 보기(`kept.py`), 병합 상태 찾기(`mm.py`), 같은 영어 이름의 다른 표기 찾기(`xname.py dup`, `xname.py col`), 상태와 산출물 비교(`statecmp.py`)를 더함. `ext.py`의 치환 목록과 `split.py`의 분류는 계열마다 바꿔 씀 |
+| `c7/` | 38~39순위 도구. `c6/`을 고친 것으로 가장 최신 예. 바닐라 1.21.1 한국어 찾기(`van.py`), 이름 규칙 조합과 파생형 검사(`names.py`, `forms.py`), 계열 밖 옛 이름 찾기와 맞춤(`outer.py`, `outer2.py`, `outsync.py`), 반영(`put7.py`)을 씀. 기준 커밋 언어 사본은 `base_lang/` |
 | `apply_batch.py <이름> [dry]` | 경로가 많을 때 나눠서 적용하고 바이트 비교. 뒤에 `refresh_route_audits.py temp/rereview/apply_<이름>.json`을 돌림 |
 | `early_infra_2/ORCHESTRATOR_NOTE.md`, `early_infra_2/orch.py`, `early_infra_2/diff.py`, `early_infra_2/show.py` | 재점검 때 워커에게 준 공통 지시, 보정 스크립트, 수정 비교(`diff.py <모드>`), 원문과 한국어를 짧게 나란히 보기(`show.py <모드>`)의 최신 예. 계열에 맞게 고쳐 씀 |
 
@@ -154,8 +156,7 @@ KubeJS 문구를 바꿀 때는 만드는 스크립트의 대응표도 같이 고
 |---:|---|
 | 12 | Refined Storage 퀘스트의 `처리 패턴` |
 | 14 | Productive Bees `업그레이드 기반`→`업그레이드 베이스`(발전 과제와 퀘스트), `엔드 스톤`(바닐라 `엔드 돌`), `패트릭(Patrick) 벌`과 ATM의 `뚱이 별` |
-| 38 | SecurityCraft `슬래브` 5개→`반 블록`, `벽`→`담장`, `다크 오크`, `엔드 스톤`, `렌더링 거리`, `true로 설정` |
-| 39 | Dungeons Arise `감염된 사원`(Infested Temple), Illager를 `약탈자`로 옮긴 이름, 나침반과 다른 `채굴 시설`·`불타버린 광산`, 색 이름 `흰색`→`하얀색`(`biomeswevegone` 55, `regions_unexplored` 9) |
+| 41 | `감압판`→`압력판`: `dyenamicsandfriends` 36, `luminax` 32, `framedblocks` 11, `everythingcopper` 8. Macaw's Lights `벽걸이 랜턴`과 Amendments `벽 랜턴` 비교 |
 | - | 이미 끝난 계열에 남은 색 이름 `흰색`→`하얀색`: Immersive Engineering 31, AE2 8, Corail Tombstone 4, Waystones 1, Productive Bees 1. 다음에 그 모드를 고칠 때 함께 |
 
 `개체`, `재사용 대기 시간` 같은 옛 용어는 아직 검수하지 않은 모드에

@@ -4,6 +4,39 @@
 고르는 기준은 `AGENTS.md`의 `작업 완료 보고`를 따라요. 답을 받은 줄은 지우고, 정해진 이름은 용어집에 적어요.
 `~`는 뒤에 여러 이름이 붙는다는 뜻이에요.
 
+## 38~39순위
+
+| 모드 | 원문 | 기존 | 수정 | 바꾼 이유 |
+|---|---|---|---|---|
+| SecurityCraft | Alarm | 알람 | 경보기 | 블록 이름답게 |
+| SecurityCraft | Cage Trap | 새장 덫 | 철창 함정 | 사람을 가두는 함정 |
+| SecurityCraft | Panic Button | 패닉 버튼 | 비상 버튼 | 음역 |
+| SecurityCraft | Frame | 틀 | 액자 | 카메라 영상을 띄우는 벽걸이 |
+| SecurityCraft | Codebreaker | 코드브레이커 | 암호 해독기 | 음역 |
+| SecurityCraft | Incognito Mask | 시크릿 마스크 | 익명 마스크 | 원문에 없는 영어 |
+| SecurityCraft | Portable Tune Player | 휴대용 음정 플레이어 | 휴대용 멜로디 재생기 | 직역 |
+| SecurityCraft | ~ Security Sea Boat | ~ 보안 바다 보트 | ~ 해상 보안 보트 | 직역 |
+| Supplementaries | ~ Awning | ~ 천막 | ~ 차양 | 창 위에 다는 가리개 |
+| Supplementaries | Doormat | 구두 흙털개 | 현관 매트 | 낯선 말 |
+| Supplementaries | Fire Pit | 불 구덩이 | 화로대 | 직역 |
+| Supplementaries | Daub | 회반죽 | 흙반죽 | 회가 아니라 흙과 짚 |
+| Supplementaries | Wicker Fence | 가지로 만든 울타리 | 고리버들 울타리 | 설명식 이름 |
+| Supplementaries | Confetti Popper | 미니콘 폭죽 | 색종이 폭죽 | 뜻을 알 수 없음 |
+| Supplementaries | Slice Map | 슬라이스 맵 | 단면 지도 | 음역 |
+| Supplementaries | Tide Pod Challenge | 타이드 포드 챌린지 | 타이드 팟 챌린지 | 국내에 알려진 표기 |
+| Supplementaries | Consume the Concoction Chalice | 혼합 잔 마시기 | 정체 모를 혼합물 한 잔 | 직역이라 뜻이 안 통함 |
+| Amendments | Wall Lantern | 벽등 | 벽 랜턴 | 바닐라 `랜턴` |
+| Amendments | Double Cake | 겹 케이크 | 2단 케이크 | 직역 |
+| BWG | Sakura ~ | 벚나무 ~ | 왕벚나무 ~ | 바닐라 벚나무와 이름이 같았음 |
+| BWG | Aspen ~ | 아스펜 ~ | 사시나무 ~ | 다른 모드와 통일 |
+| BWG | Quicksand | 유사 | 모래늪 | `비슷함`으로 읽힘 |
+| BWG | Water Silk | 물실크 | 해캄 | 한국어 이름이 있음 |
+| BWG | Weeping Milkcap | 눈물젖버섯 | 배젖버섯 | 한국어 이름이 있음 |
+| Regions Unexplored | Joshua ~ | 여호수아나무 ~ | 조슈아나무 ~ | 널리 쓰는 이름 |
+| When Dungeons Arise | Illager ~ | 약탈자 ~ | 우민 ~ | 바닐라 이름. 약탈자는 Pillager |
+| When Dungeons Arise | Infested Temple | 감염된 사원 | 벌레 들끓는 사원 | 나침반 이름과 통일 |
+| When Dungeons Arise | Mining System | 채굴 시설 | 광산 시설 | 나침반 이름과 통일 |
+
 ## 35~37순위
 
 | 모드 | 원문 | 기존 | 수정 | 바꾼 이유 |

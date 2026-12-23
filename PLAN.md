@@ -9,7 +9,19 @@
 [REREVIEW_WORKER_BRIEF.md](docs/REREVIEW_WORKER_BRIEF.md), 대조 자료 도구는
 `scripts/rereview_worker_kit.py`예요.
 
-1~37순위가 끝났어요. 다음은 단계 D의 38순위 SecurityCraft·Supplementaries예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+1~39순위가 끝나 단계 D를 마쳤어요. 다음은 단계 E의 40순위 클라이언트 설정 UI예요. 새 세션은 [인수인계서](docs/QUALITY_REREVIEW_HANDOFF.md)부터 읽어요.
+
+## 재검수 38~39순위 · SecurityCraft·Supplementaries, 생물 군계·구조물·몹
+
+- [x] 38순위 SecurityCraft·Supplementaries·Amendments: 설명서와 설정 문장을 다시 써서 언어 1,454키 수정.
+- [x] 39순위 생물 군계·구조물·몹 21개 모드: 이름을 바닐라와 나침반에 맞추고 언어 633키, Living Things 안내서 39파일 수정.
+- [x] 바뀐 이름을 BiblioBiomes, Dyenamics and Friends 등 다른 모드 5개에도 맞춤(654키).
+- [x] 재검수·누적 전체 검증, 게임 종료 상태에서 68파일 선택 적용.
+- [ ] 게임 화면 확인(SecurityCraft 설명서와 블록 설정 화면, Supplementaries 설정, 나침반 구조물 이름, Living Things 안내서).
+- [ ] 다음 배포판에 포함.
+
+재검수 보고: [SecurityCraft·Supplementaries](versions/8.1/reports/quality_rereview_security_supplementaries.md),
+[생물 군계·구조물·몹](versions/8.1/reports/quality_rereview_biomes_structures_mobs.md).
 
 ## 재검수 35~37순위 · MineColonies 계열, 음식·농업, 기타 기술
 

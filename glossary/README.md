@@ -897,6 +897,32 @@
 | Void Crystal | 공허 수정 | 재료 이름 | Actually Additions, Cataclysm | 확정 | `보이드 수정` X |
 | Round Robin | 순환 분배 | 기능 이름 | LaserIO, Ad Astra, SFM | 확정 | 31~34순위 표에서 SFM까지 넓힘 |
 
+### 품질 재검수 38~39순위 · SecurityCraft·Supplementaries, 생물 군계·구조물·몹
+
+| 영어 | 한국어 | 종류 | 적용 범위 | 상태 | 비고 |
+|---|---|---|---|---|---|
+| Reinforced ~ (SecurityCraft) | 강화된 ~ | 이름 규칙 | SecurityCraft | 확정 | 바닐라 이름에 붙임. Chipped의 `보강된 ~`과 다른 블록 |
+| ~ Mine / Secret ~ Sign | ~ 지뢰 / 비밀 ~ 표지판 | 이름 규칙 | SecurityCraft | 확정 | 바닐라 이름에 붙임 |
+| Scanner / Detector | 스캐너 / 감지기 | 블록 이름 | SecurityCraft | 확정 | `망막 스캐너`, `블록 변경 감지기` |
+| Alarm | 경보기 | 블록 이름 | SecurityCraft | 확정 | `알람` X |
+| Keycard / Keypad / Passcode | 키카드 / 키패드 / 암호 | 기술 용어 | SecurityCraft | 확정 | `열쇠 카드`, `비밀번호` X |
+| Passcode-protected ~ | 암호로 보호된 ~ | 이름 규칙 | SecurityCraft | 확정 | |
+| Allowlist / Denylist Module | 허용 목록 / 차단 목록 모듈 | 아이템 이름 | SecurityCraft | 확정 | |
+| Remote Access Tool | 원격 제어기 | 아이템 이름 | SecurityCraft | 확정 | `원격 접속기` X |
+| Awning | 차양 | 블록 이름 | Supplementaries, Dyenamics and Friends | 확정 | `천막` X |
+| Bunting / Banner | 장식 깃발 / 현수막 | 블록 이름 | 전체 프로젝트 | 확정 | 바닐라 Banner만 `현수막` |
+| Urn / Jar | 단지 / 유리병 | 블록 이름 | Supplementaries | 확정 | `항아리` X |
+| Overencumbered | 과적 | 효과 이름 | Supplementaries | 확정 | 기계 `과부하`와 구분 |
+| Flammable (효과) | 인화성 | 효과 이름 | 전체 프로젝트 | 확정 | `가연성` X |
+| Explorer Map | 탐험가 지도 | Minecraft 공식 이름 | 전체 프로젝트 | 확정 | `탐험 지도` X |
+| Ruined Portal | 무너진 차원문 | 구조물 이름 | 전체 프로젝트 | 확정 | `파괴된 포털` X. Ars Additions 발전 과제의 `폐허가 된 워프 차원문`은 다른 구조물 |
+| Illager / Pillager | 우민 / 약탈자 | Minecraft 공식 이름 | 전체 프로젝트 | 확정 | 섞지 않음 |
+| Sakura / Cherry | 왕벚나무 / 벚나무 | 나무 이름 | BWG, BiblioBiomes | 확정 | 바닐라 Cherry가 `벚나무` |
+| Aspen / Joshua Tree | 사시나무 / 조슈아나무 | 나무 이름 | 전체 프로젝트 | 확정 | `아스펜`, `여호수아나무` X |
+| Quicksand | 모래늪 | 블록 이름 | BWG, Create: Dragons Plus | 확정 | `유사` X |
+| Stem (버섯) | 자루 | 이름 규칙 | 전체 프로젝트 | 확정 | 바닐라 `버섯 자루`, `진홍빛 자루`. 식물은 `줄기` |
+| Hostile Mob | 적대적 몹 | Minecraft 공식 용어 | 전체 프로젝트 | 확정 | `적대적인 몹`은 해당 계열을 고칠 때 교체 |
+
 ### 번역 누락 보충 · 2026-12-22
 
 한국어가 없던 모드에 새로 정한 이름이다.
