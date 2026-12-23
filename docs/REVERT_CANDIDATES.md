@@ -4,6 +4,16 @@
 고르는 기준은 `AGENTS.md`의 `작업 완료 보고`를 따라요. 답을 받은 줄은 지우고, 정해진 이름은 용어집에 적어요.
 `~`는 뒤에 여러 이름이 붙는다는 뜻이에요.
 
+## 전체 점검(2026-12-23)
+
+| 모드 | 원문 | 기존 | 수정 | 바꾼 이유 |
+|---|---|---|---|---|
+| AE2, Immersive Engineering | White ~ | 흰색 ~ | 하얀색 ~ | 바닐라 염료 이름과 달라 검색이 갈림 |
+| Apothic Enchanting | Tome of Legplates | 각반의 서 | 레깅스의 서 | 바닐라 부위 이름은 레깅스 |
+| Explorer's Compass | ~ Fortified Village | 요새화된 ~ 마을 | ~ 요새 마을 | 구조물 모드의 이름과 통일 |
+| Explorer's Compass | Savanna Native American Village | 사바나 아메리카 원주민 마을 | 사바나 원주민 마을 | 구조물 모드의 이름과 통일 |
+| Curios 슬롯 | Crafting on a Stick | 휴대용 제작대 | 휴대용 작업대 | 베틀·모루도 넣는 칸이라 제작대만으로는 좁음 |
+
 ## 41순위
 
 | 모드 | 원문 | 기존 | 수정 | 바꾼 이유 |

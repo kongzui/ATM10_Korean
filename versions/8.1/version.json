@@ -5,13 +5,13 @@
   "mod_loader": "neoforge-21.1.249",
   "role": "active_target",
   "status": "rebase_in_progress",
-  "structure_report": "versions/8.1/reports/structure_validation.md",
+  "structure_report": "docs/done/reports/8.1/structure_validation.md",
   "first_launch": {
     "completed": true,
     "kubejs_startup_scripts": 19,
     "kubejs_client_scripts": 15,
     "kubejs_errors": 0,
-    "baseline_report": "versions/8.1/reports/first_launch.md"
+    "baseline_report": "docs/done/reports/8.1/first_launch.md"
   },
   "discovery": {
     "jar_files": 488,

@@ -54,17 +54,15 @@ Node.js 문법 검사는 Rhino 및 Minecraft의 Java 연동을 증명하지 못�
 이전 검증에서 화면만 Java 객체로 바꾼 뒤에도 채팅과 동적 툴팁의 검증 공백이 남았어요.
 과거 수정판의 검사 통과 기록을 전체 게임에서 정상 작동한다는 증거로 사용하지 않아요.
 
-관련 기록: `docs/archive/reports/8.1/startup_hotfix_release.md`,
-`docs/archive/reports/8.1/screen_crash_fix.md`. 보조 코드 원본은 `working/`의 AppleSkin,
+관련 기록: `docs/done/reports/8.1/startup_hotfix_release.md`,
+`docs/done/reports/8.1/screen_crash_fix.md`. 보조 코드 원본은 `working/`의 AppleSkin,
 Mouse Tweaks, EnderDrives 작업 폴더와 Git 이력에 검토 자료로 남겨요. 현재 배포용 코드가 아니에요.
 `verify_startup_hotfix.py` 등 이전 보조 기능 검사는 현재 안정판을 검증하는 명령이 아니에요.
 
 ## 향후 다시 검토할 경우
 
-2026-09-09 로드맵 정리: 사용자가 보조 코드 없는 안정판의 정상 작동을 확인했어요.
-일반 신규 모드 번역과 기존 누락·퀘스트 품질 개선 뒤에 선택판을 검토해요.
-[전체 순서](ATM10_VERSION_TRANSLATION_UPGRADE_PLAN.md)의 단계 5에 해당하며,
-이번 요청은 계획 작성이에요. 구현·실제 적용을 시작한 것은 아니에요.
+일반 번역과 재검수가 끝나 지금부터는 언제든 검토할 수 있지만, 사용자가 따로 요청할 때만 시작해요.
+구현이나 실제 적용을 시작한 것은 아니에요.
 
 | 구현 순서 | 기능 | 우선순위 이유 | 실제 게임에서 반드시 확인할 동작 |
 |---|---|---|---|
@@ -118,4 +116,4 @@ temp에서 재현해 덮어쓰기 후 실행 코드가 남지 않는지 검사�
 설정 언어 5키는 일반 리소스팩으로 번역했어요. `BATClientEventHandler`의 `Fuel:`과
 `<식별자> errored, see log`는 문자열을 직접 표시하므로 기본 안정판에서 원문을 유지해요.
 단위 `t`·`s`·`x`, 태그·구성 요소 식별자와 아이콘도 유지해요. 보조 구현은 추가하지 않았어요.
-[조사 근거](../versions/8.1/reports/betteradvancedtooltips_translation.md)를 참고하세요.
+[조사 근거](done/reports/8.1/betteradvancedtooltips_translation.md)를 참고하세요.
