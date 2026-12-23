@@ -1,0 +1,32 @@
+{
+  "family": "SecurityCraft·Supplementaries",
+  "rank": 38,
+  "status": "completed",
+  "baseline_commit": "b34c8b82",
+  "quest_files": [],
+  "language_namespaces": [
+    "securitycraft",
+    "supplementaries",
+    "amendments",
+    "dyenamicsandfriends"
+  ],
+  "language_sources": {
+    "securitycraft": [
+      "working/securitycraft/securitycraft/ko_kr.json"
+    ],
+    "supplementaries": [
+      "working/supplementaries_amendments/supplementaries/ko_kr.json"
+    ],
+    "amendments": [
+      "working/supplementaries_amendments/amendments/ko_kr.json"
+    ],
+    "dyenamicsandfriends": [
+      "working/copper_dyenamics/dyenamicsandfriends/ko_kr.json",
+      "working/missing_translation/lang/dyenamicsandfriends.json"
+    ]
+  },
+  "kubejs_files": [],
+  "name_sync_only": [
+    "dyenamicsandfriends"
+  ]
+}

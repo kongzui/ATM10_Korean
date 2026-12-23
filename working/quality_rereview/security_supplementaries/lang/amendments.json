@@ -1,0 +1,19 @@
+{
+  "block.amendments.carpet_stairs": "양탄자 계단",
+  "block.amendments.carpet_slab": "양탄자 반 블록",
+  "block.amendments.wall_lantern": "벽 랜턴",
+  "gui.amendments.quill.italic": "기울임",
+  "gui.amendments.quill.bold": "굵게",
+  "gui.amendments.ink.black": "검은색",
+  "message.amendments.double_cake": "설치하면 쌓을 수 있음",
+  "block.amendments.double_cake": "2단 케이크",
+  "message.amendments.hanging_pot": "매달 수 있음",
+  "message.amendments.wall_lantern": "벽에 설치 가능",
+  "block.amendments.directional_cake": "방향 케이크",
+  "item.amendments.dye_bottle.light_blue": "하늘색",
+  "item.amendments.dye_bottle.sky_blue": "스카이 블루",
+  "subtitles.amendments.fireball_explosion": "화염구가 폭발함",
+  "message.amendments.cauldron": "섞인 물약이 불안정해 보이네요...",
+  "message.amendments.ebe_warning": "[Amendments] Enhanced Block Entities가 설치되어 있습니다. EBE 자체 설정에서 관련 기능을 끄기 전까지는 표지판이 잘못 렌더링되고 매다는 표지판이 회전하지 않습니다.",
+  "tag.block.amendments.stairs_carpets": "계단 양탄자"
+}
