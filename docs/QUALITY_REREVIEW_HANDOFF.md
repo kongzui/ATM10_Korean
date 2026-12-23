@@ -1,20 +1,20 @@
 # 품질 재검수 인수인계서
 
-작성일: 2026-12-23. 마지막 작업은 40순위. 새 세션이 41순위부터 이어서 할 수 있게 지금 상태와 문서에 흩어져 있던
+작성일: 2026-12-23. 마지막 작업은 41-1(BiblioCraft 계열). 새 세션이 41-2부터 이어서 할 수 있게 지금 상태와 문서에 흩어져 있던
 요령을 모았어요. 규칙은 `AGENTS.md`, 순서와 절차는 [재검수 계획](QUALITY_REREVIEW_PLAN.md)이 원본이고, 다르면 그쪽을 따라요.
 
 ## 1. 새 세션에서 할 말
 
-> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 41순위 건축·장식 대량 변형 재검수 시작해줘. 끝나면 게임에 적용하고 되돌릴 만한 변경을 표로 보여줘.
+> docs/QUALITY_REREVIEW_HANDOFF.md 읽고 41-2 묶음 재검수 시작해줘. 끝나면 게임에 적용하고 되돌릴 만한 변경을 표로 보여줘.
 
-41순위가 마지막 순위예요. 끝나면 다음 배포판을 만들지 사용자에게 물어봐요.
+41순위가 마지막 순위이고 네 묶음으로 나눠서 해요(3장). 41-4까지 끝나면 다음 배포판을 만들지 사용자에게 물어봐요.
 
 ## 2. 지금 상태
 
 - 단계 B(7~17순위) 검수, 1~9순위 재점검, 단계 C의 18순위 Silent Gear, 19순위 Just Dire Things, 20순위 Ars Nouveau 계열, 21순위 Iron's Spells 계열, 22순위 The Twilight Forest, 23순위 Ice and Fire, 24순위 차원·보스 6종, 25순위 Occultism, 26순위 Immersive Engineering, 27순위 PneumaticCraft, 28순위 Industrial Foregoing, 29순위 Oritech, 30순위 Integrated Dynamics 계열, 단계 D의 31순위 소형 자동화, 32순위 Theurgy·Mahou Tsukai, 33순위 기타 마법, 34순위 8.1 신규 콘텐츠, 35순위 MineColonies 계열, 36순위 음식·농업, 37순위 기타 기술, 38순위 SecurityCraft·Supplementaries, 39순위 생물 군계·구조물·몹, 단계 E의 40순위 클라이언트 설정 UI가 끝났고 모두 게임에 적용했어요.
-- 최신 배포판은 8.1-stable.25예요. 40순위까지 고친 내용이 모두 들어 있어요. 다음 배포판(stable.26)은 사용자가 만들자고 할 때만 만들어요.
+- 최신 배포판은 8.1-stable.25예요. 40순위까지 고친 내용이 모두 들어 있어요. 41-1에서 고친 488키는 게임에만 적용했고 배포판에는 아직 없어요. 다음 배포판(stable.26)은 사용자가 만들자고 할 때만 만들어요.
   지난 배포 뒤 바뀐 양과 이름은 `temp/rereview/rel_stats.py <지난 배포 커밋>`으로 셀 수 있어요.
-- 41순위는 시작하지 않았어요. 범위 파일도 만들지 않았어요.
+- 41-1은 끝났고([보고](../versions/8.1/reports/quality_rereview_building_biblio.md)) 41-2~41-4는 시작하지 않았어요. 범위 파일도 만들지 않았어요.
 - stable.23은 [번역 누락 보충](../versions/8.1/reports/missing_translation.md)을 담은 배포예요.
   번역 원본은 `working/missing_translation/`, 도구는 `scripts/missing_languages.py`와 `scripts/missing_guides.py`예요.
   이 모드들의 값을 고칠 때는 산출물과 번역 원본을 함께 고쳐요. 안내서는 검증기가 둘이 같은지 봐요.
@@ -42,15 +42,19 @@
 
 | 차례 | 계열 | 분량 | 참고 |
 |---:|---|---|---|
-| 1 | 41순위 건축·장식 대량 변형 | 재검수 계획 3장 | 아래 4장과 8장의 41순위 줄도 함께. 색·재료 조합 이름이 대부분 |
+| 1 | 41-2 가구·색 블록·조명·유리, 이어서 41-3, 41-4 | 재검수 계획 3장 | 아래 4장과 8장의 41순위 줄도 함께. 색·재료 조합 이름이 대부분 |
 
-41순위는 31개 모드 45,467키라 한 번에 하지 않고 아래 네 묶음으로 나누는 안을 냈어요. 사용자가 고른 묶음만 해요.
-문구를 전부 읽지 말고 영어 낱말별 한국어 표를 만들어 확정한 뒤 스크립트로 대조하고, 어긋난 이름과 문장만 봐요.
-분량은 `temp/rereview/survey41.py`, 낱말별 흔들림은 `survey41b.py`로 셌어요.
+41순위는 31개 모드 45,467키라 네 묶음으로 나눴어요. 사용자가 고른 묶음만 해요.
+사용자가 "일반적으로 재검수하던 대로" 하라고 정했어요. 이름이 규칙적이어도 낱말표나 프로그램 대조로 대신하지 말고,
+워커가 전체 문구를 영어 원문과 나란히 읽고 오케스트레이터가 고친 키를 모두 확인해요.
+41-1 도구는 `temp/rereview/c9/`에 있어요. `pairs.py`(대조 파일: 같은 영어는 한 번만, 재료별로 묶어 `영어 | 한국어` 한 줄씩),
+`NOTE.md`(워커 공통 지시), `check.py`(워커 결과 검사), `cover.py <세션 폴더의 subagents>`(워커가 실제로 읽은 줄 수), `merge.py`와 `fix.py`(합치기와 보정)예요.
+한 줄 형식이면 워커 하나가 2,200~3,200줄(약 160~235KB)을 1분 안에 읽었고 토큰은 16만~23만이었어요.
+41-2는 문장이 많으니 키가 보이는 형식으로 만들고, 문장이 많은 모드를 한 워커에게 몰지 않아요.
 
 | 묶음 | 모드 | 키 | 볼 것 |
 |---|---|---:|---|
-| 41-1 | `bibliocraft`, `bibliowoods`, `bibliobiomes` | 22,431 | 낱말이 가장 적음. 나무 이름이 원래 모드와 같은지, `Polished`(`광택 낸`/`윤나는`), 문장 24개 |
+| 41-1 (완료) | `bibliocraft`, `bibliowoods`, `bibliobiomes` | 22,431 | 488키 수정. 이름은 대부분 이미 맞았음 |
 | 41-2 | `handcrafted`, `refurbished_furniture`, `dyenamics`, `dyenamicsandfriends`, `framedblocks`, `xtonesreworked`, `everythingcopper`, `luminax`, `simplylight`, `additional_lights`, `glassential`, `connectedglass`, `factory_blocks` | 5,642 | 문장이 가장 많음(89개). 8장에 적은 `감압판` |
 | 41-3 | Macaw's 11개(`mcw~`) | 3,456 | 같은 형태를 다르게 부른 이름, `벽걸이 랜턴` |
 | 41-4 | `chipped`, `chisel`, `rechiseled`, `rechiseledcreate` | 13,938 | 무늬 이름. 뜻이 모호한 창작 이름이 많아 판단이 가장 많이 필요 |

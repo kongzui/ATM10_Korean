@@ -118,11 +118,14 @@ Mekanism 1,821키, Twilight Forest 1,764키, JourneyMap 1,371키, Mahou Tsukai 1
 | 순위 | 계열 | 언어 키 | 퀘스트 키 | 노출·중요 | 위험·비고 |
 |---:|---|---:|---:|:---:|---|
 | 40 | 클라이언트 설정 UI | 4,235 | — | 1·2 | FancyMenu 편집기 3,368키 대부분 |
-| 41 | 건축·장식 대량 변형 | 45,467 | — | 2·1 | 재료명×형태명 규칙 검사와 표본 검수 |
+| 41-1 | 건축·장식 1부 · BiblioCraft 계열 | 22,431 | — | 2·1 | 색×나무×가구 이름. 화면 문구는 BiblioCraft에만 있음 |
+| 41-2 | 건축·장식 2부 · 가구·색 블록·조명·유리 | 5,642 | — | 2·1 | 설명 문장이 가장 많음(긴 문장 89개), 옛 표기 `감압판` |
+| 41-3 | 건축·장식 3부 · Macaw's 11개 | 3,456 | — | 2·1 | 같은 형태를 다르게 부른 이름(`테이블`/`협탁`), `벽걸이 랜턴` |
+| 41-4 | 건축·장식 4부 · Chipped·Chisel·Rechiseled | 13,938 | — | 2·1 | 무늬 이름. 뜻이 모호한 창작 이름이 많음 |
 
-41번은 BiblioWoods·BiblioBiomes·Chipped처럼 `재료 + 형태` 조합 이름이 대부분이에요. 모든 키를
-사람이 한 줄씩 다시 쓰는 대신, 재료명·형태명 사전을 먼저 확정하고 전체 키를 프로그램으로 대조한 뒤
-규칙에서 벗어난 이름과 설명 문장만 수동으로 고쳐요. 이 방식도 전체 키를 대조하므로 생략이 아니에요.
+41번은 31개 모드 45,467키라 네 묶음으로 나눠 묶음마다 검수·적용·보고해요. 사용자가 다른 계열과 똑같이 재검수하기로
+정했으므로(2026-12-23), 이름이 규칙적이어도 프로그램 대조로 대신하지 않고 **전체 문구를 영어 원문과 나란히 읽어요.**
+같은 영어가 되풀이되는 키는 한 번만 싣고 결과를 나머지에 복사해요. 프로그램 대조는 다 읽은 뒤 확인용으로만 써요.
 
 ## 4. 계열별 포함 범위
 
@@ -229,12 +232,14 @@ Mekanism 1,821키, Twilight Forest 1,764키, JourneyMap 1,371키, Mahou Tsukai 1
     `endermanoverhaul`, `creeperoverhaul`, `livingthings`, `variantsandventures`.
 40. **클라이언트 설정 UI** — `fancymenu`, `sodium-extra`, `iris`, `iris_search`, `fzzy_config`,
     `extremesoundmuffler`, `auroras`, `rainbows`, `mifa`.
-41. **건축·장식 대량 변형** — `chipped`, `chisel`, `rechiseled`, `rechiseledcreate`,
-    `bibliocraft`, `bibliowoods`, `bibliobiomes`, `mcwdoors`, `mcwbridges`, `mcwroofs`,
-    `mcwholidays`, `mcwlights`, `mcwfences`, `mcwpaths`, `mcwwindows`, `mcwfurnitures`,
-    `mcwstairs`, `mcwtrpdoors`, `handcrafted`, `refurbished_furniture`, `framedblocks`,
-    `xtonesreworked`, `everythingcopper`, `dyenamics`, `dyenamicsandfriends`, `luminax`,
-    `simplylight`, `additional_lights`, `glassential`, `connectedglass`, `factory_blocks`.
+41. **건축·장식 대량 변형**
+    - 41-1 BiblioCraft 계열 — `bibliocraft`, `bibliowoods`, `bibliobiomes`.
+    - 41-2 가구·색 블록·조명·유리 — `handcrafted`, `refurbished_furniture`, `dyenamics`,
+      `dyenamicsandfriends`, `framedblocks`, `xtonesreworked`, `everythingcopper`, `luminax`,
+      `simplylight`, `additional_lights`, `glassential`, `connectedglass`, `factory_blocks`.
+    - 41-3 Macaw's — `mcwdoors`, `mcwbridges`, `mcwroofs`, `mcwholidays`, `mcwlights`, `mcwfences`,
+      `mcwpaths`, `mcwwindows`, `mcwfurnitures`, `mcwstairs`, `mcwtrpdoors`.
+    - 41-4 무늬 블록 — `chipped`, `chisel`, `rechiseled`, `rechiseledcreate`.
 
 ## 5. Claude 재검수 기준
 
@@ -392,7 +397,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | B | 7~17 | 7 완료(stable.16), 8 완료(stable.17), 9 완료(stable.18), 10~17 완료(stable.21). AE2·Mekanism·Mystical Agriculture 퀘스트 재점검 완료(stable.21) |
 | C | 18~30 | 18~26 완료(stable.22), 27~30 완료(stable.24) |
 | D | 31~39 | 31~34 완료(stable.24), 35~39 완료(stable.25) |
-| E | 40~41 | 40 완료(stable.25), 41 미착수 |
+| E | 40~41 | 40 완료(stable.25), 41-1 완료(다음 배포), 41-2~41-4 미착수 |
 
 ### 계열별 기록
 
@@ -451,6 +456,7 @@ Sonnet 워커가 키를 읽고 고치는 방식으로 진행해요. 규칙은 `A
 | 38 | SecurityCraft·Supplementaries | 언어 3개 3,027키 | 언어 1,454(+이름 맞춤 18) | 언어 1,573 | 8.1-stable.25 | [보고](../versions/8.1/reports/quality_rereview_security_supplementaries.md) |
 | 39 | 생물 군계·구조물·몹 | 언어 21개 2,948키, 안내서 41파일 | 언어 633(+이름 맞춤 636), 안내서 39파일 | 언어 2,315, 안내서 2파일 | 8.1-stable.25 | [보고](../versions/8.1/reports/quality_rereview_biomes_structures_mobs.md) |
 | 40 | 클라이언트 설정 UI | 언어 9개 4,235키 | 언어 1,585 | 언어 2,650 | 8.1-stable.25 | [보고](../versions/8.1/reports/quality_rereview_client_ui.md) |
+| 41-1 | 건축·장식 1부 · BiblioCraft 계열 | 언어 3개 22,431키 | 언어 488 | 언어 21,943 | 다음 배포 | [보고](../versions/8.1/reports/quality_rereview_building_biblio.md) |
 | 의견 2 | 사용자 의견: 녹은 ~, 석류석, 나뭇잎 문장 | 언어 16개, 퀘스트 2개, 안내서 2파일 | 언어 352, 퀘스트 18(+숨김 라이선스 1), 안내서 2파일 | - | 8.1-stable.22 | [보고](../versions/8.1/reports/quality_rereview_user_feedback_2.md) |
 
 ### 단계 B에 남은 일
