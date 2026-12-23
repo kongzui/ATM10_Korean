@@ -1,0 +1,29 @@
+{
+  "family": "MineColonies 계열",
+  "rank": 35,
+  "status": "completed",
+  "baseline_commit": "71e14e90",
+  "quest_files": [],
+  "language_namespaces": [
+    "minecolonies",
+    "structurize",
+    "domum_ornamentum",
+    "blockui"
+  ],
+  "language_sources": {
+    "minecolonies": [
+      "working/minecolonies/minecolonies/ko_kr.json",
+      "working/missing_translation/lang/minecolonies.json"
+    ],
+    "structurize": [
+      "working/minecolonies/structurize/ko_kr.json"
+    ],
+    "domum_ornamentum": [
+      "working/minecolonies/domum_ornamentum/ko_kr.json"
+    ],
+    "blockui": [
+      "working/minecolonies/blockui/ko_kr.json"
+    ]
+  },
+  "kubejs_files": []
+}

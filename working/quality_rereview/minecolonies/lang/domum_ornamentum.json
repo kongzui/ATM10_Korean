@@ -1,0 +1,22 @@
+{
+  "block.domum_ornamentum.light_gray_floating_carpet": "떠다니는 회백색 카펫",
+  "block.domum_ornamentum.white_floating_carpet": "떠다니는 하얀색 카펫",
+  "domum_ornamentum.block.format": "재료: %s",
+  "domum_ornamentum.blockpaperwall.center.format": "  - 중심:    %s",
+  "domum_ornamentum.blockpaperwall.frame.format": "  - 틀:     %s",
+  "domum_ornamentum.blocktiledpaperwall.center.format": "  - 중심:    %s",
+  "domum_ornamentum.blocktiledpaperwall.frame.format": "  - 틀:     %s",
+  "domum_ornamentum.extra.name.format.light_gray": "회백색 %s 장식",
+  "domum_ornamentum.extra.name.format.white": "하얀색 %s 장식",
+  "domum_ornamentum.fancydoor.center.block.format": "  - 재료: %s",
+  "domum_ornamentum.fancydoor.frame.block.format": "  - 재료: %s",
+  "domum_ornamentum.fancytrapdoor.center.block.format": "  - 재료: %s",
+  "domum_ornamentum.fancytrapdoor.frame.block.format": "  - 재료: %s",
+  "domum_ornamentum.light.center.block.format": "  - 재료: %s",
+  "domum_ornamentum.light.frame.block.format": "  - 재료: %s",
+  "domum_ornamentum.light.frame.type.fancy_light": "화려형",
+  "domum_ornamentum.light.frame.type.format": "  - 유형:     %s",
+  "domum_ornamentum.timber.center.block.format": "  - 재료: %s",
+  "domum_ornamentum.timber.frame.block.format": "  - 재료: %s",
+  "domum_ornamentum.timber.frame.type.format": "  - 유형:     %s"
+}
