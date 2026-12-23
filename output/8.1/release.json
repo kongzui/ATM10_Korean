@@ -7,6 +7,6 @@
   "status": "compatibility_ready",
   "full_apply_allowed": true,
   "baseline_commit": "5011ad5",
-  "note": "8.1-stable.26: 건축·장식 모드의 블록 이름을 다듬은 품질 개선판. BiblioCraft 계열, 가구·색 블록·조명·유리, Macaw's 11개, Chipped·Chisel·Rechiseled의 언어 5,872키와 퀘스트 1키를 고침. stable.25까지의 번역과 글자 셰이더, 보조 번역 실행 코드 제외 방침 유지. 파일 검증과 실제 게임 화면 검증은 구분하며 적용 결과는 별도 보고서에 기록한다.",
-  "release_id": "8.1-stable.26"
+  "note": "8.1-stable.27: 재검수 뒤 전체 점검에서 찾은 기능·표시 오류를 고치고 모드마다 다르던 이름을 통일한 수정판. 드래곤의 눈 스크립트, Macaw's Trapdoors 이름, AE2 안내서 한 쪽, Create 퀘스트 색 강조를 포함해 언어 597키와 퀘스트 105키를 고침. stable.26까지의 번역과 글자 셰이더, 보조 번역 실행 코드 제외 방침 유지. 파일 검증과 실제 게임 화면 검증은 구분하며 적용 결과는 별도 보고서에 기록한다.",
+  "release_id": "8.1-stable.27"
 }

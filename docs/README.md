@@ -16,7 +16,7 @@
 | 바꾼 이름을 되돌릴지 고르기 | [되돌릴 만한 이름](REVERT_CANDIDATES.md) |
 | 코드에 박힌 영어를 왜 두었는지 | [보조 번역 문서](AUXILIARY_TRANSLATION_SCRIPTS.md) |
 | 단축키 옮기기 | [단축키 이전 안내](KEYBIND_MIGRATION.md) |
-| 배포판 설치 | [8.1](releases/8.1-stable.26.md), [7.1](releases/7.1-stable.1.md) |
+| 배포판 설치 | [8.1](releases/8.1-stable.27.md), [7.1](releases/7.1-stable.1.md) |
 
 ## 번역 규칙 찾아보기
 

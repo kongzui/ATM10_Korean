@@ -3,11 +3,11 @@
 All the Mods 10(ATM10)의 모드 문구, 퀘스트, 안내서를 한국어로 옮기는 저장소예요. 모든 모드를 번역하고 전체를 한 번씩
 다시 다듬었어요. 원본 모드 JAR은 수정하지 않아요.
 
-## 현재 배포: 8.1-stable.26 / 7.1-stable.1
+## 현재 배포: 8.1-stable.27 / 7.1-stable.1
 
-- [8.1 설치·업데이트 안내](docs/releases/8.1-stable.26.md)
+- [8.1 설치·업데이트 안내](docs/releases/8.1-stable.27.md)
 - [7.1 설치·업데이트 안내](docs/releases/7.1-stable.1.md)
-- 배포 파일: `temp/releases/8.1-stable.26/`와 `temp/releases/7.1-stable.1/`에 ZIP 두 개씩. ZIP은 Git에 포함하지 않아요.
+- 배포 파일: `temp/releases/8.1-stable.27/`와 `temp/releases/7.1-stable.1/`에 ZIP 두 개씩. ZIP은 Git에 포함하지 않아요.
 - [지난 배포 안내](docs/done/releases/)
 
 리소스팩 ZIP은 `resourcepacks/`에 넣고 활성화해요. override ZIP은 인스턴스 루트에 `config/`와 `kubejs/`를
